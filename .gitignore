@@ -3,3 +3,4 @@ out/
 public/clips/*/audio/
 .env
 .impeccable/
+.preview/

@@ -17,9 +17,12 @@
   "license": "ISC",
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",
+    "@fontsource/itim": "^5.3.1",
+    "@fontsource/mali": "^5.3.1",
     "@fontsource/prompt": "^5.3.1",
     "@remotion/cli": "^4.0.549",
     "@remotion/fonts": "^4.0.549",
+    "@remotion/media-utils": "^4.0.549",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remotion": "^4.0.549",

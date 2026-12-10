@@ -12,6 +12,7 @@ import {
 } from 'remotion';
 import {loadFont} from '@remotion/fonts';
 import {ClipSpec, FPS, Scene, estimateSeconds} from './schema';
+import {CartoonClip} from './cartoon/CartoonClip';
 
 // Fonts are bundled in public/fonts so rendering works offline and looks the same everywhere.
 const fontFamily = 'Prompt';
@@ -275,6 +276,7 @@ const SceneView: React.FC<{s: Scene; dur: number}> = ({s, dur}) => {
 export const sceneFrames = (s: Scene) => Math.round(estimateSeconds(s) * FPS);
 
 export const Clip: React.FC<ClipSpec> = (clip) => {
+  if (clip.template === 'cartoon') return <CartoonClip {...clip} sceneFrames={sceneFrames} />;
   let from = 0;
   return (
     <AbsoluteFill style={{background: theme.bg, fontFamily}}>

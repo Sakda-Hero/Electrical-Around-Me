@@ -5,6 +5,8 @@ import {z} from 'zod/v4';
 
 const base = {
   narration: z.string(),
+  // Cartoon template only: what the scientist host does in this scene (defaults per scene type).
+  pose: z.enum(['idle', 'talk', 'point', 'think', 'shock', 'idea', 'wave', 'thumbs']).optional(),
   // Two voices hold attention better than one on simple messages: the "asker" voices hooks and myths,
   // the "narrator" explains. Calculation-heavy scenes should stay with one narrator.
   voice: z.enum(['narrator', 'asker']).default('narrator'),
@@ -42,6 +44,8 @@ export const sceneSchema = z.discriminatedUnion('type', [
     // Stock photographer and page ("Name / Pexels https://..."), filled in by scripts/stock.ts.
     credit: z.string().optional(),
     caption: z.string().optional(),
+    // Cartoon template: a drawn illustration from src/cartoon/Art.tsx instead of a photo.
+    art: z.enum(['ac-bedroom', 'energy-label']).optional(),
     ...base,
   }),
   // A number that counts up, for calculation reveals.
@@ -68,6 +72,8 @@ export const clipSchema = z.object({
   id: z.string(),
   title: z.string(),
   style: z.string(), // one of the 6 channel styles
+  // classic: photos + text cards (first prototype). cartoon: the FaiLab scientist host in his lab.
+  template: z.enum(['classic', 'cartoon']).default('classic'),
   safetyNote: z.boolean().default(false), // show "งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ"
   scenes: z.array(sceneSchema).min(2),
   // Every number in the clip with where it came from, for the review step.
