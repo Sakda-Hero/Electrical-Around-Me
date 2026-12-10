@@ -17,6 +17,7 @@ const TROUSERS = '#2A3A5C';
 export const POSES = [
   'idle', 'talk', 'present', 'point', 'think', 'idea', 'shock', 'scared', 'happy', 'proud', 'thumbs',
   'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh', 'worried', 'holdBulb', 'holdPlug', 'chart',
+  'curious', 'surprised', 'pointUp', 'presentSide', 'holdMeter', 'facepalm',
 ] as const;
 export type Pose = (typeof POSES)[number];
 type Hand = 'open' | 'point' | 'fist' | 'thumb' | 'up';
@@ -49,6 +50,12 @@ const ARMS: Record<Pose, {l: ArmPose; r: ArmPose}> = {
   holdBulb: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [500, 590], hand: [570, 470], type: 'fist'}},
   holdPlug: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [470, 610], hand: [520, 520], type: 'fist'}},
   chart: {l: {elbow: [140, 600], hand: [120, 500], type: 'up'}, r: {elbow: [490, 620], hand: [580, 560], type: 'fist'}},
+  curious: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [440, 600], hand: [400, 520], type: 'fist'}},
+  surprised: {l: {elbow: [140, 600], hand: [104, 540], type: 'open'}, r: {elbow: [460, 600], hand: [496, 540], type: 'open'}},
+  pointUp: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [476, 480], hand: [490, 340], type: 'up'}},
+  presentSide: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [480, 580], hand: [580, 500], type: 'open'}},
+  holdMeter: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [480, 600], hand: [530, 520], type: 'fist'}},
+  facepalm: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [470, 470], hand: [380, 250], type: 'open'}},
 };
 
 type EyeType = 'normal' | 'happy' | 'squint' | 'sad';
@@ -79,6 +86,12 @@ const FACES: Record<Pose, Face> = {
   holdBulb: {brows: -10, browUp: 14, eyes: 1.05, look: [10, -10], mouth: 'grin', fx: 'sparkle'},
   holdPlug: {brows: -4, browUp: 8, eyes: 1, look: [10, 0]},
   chart: {brows: -6, browUp: 8, eyes: 1, look: [10, 0], mouth: 'grin'},
+  curious: {brows: 6, browUp: 14, eyes: 1.05, look: [12, -6], mouth: 'smirk'},
+  surprised: {brows: -10, browUp: 20, eyes: 1.2, look: [0, 0], mouth: 'o'},
+  pointUp: {brows: -6, browUp: 10, eyes: 1.05, look: [8, -12], mouth: 'grin'},
+  presentSide: {brows: -6, browUp: 8, eyes: 1, look: [12, 0], mouth: 'grin'},
+  holdMeter: {brows: 6, browUp: 4, eyes: 1, look: [10, 0], mouth: 'smile'},
+  facepalm: {brows: -12, browUp: 6, eyes: 1, look: [0, 6], eye: 'squint', mouth: 'wavy', fx: 'sweat'},
 };
 
 const mix = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -101,33 +114,43 @@ const HandShape: React.FC<{x: number; y: number; type: Hand; angle: number; wave
   );
 };
 
-const Arm: React.FC<{shoulder: [number, number]; a: ArmPose; wave: number; sleeve?: string; width?: number; hand?: string}> = ({
+const Arm: React.FC<{shoulder: [number, number]; a: ArmPose; wave: number; sleeve?: string; width?: number; hand?: string; short?: boolean}> = ({
   shoulder,
   a,
   wave,
   sleeve = COAT,
   width = 58,
   hand,
+  short = false,
 }) => {
   const d = `M${shoulder[0]},${shoulder[1]} L${a.elbow[0]},${a.elbow[1]} L${a.hand[0]},${a.hand[1]}`;
   const angle = (Math.atan2(a.hand[1] - a.elbow[1], a.hand[0] - a.elbow[0]) * 180) / Math.PI;
+  // short sleeve: bare arm, with a wider sleeve stub covering the top ~60% of the upper arm
+  const cuff: [number, number] = [shoulder[0] + (a.elbow[0] - shoulder[0]) * 0.6, shoulder[1] + (a.elbow[1] - shoulder[1]) * 0.6];
+  const ds = `M${shoulder[0]},${shoulder[1]} L${cuff[0]},${cuff[1]}`;
   return (
     <g>
       <path d={d} fill="none" stroke={INK} strokeWidth={width + 16} strokeLinecap="round" strokeLinejoin="round" />
-      <path d={d} fill="none" stroke={sleeve} strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={d} fill="none" stroke={short ? hand ?? SKIN : sleeve} strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" />
+      {short && (
+        <>
+          <path d={ds} fill="none" stroke={INK} strokeWidth={width + 30} strokeLinecap="round" />
+          <path d={ds} fill="none" stroke={sleeve} strokeWidth={width + 14} strokeLinecap="round" />
+        </>
+      )}
       <HandShape x={a.hand[0]} y={a.hand[1]} type={a.type} angle={angle} wave={wave} color={hand} />
     </g>
   );
 };
 
 // Character designs that share one rig (poses, lip-flap, blink), so any of them drops into the clips.
-export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'young', 'bot', 'bulb', 'flask'] as const;
+export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'young', 'failab', 'bot', 'bulb', 'flask'] as const;
 export const MAN_LOOKS = ['stache', 'bald', 'undercut', 'headlamp', 'engineer', 'smart'] as const;
 export const HUMAN_LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart'] as const;
 export type Look = (typeof LOOKS)[number];
 export const HAIRS = ['fringe', 'spiky', 'curtain', 'sidepart', 'curly', 'buzz', 'comma', 'twoblock', 'anime', 'quiff', 'wavy', 'messy', 'mullet', 'shaggy', 'locs', 'slick'] as const;
 export type Hair = (typeof HAIRS)[number];
-export const OUTFITS = ['vest', 'polo', 'coverall', 'jacket'] as const;
+export const OUTFITS = ['vest', 'polo', 'coverall', 'jacket', 'navyvest'] as const;
 export type Outfit = (typeof OUTFITS)[number];
 // Extra design knobs for the young engineer, so many distinct characters can be drawn on one rig.
 export type YoungStyle = {
@@ -141,6 +164,10 @@ export type YoungStyle = {
   goggles?: boolean;
 };
 
+export const VISEMES = ['closed', 'A', 'E', 'O', 'U', 'MB'] as const;
+export type Viseme = (typeof VISEMES)[number];
+export const FAILAB_STYLE: YoungStyle = {skin: '#EDBB8F', shade: '#D9A070', hairColor: '#2A1E1E', eyes: 'anime', iris: '#5A3A22', face: 'jaw'};
+
 export const Scientist: React.FC<{
   look?: Look;
   pose: Pose;
@@ -148,11 +175,19 @@ export const Scientist: React.FC<{
   fps: number;
   mouth: number; // 0 closed .. 1 wide open, from the voice level
   from?: Pose; // pose of the previous scene, to blend from
-  view?: 'front' | 'threeq' | 'side'; // turnaround views for the character sheet (chibi only)
+  view?: 'front' | 'threeq' | 'side' | 'back'; // turnaround views for the character sheet (chibi only)
   hair?: Hair; // young engineer only
   outfit?: Outfit; // young engineer only
   ystyle?: YoungStyle; // young engineer only
-}> = ({look: design = 'lab', pose, frame, fps, mouth, from = 'idle', view = 'front', hair = 'fringe', outfit = 'vest', ystyle = {}}) => {
+  viseme?: Viseme; // force a lip-sync mouth shape (character sheet)
+  blinkAt?: number; // force the eyelids: 1 open .. 0.1 closed (character sheet)
+}> = ({look: lookIn = 'lab', pose, frame, fps, mouth, from = 'idle', view = 'front', hair: hairIn, outfit: outfitIn, ystyle: ysIn, viseme, blinkAt}) => {
+  // "FaiLab Engineer": the channel mascot, the young engineer with the spec's fixed look.
+  const fl = lookIn === 'failab';
+  const design: Look = fl ? 'young' : lookIn;
+  const hair: Hair = hairIn ?? (fl ? 'comma' : 'fringe');
+  const outfit: Outfit = outfitIn ?? (fl ? 'navyvest' : 'vest');
+  const ystyle: YoungStyle = ysIn ?? (fl ? FAILAB_STYLE : {});
   // Blend into the new pose over the first ~8 frames with a little overshoot.
   const t = Math.min(1, frame / 8);
   const ease = 1 - Math.pow(1 - t, 3) + Math.sin(t * Math.PI) * 0.08;
@@ -179,7 +214,7 @@ export const Scientist: React.FC<{
 
   // Blink every ~3.3 s for 4 frames (not during the shock).
   const cycle = Math.round(fps * 3.3);
-  const blink = pose !== 'shock' && frame % cycle >= cycle - 4 ? 0.12 : 1;
+  const blink = blinkAt ?? (pose !== 'shock' && frame % cycle >= cycle - 4 ? 0.12 : 1);
 
   // Breathing bob, a bounce on stressed syllables, and a little head tilt while talking.
   const bob =
@@ -195,8 +230,36 @@ export const Scientist: React.FC<{
   const mType: MouthType = FX.mouth ?? 'smile';
   const eType: EyeType = FX.eye ?? 'normal';
   const fx: Fx = FX.fx ?? 'none';
-  const mouthEl =
-    (pose === 'shock' || mType === 'o') && m < 0.15 ? (
+  const visemeEl =
+    viseme === 'closed' ? (
+      <path d="M262,398 Q300,416 338,398" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+    ) : viseme === 'A' ? (
+      <g>
+        <path d="M250,385 Q300,392 350,385 Q340,468 300,476 Q260,468 250,385 Z" fill="#7A1F2B" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+        <path d="M262,390 Q300,396 338,390 L334,404 Q300,408 266,404 Z" fill="#fff" />
+        <ellipse cx={300} cy={452} rx={28} ry={13} fill="#E86A78" />
+      </g>
+    ) : viseme === 'E' ? (
+      <g>
+        <path d="M240,390 Q300,398 360,390 Q350,430 300,432 Q250,430 240,390 Z" fill="#7A1F2B" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+        <path d="M252,394 Q300,400 348,394 L344,408 Q300,412 256,408 Z" fill="#fff" />
+        <path d="M262,426 Q300,422 338,426" stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" />
+      </g>
+    ) : viseme === 'O' ? (
+      <ellipse cx={300} cy={414} rx={26} ry={34} fill="#7A1F2B" stroke={INK} strokeWidth={8} />
+    ) : viseme === 'U' ? (
+      <g>
+        <ellipse cx={300} cy={410} rx={17} ry={19} fill="#7A1F2B" stroke={INK} strokeWidth={8} />
+        <path d="M278,392 Q300,384 322,392" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />
+      </g>
+    ) : viseme === 'MB' ? (
+      <g>
+        <path d="M264,404 Q300,396 336,404" fill="none" stroke={INK} strokeWidth={11} strokeLinecap="round" />
+        <path d="M282,416 Q300,422 318,416" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" opacity={0.5} />
+      </g>
+    ) : null;
+  const mouthEl = visemeEl ??
+    ((pose === 'shock' || mType === 'o') && m < 0.15 ? (
       <ellipse cx={300} cy={400} rx={20} ry={26} fill="#7A1F2B" stroke={INK} strokeWidth={8} />
     ) : m < 0.08 ? (
       mType === 'grin' ? (
@@ -228,7 +291,7 @@ export const Scientist: React.FC<{
         <path d={`M262,390 Q300,${400 - m * 4} 338,390 L334,${398 + m * 6} Q300,${406 + m * 2} 266,${398 + m * 6} Z`} fill="#fff" />
         {m > 0.35 && <ellipse cx={300} cy={408 + m * 46} rx={24 * m + 6} ry={10 * m + 4} fill="#E86A78" />}
       </g>
-    );
+    ));
 
   const glow = 0.5 + 0.5 * m;
   const isBot = design === 'bot';
@@ -714,7 +777,7 @@ type ChibiProps = {
   ys?: YoungStyle;
   pose: Pose;
   frame: number;
-  view: 'front' | 'threeq' | 'side';
+  view: 'front' | 'threeq' | 'side' | 'back';
   face: (o: {brow?: string; browH?: number; lashes?: boolean; cheeks?: boolean; eyes?: number; eyeStyle?: EyeStyle; iris?: string}) => React.ReactNode;
   mouthEl: React.ReactNode;
   l: ArmPose;
@@ -759,6 +822,10 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   const r: ArmPose = pose === 'think' ? {...r0, hand: [r0.hand[0] - 10, r0.hand[1] - 56]} : r0;
   const side = view === 'side';
   const tq = view === 'threeq';
+  const back = view === 'back';
+  const nv = young && outfit === 'navyvest';
+  const LB = '#CFE6FF';
+  const VEST = '#1B2B4B';
   const SK = young ? ys.skin ?? '#F3C49B' : C_SKIN;
   const SH = young ? ys.shade ?? '#E2A87E' : C_SHADE;
   const HAIRC = young ? ys.hairColor ?? '#231A22' : C_HAIR;
@@ -770,7 +837,11 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
     <>
       <path d={`M150,200 Q148,60 ${300 + shift / 2},54 Q452,60 450,200 Z`} fill={HAT} {...s8} />
       {young ? (
-        <path d="M404,92 Q440,130 442,192" fill="none" stroke="#D5DDE9" strokeWidth={16} strokeLinecap="round" />
+        <>
+          <path d="M404,92 Q440,130 442,192" fill="none" stroke="#D5DDE9" strokeWidth={16} strokeLinecap="round" />
+          <path d="M192,132 Q210,92 250,76" fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" />
+          <circle cx={186} cy={156} r={7} fill="#fff" />
+        </>
       ) : (
         <path d="M190,128 Q214,84 262,70" fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6} />
       )}
@@ -927,7 +998,23 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   );
 
   let head: React.ReactNode;
-  if (side) {
+  if (back) {
+    head = (
+      <>
+        {ear(150)}
+        {ear(450)}
+        <path d={JAW} fill={SK} {...s8} />
+        <path d="M146,196 L454,196 Q462,320 424,374 Q364,404 300,398 Q236,404 176,374 Q138,320 146,196 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M228,262 Q262,250 290,262 M318,300 Q350,288 380,300" fill="none" stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={0.2} />
+        <g transform={young ? 'translate(0 -16)' : undefined}>
+          <path d="M150,200 Q148,60 300,54 Q452,60 450,200 Z" fill={young ? '#F8FAFD' : C_YEL} {...s8} />
+          <path d="M300,58 L300,196" stroke="#D5DDE9" strokeWidth={14} />
+          <path d="M404,92 Q440,130 442,192" fill="none" stroke="#D5DDE9" strokeWidth={16} strokeLinecap="round" />
+          <rect x={116} y={184} width={368} height={30} rx={15} fill={young ? '#F8FAFD' : C_YEL} {...s8} />
+        </g>
+      </>
+    );
+  } else if (side) {
     head = (
       <>
         <ellipse cx={292} cy={304} rx={150} ry={146} fill={SK} {...s8} />
@@ -983,6 +1070,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
         {!young && <path d="M182,392 Q206,448 300,452 Q394,448 418,392 Q396,432 300,436 Q204,432 182,392 Z" fill={SH} opacity={0.35} />}
         {sideburn(166, 1)}
         {sideburn(434, -1)}
+        {young && <path d="M156,196 Q300,240 444,196 L444,188 L156,188 Z" fill={SH} opacity={0.6} />}
         {young && fringe}
         {features}
         {young && ys.glasses && (
@@ -1094,6 +1182,59 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       <rect x={156} y={748} width={290} height={22} rx={8} fill={C_YEL} stroke={INK} strokeWidth={5} />
     </>
   );
+  const frontNavyVest = (dx: number) => (
+    <>
+      <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d={torso} fill={LB} {...s8} />
+      <g transform={`translate(${dx} 0)`}>
+        <path d="M258,462 L286,506 L300,476 Z M342,462 L314,506 L300,476 Z" fill="#E6F2FF" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        <path d="M300,478 L300,560" stroke="#9FC2E8" strokeWidth={5} />
+      </g>
+      <path d={`M196,472 Q236,462 ${264 + dx},468 L${282 + dx},776 Q220,790 154,768 Z`} fill={VEST} {...s8} />
+      <path d={`M404,472 Q364,462 ${336 + dx},468 L${318 + dx},776 Q380,790 446,768 Z`} fill={VEST} {...s8} />
+      <path d={`M226,480 Q214,620 206,760`} fill="none" stroke="#2C4170" strokeWidth={12} strokeLinecap="round" opacity={0.7} />
+      {[650, 712].map((y) => (
+        <g key={y}>
+          <rect x={164 - (y - 650) / 12} y={y} width={114 + dx + (y - 650) / 12} height={24} fill={C_YEL} stroke={INK} strokeWidth={5} />
+          <rect x={322 + dx} y={y} width={114 - dx + (y - 650) / 12} height={24} fill={C_YEL} stroke={INK} strokeWidth={5} />
+          <rect x={166 - (y - 650) / 12} y={y + 9} width={110 + dx + (y - 650) / 12} height={6} fill="#FFF3C4" />
+          <rect x={324 + dx} y={y + 9} width={110 - dx + (y - 650) / 12} height={6} fill="#FFF3C4" />
+        </g>
+      ))}
+      <g transform={`translate(${dx} 0)`}>
+        <path d="M284,476 L300,560 L316,476" stroke={C_NAVY} strokeWidth={7} fill="none" strokeLinejoin="round" />
+        <rect x={274} y={556} width={52} height={66} rx={8} fill="#fff" stroke={INK} strokeWidth={5} />
+        <rect x={274} y={556} width={52} height={14} rx={4} fill={C_YEL} />
+        <circle cx={300} cy={588} r={11} fill={SK} stroke={INK} strokeWidth={3} />
+        <rect x={284} y={604} width={32} height={7} rx={3} fill={C_NAVY} />
+        <circle cx={376} cy={548} r={18} fill={C_YEL} stroke={INK} strokeWidth={4} />
+        <path d="M380,534 L368,552 L376,552 L370,564 L386,546 L378,546 L384,534 Z" fill={C_NAVY} />
+      </g>
+    </>
+  );
+  const sideNavyVest = (
+    <>
+      <rect x={278} y={420} width={48} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d="M244,472 Q300,456 356,472 L384,768 Q300,792 214,768 Z" fill={VEST} {...s8} />
+      <path d="M332,466 L356,472 L364,560 Z" fill={LB} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <rect x={220} y={650} width={150} height={24} fill={C_YEL} stroke={INK} strokeWidth={5} />
+      <rect x={216} y={712} width={160} height={24} fill={C_YEL} stroke={INK} strokeWidth={5} />
+      <path d="M352,480 L372,560" stroke={C_NAVY} strokeWidth={6} />
+      <rect x={358} y={556} width={30} height={54} rx={6} fill="#fff" stroke={INK} strokeWidth={5} />
+    </>
+  );
+  const backNavyVest = (
+    <>
+      <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d={torso} fill={VEST} {...s8} />
+      <path d="M240,462 Q300,446 360,462 L356,480 Q300,468 244,480 Z" fill={LB} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <rect x={164} y={650} width={272} height={24} fill={C_YEL} stroke={INK} strokeWidth={5} />
+      <rect x={160} y={712} width={280} height={24} fill={C_YEL} stroke={INK} strokeWidth={5} />
+      <path d="M190,520 L410,640 M410,520 L190,640" stroke={C_YEL} strokeWidth={20} />
+      <path d="M190,520 L410,640 M410,520 L190,640" stroke="#FFF3C4" strokeWidth={5} />
+      <path d="M300,480 L300,780" stroke="#2C4170" strokeWidth={6} />
+    </>
+  );
   const frontVest = (dx: number) => (
     <>
       <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
@@ -1140,7 +1281,33 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       <path d="M356,486 L368,520 L360,520 L372,560" fill="none" stroke={C_YEL} strokeWidth={9} strokeLinecap="round" />
     </>
   );
-  const legs = side ? (
+  const boot = (cx: number, dir = 1) => (
+    <g>
+      <path d={`M${cx - 40},846 L${cx - 40},${872} Q${cx - 44},890 ${cx - 30},892 L${cx + 40 + dir * 22},892 Q${cx + 56 + dir * 10},892 ${cx + 50},874 Q${cx + 40},852 ${cx + 30},846 Z`} fill="#3A2A22" {...s8} />
+      <rect x={cx - 46} y={884} width={100 + dir * 18} height={12} rx={6} fill="#1A1210" />
+    </g>
+  );
+  const cargo = (x: number) => (
+    <g>
+      <rect x={x} y={735} width={70} height={124} rx={14} fill={VEST} {...s8} />
+      <rect x={x + (x < 300 ? 6 : 26)} y={782} width={38} height={36} rx={6} fill="#24375E" stroke={INK} strokeWidth={5} />
+    </g>
+  );
+  const legs = nv ? (
+    side ? (
+      <>
+        {cargo(264)}
+        {boot(306)}
+      </>
+    ) : (
+      <>
+        {cargo(216)}
+        {cargo(314)}
+        {boot(250 + (tq ? 10 : 0), -1)}
+        {boot(350 + (tq ? 14 : 0), 1)}
+      </>
+    )
+  ) : side ? (
     <>
       <rect x={262} y={735} width={76} height={130} rx={14} fill={C_PANTS} {...s8} />
       <ellipse cx={322} cy={872} rx={66} ry={24} fill={C_NAVY} />
@@ -1180,6 +1347,16 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
           <rect x={-10} y={-40} width={62} height={80} rx={14} fill={C_NAVY} stroke={INK} strokeWidth={7} />
           <path d="M28,-20 L16,2 L26,2 L18,24 L36,-4 L26,-4 L34,-20 Z" fill={C_YEL} />
         </g>
+      </g>
+    ) : pose === 'holdMeter' ? (
+      <g transform={`translate(${hx} ${hy})`}>
+        <path d="M-30,30 Q-60,140 -10,220" fill="none" stroke="#E5484D" strokeWidth={9} strokeLinecap="round" />
+        <path d="M30,30 Q70,150 30,230" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+        <rect x={-48} y={-130} width={96} height={150} rx={16} fill={C_YEL} {...s8} />
+        <rect x={-34} y={-116} width={68} height={40} rx={6} fill="#BFEBD3" stroke={INK} strokeWidth={5} />
+        <path d="M-24,-96 L-14,-96 M-6,-104 L-6,-88 M4,-96 L24,-96" stroke={INK} strokeWidth={5} strokeLinecap="round" />
+        <circle cx={0} cy={-34} r={24} fill={C_NAVY} stroke={INK} strokeWidth={5} />
+        <path d="M0,-34 L14,-48" stroke="#fff" strokeWidth={6} strokeLinecap="round" />
       </g>
     ) : pose === 'chart' ? (
       <g transform={`translate(${hx - 60} ${hy - 250}) scale(1.35)`}>
@@ -1242,23 +1419,30 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       )}
       <g transform={BODY_T}>
         {legs}
-        {young ? (side ? sideVest : ({vest: frontVest, polo: frontPolo, coverall: frontCoverall, jacket: frontJacket} as const)[outfit](tq ? 22 : 0)) : side ? sideCoat : frontCoat(tq ? 22 : 0)}
+        {nv
+          ? back ? backNavyVest : side ? sideNavyVest : frontNavyVest(tq ? 22 : 0)
+          : young ? (side ? sideVest : ({vest: frontVest, polo: frontPolo, coverall: frontCoverall, jacket: frontJacket, navyvest: frontNavyVest} as const)[outfit](tq ? 22 : 0)) : side ? sideCoat : frontCoat(tq ? 22 : 0)}
       </g>
       <g transform={HEAD_T}>
         <g transform={`rotate(${tilt} 300 430)`}>{head}</g>
       </g>
       <g transform={BODY_T}>
         {side ? (
-          <Arm shoulder={[300, 500]} a={sideArm} wave={0} sleeve={young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} />
+          <Arm shoulder={[300, 500]} a={sideArm} wave={0} sleeve={nv ? LB : young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} short={nv} />
+        ) : back ? (
+          <>
+            <Arm shoulder={L_SHOULDER} a={ARMS.idle.l} wave={0} sleeve={nv ? LB : COAT} width={58} hand={SK} short={nv} />
+            <Arm shoulder={R_SHOULDER} a={ARMS.idle.r} wave={0} sleeve={nv ? LB : COAT} width={58} hand={SK} short={nv} />
+          </>
         ) : (
           <>
             {prop}
-            <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} />
-            <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} />
+            <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={nv ? LB : young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} short={nv} />
+            <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={nv ? LB : young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} short={nv} />
           </>
         )}
       </g>
-      <g transform={HEAD_T}>{fxEl}</g>
+      {!back && <g transform={HEAD_T}>{fxEl}</g>}
       {pose === 'shock' && frame < 30 && (
         <g stroke={C_YEL} strokeWidth={10} strokeLinecap="round" opacity={1 - frame / 30}>
           <line x1={70} y1={150} x2={30} y2={120} />

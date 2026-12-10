@@ -18,7 +18,7 @@
       "type": "media",
       "need": "ห้องนอนตอนกลางคืน แอร์ติดผนังเปิดอยู่",
       "art": "ac-bedroom",
-      "pose": "present",
+      "pose": "presentSide",
       "narration": "มาทดลองคิดกับผมครับ ไม่ยากเลย",
       "audio": "clips/ac-cost-cartoon/audio/s2-1796912971678.mp3",
       "duration": 2.57,
@@ -93,7 +93,7 @@
     },
     {
       "type": "calc",
-      "pose": "point",
+      "pose": "pointUp",
       "lines": [
         "0.55 kW × 8 ชม. = 4.4 หน่วย/คืน",
         "4.4 × 30 คืน = 132 หน่วย",
@@ -161,5 +161,5 @@
     "#แอร์",
     "#ประหยัดไฟ"
   ],
-  "host": "young"
+  "host": "failab"
 }

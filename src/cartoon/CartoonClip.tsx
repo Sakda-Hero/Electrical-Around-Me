@@ -447,7 +447,7 @@ const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number}> = ({s, prev, mou
   const host = React.useContext(HostLook);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const H = host === 'chibi' || host === 'young' ? HOST_CHIBI : HOST;
+  const H = host === 'chibi' || host === 'young' || host === 'failab' ? HOST_CHIBI : HOST;
   return (
     <div style={{position: 'absolute', left: H.x, top: H.y, width: H.w, height: (H.w * 900) / 600}}>
       <Scientist look={host} pose={poseOf(s)} from={prev ? poseOf(prev) : 'idle'} frame={f} fps={fps} mouth={mouth} />
