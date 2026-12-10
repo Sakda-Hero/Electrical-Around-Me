@@ -43,10 +43,12 @@ export function Studio({s}: {s: State}) {
         </div>
       </header>
 
-      {s.pipelineOff && (
-        <div className="callout">แดชบอร์ดออนไลน์นี้ดูข้อมูล คอมเมนต์ อนุมัติ และบันทึกการโพสต์ได้ แต่การสั่งผลิตคลิปต้องทำจากแดชบอร์ดที่รันบนเครื่องของคุณ (ต้องใช้ Chrome และ CPU สำหรับเรนเดอร์)</div>
+      {s.pipeline === 'off' && <div className="callout">เซิร์ฟเวอร์นี้ปิดการสั่งผลิตคลิปไว้ (STUDIO_PIPELINE=off)</div>}
+      {s.pipeline === 'remote' && <WorkerBanner s={s} />}
+      {s.pipeline === 'local' && !s.writer && !s.dryRun && (
+        <div className="callout callout-warn">เครื่องนี้ไม่มีทั้ง Claude Code (คำสั่ง claude) และ ANTHROPIC_API_KEY ขั้นไอเดีย/สคริปต์/แก้ไขจะทำไม่ได้</div>
       )}
-      {missing.length > 0 && !s.dryRun && !s.pipelineOff && (
+      {missing.length > 0 && !s.dryRun && s.pipeline !== 'off' && (s.pipeline === 'local' || s.worker) && (
         <div className="callout callout-warn">
           ยังไม่ได้ตั้งค่า {missing.map((k) => k.key).join(', ')} งานที่สั่งจะล้มเหลวจนกว่าจะใส่คีย์ในไฟล์ <code>.env</code> ของ repo แล้วเปิดแดชบอร์ดใหม่ · <a href="#/settings">ดูการตั้งค่า</a>
         </div>
@@ -92,6 +94,21 @@ export function Studio({s}: {s: State}) {
           );
         })}
       </div>
+    </div>
+  );
+}
+
+function WorkerBanner({s}: {s: State}) {
+  const w = s.worker;
+  if (w?.online)
+    return (
+      <div className="callout callout-ok">
+        <span className="dot dot-done" /> เชื่อมกับเครื่อง <b>{w.host}</b> แล้ว งานที่สั่งจะไปทำบนเครื่องนั้น ({w.writer === 'claude-code' ? 'เขียนไอเดีย/สคริปต์ด้วย Claude Code' : w.writer === 'api' ? 'เขียนด้วย Claude API' : 'ไม่พบ Claude Code บนเครื่อง'})
+      </div>
+    );
+  return (
+    <div className="callout callout-warn">
+      <span className="dot dot-failed" /> เครื่องของคุณยังไม่ได้เชื่อมต่อ{w ? ` (เห็นล่าสุด ${ago(w.lastSeen)})` : ''} สั่งงานได้ แต่งานจะรอคิวจนกว่าจะเปิด worker บนเครื่อง · <a href="#/settings">วิธีเชื่อมต่อ</a>
     </div>
   );
 }

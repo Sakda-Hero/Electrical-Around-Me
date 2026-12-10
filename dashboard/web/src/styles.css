@@ -312,3 +312,7 @@ a.kcard { text-decoration: none; }
 .toasts { position: fixed; right: 20px; bottom: 20px; display: grid; gap: 8px; z-index: 50; }
 .toast { background: #17202e; color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 14px; box-shadow: 0 8px 24px rgba(16, 24, 40, 0.2); max-width: 420px; }
 .toast-err { background: var(--err); }
+
+.callout-ok { background: var(--ok-soft); color: #0c4f27; }
+.steps-howto { margin: 0; padding-left: 20px; display: grid; gap: 10px; font-size: 14px; }
+.steps-howto .log { margin: 8px 0 0; max-height: none; }

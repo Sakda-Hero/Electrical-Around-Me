@@ -1,5 +1,5 @@
 # Render Blueprint for the Clip Studio dashboard (dashboard/).
-# Free plan: the disk is not kept, so entered data resets when the service restarts or redeploys.
+# Free plan: the disk is not kept. While the worker runs it keeps a backup and puts it back after a wipe.
 # To keep data, switch to a paid plan and add a disk mounted at /var/data (STUDIO_DATA_DIR below).
 services:
   - type: web
@@ -15,5 +15,8 @@ services:
         value: "22"
       - key: DASHBOARD_PASSWORD
         generateValue: true
+      # Jobs queued here run on the owner's computer through `npm run worker` (see dashboard/README.md).
       - key: STUDIO_PIPELINE
-        value: "off"
+        value: remote
+      - key: STUDIO_WORKER_TOKEN
+        generateValue: true

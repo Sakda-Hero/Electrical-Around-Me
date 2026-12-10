@@ -120,7 +120,7 @@ export interface Job {
   kind: JobKind;
   clipId?: string;
   title: string;
-  steps: {label: string; cmd: string[]}[];
+  steps: {label: string; op: string; args: Record<string, string | number>}[];
   currentStep: number;
   status: JobStatus;
   log: string;
@@ -136,7 +136,23 @@ export interface Settings {
   usdToThb: number;
 }
 
+// What the owner's computer last reported (hosted dashboard + worker): clip specs, idea files, rendered videos.
+export interface RemoteRepo {
+  clips: Record<string, {json: any; hash: string; video?: {mtime: number; size: number; uploaded?: boolean}}>;
+  ideas: Record<string, {content: any; hash: string}>;
+}
+
+export interface WorkerInfo {
+  lastSeen: string;
+  host: string;
+  writer: string | null;
+  keys: string[];
+}
+
 export interface Db {
+  rev: number; // bumped by every change a person makes; lets the worker tell a wiped server from a fresh one
+  remote: RemoteRepo;
+  worker?: WorkerInfo;
   clips: Record<string, ClipMeta>;
   income: IncomeEntry[];
   views: ViewStat[];

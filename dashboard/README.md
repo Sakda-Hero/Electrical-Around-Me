@@ -33,6 +33,16 @@ npm start            # http://localhost:8787
 `CONNECTORS` ในไฟล์เดียวกันคือที่ต่อ API ภายหลัง (YouTube Analytics API, TikTok Display API, Meta Graph API):
 ใส่ฟังก์ชัน `sync(since)` ที่คืนแถวรูปแบบเดียวกับ CSV แล้วบันทึกด้วย origin `api:<id>`
 
+## สั่งงานจากเว็บที่ host ไว้ ให้ไปทำบนเครื่อง (worker)
+บน Render ตั้ง `STUDIO_PIPELINE=remote` และ `STUDIO_WORKER_TOKEN` (มีใน `render.yaml` แล้ว) เว็บจะเก็บงานไว้ในคิว
+บนเครื่องของคุณใส่ `STUDIO_SERVER_URL` กับ `STUDIO_WORKER_TOKEN` ใน `.env` ที่ root ของ repo แล้วรัน `cd dashboard && npm run worker`
+
+- ขั้นไอเดีย / สคริปต์ / แก้ไข ใช้ Claude Code บนเครื่อง (`claude -p`, อนุญาตแค่อ่าน/เขียนไฟล์และ `scripts/check-clip.ts`)
+  หรือ API script ถ้ามี `ANTHROPIC_API_KEY` (บังคับได้ด้วย `STUDIO_WRITER=claude-code|api`)
+- ขั้นภาพ / เสียง / เรนเดอร์ ใช้ npm script เดิม log ส่งกลับมาที่หน้า "งานที่สั่ง" ระหว่างทำ กดยกเลิกจากเว็บได้
+- worker ส่ง `clips/*/clip.json`, `ideas/*.json` และ `out/*.mp4` ขึ้นเว็บทุก 30 วินาที
+- worker สำรองข้อมูลของเว็บไว้ที่ `dashboard/data/remote-backup.json` ถ้าเว็บถูกล้าง (Render ฟรี) จะกู้กลับอัตโนมัติ
+
 ## Deploy (เช่น Render)
 Build `cd dashboard && npm install && npm run build`, start `cd dashboard && npm start`, ตั้ง `DASHBOARD_PASSWORD`
 และ persistent disk ให้ `STUDIO_DATA_DIR` (ดิสก์ของ Render แบบฟรีหายทุกครั้งที่ deploy)

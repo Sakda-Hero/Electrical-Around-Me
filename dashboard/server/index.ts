@@ -2,9 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import express from 'express';
-import {getDb, save, newId, nowIso, REPO_ROOT, DASHBOARD_ROOT} from './store';
-import {listIdeas} from './repo';
-import {createJob, cancelJob, recoverJobs, activeJobFor, PIPELINE_OFF} from './jobs';
+import {getDb, save, newId, nowIso, REPO_ROOT, DASHBOARD_ROOT, PIPELINE} from './store';
+import {listIdeas, VIDEO_DIR} from './repo';
+import {createJob, cancelJob, recoverJobs, activeJobFor} from './jobs';
+import {pickWriter} from './pipeline';
+import {router as workerApi} from './worker-api';
 import {syncClipsFromRepo, clipView} from './clips';
 import {ADAPTERS, CONNECTORS, TEMPLATE_CSV, type ImportResult} from './adapters';
 import {loadSample, clearSample} from './sample';
@@ -15,7 +17,20 @@ for (const f of [path.join(REPO_ROOT, '.env'), path.join(DASHBOARD_ROOT, '.env')
   if (fs.existsSync(f)) process.loadEnvFile(f);
 
 const app = express();
+app.use('/api/worker', workerApi); // own token auth, before the password check
 app.use(express.json({limit: '20mb'}));
+
+// Every change a person makes bumps the data revision (the worker uses it to decide when to back up).
+app.use((req, res, next) => {
+  if (req.method !== 'GET' && req.path.startsWith('/api/') && !req.path.startsWith('/api/sample'))
+    res.on('finish', () => {
+      if (res.statusCode < 400) {
+        getDb().rev++;
+        save();
+      }
+    });
+  next();
+});
 
 app.get('/healthz', (_req, res) => res.send('ok'));
 
@@ -33,7 +48,7 @@ if (PASSWORD) {
 }
 
 const KEYS = [
-  {key: 'ANTHROPIC_API_KEY', label: 'Claude (ไอเดีย / สคริปต์ / แก้ไข)', required: true},
+  {key: 'ANTHROPIC_API_KEY', label: 'Claude API (ไม่จำเป็นถ้าใช้ Claude Code บนเครื่อง)', required: false},
   {key: 'PIXABAY_API_KEY', label: 'Pixabay (ภาพ stock)', required: true},
   {key: 'GEMINI_API_KEY', label: 'Gemini TTS (เสียงพากย์)', required: false},
   {key: 'BOTNOI_API_KEY', label: 'Botnoi Voice (เสียงพากย์)', required: false},
@@ -59,11 +74,13 @@ app.get('/api/state', (_req, res) => {
     views: db.views,
     jobs: db.jobs.slice(0, 30).map(({log, ...j}) => ({...j, logTail: log.slice(-400)})),
     settings: db.settings,
-    keys: KEYS.map((k) => ({...k, set: Boolean(process.env[k.key])})),
+    keys: KEYS.map((k) => ({...k, set: PIPELINE === 'remote' ? Boolean(db.worker?.keys.includes(k.key)) : Boolean(process.env[k.key])})),
     connectors: CONNECTORS.map(({sync, configured, ...c}) => ({...c, configured: configured()})),
     adapters: ADAPTERS.map(({parse, ...a}) => a),
     dryRun: process.env.STUDIO_DRY_RUN === '1',
-    pipelineOff: PIPELINE_OFF,
+    pipeline: PIPELINE,
+    writer: PIPELINE === 'local' ? pickWriter() : db.worker?.writer ?? null,
+    worker: db.worker ? {...db.worker, online: Date.now() - Date.parse(db.worker.lastSeen) < 60_000} : null,
     hasSample: db.income.some((i) => i.origin === 'sample') || Object.values(db.clips).some((c) => c.sample),
   });
 });
@@ -288,7 +305,7 @@ app.put('/api/settings', (req, res) => {
 });
 
 // ---- files -----------------------------------------------------------------------------------------
-app.use('/media/out', express.static(path.join(REPO_ROOT, 'out')));
+app.use('/media/out', express.static(VIDEO_DIR));
 app.use('/media/public', express.static(path.join(REPO_ROOT, 'public')));
 const dist = path.join(DASHBOARD_ROOT, 'dist');
 if (fs.existsSync(dist)) {

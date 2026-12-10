@@ -11,7 +11,14 @@ export const REPO_ROOT = path.resolve(process.env.STUDIO_REPO ?? path.join(DASHB
 export const DATA_DIR = path.resolve(process.env.STUDIO_DATA_DIR ?? path.join(DASHBOARD_ROOT, 'data'));
 const FILE = path.join(DATA_DIR, 'studio.json');
 
+export type PipelineMode = 'local' | 'remote' | 'off';
+export const PIPELINE: PipelineMode = (['remote', 'off'].includes(process.env.STUDIO_PIPELINE ?? '') ? process.env.STUDIO_PIPELINE : 'local') as PipelineMode;
+// Changes on every start, so the worker can tell that the server's disk was wiped (Render free plan).
+export const INSTANCE_ID = crypto.randomUUID();
+
 const empty = (): Db => ({
+  rev: 0,
+  remote: {clips: {}, ideas: {}},
   clips: {},
   income: [],
   views: [],
