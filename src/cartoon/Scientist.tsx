@@ -120,7 +120,7 @@ const Arm: React.FC<{shoulder: [number, number]; a: ArmPose; wave: number; sleev
 };
 
 // Character designs that share one rig (poses, lip-flap, blink), so any of them drops into the clips.
-export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'bot', 'bulb', 'flask'] as const;
+export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'young', 'bot', 'bulb', 'flask'] as const;
 export const MAN_LOOKS = ['stache', 'bald', 'undercut', 'headlamp', 'engineer', 'smart'] as const;
 export const HUMAN_LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart'] as const;
 export type Look = (typeof LOOKS)[number];
@@ -213,7 +213,7 @@ export const Scientist: React.FC<{
 
   const glow = 0.5 + 0.5 * m;
   const isBot = design === 'bot';
-  const skinOf = ({lab: SKIN, prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', kid: SKIN, engineer: '#E2AE84', chang: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C', chibi: '#EDB98E', bulb: '#FFE27A', flask: '#EAF3FF'} as Record<string, string>)[design] ?? SKIN;
+  const skinOf = ({lab: SKIN, prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', kid: SKIN, engineer: '#E2AE84', chang: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C', chibi: '#EDB98E', young: '#F3C49B', bulb: '#FFE27A', flask: '#EAF3FF'} as Record<string, string>)[design] ?? SKIN;
   const isFlask = design === 'flask';
 
   // Shared cartoon face (brows, eyes, cheeks, mouth) in head coordinates; each design adds its own extras.
@@ -586,8 +586,8 @@ export const Scientist: React.FC<{
   const armW = isFlask ? 26 : 58;
   const hand = isBot ? '#C9D4E5' : isFlask || design === 'bulb' ? '#FFFFFF' : ({prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', engineer: '#E2AE84', chang: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C'} as Record<string, string>)[design];
 
-  if (design === 'chibi') {
-    return <ChibiFigure {...{pose, frame, view, face, mouthEl, l, r, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp}} />;
+  if (design === 'chibi' || design === 'young') {
+    return <ChibiFigure young={design === 'young'} {...{pose, frame, view, face, mouthEl, l, r, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp}} />;
   }
 
   return (
@@ -669,6 +669,7 @@ const BODY_T = 'translate(300 870) scale(0.85) translate(-300 -870)';
 const HEAD_T = 'translate(300 487) scale(1.25) translate(-300 -430)';
 
 type ChibiProps = {
+  young?: boolean; // the young, clean-shaven engineer in a safety vest (no lab coat)
   pose: Pose;
   frame: number;
   view: 'front' | 'threeq' | 'side';
@@ -711,11 +712,14 @@ const Multimeter: React.FC = () => (
 );
 
 const ChibiFigure: React.FC<ChibiProps> = (p) => {
-  const {pose, frame, view, face, mouthEl, l, r: r0, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp} = p;
+  const {young = false, pose, frame, view, face, mouthEl, l, r: r0, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp} = p;
   // the big chibi head sits lower, so the thinking hand goes up to the chin
   const r: ArmPose = pose === 'think' ? {...r0, hand: [r0.hand[0] - 10, r0.hand[1] - 56]} : r0;
   const side = view === 'side';
   const tq = view === 'threeq';
+  const SK = young ? '#F3C49B' : C_SKIN;
+  const SH = young ? '#E2A87E' : C_SHADE;
+  const HAIRC = young ? '#231A22' : C_HAIR;
 
   // ---- head ----
   const hat = (shift = 0, peak = false) => (
@@ -732,22 +736,34 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   );
   const ear = (cx: number) => (
     <g>
-      <circle cx={cx} cy={314} r={32} fill={C_SKIN} {...s8} />
-      <path d={`M${cx + (cx < 300 ? 10 : -10)},300 Q${cx + (cx < 300 ? -8 : 8)},314 ${cx + (cx < 300 ? 10 : -10)},328`} fill="none" stroke={C_SHADE} strokeWidth={6} strokeLinecap="round" />
+      <circle cx={cx} cy={314} r={32} fill={SK} {...s8} />
+      <path d={`M${cx + (cx < 300 ? 10 : -10)},300 Q${cx + (cx < 300 ? -8 : 8)},314 ${cx + (cx < 300 ? 10 : -10)},328`} fill="none" stroke={SH} strokeWidth={6} strokeLinecap="round" />
     </g>
   );
   const sideburn = (x: number, dir: 1 | -1) => (
-    <path d={`M${x},212 Q${x - 8 * dir},258 ${x + 4 * dir},292 L${x + 26 * dir},282 Q${x + 18 * dir},248 ${x + 26 * dir},212 Z`} fill={C_HAIR} />
+    <path d={`M${x},212 Q${x - 8 * dir},258 ${x + 4 * dir},292 L${x + 26 * dir},282 Q${x + 18 * dir},248 ${x + 26 * dir},212 Z`} fill={HAIRC} />
   );
   const mustache = (
-    <path d="M300,350 Q262,330 226,350 Q218,374 246,376 Q278,376 300,362 Q322,376 354,376 Q382,374 374,350 Q338,330 300,350 Z" fill={C_HAIR} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+    <path d="M300,350 Q262,330 226,350 Q218,374 246,376 Q278,376 300,362 Q322,376 354,376 Q382,374 374,350 Q338,330 300,350 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
   );
-  const features = (
+  const JAW = 'M146,290 Q146,156 300,152 Q454,156 454,290 Q454,392 372,436 Q300,466 228,436 Q146,392 146,290 Z';
+  // swept fringe peeking out under the hat brim
+  const fringe = (
+    <path d="M150,190 L452,190 Q458,224 440,236 Q430,214 404,210 Q360,206 330,214 Q300,206 262,212 Q226,218 204,248 Q192,270 168,266 Q150,240 150,190 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+  );
+  const features = young ? (
+    <>
+      {face({browH: 16, eyes: 1.22, cheeks: false})}
+      <ellipse cx={196} cy={366} rx={26} ry={14} fill={C_CHEEK} opacity={0.45} />
+      <ellipse cx={404} cy={366} rx={26} ry={14} fill={C_CHEEK} opacity={0.45} />
+      <path d="M302,318 Q316,340 296,346" fill="none" stroke={SH} strokeWidth={8} strokeLinecap="round" />
+    </>
+  ) : (
     <>
       {face({browH: 20, eyes: 1.18, cheeks: false})}
       <ellipse cx={194} cy={374} rx={30} ry={18} fill={C_CHEEK} opacity={0.6} />
       <ellipse cx={406} cy={374} rx={30} ry={18} fill={C_CHEEK} opacity={0.6} />
-      <ellipse cx={300} cy={330} rx={19} ry={15} fill={C_SHADE} stroke={INK} strokeWidth={6} />
+      <ellipse cx={300} cy={330} rx={19} ry={15} fill={SH} stroke={INK} strokeWidth={6} />
       {mustache}
     </>
   );
@@ -756,23 +772,28 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   if (side) {
     head = (
       <>
-        <ellipse cx={292} cy={304} rx={150} ry={146} fill={C_SKIN} {...s8} />
-        <ellipse cx={444} cy={334} rx={24} ry={19} fill={C_SKIN} {...s8} />
-        <path d="M424,322 Q438,312 450,318" fill="none" stroke={C_SKIN} strokeWidth={10} />
-        <path d="M148,214 Q136,290 172,346 L204,318 Q190,262 204,214 Z" fill={C_HAIR} />
+        <ellipse cx={292} cy={304} rx={150} ry={146} fill={SK} {...s8} />
+        <ellipse cx={444} cy={334} rx={24} ry={19} fill={SK} {...s8} />
+        <path d="M424,322 Q438,312 450,318" fill="none" stroke={SK} strokeWidth={10} />
+        <path d="M148,214 Q136,290 172,346 L204,318 Q190,262 204,214 Z" fill={HAIRC} />
         {sideburn(300, 1)}
+        {young && (
+          <path d="M196,190 L446,190 Q454,222 432,228 Q410,212 380,214 Q340,216 310,232 Q280,214 250,226 Q220,240 208,262 Q190,236 196,190 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        )}
         <Pencil x={280} y={258} rot={152} />
         {ear(276)}
-        <rect x={360} y={222 - browUp} width={60} height={20} rx={10} fill={C_HAIR} transform={`rotate(${-brows} 390 ${232 - browUp})`} />
+        <rect x={360} y={222 - browUp} width={60} height={20} rx={10} fill={HAIRC} transform={`rotate(${-brows} 390 ${232 - browUp})`} />
         <g transform={`translate(394 302) scale(${eyeScale * 1.1} ${eyeScale * 1.1 * blink})`}>
           <ellipse rx={22} ry={28} fill="#fff" />
           <circle cx={8} r={13} fill={INK} />
           <circle cx={12} cy={-6} r={4} fill="#fff" />
         </g>
         <ellipse cx={372} cy={378} rx={28} ry={17} fill={C_CHEEK} opacity={0.6} />
-        <path d="M392,358 Q430,336 462,352 Q472,372 446,376 Q416,378 392,368 Z" fill={C_HAIR} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
-        <path d="M394,402 Q412,414 430,402" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" />
-        {hat(0, true)}
+        {!young && (
+          <path d="M392,358 Q430,336 462,352 Q472,372 446,376 Q416,378 392,368 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        )}
+        <path d="M384,400 Q402,412 420,400" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" />
+        <g transform={young ? 'translate(0 -16)' : undefined}>{hat(0, true)}</g>
       </>
     );
   } else if (tq) {
@@ -780,11 +801,12 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       <>
         <Pencil x={146} y={262} rot={-118} />
         {ear(166)}
-        <ellipse cx={306} cy={302} rx={152} ry={148} fill={C_SKIN} {...s8} />
+        {young ? <path d={JAW} transform="translate(8 0)" fill={SK} {...s8} /> : <ellipse cx={306} cy={302} rx={152} ry={148} fill={SK} {...s8} />}
         {sideburn(178, 1)}
-        <g transform="translate(334 0) scale(0.88 1) translate(-300 0)">{features}</g>
-        <path d="M440,330 Q456,336 452,352" fill="none" stroke={C_SHADE} strokeWidth={6} strokeLinecap="round" />
-        {hat(30)}
+        {young && <g transform="translate(316 0) scale(0.94 1) translate(-300 0)">{fringe}</g>}
+        <g transform="translate(326 0) scale(0.88 1) translate(-300 0)">{features}</g>
+        <path d="M440,330 Q456,336 452,352" fill="none" stroke={SH} strokeWidth={6} strokeLinecap="round" />
+        <g transform={young ? 'translate(0 -16)' : undefined}>{hat(30)}</g>
       </>
     );
   } else {
@@ -793,12 +815,13 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
         <Pencil x={132} y={262} rot={-118} />
         {ear(150)}
         {ear(450)}
-        <ellipse cx={300} cy={302} rx={156} ry={148} fill={C_SKIN} {...s8} />
-        <path d="M182,392 Q206,448 300,452 Q394,448 418,392 Q396,432 300,436 Q204,432 182,392 Z" fill={C_SHADE} opacity={0.35} />
+        {young ? <path d={JAW} fill={SK} {...s8} /> : <ellipse cx={300} cy={302} rx={156} ry={148} fill={SK} {...s8} />}
+        {!young && <path d="M182,392 Q206,448 300,452 Q394,448 418,392 Q396,432 300,436 Q204,432 182,392 Z" fill={SH} opacity={0.35} />}
         {sideburn(166, 1)}
         {sideburn(434, -1)}
+        {young && fringe}
         {features}
-        {hat()}
+        <g transform={young ? 'translate(0 -16)' : undefined}>{hat()}</g>
       </>
     );
   }
@@ -820,7 +843,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   );
   const frontCoat = (dx: number) => (
     <>
-      <rect x={274} y={420} width={52} height={60} fill={C_SHADE} stroke={INK} strokeWidth={7} />
+      <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
       <path d="M196,472 Q300,452 404,472 L446,768 Q300,796 154,768 Z" fill={COAT} {...s8} />
       <g transform={`translate(${dx} 0)`}>
         <path d="M300,580 L300,782" stroke={COAT_SHADE} strokeWidth={6} />
@@ -835,9 +858,52 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       </g>
     </>
   );
+  // young engineer: light-blue work shirt under a yellow hi-vis safety vest with reflective bands
+  const SHIRT = '#D6E6F7';
+  const band = (x: number, y: number, w: number) => (
+    <rect x={x} y={y} width={w} height={22} fill="#E9EEF5" stroke={C_NAVY} strokeWidth={5} />
+  );
+  const frontVest = (dx: number) => (
+    <>
+      <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d="M196,472 Q300,452 404,472 L446,768 Q300,796 154,768 Z" fill={SHIRT} {...s8} />
+      <g transform={`translate(${dx} 0)`}>
+        <path d="M262,464 L286,506 L300,474 Z M338,464 L314,506 L300,474 Z" fill="#EEF4FB" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        <path d="M300,480 L300,782" stroke="#9FB6D3" strokeWidth={5} />
+        {[540, 610, 680].map((y) => <circle key={y} cx={300} cy={y} r={6} fill={C_NAVY} />)}
+      </g>
+      <path d={`M196,472 Q236,462 ${262 + dx},466 L${284 + dx},776 Q220,790 154,768 Z`} fill={C_YEL} {...s8} />
+      <path d={`M404,472 Q364,462 ${338 + dx},466 L${316 + dx},776 Q380,790 446,768 Z`} fill={C_YEL} {...s8} />
+      <path d={`M${262 + dx},466 L${284 + dx},776 M${338 + dx},466 L${316 + dx},776`} stroke={C_NAVY} strokeWidth={10} strokeLinecap="round" />
+      {band(168, 650, 108 + dx)}
+      {band(324 + dx, 650, 108 - dx)}
+      {band(162, 712, 116 + dx)}
+      {band(320 + dx, 712, 116 - dx)}
+      <g transform={`translate(${dx} 0)`}>
+        <path d="M282,478 L236,560 M318,478 L236,560" stroke={C_NAVY} strokeWidth={7} fill="none" strokeLinecap="round" />
+        <rect x={206} y={556} width={60} height={70} rx={8} fill="#fff" stroke={INK} strokeWidth={6} />
+        <circle cx={236} cy={582} r={13} fill={SK} stroke={INK} strokeWidth={4} />
+        <rect x={218} y={602} width={36} height={8} rx={4} fill={C_NAVY} />
+      </g>
+      <g transform={`translate(${dx} 0)`}>
+        <circle cx={378} cy={566} r={26} fill={C_NAVY} stroke={INK} strokeWidth={5} />
+        <path d="M384,546 L368,570 L378,570 L370,588 L390,562 L380,562 L388,546 Z" fill={C_YEL} />
+      </g>
+    </>
+  );
+  const sideVest = (
+    <>
+      <rect x={278} y={420} width={48} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d="M244,472 Q300,456 356,472 L384,768 Q300,792 214,768 Z" fill={C_YEL} {...s8} />
+      <path d="M340,470 L356,472 L366,770" fill="none" stroke={C_NAVY} strokeWidth={10} strokeLinecap="round" />
+      <rect x={220} y={650} width={150} height={22} fill="#E9EEF5" stroke={C_NAVY} strokeWidth={5} />
+      <rect x={216} y={712} width={160} height={22} fill="#E9EEF5" stroke={C_NAVY} strokeWidth={5} />
+      <path d="M332,466 L350,470 L340,500 Z" fill="#EEF4FB" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+    </>
+  );
   const sideCoat = (
     <>
-      <rect x={278} y={420} width={48} height={60} fill={C_SHADE} stroke={INK} strokeWidth={7} />
+      <rect x={278} y={420} width={48} height={60} fill={SH} stroke={INK} strokeWidth={7} />
       <path d="M244,472 Q300,456 356,472 L384,768 Q300,792 214,768 Z" fill={COAT} {...s8} />
       <path d="M334,468 L356,472 L362,560 Z" fill={C_NAVY} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
       <path d="M356,486 L368,520 L360,520 L372,560" fill="none" stroke={C_YEL} strokeWidth={9} strokeLinecap="round" />
@@ -945,19 +1011,19 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       )}
       <g transform={BODY_T}>
         {legs}
-        {side ? sideCoat : frontCoat(tq ? 22 : 0)}
+        {young ? (side ? sideVest : frontVest(tq ? 22 : 0)) : side ? sideCoat : frontCoat(tq ? 22 : 0)}
       </g>
       <g transform={HEAD_T}>
         <g transform={`rotate(${tilt} 300 430)`}>{head}</g>
       </g>
       <g transform={BODY_T}>
         {side ? (
-          <Arm shoulder={[300, 500]} a={sideArm} wave={0} sleeve={COAT} width={58} hand={C_SKIN} />
+          <Arm shoulder={[300, 500]} a={sideArm} wave={0} sleeve={young ? SHIRT : COAT} width={58} hand={SK} />
         ) : (
           <>
             {prop}
-            <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={COAT} width={58} hand={C_SKIN} />
-            <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={COAT} width={58} hand={C_SKIN} />
+            <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={young ? SHIRT : COAT} width={58} hand={SK} />
+            <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={young ? SHIRT : COAT} width={58} hand={SK} />
           </>
         )}
       </g>
