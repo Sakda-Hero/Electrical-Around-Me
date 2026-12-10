@@ -85,7 +85,8 @@ const Arm: React.FC<{shoulder: [number, number]; a: ArmPose; wave: number; sleev
 };
 
 // Character designs that share one rig (poses, lip-flap, blink), so any of them drops into the clips.
-export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'bot', 'bulb', 'flask'] as const;
+export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'bot', 'bulb', 'flask'] as const;
+export const MAN_LOOKS = ['stache', 'bald', 'undercut', 'headlamp', 'engineer', 'smart'] as const;
 export const HUMAN_LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart'] as const;
 export type Look = (typeof LOOKS)[number];
 
@@ -342,6 +343,72 @@ export const Scientist: React.FC<{
         </>
       );
       break;
+    case 'stache':
+      head = (
+        <>
+          {skinHead('#E8B78F', 146)}
+          <path d="M152,296 Q140,150 300,144 Q460,150 448,296 L440,250 Q430,204 360,200 Q300,214 230,196 Q170,206 160,252 Z" fill={HAIR} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+          <path d="M230,196 Q260,170 330,168" stroke="#3A4A6E" strokeWidth={6} fill="none" strokeLinecap="round" />
+          <rect x={150} y={250} width={22} height={70} rx={8} fill={HAIR} />
+          <rect x={428} y={250} width={22} height={70} rx={8} fill={HAIR} />
+          {face({browH: 22})}
+          {nose}
+          <path d="M300,352 L272,340 L246,368 L204,348 L218,396 L258,378 L282,392 L300,374 L318,392 L342,378 L382,396 L396,348 L354,368 L328,340 Z" fill={HAIR} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        </>
+      );
+      break;
+    case 'bald':
+      head = (
+        <>
+          {skinHead('#DDA77E', 148)}
+          <path d="M220,200 Q260,170 320,168" stroke="#fff" strokeWidth={14} fill="none" strokeLinecap="round" opacity={0.55} />
+          <path d="M152,300 Q150,250 160,240 L170,330 Z M448,300 Q450,250 440,240 L430,330 Z" fill={HAIR} />
+          <path d="M150,214 Q300,170 450,214" fill="none" stroke={INK} strokeWidth={18} />
+          <rect x={196} y={168} width={96} height={64} rx={30} fill={YELLOW} stroke={INK} strokeWidth={8} />
+          <rect x={308} y={168} width={96} height={64} rx={30} fill={YELLOW} stroke={INK} strokeWidth={8} />
+          <path d="M214,186 Q232,176 250,178 M326,186 Q344,176 362,178" stroke="#fff" strokeWidth={7} strokeLinecap="round" fill="none" />
+          {face({browH: 20})}
+          {nose}
+          <path d="M262,432 Q300,486 338,432 Q300,452 262,432 Z" fill={HAIR} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          <path d="M256,374 Q300,358 344,374" stroke={HAIR} strokeWidth={10} fill="none" strokeLinecap="round" />
+        </>
+      );
+      break;
+    case 'undercut':
+      head = (
+        <>
+          {skinHead('#F0C29C', 146)}
+          <path d="M154,310 Q146,214 176,180 L424,180 Q454,214 446,310 Q436,250 420,236 L180,236 Q164,250 154,310 Z" fill="#A8B2C4" stroke={INK} strokeWidth={6} />
+          <path d="M206,196 L178,240 L198,240 L170,292" stroke={YELLOW} strokeWidth={12} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+          <path d="M394,196 L422,240 L402,240 L430,292" stroke={YELLOW} strokeWidth={12} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+          <path d="M196,200 Q170,96 300,70 Q440,60 470,130 Q430,120 420,150 Q420,190 404,206 Q300,190 210,212 Q196,210 196,200 Z" fill={HAIR} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+          <path d="M226,130 Q320,84 440,110 M216,170 Q320,130 410,170" stroke="#3A4A6E" strokeWidth={6} fill="none" strokeLinecap="round" />
+          <path d="M176,372 Q190,452 300,458 Q410,452 424,372 Q404,420 300,428 Q196,420 176,372 Z" fill={INK} opacity={0.18} />
+          {face({browH: 18})}
+          {nose}
+        </>
+      );
+      break;
+    case 'headlamp':
+      head = (
+        <>
+                    {skinHead('#E6B48C', 148)}
+          <path d="M154,280 Q136,170 196,150 L180,120 L232,136 L240,96 L282,128 L310,90 L332,130 L378,104 L380,146 Q460,166 446,280 Q434,226 400,214 L200,214 Q164,226 154,280 Z" fill={HAIR} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+          <path d="M150,214 Q300,180 450,214" fill="none" stroke={INK} strokeWidth={20} />
+          <rect x={262} y={164} width={76} height={56} rx={14} fill="#3A4F7A" stroke={INK} strokeWidth={7} />
+          <circle cx={300} cy={192} r={20} fill="#FFF3C4" stroke={INK} strokeWidth={6} />
+          <circle cx={300} cy={192} r={30 + 6 * glow} fill={YELLOW} opacity={0.5} />
+          {[-60, -30, 0, 30, 60].map((a) => (
+            <line key={a} x1={0} y1={-44} x2={0} y2={-70 - 8 * glow} stroke={YELLOW} strokeWidth={9} strokeLinecap="round" transform={`translate(300 192) rotate(${a})`} />
+          ))}
+          <path d="M176,372 Q190,452 300,458 Q410,452 424,372 Q404,420 300,428 Q196,420 176,372 Z" fill={INK} opacity={0.16} />
+          {face({browH: 17})}
+          <path d="M190,290 L290,290 M310,290 L410,290" stroke={INK} strokeWidth={10} strokeLinecap="round" />
+          <path d="M194,290 Q194,340 240,342 Q286,340 286,290 M314,290 Q314,340 360,342 Q406,340 406,290" fill="rgba(180,220,255,0.15)" stroke={INK} strokeWidth={5} />
+          {nose}
+        </>
+      );
+      break;
     case 'bot': {
       const CY = '#5CF2FF';
       const em = Math.max(0.12, eyeScale * blink);
@@ -411,7 +478,7 @@ export const Scientist: React.FC<{
           <circle r={12} fill={YELLOW} stroke={INK} strokeWidth={5} />
         </g>
       )}
-      {design !== 'bulb' && <rect x={274} y={420} width={52} height={56} fill={isBot ? '#9FB0C8' : ({girl: '#EBBE97', auntie: '#D9AE8B', curly: '#9E6A48', smart: '#DDB08C'} as Record<string, string>)[design] ?? SKIN_SHADE} stroke={INK} strokeWidth={7} />}
+      {design !== 'bulb' && <rect x={274} y={420} width={52} height={56} fill={isBot ? '#9FB0C8' : ({girl: '#EBBE97', auntie: '#D9AE8B', curly: '#9E6A48', smart: '#DDB08C', stache: '#D6A27A', bald: '#C9936B', undercut: '#DDAE88', headlamp: '#D3A07A'} as Record<string, string>)[design] ?? SKIN_SHADE} stroke={INK} strokeWidth={7} />}
     </>
   );
 
@@ -445,7 +512,7 @@ export const Scientist: React.FC<{
   );
   const sleeve = isFlask ? INK : design === 'engineer' ? TROUSERS : COAT;
   const armW = isFlask ? 26 : 58;
-  const hand = isBot ? '#C9D4E5' : isFlask || design === 'bulb' ? '#FFFFFF' : ({prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', engineer: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4'} as Record<string, string>)[design];
+  const hand = isBot ? '#C9D4E5' : isFlask || design === 'bulb' ? '#FFFFFF' : ({prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', engineer: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C'} as Record<string, string>)[design];
 
   return (
     <svg viewBox="0 0 600 900" width="100%" height="100%" style={{overflow: 'visible'}}>
