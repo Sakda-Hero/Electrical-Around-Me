@@ -1,0 +1,65 @@
+import {z} from 'zod/v4';
+
+// One clip = a list of scenes. Claude writes this JSON; the person edits it through comments.
+// Every scene has `narration` (Thai voiceover text, also used for subtitles).
+
+const base = {
+  narration: z.string(),
+  // Seconds. Filled in by the TTS step from the real audio length; estimated if absent.
+  duration: z.number().optional(),
+  // Path under public/ to this scene's voice file, filled in by the TTS step.
+  audio: z.string().optional(),
+};
+
+export const sceneSchema = z.discriminatedUnion('type', [
+  // Big number or question on the first frame (the 3-second hook).
+  z.object({type: z.literal('hook'), big: z.string(), sub: z.string().optional(), ...base}),
+  // Real footage / screenshot / stock / AI image. If src is missing, a placeholder tells the person what to shoot.
+  z.object({
+    type: z.literal('media'),
+    src: z.string().optional(),
+    need: z.string(), // what the image should show, e.g. "screenshot of the inverter production graph"
+    real: z.boolean().default(false), // true = must be the person's own footage (channel originality)
+    caption: z.string().optional(),
+    ...base,
+  }),
+  // A number that counts up, for calculation reveals.
+  z.object({
+    type: z.literal('counter'),
+    to: z.number(),
+    decimals: z.number().default(0),
+    prefix: z.string().default(''),
+    suffix: z.string().default(''),
+    label: z.string(),
+    ...base,
+  }),
+  // Calculation steps that appear one by one.
+  z.object({type: z.literal('calc'), lines: z.array(z.string()).min(1).max(5), ...base}),
+  // Myth vs fact card.
+  z.object({type: z.literal('myth'), myth: z.string(), fact: z.string(), ...base}),
+  // Numbered list, items appear one by one.
+  z.object({type: z.literal('list'), title: z.string(), items: z.array(z.string()).min(1).max(5), ...base}),
+  // Closing question that invites comments.
+  z.object({type: z.literal('end'), question: z.string(), ...base}),
+]);
+
+export const clipSchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  style: z.string(), // one of the 6 channel styles
+  safetyNote: z.boolean().default(false), // show "งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ"
+  scenes: z.array(sceneSchema).min(2),
+  // Every number in the clip with where it came from, for the review step.
+  factChecks: z.array(z.object({claim: z.string(), source: z.string()})).default([]),
+  caption: z.string().default(''),
+  hashtags: z.array(z.string()).default([]),
+});
+
+export type Scene = z.infer<typeof sceneSchema>;
+export type ClipSpec = z.infer<typeof clipSchema>;
+
+export const FPS = 30;
+
+// Thai TTS speaks roughly 13 characters a second; used only until real audio exists.
+export const estimateSeconds = (s: Scene) =>
+  s.duration ?? Math.max(2, s.narration.replace(/\s/g, '').length / 13 + 0.4);

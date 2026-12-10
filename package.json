@@ -1,0 +1,34 @@
+{
+  "name": "clip-studio",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "studio": "remotion studio src/Root.tsx",
+    "ideas": "tsx scripts/generate.ts ideas",
+    "script": "tsx scripts/generate.ts script",
+    "revise": "tsx scripts/generate.ts revise",
+    "tts": "tsx scripts/tts.ts",
+    "render": "node scripts/render.mjs",
+    "typecheck": "tsc -p ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0",
+    "@fontsource/prompt": "^5.3.1",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "type": "module"
+}
