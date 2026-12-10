@@ -16,7 +16,7 @@ const TROUSERS = '#2A3A5C';
 
 export const POSES = [
   'idle', 'talk', 'present', 'point', 'think', 'idea', 'shock', 'scared', 'happy', 'proud', 'thumbs',
-  'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh',
+  'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh', 'worried', 'holdBulb', 'holdPlug', 'chart',
 ] as const;
 export type Pose = (typeof POSES)[number];
 type Hand = 'open' | 'point' | 'fist' | 'thumb' | 'up';
@@ -45,6 +45,10 @@ const ARMS: Record<Pose, {l: ArmPose; r: ArmPose}> = {
   sad: {l: {elbow: [196, 630], hand: [220, 730], type: 'fist'}, r: {elbow: [404, 630], hand: [380, 730], type: 'fist'}},
   angry: {l: {elbow: [140, 600], hand: [170, 520], type: 'fist'}, r: {elbow: [460, 600], hand: [430, 520], type: 'fist'}},
   laugh: {l: {elbow: [170, 620], hand: [250, 640], type: 'fist'}, r: {elbow: [470, 520], hand: [500, 390], type: 'open'}},
+  worried: {l: {elbow: [170, 620], hand: [276, 580], type: 'fist'}, r: {elbow: [430, 620], hand: [324, 580], type: 'fist'}},
+  holdBulb: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [500, 590], hand: [570, 470], type: 'fist'}},
+  holdPlug: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [470, 610], hand: [520, 520], type: 'fist'}},
+  chart: {l: {elbow: [140, 600], hand: [120, 500], type: 'up'}, r: {elbow: [490, 620], hand: [580, 560], type: 'fist'}},
 };
 
 type EyeType = 'normal' | 'happy' | 'squint' | 'sad';
@@ -70,6 +74,10 @@ const FACES: Record<Pose, Face> = {
   sad: {brows: -18, browUp: 4, eyes: 0.95, look: [0, 8], eye: 'sad', mouth: 'frown', fx: 'tears'},
   angry: {brows: 22, browUp: -4, eyes: 1, look: [0, 0], eye: 'squint', mouth: 'frown', fx: 'anger'},
   laugh: {brows: -8, browUp: 12, eyes: 1, look: [0, 0], eye: 'happy', mouth: 'grin'},
+  worried: {brows: -18, browUp: 14, eyes: 1.05, look: [-4, 4], mouth: 'wavy', fx: 'sweat'},
+  holdBulb: {brows: -10, browUp: 14, eyes: 1.05, look: [10, -10], mouth: 'grin', fx: 'sparkle'},
+  holdPlug: {brows: -4, browUp: 8, eyes: 1, look: [10, 0]},
+  chart: {brows: -6, browUp: 8, eyes: 1, look: [10, 0], mouth: 'grin'},
 };
 
 const mix = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -112,7 +120,7 @@ const Arm: React.FC<{shoulder: [number, number]; a: ArmPose; wave: number; sleev
 };
 
 // Character designs that share one rig (poses, lip-flap, blink), so any of them drops into the clips.
-export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'bot', 'bulb', 'flask'] as const;
+export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'bot', 'bulb', 'flask'] as const;
 export const MAN_LOOKS = ['stache', 'bald', 'undercut', 'headlamp', 'engineer', 'smart'] as const;
 export const HUMAN_LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart'] as const;
 export type Look = (typeof LOOKS)[number];
@@ -124,7 +132,8 @@ export const Scientist: React.FC<{
   fps: number;
   mouth: number; // 0 closed .. 1 wide open, from the voice level
   from?: Pose; // pose of the previous scene, to blend from
-}> = ({look: design = 'lab', pose, frame, fps, mouth, from = 'idle'}) => {
+  view?: 'front' | 'threeq' | 'side'; // turnaround views for the character sheet (chibi only)
+}> = ({look: design = 'lab', pose, frame, fps, mouth, from = 'idle', view = 'front'}) => {
   // Blend into the new pose over the first ~8 frames with a little overshoot.
   const t = Math.min(1, frame / 8);
   const ease = 1 - Math.pow(1 - t, 3) + Math.sin(t * Math.PI) * 0.08;
@@ -204,7 +213,7 @@ export const Scientist: React.FC<{
 
   const glow = 0.5 + 0.5 * m;
   const isBot = design === 'bot';
-  const skinOf = ({lab: SKIN, prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', kid: SKIN, engineer: '#E2AE84', chang: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C', bulb: '#FFE27A', flask: '#EAF3FF'} as Record<string, string>)[design] ?? SKIN;
+  const skinOf = ({lab: SKIN, prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', kid: SKIN, engineer: '#E2AE84', chang: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C', chibi: '#EDB98E', bulb: '#FFE27A', flask: '#EAF3FF'} as Record<string, string>)[design] ?? SKIN;
   const isFlask = design === 'flask';
 
   // Shared cartoon face (brows, eyes, cheeks, mouth) in head coordinates; each design adds its own extras.
@@ -577,6 +586,10 @@ export const Scientist: React.FC<{
   const armW = isFlask ? 26 : 58;
   const hand = isBot ? '#C9D4E5' : isFlask || design === 'bulb' ? '#FFFFFF' : ({prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', engineer: '#E2AE84', chang: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C'} as Record<string, string>)[design];
 
+  if (design === 'chibi') {
+    return <ChibiFigure {...{pose, frame, view, face, mouthEl, l, r, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp}} />;
+  }
+
   return (
     <svg viewBox="0 0 600 900" width="100%" height="100%" style={{overflow: 'visible'}}>
       <g transform={`translate(${shake} ${bob})`}>
@@ -637,6 +650,333 @@ export const Scientist: React.FC<{
           </g>
         )}
       </g>
+    </svg>
+  );
+};
+
+// ---------------------------------------------------------------------------------------------
+// "ช่างไฟแลบ" chibi mascot: big head, small body, hard hat with a navy bolt, lab coat over a navy
+// shirt, a bolt-shaped striped tie, a multimeter in the pocket and a pencil behind his ear.
+// Palette from the mascot spec: navy #0F1B2D, electric yellow #FFC72C.
+const C_NAVY = '#0F1B2D';
+const C_YEL = '#FFC72C';
+const C_SKIN = '#EDB98E';
+const C_SHADE = '#D9A074';
+const C_HAIR = '#2A2130';
+const C_CHEEK = '#F7798C';
+const C_PANTS = '#1E2D4A';
+const BODY_T = 'translate(300 870) scale(0.85) translate(-300 -870)';
+const HEAD_T = 'translate(300 487) scale(1.25) translate(-300 -430)';
+
+type ChibiProps = {
+  pose: Pose;
+  frame: number;
+  view: 'front' | 'threeq' | 'side';
+  face: (o: {brow?: string; browH?: number; lashes?: boolean; cheeks?: boolean; eyes?: number}) => React.ReactNode;
+  mouthEl: React.ReactNode;
+  l: ArmPose;
+  r: ArmPose;
+  waveRot: number;
+  tilt: number;
+  shake: number;
+  bob: number;
+  fx: Fx;
+  m: number;
+  blink: number;
+  eyeScale: number;
+  brows: number;
+  browUp: number;
+};
+
+const s8 = {stroke: INK, strokeWidth: 8, strokeLinejoin: 'round' as const};
+
+const Pencil: React.FC<{x: number; y: number; rot: number}> = ({x, y, rot}) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot})`}>
+    <rect x={-66} y={-11} width={124} height={22} fill={C_YEL} stroke={INK} strokeWidth={6} />
+    <path d="M-30,-11 L-30,11 M10,-11 L10,11" stroke="#E0A800" strokeWidth={4} />
+    <rect x={-84} y={-11} width={20} height={22} rx={6} fill={C_CHEEK} stroke={INK} strokeWidth={6} />
+    <path d="M58,-11 L90,0 L58,11 Z" fill="#F3D9B1" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+    <path d="M80,-4 L90,0 L80,4 Z" fill={INK} />
+  </g>
+);
+
+const Multimeter: React.FC = () => (
+  <g>
+    <path d="M372,560 Q350,640 372,700" fill="none" stroke="#E5484D" strokeWidth={6} strokeLinecap="round" />
+    <rect x={352} y={548} width={52} height={72} rx={10} fill={C_YEL} stroke={INK} strokeWidth={6} />
+    <rect x={360} y={557} width={36} height={18} rx={3} fill="#BFEBD3" stroke={INK} strokeWidth={4} />
+    <circle cx={378} cy={596} r={11} fill={C_NAVY} />
+    <path d="M378,596 L386,588" stroke="#fff" strokeWidth={4} strokeLinecap="round" />
+  </g>
+);
+
+const ChibiFigure: React.FC<ChibiProps> = (p) => {
+  const {pose, frame, view, face, mouthEl, l, r: r0, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp} = p;
+  // the big chibi head sits lower, so the thinking hand goes up to the chin
+  const r: ArmPose = pose === 'think' ? {...r0, hand: [r0.hand[0] - 10, r0.hand[1] - 56]} : r0;
+  const side = view === 'side';
+  const tq = view === 'threeq';
+
+  // ---- head ----
+  const hat = (shift = 0, peak = false) => (
+    <>
+      <path d={`M150,200 Q148,60 ${300 + shift / 2},54 Q452,60 450,200 Z`} fill={C_YEL} {...s8} />
+      <path d="M190,128 Q214,84 262,70" fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6} />
+      <path d={`M${318 + shift},72 L${276 + shift},136 L${300 + shift},136 L${284 + shift},186 L${336 + shift},116 L${310 + shift},116 L${330 + shift},72 Z`} fill={C_NAVY} />
+      {peak ? (
+        <path d="M120,186 L470,186 Q540,190 548,206 Q540,216 470,216 L120,216 Q108,201 120,186 Z" fill={C_YEL} {...s8} />
+      ) : (
+        <rect x={116 + shift / 3} y={184} width={368} height={30} rx={15} fill={C_YEL} {...s8} />
+      )}
+    </>
+  );
+  const ear = (cx: number) => (
+    <g>
+      <circle cx={cx} cy={314} r={32} fill={C_SKIN} {...s8} />
+      <path d={`M${cx + (cx < 300 ? 10 : -10)},300 Q${cx + (cx < 300 ? -8 : 8)},314 ${cx + (cx < 300 ? 10 : -10)},328`} fill="none" stroke={C_SHADE} strokeWidth={6} strokeLinecap="round" />
+    </g>
+  );
+  const sideburn = (x: number, dir: 1 | -1) => (
+    <path d={`M${x},212 Q${x - 8 * dir},258 ${x + 4 * dir},292 L${x + 26 * dir},282 Q${x + 18 * dir},248 ${x + 26 * dir},212 Z`} fill={C_HAIR} />
+  );
+  const mustache = (
+    <path d="M300,350 Q262,330 226,350 Q218,374 246,376 Q278,376 300,362 Q322,376 354,376 Q382,374 374,350 Q338,330 300,350 Z" fill={C_HAIR} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+  );
+  const features = (
+    <>
+      {face({browH: 20, eyes: 1.18, cheeks: false})}
+      <ellipse cx={194} cy={374} rx={30} ry={18} fill={C_CHEEK} opacity={0.6} />
+      <ellipse cx={406} cy={374} rx={30} ry={18} fill={C_CHEEK} opacity={0.6} />
+      <ellipse cx={300} cy={330} rx={19} ry={15} fill={C_SHADE} stroke={INK} strokeWidth={6} />
+      {mustache}
+    </>
+  );
+
+  let head: React.ReactNode;
+  if (side) {
+    head = (
+      <>
+        <ellipse cx={292} cy={304} rx={150} ry={146} fill={C_SKIN} {...s8} />
+        <ellipse cx={444} cy={334} rx={24} ry={19} fill={C_SKIN} {...s8} />
+        <path d="M424,322 Q438,312 450,318" fill="none" stroke={C_SKIN} strokeWidth={10} />
+        <path d="M148,214 Q136,290 172,346 L204,318 Q190,262 204,214 Z" fill={C_HAIR} />
+        {sideburn(300, 1)}
+        <Pencil x={280} y={258} rot={152} />
+        {ear(276)}
+        <rect x={360} y={222 - browUp} width={60} height={20} rx={10} fill={C_HAIR} transform={`rotate(${-brows} 390 ${232 - browUp})`} />
+        <g transform={`translate(394 302) scale(${eyeScale * 1.1} ${eyeScale * 1.1 * blink})`}>
+          <ellipse rx={22} ry={28} fill="#fff" />
+          <circle cx={8} r={13} fill={INK} />
+          <circle cx={12} cy={-6} r={4} fill="#fff" />
+        </g>
+        <ellipse cx={372} cy={378} rx={28} ry={17} fill={C_CHEEK} opacity={0.6} />
+        <path d="M392,358 Q430,336 462,352 Q472,372 446,376 Q416,378 392,368 Z" fill={C_HAIR} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M394,402 Q412,414 430,402" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" />
+        {hat(0, true)}
+      </>
+    );
+  } else if (tq) {
+    head = (
+      <>
+        <Pencil x={146} y={262} rot={-118} />
+        {ear(166)}
+        <ellipse cx={306} cy={302} rx={152} ry={148} fill={C_SKIN} {...s8} />
+        {sideburn(178, 1)}
+        <g transform="translate(334 0) scale(0.88 1) translate(-300 0)">{features}</g>
+        <path d="M440,330 Q456,336 452,352" fill="none" stroke={C_SHADE} strokeWidth={6} strokeLinecap="round" />
+        {hat(30)}
+      </>
+    );
+  } else {
+    head = (
+      <>
+        <Pencil x={132} y={262} rot={-118} />
+        {ear(150)}
+        {ear(450)}
+        <ellipse cx={300} cy={302} rx={156} ry={148} fill={C_SKIN} {...s8} />
+        <path d="M182,392 Q206,448 300,452 Q394,448 418,392 Q396,432 300,436 Q204,432 182,392 Z" fill={C_SHADE} opacity={0.35} />
+        {sideburn(166, 1)}
+        {sideburn(434, -1)}
+        {features}
+        {hat()}
+      </>
+    );
+  }
+
+  // ---- body ----
+  const tie = (
+    <g>
+      <clipPath id="chibi-tie">
+        <path d="M290,486 L314,486 L307,516 L324,516 L294,584 L300,540 L282,540 Z" />
+      </clipPath>
+      <path d="M290,486 L314,486 L307,516 L324,516 L294,584 L300,540 L282,540 Z" fill={C_YEL} />
+      <g clipPath="url(#chibi-tie)" stroke={C_NAVY} strokeWidth={8}>
+        {[0, 1, 2, 3, 4, 5].map((i) => (
+          <line key={i} x1={270} y1={480 + i * 22} x2={330} y2={500 + i * 22} />
+        ))}
+      </g>
+      <path d="M290,486 L314,486 L307,516 L324,516 L294,584 L300,540 L282,540 Z" fill="none" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+    </g>
+  );
+  const frontCoat = (dx: number) => (
+    <>
+      <rect x={274} y={420} width={52} height={60} fill={C_SHADE} stroke={INK} strokeWidth={7} />
+      <path d="M196,472 Q300,452 404,472 L446,768 Q300,796 154,768 Z" fill={COAT} {...s8} />
+      <g transform={`translate(${dx} 0)`}>
+        <path d="M300,580 L300,782" stroke={COAT_SHADE} strokeWidth={6} />
+        <path d="M250,466 L300,590 L350,466 Z" fill={C_NAVY} stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+        <path d="M262,466 L284,504 L300,474 Z M338,466 L316,504 L300,474 Z" fill="#E8EEF6" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        {tie}
+        <path d="M250,466 L282,620 M350,466 L318,620" stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />
+        <circle cx={300} cy={640} r={7} fill={INK} />
+        <circle cx={300} cy={700} r={7} fill={INK} />
+        <Multimeter />
+        <rect x={346} y={598} width={66} height={64} rx={8} fill={COAT} stroke={INK} strokeWidth={6} />
+      </g>
+    </>
+  );
+  const sideCoat = (
+    <>
+      <rect x={278} y={420} width={48} height={60} fill={C_SHADE} stroke={INK} strokeWidth={7} />
+      <path d="M244,472 Q300,456 356,472 L384,768 Q300,792 214,768 Z" fill={COAT} {...s8} />
+      <path d="M334,468 L356,472 L362,560 Z" fill={C_NAVY} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <path d="M356,486 L368,520 L360,520 L372,560" fill="none" stroke={C_YEL} strokeWidth={9} strokeLinecap="round" />
+    </>
+  );
+  const legs = side ? (
+    <>
+      <rect x={262} y={735} width={76} height={130} rx={14} fill={C_PANTS} {...s8} />
+      <ellipse cx={322} cy={872} rx={66} ry={24} fill={C_NAVY} />
+    </>
+  ) : (
+    <>
+      <rect x={218} y={735} width={68} height={130} rx={14} fill={C_PANTS} {...s8} />
+      <rect x={314} y={735} width={68} height={130} rx={14} fill={C_PANTS} {...s8} />
+      <ellipse cx={244 + (tq ? 10 : 0)} cy={872} rx={54} ry={24} fill={C_NAVY} />
+      <ellipse cx={356 + (tq ? 14 : 0)} cy={872} rx={54} ry={24} fill={C_NAVY} />
+    </>
+  );
+
+  // ---- props held in the right hand ----
+  const [hx, hy] = r.hand;
+  const glow = 0.25 + 0.12 * Math.sin(frame / 4);
+  const prop =
+    pose === 'holdBulb' ? (
+      <g transform={`translate(${hx} ${hy - 86})`}>
+        <circle r={96} fill={C_YEL} opacity={glow} />
+        {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
+          <line key={a} x1={0} y1={-82} x2={0} y2={-104} stroke={C_YEL} strokeWidth={9} strokeLinecap="round" transform={`rotate(${a})`} />
+        ))}
+        <path d="M-26,40 Q-58,14 -58,-18 Q-58,-70 0,-70 Q58,-70 58,-18 Q58,14 26,40 Z" fill="#FFE27A" {...s8} />
+        <path d="M-14,10 L-6,-14 L0,6 L6,-14 L14,10" fill="none" stroke="#E0A800" strokeWidth={6} strokeLinejoin="round" />
+        <path d="M-34,-30 Q-30,-52 -12,-58" fill="none" stroke="#fff" strokeWidth={8} strokeLinecap="round" opacity={0.85} />
+        <rect x={-28} y={38} width={56} height={18} rx={6} fill="#9FB0C8" stroke={INK} strokeWidth={6} />
+        <rect x={-24} y={54} width={48} height={18} rx={6} fill="#9FB0C8" stroke={INK} strokeWidth={6} />
+      </g>
+    ) : pose === 'holdPlug' ? (
+      <g>
+        <path d={`M${hx - 20},${hy + 20} Q${hx - 60},${hy + 160} ${hx + 30},${hy + 220} T${hx + 40},${hy + 360}`} fill="none" stroke={INK} strokeWidth={16} strokeLinecap="round" />
+        <path d={`M${hx - 20},${hy + 20} Q${hx - 60},${hy + 160} ${hx + 30},${hy + 220} T${hx + 40},${hy + 360}`} fill="none" stroke="#3A4F7A" strokeWidth={8} strokeLinecap="round" />
+        <g transform={`translate(${hx} ${hy}) rotate(-20)`}>
+          <rect x={44} y={-22} width={44} height={12} rx={3} fill="#C9D4E5" stroke={INK} strokeWidth={5} />
+          <rect x={44} y={10} width={44} height={12} rx={3} fill="#C9D4E5" stroke={INK} strokeWidth={5} />
+          <rect x={-10} y={-40} width={62} height={80} rx={14} fill={C_NAVY} stroke={INK} strokeWidth={7} />
+          <path d="M28,-20 L16,2 L26,2 L18,24 L36,-4 L26,-4 L34,-20 Z" fill={C_YEL} />
+        </g>
+      </g>
+    ) : pose === 'chart' ? (
+      <g transform={`translate(${hx - 60} ${hy - 250}) scale(1.35)`}>
+        <rect x={-60} y={0} width={190} height={170} rx={14} fill="#fff" {...s8} />
+        <rect x={-36} y={102} width={32} height={46} rx={4} fill={C_NAVY} />
+        <rect x={10} y={72} width={32} height={76} rx={4} fill={C_NAVY} />
+        <rect x={56} y={36} width={32} height={112} rx={4} fill={C_YEL} stroke={INK} strokeWidth={5} />
+        <path d="M-36,80 L14,52 L44,62 L96,18" fill="none" stroke="#E5484D" strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M80,16 L100,14 L96,34" fill="none" stroke="#E5484D" strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+      </g>
+    ) : null;
+
+  const fxEl = (
+    <>
+      {fx === 'sweat' && (
+        <path transform={`translate(${side ? 200 : 452} ${200 + (frame % 30)})`} d="M0,-26 Q18,0 12,12 Q0,26 -12,12 Q-18,0 0,-26 Z" fill="#7FD3FF" stroke={INK} strokeWidth={5} />
+      )}
+      {fx === 'tears' && (
+        <g fill="#7FD3FF" stroke={INK} strokeWidth={4}>
+          {[214, 386].map((x) => (
+            <path key={x} transform={`translate(${x} ${336 + ((frame * 2) % 50)})`} d="M0,-16 Q12,0 8,8 Q0,16 -8,8 Q-12,0 0,-16 Z" />
+          ))}
+        </g>
+      )}
+      {fx === 'anger' && (
+        <g transform={`translate(430 250) scale(${1 + 0.12 * Math.sin(frame / 2)})`} stroke="#FF5C5C" strokeWidth={10} strokeLinecap="round" fill="none">
+          <path d="M-26,-8 Q-10,-8 -8,-26 M26,-8 Q10,-8 8,-26 M-26,8 Q-10,8 -8,26 M26,8 Q10,8 8,26" />
+        </g>
+      )}
+      {fx === 'question' && (
+        <text x={470} y={130 + Math.sin(frame / 6) * 6} fontSize={100} fontWeight={800} fill={C_YEL} stroke={INK} strokeWidth={6} paintOrder="stroke" fontFamily="sans-serif">?</text>
+      )}
+      {fx === 'sparkle' &&
+        [[120, 150, 0], [486, 120, 2], [500, 290, 4]].map(([x, y, ph], i) => (
+          <path
+            key={i}
+            transform={`translate(${x} ${y}) scale(${0.5 + 0.35 * Math.abs(Math.sin(frame / 6 + ph))})`}
+            d="M0,-30 Q4.8,-4.8 30,0 Q4.8,4.8 0,30 Q-4.8,4.8 -30,0 Q-4.8,-4.8 0,-30Z"
+            fill={C_YEL}
+            stroke={INK}
+            strokeWidth={4}
+          />
+        ))}
+    </>
+  );
+
+  const sideArm: ArmPose = {elbow: [316, 615], hand: [332, 712], type: 'fist'};
+  const figure = (
+    <g transform={`translate(${shake} ${bob})`}>
+      {pose === 'idea' && (
+        <g transform={`translate(520 40) scale(${Math.min(1, frame / 6) * 0.8})`} opacity={Math.min(1, frame / 6)}>
+          <circle r={70} fill={C_YEL} opacity={0.25 + 0.1 * Math.sin(frame / 3)} />
+          <circle r={42} fill={C_YEL} stroke={INK} strokeWidth={8} />
+          <rect x={-20} y={36} width={40} height={30} rx={6} fill="#9FB0C8" stroke={INK} strokeWidth={8} />
+          <path d="M-12,-6 L0,10 L12,-6" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+          {[0, 60, 120, 180, 240, 300].map((a) => (
+            <line key={a} x1={0} y1={-58} x2={0} y2={-80} stroke={C_YEL} strokeWidth={9} strokeLinecap="round" transform={`rotate(${a})`} />
+          ))}
+        </g>
+      )}
+      <g transform={BODY_T}>
+        {legs}
+        {side ? sideCoat : frontCoat(tq ? 22 : 0)}
+      </g>
+      <g transform={HEAD_T}>
+        <g transform={`rotate(${tilt} 300 430)`}>{head}</g>
+      </g>
+      <g transform={BODY_T}>
+        {side ? (
+          <Arm shoulder={[300, 500]} a={sideArm} wave={0} sleeve={COAT} width={58} hand={C_SKIN} />
+        ) : (
+          <>
+            {prop}
+            <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={COAT} width={58} hand={C_SKIN} />
+            <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={COAT} width={58} hand={C_SKIN} />
+          </>
+        )}
+      </g>
+      <g transform={HEAD_T}>{fxEl}</g>
+      {pose === 'shock' && frame < 30 && (
+        <g stroke={C_YEL} strokeWidth={10} strokeLinecap="round" opacity={1 - frame / 30}>
+          <line x1={70} y1={150} x2={30} y2={120} />
+          <line x1={60} y1={220} x2={10} y2={216} />
+          <line x1={530} y1={150} x2={570} y2={120} />
+          <line x1={540} y1={220} x2={590} y2={216} />
+        </g>
+      )}
+    </g>
+  );
+
+  return (
+    <svg viewBox="0 0 600 900" width="100%" height="100%" style={{overflow: 'visible'}}>
+      {/* the side view is drawn facing right, then mirrored so the pencil ear faces the viewer */}
+      {side ? <g transform="translate(600 0) scale(-1 1)">{figure}</g> : figure}
     </svg>
   );
 };

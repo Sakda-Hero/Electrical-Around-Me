@@ -34,6 +34,8 @@ const C = {
 const BOARD = {x: 50, y: 230, w: 980, h: 690};
 const BUBBLE = {x: 455, y: 960, w: 500, h: 300};
 const HOST = {x: -40, y: 1050, w: 620};
+// the chibi mascot has a much bigger head, so he stands a little smaller and lower to clear the speech bubble
+const HOST_CHIBI = {x: -10, y: 1090, w: 520};
 
 const pop = (f: number, fps: number, delay = 0, damping = 12) => spring({frame: f - delay, fps, config: {damping, mass: 0.6}});
 
@@ -445,8 +447,9 @@ const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number}> = ({s, prev, mou
   const host = React.useContext(HostLook);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
+  const H = host === 'chibi' ? HOST_CHIBI : HOST;
   return (
-    <div style={{position: 'absolute', left: HOST.x, top: HOST.y, width: HOST.w, height: (HOST.w * 900) / 600}}>
+    <div style={{position: 'absolute', left: H.x, top: H.y, width: H.w, height: (H.w * 900) / 600}}>
       <Scientist look={host} pose={poseOf(s)} from={prev ? poseOf(prev) : 'idle'} frame={f} fps={fps} mouth={mouth} />
     </div>
   );
