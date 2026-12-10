@@ -4,7 +4,7 @@ import {useAudioData} from '@remotion/media-utils';
 import {loadFont} from '@remotion/fonts';
 import {ClipSpec, Scene} from '../schema';
 import {INK, Look, Pose, Scientist} from './Scientist';
-import {Art} from './Art';
+import {Art, ArtKey} from './Art';
 
 // Cartoon template for the FaiLab (ไฟแลบ) channel: a cartoon scientist presents every clip in his lab.
 // Layout (1080x1920): the lab board holds the visual (top), the scientist stands bottom-left, and the
@@ -170,7 +170,7 @@ const Media: React.FC<{s: Extract<Scene, {type: 'media'}>}> = ({s}) => {
       )}
       <div style={{height: s.caption ? 500 : 560, borderRadius: 24, overflow: 'hidden', border: `8px solid ${C.ink}`}}>
         {art ? (
-          <Art k={art as 'ac-bedroom'} f={f} text={s.artText} />
+          <Art k={art as ArtKey} f={f} text={s.artText} />
         ) : s.src ? (
           <PhotoPanel s={s} w={864} h={s.caption ? 484 : 544} />
         ) : (
