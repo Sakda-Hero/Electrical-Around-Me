@@ -16,6 +16,12 @@ const base = {
   audio: z.string().optional(),
   // Phrase timings in the scene's audio (seconds), filled in by the TTS step; drive the speech bubble.
   cues: z.array(z.object({text: z.string(), start: z.number(), end: z.number()})).optional(),
+  // Cartoon template: a shoppable product card that slides in over the board (affiliate / TikTok Shop item).
+  // `image` is a product photo under public/ the owner is allowed to use (from the shop's own listing);
+  // without it a drawn icon is shown. `at` = seconds into the scene.
+  product: z
+    .object({name: z.string(), note: z.string().optional(), image: z.string().optional(), icon: z.enum(['fan', 'plug', 'bulb', 'meter']).default('fan'), at: z.number().default(1)})
+    .optional(),
   // A reaction face that pops in over the scene to mirror what the viewer should feel
   // (puzzled at a question, shocked at a big number, "aha" at a tip). Photo under public/, cropped square
   // on the face; `at` is seconds into the scene. `credit` keeps the stock source for the post caption.
@@ -98,6 +104,10 @@ export const clipSchema = z.object({
   // Cartoon template: which host design presents the clip (see src/cartoon/Scientist.tsx LOOKS).
   host: z.enum(['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'young', 'failab', 'bot', 'bulb', 'flask']).default('lab'),
   safetyNote: z.boolean().default(false), // show "งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ"
+  // Cartoon template retention devices: an open loop promised in the first seconds ("ท้ายคลิป: ...") and the
+  // next episode teased on the end screen ("ตอนหน้า: ...").
+  teaser: z.string().optional(),
+  next: z.string().optional(),
   scenes: z.array(sceneSchema).min(2),
   // Every number in the clip with where it came from, for the review step.
   factChecks: z.array(z.object({claim: z.string(), source: z.string()})).default([]),
