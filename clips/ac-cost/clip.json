@@ -9,7 +9,14 @@
       "big": "฿???",
       "sub": "แอร์ 12,000 BTU เปิดทุกคืน",
       "narration": "แอร์ 12,000 บีทียู เปิดทุกคืน คืนละ 8 ชั่วโมง เดือนนึงจ่ายเท่าไหร่กันแน่",
-      "voice": "asker"
+      "voice": "asker",
+      "reaction": {
+        "src": "clips/ac-cost/reactions/puzzled-pixabay-5723452.jpg",
+        "mood": "puzzled",
+        "at": 2.2,
+        "side": "left",
+        "credit": "Tumisu / Pixabay https://pixabay.com/photos/woman-thinking-question-mark-doubt-5723452/"
+      }
     },
     {
       "type": "media",
@@ -17,7 +24,14 @@
       "real": false,
       "stockQuery": "split air conditioner wall bedroom night",
       "aiPrompt": "photorealistic wall-mounted split air conditioner in a Thai bedroom at night, soft warm lamp light, vertical 9:16",
-      "narration": "ลองคิดตามนะ ไม่ยากเลย"
+      "narration": "ลองคิดตามนะ ไม่ยากเลย",
+      "reaction": {
+        "src": "clips/ac-cost/reactions/ok-pixabay-571392.jpg",
+        "mood": "ok",
+        "at": 0.5,
+        "side": "left",
+        "credit": "bebeairi / Pixabay https://pixabay.com/photos/person-smile-okay-success-571392/"
+      }
     },
     {
       "type": "media",
@@ -41,7 +55,14 @@
       "prefix": "฿",
       "suffix": "/เดือน",
       "label": "ค่าไฟแอร์อย่างเดียว",
-      "narration": "แปลว่าแอร์ตัวเดียว กินเงินเดือนละราว 806 บาท"
+      "narration": "แปลว่าแอร์ตัวเดียว กินเงินเดือนละราว 806 บาท",
+      "reaction": {
+        "src": "clips/ac-cost/reactions/shocked-pixabay-7834514.jpg",
+        "mood": "shocked",
+        "at": 1.6,
+        "side": "left",
+        "credit": "imperioame / Pixabay https://pixabay.com/photos/man-young-guy-young-person-type-7834514/"
+      }
     },
     {
       "type": "list",
@@ -51,13 +72,27 @@
         "ล้างแผ่นกรองทุก 2 สัปดาห์",
         "ใช้พัดลมช่วย"
       ],
-      "narration": "อยากลดล่ะก็ ตั้ง 26 ถึง 27 องศา ล้างแผ่นกรองทุกสองอาทิตย์ แล้วเปิดพัดลมช่วยอีกแรง"
+      "narration": "อยากลดล่ะก็ ตั้ง 26 ถึง 27 องศา ล้างแผ่นกรองทุกสองอาทิตย์ แล้วเปิดพัดลมช่วยอีกแรง",
+      "reaction": {
+        "src": "clips/ac-cost/reactions/idea-pixabay-7106307.jpg",
+        "mood": "idea",
+        "at": 0.4,
+        "side": "left",
+        "credit": "sewuparistudio / Pixabay https://pixabay.com/photos/idea-woman-cheerful-copy-space-7106307/"
+      }
     },
     {
       "type": "end",
       "question": "บ้านคุณแอร์กี่ตัว ค่าไฟเดือนละเท่าไหร่?",
       "narration": "แล้วบ้านคุณล่ะ มีแอร์กี่ตัว ค่าไฟเดือนละเท่าไหร่ เล่าให้ฟังหน่อย",
-      "voice": "asker"
+      "voice": "asker",
+      "reaction": {
+        "src": "clips/ac-cost/reactions/pointing-pixabay-6390054.jpg",
+        "mood": "pointing",
+        "at": 2.5,
+        "side": "left",
+        "credit": "JalalSheikh21 / Pixabay https://pixabay.com/photos/surprised-woman-portrait-shocked-6390054/"
+      }
     }
   ],
   "factChecks": [

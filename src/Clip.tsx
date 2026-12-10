@@ -155,6 +155,70 @@ const End: React.FC<{s: Extract<Scene, {type: 'end'}>}> = ({s}) => (
   </AbsoluteFill>
 );
 
+// Reaction face: a round photo that springs in with a little overshoot and tilt, wobbles while on screen,
+// and carries a badge (?, !, ...) so the emotion reads even at thumbnail size. Sits low on the left,
+// above the subtitles and clear of the platform buttons on the right.
+const REACTION_ROOM = 240;
+const BADGE = {puzzled: '?', shocked: '!', idea: '!', ok: '✓', pointing: '?'} as const;
+const BADGE_COLOR = {puzzled: theme.accent, shocked: theme.bad, idea: theme.accent, ok: theme.good, pointing: theme.accent} as const;
+
+const Reaction: React.FC<{r: NonNullable<Scene['reaction']>; dur: number}> = ({r, dur}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const start = Math.round(r.at * fps);
+  const inP = spring({frame: f - start, fps, config: {damping: 9, mass: 0.5, stiffness: 180}});
+  const outP = interpolate(f, [dur - 8, dur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  if (f < start) return null;
+  const scale = inP * (1 - outP);
+  const dir = r.side === 'left' ? -1 : 1;
+  // Shocked faces shake briefly; the others sway gently.
+  const t = f - start;
+  const wobble =
+    r.mood === 'shocked'
+      ? Math.sin(t * 1.6) * 6 * Math.max(0, 1 - t / 18)
+      : Math.sin(t / 9) * 3;
+  const rot = dir * (1 - inP) * 25 + wobble;
+  const size = 280;
+  const badgeP = spring({frame: f - start - 6, fps, config: {damping: 8, mass: 0.4}});
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: SAFE.bottom - size - 20,
+        [r.side]: SAFE.left - 30,
+        width: size,
+        height: size,
+        transform: `translateX(${dir * (1 - inP) * 220}px) scale(${scale}) rotate(${rot}deg)`,
+        transformOrigin: 'bottom center',
+      }}
+    >
+      <div style={{width: size, height: size, borderRadius: '50%', overflow: 'hidden', border: `10px solid ${theme.accent}`, boxShadow: '0 18px 40px rgba(0,0,0,0.55)', background: theme.panel}}>
+        <Img src={staticFile(r.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </div>
+      <div
+        style={{
+          position: 'absolute',
+          top: -18,
+          [r.side === 'left' ? 'right' : 'left']: -18,
+          width: 96,
+          height: 96,
+          borderRadius: '50%',
+          background: BADGE_COLOR[r.mood],
+          color: theme.bg,
+          fontSize: 70,
+          fontWeight: 800,
+          lineHeight: '96px',
+          textAlign: 'center',
+          transform: `scale(${badgeP}) rotate(${dir * -12}deg)`,
+          boxShadow: '0 8px 20px rgba(0,0,0,0.45)',
+        }}
+      >
+        {BADGE[r.mood]}
+      </div>
+    </div>
+  );
+};
+
 // Split Thai narration into short subtitle chunks at spaces (Thai separates phrases with spaces).
 export const chunkSubtitle = (text: string, max = 24): string[] => {
   const out: string[] = [];
@@ -222,10 +286,12 @@ export const Clip: React.FC<ClipSpec> = (clip) => {
               <SceneView s={s} dur={dur} />
             ) : (
               // Graphic scenes are centred inside the safe box, above the subtitle line.
-              <div style={{position: 'absolute', top: SAFE.top, height: SAFE.bottom - SAFE.top, left: 0, right: 0}}>
+              // With a reaction face the box ends higher, so the face sits below the text instead of on it.
+              <div style={{position: 'absolute', top: SAFE.top, height: SAFE.bottom - SAFE.top - (s.reaction ? REACTION_ROOM : 0), left: 0, right: 0}}>
                 <SceneView s={s} dur={dur} />
               </div>
             )}
+            {s.reaction && <Reaction r={s.reaction} dur={dur} />}
             <Subtitles text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} />
             {s.audio && <Audio src={staticFile(s.audio)} />}
           </Sequence>
