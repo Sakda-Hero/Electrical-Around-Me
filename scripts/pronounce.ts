@@ -19,4 +19,9 @@ const RULES: [RegExp, string][] = [
   [/(\d),(\d{3})/g, '$1$2'], // 12,000 -> 12000 reads as a number
 ];
 
-export const pronounce = (text: string) => RULES.reduce((t, [re, to]) => t.replace(re, to), text).replace(/\s+/g, ' ').trim();
+// Spoken Thai says วัตต์ with a rising tone (กิโลหวัด), but TTS reads the spelling as "วัด". Applied last so it
+// also catches the words the unit rules above produce.
+const SPOKEN: [RegExp, string][] = [[/วัตต์/g, 'หวัด']];
+
+export const pronounce = (text: string) =>
+  [...RULES, ...SPOKEN].reduce((t, [re, to]) => t.replace(re, to), text).replace(/\s+/g, ' ').trim();
