@@ -1,7 +1,8 @@
 // Free stock photos for the illustrative scenes of a clip (media scenes with real: false and no src).
 //   npx tsx scripts/stock.ts <clipId> [--pick 2]
 //
-// Pexels first (PEXELS_API_KEY), Pixabay as fallback (PIXABAY_API_KEY). Both licenses allow free
+// Pixabay first (PIXABAY_API_KEY). Pexels is an optional fallback when PEXELS_API_KEY is set
+// (Pexels paused new API keys in Dec 2026). Both licenses allow free
 // commercial use without required attribution, but each API asks apps to credit the source, so the
 // photographer and page are kept in scene.credit and printed for the post caption.
 // Saves public/clips/<id>/s<n>-<source>-<photoId>.jpg (1080x1920 crop) and sets `src` + `credit`.
@@ -68,8 +69,8 @@ async function pixabay(query: string): Promise<Hit | undefined> {
   return {url: h.largeImageURL, credit: `${h.user} / Pixabay`, page: h.pageURL, source: 'pixabay', photoId: String(h.id)};
 }
 
-if (!process.env.PEXELS_API_KEY && !process.env.PIXABAY_API_KEY) {
-  console.error('Set PEXELS_API_KEY and/or PIXABAY_API_KEY');
+if (!process.env.PIXABAY_API_KEY && !process.env.PEXELS_API_KEY) {
+  console.error('Set PIXABAY_API_KEY (PEXELS_API_KEY optional)');
   process.exit(1);
 }
 
@@ -84,7 +85,7 @@ for (const [i, scene] of clip.scenes.entries()) {
   // Long queries often return nothing; retry with the first three words.
   const short = query.split(/\s+/).slice(0, 3).join(' ');
   const hit =
-    (await pexels(query)) ?? (await pixabay(query)) ?? (await pexels(short)) ?? (await pixabay(short));
+    (await pixabay(query)) ?? (await pexels(query)) ?? (await pixabay(short)) ?? (await pexels(short));
   if (!hit) {
     console.warn(`scene ${i + 1}: nothing for "${query}" (aiPrompt: ${scene.aiPrompt ?? '-'})`);
     continue;
