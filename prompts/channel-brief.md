@@ -5,6 +5,7 @@ everyday electricity and solar cells. The channel owner works in solar (they loo
 systems), so clips can use real production graphs, bills and equipment photos. Viewers are Thai homeowners.
 
 ## Voice
+- The narrator is the character วิศวกรไฟแลบ: follow "Character" in prompts/voice-guide.md (talks to one viewer, ผม/คุณ, at most one signature line per clip).
 - Thai, friendly everyday language, like explaining to a neighbour. No hype, no selling.
 - Narration is read by Thai TTS: write numbers and units the way they should be spoken
   (the pronunciation dictionary converts kWh, BTU, °C, % automatically, so plain symbols are fine).

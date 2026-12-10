@@ -7,7 +7,8 @@
 //   can stop working without notice; needs the `edge-tts` CLI (pip install edge-tts) and speech.platform.bing.com.
 // azure: Azure AI Speech neural voices, Thai female asker (Premwadee) and male narrator (Niwat).
 //   Needs AZURE_SPEECH_KEY and AZURE_SPEECH_REGION (e.g. southeastasia). Free tier F0: 0.5M characters/month.
-// gemini: Gemini 3.8 Flash TTS with a style direction, so the voice sounds like a person
+// gemini: Gemini 3.8 Flash TTS with a style direction (prompts/voice-direction.txt), whole clip in one take by default
+//   (--phrases for the old phrase-by-phrase mode); so the voice sounds like a person
 //   talking rather than reading. Needs GEMINI_API_KEY (Google AI Studio). ~$0.01 per 30 s clip.
 // botnoi: Botnoi Voice V4 (api-voice.botnoi.ai), Thai voices made for Thai. Needs BOTNOI_API_KEY.
 //   Speaker ids from GET /openapi/v1/get_speaker_data_v4; override with BOTNOI_ASKER / BOTNOI_NARRATOR or
@@ -20,7 +21,7 @@
 // Only scenes without audio are voiced, so a revision re-voices just the changed sentences.
 import fs from 'node:fs';
 import path from 'node:path';
-import {execFileSync} from 'node:child_process';
+import {execFileSync, spawnSync} from 'node:child_process';
 import {parseArgs} from 'node:util';
 import {pronounce} from './pronounce';
 import {phrases, GAP, SLOW} from './pacing';
@@ -32,6 +33,8 @@ const {values: opt, positionals} = parseArgs({
     engine: {type: 'string'},
     narrator: {type: 'string'},
     asker: {type: 'string'},
+    // Gemini only: voice each scene phrase by phrase like the other engines (old behaviour, ~10x more requests).
+    phrases: {type: 'boolean', default: false},
   },
 });
 const id = positionals[0];
@@ -43,13 +46,7 @@ if (!id) {
 // Voice direction for engines that take a prompt (Gemini). Same text as "Prompt 2" in prompts/voice-guide.md.
 // Botnoi takes no prompt; for it the same goals are reached by pronounce.ts (word readings) and pacing.ts
 // (phrase-by-phrase synthesis, fixed pauses, slower numbers and terms).
-const DIRECTION =
-  'You are the voice of "FaiLab Engineer", a friendly Thai electrical engineer in his late twenties, explaining ' +
-  'electricity to a neighbour. Speak natural, everyday Central Thai, not a news reader and not an advert. ' +
-  'Warm and confident, a light smile in the voice, relaxed conversational pace. Read the text exactly as written. ' +
-  'Slow down slightly on numbers, units and technical terms and stress the number itself. ' +
-  'Questions to the viewer go up at the end and sound genuinely curious. ' +
-  'Thai tones exactly as spoken in daily life (วัตต์ is said หวัด). Numbers are already written as Thai words.';
+const DIRECTION = fs.readFileSync(path.join(root, 'prompts', 'voice-direction.txt'), 'utf8').trim();
 const STYLE = {
   narrator: DIRECTION,
   asker:
@@ -215,6 +212,43 @@ const engine = {gemini, botnoi, edge, azure, chirp}[opt.engine as 'gemini' | 'bo
 if (!engine) throw new Error(`unknown engine ${opt.engine}`);
 console.log(`engine: ${opt.engine}`);
 
+// silence intervals [start, end] in a file, from ffmpeg silencedetect
+function silences(f: string, min: number): [number, number][] {
+  // silencedetect reports on stderr
+  const {stderr} = spawnSync('ffmpeg', ['-i', f, '-af', `silencedetect=n=-40dB:d=${min}`, '-f', 'null', '-'], {encoding: 'utf8'});
+  return parseSil(stderr);
+}
+function parseSil(log: string): [number, number][] {
+  const out: [number, number][] = [];
+  for (const m of log.matchAll(/silence_end: ([\d.]+) \| silence_duration: ([\d.]+)/g)) out.push([Number(m[1]) - Number(m[2]), Number(m[1])]);
+  return out;
+}
+// the middle of the best silence near `at` (longer and closer is better), never before `after`
+function snap(sil: [number, number][], at: number, window: number, after: number) {
+  let best = at, score = -Infinity;
+  for (const [a, b] of sil) {
+    const mid = (a + b) / 2;
+    if (mid <= after + 0.3 || Math.abs(mid - at) > window) continue;
+    const sc = (b - a) * 2 - Math.abs(mid - at) / window;
+    if (sc > score) [best, score] = [mid, sc];
+  }
+  return best;
+}
+// phrase cues inside a scene: same idea at phrase level
+function cueTimes(texts: string[], sil: [number, number][], d: number) {
+  const w = texts.map((t) => pronounce(t).replace(/\s/g, '').length);
+  const W = w.reduce((a, b) => a + b, 0);
+  const edges = [0];
+  let acc = 0;
+  for (let k = 0; k < texts.length - 1; k++) {
+    acc += w[k];
+    edges.push(snap(sil, (acc / W) * d, d * 0.12, edges[edges.length - 1] - 0.2));
+  }
+  edges.push(d);
+  const r = (x: number) => Math.round(x * 100) / 100;
+  return texts.map((text, k) => ({text, start: r(edges[k]), end: r(edges[k + 1])}));
+}
+
 // Each scene is voiced phrase by phrase (see scripts/pacing.ts): every phrase's edge silence is trimmed and
 // the phrases are joined with fixed pauses, so numbers and terms never run together. The phrase timings are
 // saved as `cues`, so the speech bubble shows exactly the phrase being spoken.
@@ -224,6 +258,55 @@ const dur = (f: string) => Number(execFileSync('ffprobe', ['-v', 'error', '-show
 const TRIM = 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse';
 
 let chars = 0;
+
+// Gemini whole-clip mode (default for gemini): every scene that needs audio is voiced in ONE request, scenes
+// joined by <long pause>. One voice take keeps the same energy and intonation from hook to outro (per-phrase
+// calls reset the voice every few words, which is what makes TTS sound read), and it costs one request per
+// clip instead of ~40, which matters on the free tier (10 TTS requests a day). The take is then cut back into
+// scenes, and each scene into phrase cues, by snapping estimated boundaries (by spoken length) to real silences.
+if (opt.engine === 'gemini' && !opt.phrases) {
+  const todo = clip.scenes.map((s: {audio?: string}, i: number) => ({s, i})).filter(({s}: {s: {audio?: string}}) => !s.audio);
+  if (todo.length) {
+    const spoken = todo.map(({s}: {s: {narration: string}}) => pronounce(s.narration));
+    const text = spoken.join(' <long pause> ');
+    chars += text.length;
+    const roles = new Set(todo.map(({s}: {s: {voice?: string}}) => (s.voice === 'asker' ? 'asker' : 'narrator')));
+    if (roles.size > 1) console.warn('  whole-clip mode voices every scene with the narrator; use --phrases for an asker voice');
+    const take = path.join(tmp, 'take.mp3');
+    // GEMINI_TAKE=<file>: re-cut an earlier take (e.g. after editing cues) without spending a request
+    if (process.env.GEMINI_TAKE) ff(['-i', process.env.GEMINI_TAKE, take]);
+    else await gemini(text, 'narrator', take);
+    fs.copyFileSync(take, path.join(root, 'public', 'clips', id, 'audio', `take-${Date.now()}.mp3`));
+    const wav = path.join(tmp, 'take.wav');
+    ff(['-i', take, '-ar', '48000', '-ac', '1', wav]);
+    const total = dur(wav);
+    const sil = silences(wav, 0.18);
+    // scene boundaries: expected position by spoken length, snapped to the longest nearby silence
+    const weight = spoken.map((t: string) => t.replace(/<[^>]+>|\s/g, '').length);
+    const W = weight.reduce((a: number, b: number) => a + b, 0);
+    let acc = 0;
+    const cuts = [0];
+    for (let k = 0; k < todo.length - 1; k++) {
+      acc += weight[k];
+      cuts.push(snap(sil, (acc / W) * total, total * 0.08, cuts[cuts.length - 1]));
+    }
+    cuts.push(total);
+    console.log(`  take ${total.toFixed(1)}s, scene cuts at ${cuts.slice(1, -1).map((c) => c.toFixed(2)).join(', ')}`);
+    for (const [k, {s: scene, i}] of todo.entries()) {
+      const part = path.join(tmp, `scene${i}.wav`);
+      ff(['-i', wav, '-ss', String(cuts[k]), '-to', String(cuts[k + 1]), '-af', TRIM, part]);
+      const rel = `clips/${id}/audio/s${i + 1}-${Date.now()}.mp3`;
+      const abs = path.join(root, 'public', rel);
+      ff(['-i', part, '-ar', '48000', '-b:a', '160k', abs]);
+      const d = dur(abs);
+      scene.cues = cueTimes(phrases(scene.narration).map((p) => p.text), silences(part, 0.15), d);
+      scene.audio = rel;
+      scene.duration = Math.round((d + GAP.scene) * 100) / 100;
+      console.log(`scene ${i + 1}: ${scene.duration}s`);
+    }
+  }
+}
+
 for (const [i, scene] of clip.scenes.entries()) {
   if (scene.audio) continue;
   const role = scene.voice === 'asker' ? 'asker' : 'narrator';
