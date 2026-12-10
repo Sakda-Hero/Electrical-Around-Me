@@ -371,6 +371,8 @@ const List: React.FC<{s: Extract<Scene, {type: 'list'}>; dur: number}> = ({s, du
     });
   })();
   const at = (i: number) => itemTimes[i];
+  // shrink items so the longest fits beside the checkbox (760px of text room)
+  const itemSize = Math.max(38, Math.min(60, Math.floor(760 / (Math.max(...s.items.map(baseLen)) * 0.58))));
   return (
     <div style={{width: 860}}>
       {s.items.map((_, i) => <Sfx key={`t${i}`} name="tick" at={at(i) + 8} volume={0.3} />)}
@@ -386,7 +388,7 @@ const List: React.FC<{s: Extract<Scene, {type: 'list'}>; dur: number}> = ({s, du
               <rect x={5} y={5} width={66} height={66} rx={14} fill="#fff" stroke={C.ink} strokeWidth={7} />
               <path d="M18,40 L32,54 L60,20" fill="none" stroke={C.good} strokeWidth={11} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={70} strokeDashoffset={70 * (1 - tick)} />
             </svg>
-            <span style={{fontSize: 60, fontWeight: 700, color: C.ink, whiteSpace: 'nowrap'}}>{it}</span>
+            <span style={{fontSize: itemSize, fontWeight: 700, color: C.ink, whiteSpace: 'nowrap'}}>{it}</span>
           </div>
         );
       })}
