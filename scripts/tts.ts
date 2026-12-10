@@ -23,6 +23,7 @@ import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {parseArgs} from 'node:util';
 import {pronounce} from './pronounce';
+import {phrases, GAP, SLOW} from './pacing';
 
 const root = path.resolve(import.meta.dirname, '..');
 const {values: opt, positionals} = parseArgs({
@@ -39,15 +40,21 @@ if (!id) {
   process.exit(1);
 }
 
-// Voice direction. Kept short: Gemini reads `text` verbatim and takes delivery from `style`.
+// Voice direction for engines that take a prompt (Gemini). Same text as "Prompt 2" in prompts/voice-guide.md.
+// Botnoi takes no prompt; for it the same goals are reached by pronounce.ts (word readings) and pacing.ts
+// (phrase-by-phrase synthesis, fixed pauses, slower numbers and terms).
+const DIRECTION =
+  'You are the voice of "FaiLab Engineer", a friendly Thai electrical engineer in his late twenties, explaining ' +
+  'electricity to a neighbour. Speak natural, everyday Central Thai, not a news reader and not an advert. ' +
+  'Warm and confident, a light smile in the voice, relaxed conversational pace. Read the text exactly as written. ' +
+  'Slow down slightly on numbers, units and technical terms and stress the number itself. ' +
+  'Questions to the viewer go up at the end and sound genuinely curious. ' +
+  'Thai tones exactly as spoken in daily life (วัตต์ is said หวัด). Numbers are already written as Thai words.';
 const STYLE = {
-  narrator:
-    'A warm Thai man in his thirties who works with solar systems, explaining to a neighbour over the fence. ' +
-    'Conversational and relaxed, not a news announcer or an advert. Brisk but clear pace, a light smile in the voice, ' +
-    'slight emphasis on the key numbers.',
+  narrator: DIRECTION,
   asker:
     'A curious Thai woman in her late twenties asking a genuine question she has always wondered about. ' +
-    'Natural, a little surprised, everyday spoken Thai.',
+    'Natural, a little surprised, everyday spoken Thai. Read the text exactly as written.',
 };
 
 const VOICES = {
@@ -148,7 +155,7 @@ async function edge(text: string, role: 'narrator' | 'asker', out: string) {
   ]);
 }
 
-async function botnoi(text: string, role: 'narrator' | 'asker', out: string) {
+async function botnoi(text: string, role: 'narrator' | 'asker', out: string, speed = 1) {
   const key = process.env.BOTNOI_API_KEY;
   if (!key) throw new Error('BOTNOI_API_KEY is not set');
   // V4 has its own sound tags in [brackets]; our <pause> tags become a comma.
@@ -156,7 +163,7 @@ async function botnoi(text: string, role: 'narrator' | 'asker', out: string) {
     text: text.replace(/\s*<[^>]+>\s*/g, ', '),
     speaker: VOICES.botnoi[role],
     volume: 100,
-    speed: 1,
+    speed,
     type_media: 'mp3',
     save_file: 'true',
     language: 'th',
@@ -208,22 +215,51 @@ const engine = {gemini, botnoi, edge, azure, chirp}[opt.engine as 'gemini' | 'bo
 if (!engine) throw new Error(`unknown engine ${opt.engine}`);
 console.log(`engine: ${opt.engine}`);
 
+// Each scene is voiced phrase by phrase (see scripts/pacing.ts): every phrase's edge silence is trimmed and
+// the phrases are joined with fixed pauses, so numbers and terms never run together. The phrase timings are
+// saved as `cues`, so the speech bubble shows exactly the phrase being spoken.
+const tmp = fs.mkdtempSync(path.join(root, '.tts-'));
+const ff = (args: string[]) => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...args]);
+const dur = (f: string) => Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString().trim());
+const TRIM = 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse';
+
 let chars = 0;
 for (const [i, scene] of clip.scenes.entries()) {
   if (scene.audio) continue;
   const role = scene.voice === 'asker' ? 'asker' : 'narrator';
-  const text = pronounce(scene.narration);
-  chars += text.length;
+  const list = phrases(scene.narration);
+  const pieces: string[] = [];
+  const cues: {text: string; start: number; end: number}[] = [];
+  let t = 0;
+  for (const [j, ph] of list.entries()) {
+    const text = pronounce(ph.text);
+    chars += text.length;
+    const rawF = path.join(tmp, `s${i}-${j}.mp3`);
+    await engine(text, role, rawF, ph.slow ? SLOW : 1);
+    const wav = path.join(tmp, `s${i}-${j}.wav`);
+    ff(['-i', rawF, '-af', TRIM, '-ar', '48000', '-ac', '1', wav]);
+    const d = dur(wav);
+    cues.push({text: ph.text, start: Math.round(t * 100) / 100, end: Math.round((t + d) * 100) / 100});
+    pieces.push(wav);
+    t += d;
+    if (ph.gapAfter > 0) {
+      const sil = path.join(tmp, `s${i}-${j}-gap.wav`);
+      ff(['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', String(ph.gapAfter), sil]);
+      pieces.push(sil);
+      t += ph.gapAfter;
+    }
+  }
+  const listF = path.join(tmp, `s${i}.txt`);
+  fs.writeFileSync(listF, pieces.map((p) => `file '${p}'`).join('\n'));
   const rel = `clips/${id}/audio/s${i + 1}-${Date.now()}.mp3`;
   const abs = path.join(root, 'public', rel);
-  await engine(text, role, abs);
-  const secs = Number(
-    execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', abs]).toString().trim(),
-  );
+  ff(['-f', 'concat', '-safe', '0', '-i', listF, '-ar', '48000', '-b:a', '160k', abs]);
   scene.audio = rel;
-  scene.duration = Math.round((secs + 0.25) * 100) / 100; // short breath between scenes
-  console.log(`scene ${i + 1} (${role}): ${scene.duration}s`);
+  scene.cues = cues;
+  scene.duration = Math.round((dur(abs) + GAP.scene) * 100) / 100; // breath between scenes
+  console.log(`scene ${i + 1} (${role}): ${scene.duration}s, ${list.length} phrases: ${list.map((p) => p.text).join(' | ')}`);
 }
+fs.rmSync(tmp, {recursive: true, force: true});
 
 fs.writeFileSync(file, JSON.stringify(clip, null, 2));
 const total = clip.scenes.reduce((a: number, s: {duration?: number}) => a + (s.duration ?? 0), 0);

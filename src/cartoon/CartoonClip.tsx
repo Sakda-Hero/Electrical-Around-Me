@@ -400,19 +400,41 @@ const chunk = (text: string, max = 26): string[] => {
   return out;
 };
 
-const Bubble: React.FC<{text: string; dur: number}> = ({text, dur}) => {
+// With cues from the TTS step, phrases are grouped into bubbles of up to ~26 characters and each bubble
+// appears exactly when its first phrase is spoken. Without cues, time is split by text length.
+const cueChunks = (cues: {text: string; start: number}[], fps: number, max = 26) => {
+  const out: {text: string; from: number}[] = [];
+  for (const c of cues) {
+    const last = out[out.length - 1];
+    if (last && (last.text + ' ' + c.text).length <= max) last.text += ' ' + c.text;
+    else out.push({text: c.text, from: Math.round(c.start * fps)});
+  }
+  return out;
+};
+
+const Bubble: React.FC<{text: string; dur: number; cues?: {text: string; start: number; end: number}[]}> = ({text, dur, cues}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const chunks = chunk(text);
-  const total = chunks.reduce((a, c) => a + c.length, 0);
-  let acc = 0;
+  let chunks: string[];
   let idx = 0;
-  chunks.forEach((c, i) => {
-    if (f >= (acc / total) * dur) idx = i;
-    acc += c.length;
-  });
   let start = 0;
-  for (let i = 0; i < idx; i++) start += (chunks[i].length / total) * dur;
+  if (cues?.length) {
+    const cc = cueChunks(cues, fps);
+    chunks = cc.map((c) => c.text);
+    cc.forEach((c, i) => {
+      if (f >= c.from) idx = i;
+    });
+    start = cc[idx].from;
+  } else {
+    chunks = chunk(text);
+    const total = chunks.reduce((a, c) => a + c.length, 0);
+    let acc = 0;
+    chunks.forEach((c, i) => {
+      if (f >= (acc / total) * dur) idx = i;
+      acc += c.length;
+    });
+    for (let i = 0; i < idx; i++) start += (chunks[i].length / total) * dur;
+  }
   const p = pop(f, fps, start, 10);
   return (
     <div style={{position: 'absolute', left: BUBBLE.x, top: BUBBLE.y, width: BUBBLE.w, height: BUBBLE.h}}>
@@ -426,7 +448,15 @@ const Bubble: React.FC<{text: string; dur: number}> = ({text, dur}) => {
         />
       </svg>
       <div style={{position: 'absolute', inset: '30px 30px 20px 34px', display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center'}}>
-        <span style={{fontSize: 52, fontWeight: 700, color: C.ink, lineHeight: 1.35, transform: `scale(${0.85 + 0.15 * p})`, display: 'inline-block'}}>{chunks[idx]}</span>
+        <span style={{fontSize: 52, fontWeight: 700, color: C.ink, lineHeight: 1.35, transform: `scale(${0.85 + 0.15 * p})`, display: 'inline-block'}}>
+          {/* break lines only at the script's spaces, never inside a Thai word like กำลังไฟเฉลี่ย */}
+          {chunks[idx].split(' ').map((w, i) => (
+            <React.Fragment key={i}>
+              {i > 0 && ' '}
+              <span style={{whiteSpace: 'nowrap'}}>{w}</span>
+            </React.Fragment>
+          ))}
+        </span>
       </div>
     </div>
   );
@@ -483,7 +513,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number}> = ({s, prev, du
         <span style={{fontSize: 40, fontWeight: 700, color: C.yellow}}>ไฟแลบ</span>
       </div>
       <Host s={s} prev={prev} />
-      <Bubble text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} />
+      <Bubble text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} cues={s.cues} />
     </AbsoluteFill>
   );
 };

@@ -8,13 +8,16 @@ systems), so clips can use real production graphs, bills and equipment photos. V
 - Thai, friendly everyday language, like explaining to a neighbour. No hype, no selling.
 - Narration is read by Thai TTS: write numbers and units the way they should be spoken
   (the pronunciation dictionary converts kWh, BTU, °C, % automatically, so plain symbols are fine).
-- Separate phrases with spaces; subtitles are split at spaces. Keep each phrase under ~24 characters.
+- Separate phrases with spaces; subtitles are split at spaces. Keep each phrase under ~22 characters.
+- Follow prompts/voice-guide.md ("Writing for the voice"): numbers next to their units, technical terms never
+  glued to the words around them, pauses between calculation steps.
 
 ## Sounding human, not AI
 - Write the way a Thai person talks, not the way they write: short clauses, the odd question back to the
   viewer ("รู้มั้ย", "ลองคิดดู"), and polite particles used sparingly (นะ, ครับ), not on every sentence.
 - Vary sentence length. Three sentences of the same length in a row sounds synthetic.
-- Put `<short pause>` right before a reveal (the answer, the big number). Never more than one per scene.
+- Put `<short pause>` right before a reveal (the answer, the big number) and between calculation steps;
+  `<long pause>` before the closing line.
 - Two voices: `voice: "asker"` for the hook question and the myth; `voice: "narrator"` for everything else.
   Calculation scenes always use the narrator alone (one voice is easier to follow for dense information).
 - No hype words (สุดยอด, ช็อก, ห้ามพลาด). Calm confidence holds viewers better than shouting.

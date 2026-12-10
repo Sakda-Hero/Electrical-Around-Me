@@ -13,15 +13,44 @@ const RULES: [RegExp, string][] = [
   [/\bMPPT\b/g, 'เอ็มพีพีที'],
   [/\bFt\b/g, 'ค่าเอฟที'],
   [/\bSEER\b/g, 'ซีร์'],
+  [/ชม\./g, 'ชั่วโมง'],
   [/÷/g, ' หารด้วย '],
   [/×/g, ' คูณ '],
   [/≈/g, ' ประมาณ '],
-  [/(\d),(\d{3})/g, '$1$2'], // 12,000 -> 12000 reads as a number
+  [/(\d),(?=\d{3})/g, '$1'], // 12,000 -> 12000 reads as a number
 ];
+
+// Numbers are written out as Thai words so every engine reads them the same way: 9500 -> เก้าพันห้าร้อย,
+// 0.55 -> ศูนย์จุดห้าห้า (decimals digit by digit, as Thai speakers say them; engines often say "จุดห้าสิบห้า").
+const DIGIT = ['ศูนย์', 'หนึ่ง', 'สอง', 'สาม', 'สี่', 'ห้า', 'หก', 'เจ็ด', 'แปด', 'เก้า'];
+const PLACE = ['', 'สิบ', 'ร้อย', 'พัน', 'หมื่น', 'แสน'];
+function intWords(n: number): string {
+  if (n === 0) return 'ศูนย์';
+  if (n >= 1_000_000) return intWords(Math.floor(n / 1_000_000)) + 'ล้าน' + (n % 1_000_000 ? intWords(n % 1_000_000) : '');
+  const ds = String(n).split('').map(Number);
+  let out = '';
+  ds.forEach((d, i) => {
+    const place = ds.length - 1 - i;
+    if (d === 0) return;
+    if (place === 1) out += d === 1 ? 'สิบ' : d === 2 ? 'ยี่สิบ' : DIGIT[d] + 'สิบ';
+    else if (place === 0) out += d === 1 && ds.length > 1 ? 'เอ็ด' : DIGIT[d];
+    else out += DIGIT[d] + PLACE[place];
+  });
+  return out;
+}
+export const thaiNumber = (s: string) => {
+  const [i, f] = s.split('.');
+  return intWords(Number(i)) + (f ? 'จุด' + f.split('').map((d) => DIGIT[Number(d)]).join('') : '');
+};
+const NUMBERS: [RegExp, (m: string) => string][] = [[/\d+(\.\d+)?/g, (m) => thaiNumber(m)]];
 
 // Spoken Thai says วัตต์ with a rising tone (กิโลหวัด), but TTS reads the spelling as "วัด". Applied last so it
 // also catches the words the unit rules above produce.
 const SPOKEN: [RegExp, string][] = [[/วัตต์/g, 'หวัด']];
 
-export const pronounce = (text: string) =>
-  [...RULES, ...SPOKEN].reduce((t, [re, to]) => t.replace(re, to), text).replace(/\s+/g, ' ').trim();
+export const pronounce = (text: string) => {
+  let t = RULES.reduce((acc, [re, to]) => acc.replace(re, to), text);
+  t = NUMBERS.reduce((acc, [re, fn]) => acc.replace(re, fn), t);
+  t = SPOKEN.reduce((acc, [re, to]) => acc.replace(re, to), t);
+  return t.replace(/\s+/g, ' ').trim();
+};

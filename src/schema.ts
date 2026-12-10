@@ -14,6 +14,8 @@ const base = {
   duration: z.number().optional(),
   // Path under public/ to this scene's voice file, filled in by the TTS step.
   audio: z.string().optional(),
+  // Phrase timings in the scene's audio (seconds), filled in by the TTS step; drive the speech bubble.
+  cues: z.array(z.object({text: z.string(), start: z.number(), end: z.number()})).optional(),
   // A reaction face that pops in over the scene to mirror what the viewer should feel
   // (puzzled at a question, shocked at a big number, "aha" at a tip). Photo under public/, cropped square
   // on the face; `at` is seconds into the scene. `credit` keeps the stock source for the post caption.
