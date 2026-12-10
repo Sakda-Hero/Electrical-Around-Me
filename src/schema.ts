@@ -46,6 +46,24 @@ export const sceneSchema = z.discriminatedUnion('type', [
     caption: z.string().optional(),
     // Cartoon template: a drawn illustration from src/cartoon/Art.tsx instead of a photo.
     art: z.enum(['ac-bedroom', 'energy-label']).optional(),
+    // Cartoon template, real photo: width/height of the photo, and marks in the photo's 0..1 coordinates.
+    // blur = hide a brand name or logo; box = circle what to read, with an arrow and label from `at` seconds.
+    aspect: z.number().optional(),
+    zoom: z.number().optional(), // how far the camera eases in on the first box (1 = no zoom)
+    marks: z
+      .array(
+        z.object({
+          type: z.enum(['blur', 'box']),
+          x: z.number(),
+          y: z.number(),
+          w: z.number(),
+          h: z.number(),
+          at: z.number().default(0),
+          label: z.string().optional(),
+          labelSide: z.enum(['top', 'bottom']).optional(),
+        }),
+      )
+      .optional(),
     ...base,
   }),
   // A number that counts up, for calculation reveals.

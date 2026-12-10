@@ -159,7 +159,88 @@ const Media: React.FC<{s: Extract<Scene, {type: 'media'}>}> = ({s}) => {
         </div>
       )}
       <div style={{height: s.caption ? 500 : 560, borderRadius: 24, overflow: 'hidden', border: `8px solid ${C.ink}`}}>
-        {art ? <Art k={art as 'ac-bedroom'} f={f} /> : <div style={{fontSize: 48, padding: 60, color: C.ink}}>{s.need}</div>}
+        {art ? (
+          <Art k={art as 'ac-bedroom'} f={f} />
+        ) : s.src ? (
+          <PhotoPanel s={s} w={864} h={s.caption ? 484 : 544} />
+        ) : (
+          <div style={{fontSize: 48, padding: 60, color: C.ink}}>{s.need}</div>
+        )}
+      </div>
+    </div>
+  );
+};
+
+// A real photo on the board, fitted whole (contain), with marks drawn in the photo's own 0..1 coordinates:
+// `blur` hides brand names and logos, `box` circles the thing to read and points at it with an arrow
+// and a label. After the first box appears the camera eases in on it.
+type Mark = NonNullable<Extract<Scene, {type: 'media'}>['marks']>[number];
+
+const PhotoPanel: React.FC<{s: Extract<Scene, {type: 'media'}>; w: number; h: number}> = ({s, w, h}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const aspect = s.aspect ?? 4 / 3;
+  const iw = Math.min(w, h * aspect);
+  const ih = iw / aspect;
+  const marks = s.marks ?? [];
+  const focus = marks.find((m) => m.type === 'box');
+  const zoomP = focus ? interpolate(f, [focus.at * fps + 10, focus.at * fps + 40], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
+  const ease = zoomP * zoomP * (3 - 2 * zoomP);
+  const zoom = 1 + ((s.zoom ?? 1.35) - 1) * ease;
+  const fx = focus ? focus.x + focus.w / 2 : 0.5;
+  const fy = focus ? focus.y + focus.h / 2 : 0.5;
+  const img = staticFile(s.src!);
+  const pct = (m: Mark) => ({left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%`});
+  return (
+    <div style={{position: 'relative', width: w, height: h, background: '#1b2742', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>
+      {/* the same photo, blurred, fills the bars when its shape differs from the board */}
+      <Img src={img} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(24px) brightness(0.7)', transform: 'scale(1.1)'}} />
+      <div style={{position: 'relative', width: iw, height: ih, transform: `scale(${zoom})`, transformOrigin: `${fx * 100}% ${fy * 100}%`}}>
+        <Img src={img} style={{position: 'absolute', inset: 0, width: '100%', height: '100%'}} />
+        {marks
+          .filter((m) => m.type === 'blur')
+          .map((m, i) => (
+            <div key={`b${i}`} style={{position: 'absolute', ...pct(m), overflow: 'hidden', borderRadius: 10}}>
+              <Img
+                src={img}
+                style={{position: 'absolute', width: iw, height: ih, left: -m.x * iw, top: -m.y * ih, filter: 'blur(14px) saturate(0.6)', transform: 'scale(1.06)'}}
+              />
+              <div style={{position: 'absolute', inset: 0, background: 'rgba(200,210,225,0.35)'}} />
+            </div>
+          ))}
+        {marks
+          .filter((m) => m.type === 'box')
+          .map((m, i) => {
+            const p = spring({frame: f - m.at * fps, fps, config: {damping: 11, mass: 0.6}});
+            if (f < m.at * fps) return null;
+            const pulse = 1 + 0.03 * Math.sin((f - m.at * fps) / 4);
+            const side = m.labelSide ?? 'top';
+            return (
+              <div key={`x${i}`} style={{position: 'absolute', ...pct(m), transform: `scale(${(0.6 + 0.4 * p) * pulse})`, opacity: p}}>
+                <div style={{position: 'absolute', inset: -6, border: `${7 / zoom}px solid #FF5C5C`, borderRadius: 14, boxShadow: '0 0 0 4px rgba(255,255,255,0.7)'}} />
+                {m.label && (
+                  <div
+                    style={{
+                      position: 'absolute',
+                      left: '50%',
+                      [side === 'top' ? 'bottom' : 'top']: '100%',
+                      transform: `translateX(-50%) scale(${1 / zoom})`,
+                      transformOrigin: side === 'top' ? 'bottom center' : 'top center',
+                      display: 'flex',
+                      flexDirection: side === 'top' ? 'column' : 'column-reverse',
+                      alignItems: 'center',
+                    }}
+                  >
+                    <span style={{whiteSpace: 'nowrap', fontSize: 44, fontWeight: 700, color: C.ink, background: C.yellow, border: `5px solid ${C.ink}`, borderRadius: 16, padding: '2px 20px'}}>{m.label}</span>
+                    <svg width={60} height={70} viewBox="0 0 60 70" style={{transform: side === 'top' ? 'none' : 'rotate(180deg)'}}>
+                      <path d="M30,4 L30,52 M12,36 L30,58 L48,36" fill="none" stroke={C.ink} strokeWidth={16} strokeLinecap="round" strokeLinejoin="round" />
+                      <path d="M30,4 L30,52 M12,36 L30,58 L48,36" fill="none" stroke={C.yellow} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </div>
+                )}
+              </div>
+            );
+          })}
       </div>
     </div>
   );
