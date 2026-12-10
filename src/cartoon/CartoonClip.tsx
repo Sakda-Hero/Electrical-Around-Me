@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {useAudioData} from '@remotion/media-utils';
 import {loadFont} from '@remotion/fonts';
 import {ClipSpec, Scene} from '../schema';
@@ -403,6 +403,10 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         from += dur;
         return seq;
       })}
+      {/* channel credit banner along the bottom */}
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 118, background: '#fff', borderTop: `8px solid ${C.yellow}`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+        <Img src={staticFile('brand/failab-banner.svg')} style={{height: 80}} />
+      </div>
       {clip.safetyNote && (
         <div style={{position: 'absolute', top: 180, left: 70, right: 160, textAlign: 'center', fontSize: 32, color: '#9FB0C8'}}>งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ</div>
       )}
