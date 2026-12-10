@@ -11,7 +11,7 @@ const ICE = '#7FD3FF';
 export const ART_KEYS = ['ac-bedroom', 'energy-label'] as const;
 export type ArtKey = (typeof ART_KEYS)[number];
 
-const AcBedroom: React.FC<{f: number}> = ({f}) => (
+const AcBedroom: React.FC<{f: number; text?: string}> = ({f, text = '12,000 BTU'}) => (
   <svg viewBox="0 0 880 560" width="100%" height="100%">
     {/* night room */}
     <rect x={0} y={0} width={880} height={560} rx={24} fill="#22335A" />
@@ -29,7 +29,7 @@ const AcBedroom: React.FC<{f: number}> = ({f}) => (
       <rect width={420} height={130} rx={26} fill="#FBFCFE" stroke={INK} strokeWidth={9} />
       <rect x={30} y={92} width={360} height={16} rx={8} fill="#D5DDEA" stroke={INK} strokeWidth={5} />
       <circle cx={380} cy={40} r={8} fill="#3DDC97" />
-      <text x={30} y={56} fontSize={34} fontWeight={700} fill={INK}>12,000 BTU</text>
+      <text x={30} y={56} fontSize={34} fontWeight={700} fill={INK}>{text}</text>
     </g>
     {/* cold air waves drifting down */}
     {[0, 1, 2].map((i) => {
@@ -105,4 +105,4 @@ const EnergyLabel: React.FC<{f: number}> = ({f}) => {
   );
 };
 
-export const Art: React.FC<{k: ArtKey; f: number}> = ({k, f}) => (k === 'ac-bedroom' ? <AcBedroom f={f} /> : <EnergyLabel f={f} />);
+export const Art: React.FC<{k: ArtKey; f: number; text?: string}> = ({k, f, text}) => (k === 'ac-bedroom' ? <AcBedroom f={f} text={text} /> : <EnergyLabel f={f} />);

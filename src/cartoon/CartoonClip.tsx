@@ -160,7 +160,7 @@ const Media: React.FC<{s: Extract<Scene, {type: 'media'}>}> = ({s}) => {
       )}
       <div style={{height: s.caption ? 500 : 560, borderRadius: 24, overflow: 'hidden', border: `8px solid ${C.ink}`}}>
         {art ? (
-          <Art k={art as 'ac-bedroom'} f={f} />
+          <Art k={art as 'ac-bedroom'} f={f} text={s.artText} />
         ) : s.src ? (
           <PhotoPanel s={s} w={864} h={s.caption ? 484 : 544} />
         ) : (
@@ -183,19 +183,33 @@ const PhotoPanel: React.FC<{s: Extract<Scene, {type: 'media'}>; w: number; h: nu
   const iw = Math.min(w, h * aspect);
   const ih = iw / aspect;
   const marks = s.marks ?? [];
-  const focus = marks.find((m) => m.type === 'box');
+  // Ease in on the area covering every box, starting when the first box appears.
+  const boxes = marks.filter((m) => m.type === 'box');
+  const focus = boxes.length
+    ? (() => {
+        const x0 = Math.min(...boxes.map((b) => b.x));
+        const y0 = Math.min(...boxes.map((b) => b.y));
+        const x1 = Math.max(...boxes.map((b) => b.x + b.w));
+        const y1 = Math.max(...boxes.map((b) => b.y + b.h));
+        return {x: x0, y: y0, w: x1 - x0, h: y1 - y0, at: Math.min(...boxes.map((b) => b.at))};
+      })()
+    : undefined;
   const zoomP = focus ? interpolate(f, [focus.at * fps + 10, focus.at * fps + 40], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
   const ease = zoomP * zoomP * (3 - 2 * zoomP);
   const zoom = 1 + ((s.zoom ?? 1.35) - 1) * ease;
   const fx = focus ? focus.x + focus.w / 2 : 0.5;
   const fy = focus ? focus.y + focus.h / 2 : 0.5;
+  // Bring the focus area toward the middle of the panel while zooming, without running far past the photo's edge.
+  const clampTo = (v: number, lim: number) => Math.max(-lim, Math.min(lim, v));
+  const dx = clampTo(-(fx - 0.5) * iw * zoom, Math.max(0, (iw * zoom - w) / 2) + 80);
+  const dy = clampTo(-(fy - 0.5) * ih * zoom, Math.max(0, (ih * zoom - h) / 2) + 40);
   const img = staticFile(s.src!);
   const pct = (m: Mark) => ({left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%`});
   return (
     <div style={{position: 'relative', width: w, height: h, background: '#1b2742', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>
       {/* the same photo, blurred, fills the bars when its shape differs from the board */}
       <Img src={img} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(24px) brightness(0.7)', transform: 'scale(1.1)'}} />
-      <div style={{position: 'relative', width: iw, height: ih, transform: `scale(${zoom})`, transformOrigin: `${fx * 100}% ${fy * 100}%`}}>
+      <div style={{position: 'relative', width: iw, height: ih, transform: `translate(${dx}px, ${dy}px) scale(${zoom})`}}>
         <Img src={img} style={{position: 'absolute', inset: 0, width: '100%', height: '100%'}} />
         {marks
           .filter((m) => m.type === 'blur')

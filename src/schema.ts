@@ -46,6 +46,7 @@ export const sceneSchema = z.discriminatedUnion('type', [
     caption: z.string().optional(),
     // Cartoon template: a drawn illustration from src/cartoon/Art.tsx instead of a photo.
     art: z.enum(['ac-bedroom', 'energy-label']).optional(),
+    artText: z.string().optional(), // text written on the illustration, e.g. the AC size
     // Cartoon template, real photo: width/height of the photo, and marks in the photo's 0..1 coordinates.
     // blur = hide a brand name or logo; box = circle what to read, with an arrow and label from `at` seconds.
     aspect: z.number().optional(),
