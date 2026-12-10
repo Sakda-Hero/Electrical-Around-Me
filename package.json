@@ -7,6 +7,7 @@
     "ideas": "tsx scripts/generate.ts ideas",
     "script": "tsx scripts/generate.ts script",
     "revise": "tsx scripts/generate.ts revise",
+    "stock": "tsx scripts/stock.ts",
     "tts": "tsx scripts/tts.ts",
     "render": "node scripts/render.mjs",
     "typecheck": "tsc -p ."

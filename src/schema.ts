@@ -27,6 +27,8 @@ export const sceneSchema = z.discriminatedUnion('type', [
     // and a fallback prompt to generate an illustration on Magnific if stock has nothing fitting.
     stockQuery: z.string().optional(),
     aiPrompt: z.string().optional(),
+    // Stock photographer and page ("Name / Pexels https://..."), filled in by scripts/stock.ts.
+    credit: z.string().optional(),
     caption: z.string().optional(),
     ...base,
   }),

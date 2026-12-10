@@ -1,7 +1,9 @@
 // Thai voiceover for a clip, one audio file per scene.
-//   npx tsx scripts/tts.ts <clipId> [--engine gemini|chirp] [--narrator Charon] [--asker Kore]
+//   npx tsx scripts/tts.ts <clipId> [--engine azure|gemini|chirp] [--narrator NAME] [--asker NAME]
 //
-// gemini (default): Gemini 3.8 Flash TTS with a style direction, so the voice sounds like a person
+// azure (default): Azure AI Speech neural voices, Thai female asker (Premwadee) and male narrator (Niwat).
+//   Needs AZURE_SPEECH_KEY and AZURE_SPEECH_REGION (e.g. southeastasia). Free tier F0: 0.5M characters/month.
+// gemini: Gemini 3.8 Flash TTS with a style direction, so the voice sounds like a person
 //   talking rather than reading. Needs GEMINI_API_KEY (Google AI Studio). ~$0.01 per 30 s clip.
 // chirp: Google Cloud Chirp 3 HD, no style control. Needs GOOGLE_TTS_API_KEY. Free up to 1M chars/month.
 //
@@ -17,14 +19,14 @@ const root = path.resolve(import.meta.dirname, '..');
 const {values: opt, positionals} = parseArgs({
   allowPositionals: true,
   options: {
-    engine: {type: 'string', default: 'gemini'},
+    engine: {type: 'string', default: 'azure'},
     narrator: {type: 'string'},
     asker: {type: 'string'},
   },
 });
 const id = positionals[0];
 if (!id) {
-  console.error('usage: npx tsx scripts/tts.ts <clipId> [--engine gemini|chirp] [--narrator NAME] [--asker NAME]');
+  console.error('usage: npx tsx scripts/tts.ts <clipId> [--engine azure|gemini|chirp] [--narrator NAME] [--asker NAME]');
   process.exit(1);
 }
 
@@ -40,6 +42,7 @@ const STYLE = {
 };
 
 const VOICES = {
+  azure: {narrator: opt.narrator ?? 'th-TH-NiwatNeural', asker: opt.asker ?? 'th-TH-PremwadeeNeural'},
   gemini: {narrator: opt.narrator ?? 'Charon', asker: opt.asker ?? 'Kore'},
   chirp: {narrator: opt.narrator ?? 'th-TH-Chirp3-HD-Charon', asker: opt.asker ?? 'th-TH-Chirp3-HD-Kore'},
 };
@@ -85,6 +88,39 @@ function findAudio(node: unknown): string | undefined {
   return undefined;
 }
 
+// Azure has no free-text style prompt for Thai voices; pace and pitch are set with SSML prosody instead.
+const PROSODY = {narrator: {rate: '+8%', pitch: '+0%'}, asker: {rate: '+4%', pitch: '+2%'}};
+const xml = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+async function azure(text: string, role: 'narrator' | 'asker', out: string) {
+  const key = process.env.AZURE_SPEECH_KEY;
+  const region = process.env.AZURE_SPEECH_REGION;
+  if (!key || !region) throw new Error('AZURE_SPEECH_KEY and AZURE_SPEECH_REGION must be set');
+  // Script pause tags (<short pause>, <long pause>) become SSML breaks; everything else is escaped.
+  const body = text
+    .split(/(<[^>]+>)/)
+    .map((part) =>
+      part.startsWith('<') ? `<break time="${/long/.test(part) ? 600 : 300}ms"/>` : xml(part),
+    )
+    .join('');
+  const {rate, pitch} = PROSODY[role];
+  const ssml =
+    `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="th-TH">` +
+    `<voice name="${VOICES.azure[role]}"><prosody rate="${rate}" pitch="${pitch}">${body}</prosody></voice></speak>`;
+  const res = await fetch(`https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
+    method: 'POST',
+    headers: {
+      'Ocp-Apim-Subscription-Key': key,
+      'Content-Type': 'application/ssml+xml',
+      'X-Microsoft-OutputFormat': 'audio-48khz-192kbitrate-mono-mp3',
+      'User-Agent': 'clip-studio',
+    },
+    body: ssml,
+  });
+  if (!res.ok) throw new Error(`Azure TTS ${res.status}: ${await res.text()}`);
+  fs.writeFileSync(out, Buffer.from(await res.arrayBuffer()));
+}
+
 async function chirp(text: string, role: 'narrator' | 'asker', out: string) {
   const key = process.env.GOOGLE_TTS_API_KEY;
   if (!key) throw new Error('GOOGLE_TTS_API_KEY is not set');
@@ -106,7 +142,8 @@ async function chirp(text: string, role: 'narrator' | 'asker', out: string) {
 const file = path.join(root, 'clips', id, 'clip.json');
 const clip = JSON.parse(fs.readFileSync(file, 'utf8'));
 fs.mkdirSync(path.join(root, 'public', 'clips', id, 'audio'), {recursive: true});
-const engine = opt.engine === 'chirp' ? chirp : gemini;
+const engine = {azure, gemini, chirp}[opt.engine as 'azure' | 'gemini' | 'chirp'];
+if (!engine) throw new Error(`unknown engine ${opt.engine}`);
 
 let chars = 0;
 for (const [i, scene] of clip.scenes.entries()) {
