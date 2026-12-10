@@ -15,14 +15,82 @@
       "big": "10 − 10 = 0?",
       "sub": "ขายไฟกลางวัน ซื้อกลางคืน",
       "narration": "กลางวันขายไฟออก 10 หน่วย <short pause> กลางคืนซื้อเข้า 10 หน่วย <short pause> หักลบกันเป็นศูนย์ <short pause> จริงมั้ย",
-      "pose": "curious"
+      "pose": "curious",
+      "audio": "clips/solar-net-billing-myth/audio/s1-1796924258622.mp3",
+      "cues": [
+        {
+          "text": "กลางวันขายไฟออก",
+          "start": 0,
+          "end": 1.19
+        },
+        {
+          "text": "10 หน่วย",
+          "start": 1.31,
+          "end": 2.2
+        },
+        {
+          "text": "กลางคืนซื้อเข้า",
+          "start": 2.6,
+          "end": 3.67
+        },
+        {
+          "text": "10 หน่วย",
+          "start": 3.79,
+          "end": 4.56
+        },
+        {
+          "text": "หักลบกันเป็นศูนย์",
+          "start": 4.96,
+          "end": 6.07
+        },
+        {
+          "text": "จริงมั้ย",
+          "start": 6.47,
+          "end": 7.04
+        }
+      ],
+      "duration": 7.43
     },
     {
       "type": "myth",
       "myth": "ขายกับซื้อ หักลบหน่วยกันได้",
       "fact": "Net Billing คิดแยก คนละราคา",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ไม่จริงครับ <short pause> บ้านในไทย ใช้ระบบ เน็ตบิลลิ่ง <short pause> ไฟที่ขาย กับไฟที่ซื้อ คิดแยกกัน คนละราคา",
-      "pose": "think"
+      "pose": "think",
+      "audio": "clips/solar-net-billing-myth/audio/s2-1796924265865.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 0.9
+        },
+        {
+          "text": "ไม่จริงครับ",
+          "start": 1.3,
+          "end": 1.98
+        },
+        {
+          "text": "บ้านในไทย ใช้ระบบ",
+          "start": 2.38,
+          "end": 3.76
+        },
+        {
+          "text": "เน็ตบิลลิ่ง",
+          "start": 3.88,
+          "end": 4.66
+        },
+        {
+          "text": "ไฟที่ขาย กับไฟที่ซื้อ",
+          "start": 5.06,
+          "end": 6.46
+        },
+        {
+          "text": "คิดแยกกัน คนละราคา",
+          "start": 6.58,
+          "end": 8.02
+        }
+      ],
+      "duration": 8.41
     },
     {
       "type": "calc",
@@ -32,7 +100,41 @@
         "จ่ายเพิ่ม ≈ 24 บาท"
       ],
       "narration": "ขาย 10 หน่วย ได้ 22 บาท <short pause> ซื้อ 10 หน่วย จ่ายราว 46 บาท <short pause> ยังต้องจ่ายเพิ่ม 24 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "audio": "clips/solar-net-billing-myth/audio/s3-1796924273430.mp3",
+      "cues": [
+        {
+          "text": "ขาย 10 หน่วย",
+          "start": 0,
+          "end": 1.17
+        },
+        {
+          "text": "ได้ 22 บาท",
+          "start": 1.45,
+          "end": 2.65
+        },
+        {
+          "text": "ซื้อ 10 หน่วย",
+          "start": 3.05,
+          "end": 4.04
+        },
+        {
+          "text": "จ่ายราว 46 บาท",
+          "start": 4.32,
+          "end": 5.68
+        },
+        {
+          "text": "ยังต้องจ่ายเพิ่ม",
+          "start": 6.08,
+          "end": 7.17
+        },
+        {
+          "text": "24 บาท",
+          "start": 7.29,
+          "end": 8.19
+        }
+      ],
+      "duration": 8.58
     },
     {
       "type": "media",
@@ -42,7 +144,36 @@
       "artText": "ซื้อ / ขาย",
       "caption": "ซื้อกับขายแยกกันในบิล",
       "narration": "ในบิลจริง จะเห็นสองส่วน <short pause> หน่วยที่ซื้อ ตามปกติ <short pause> กับรายได้จากไฟที่ขาย แยกออกมา",
-      "pose": "point"
+      "pose": "point",
+      "audio": "clips/solar-net-billing-myth/audio/s4-1796924279662.mp3",
+      "cues": [
+        {
+          "text": "ในบิลจริง",
+          "start": 0,
+          "end": 0.89
+        },
+        {
+          "text": "จะเห็นสองส่วน",
+          "start": 1.01,
+          "end": 2.25
+        },
+        {
+          "text": "หน่วยที่ซื้อ ตามปกติ",
+          "start": 2.65,
+          "end": 3.95
+        },
+        {
+          "text": "กับรายได้จากไฟที่ขาย",
+          "start": 4.35,
+          "end": 5.8
+        },
+        {
+          "text": "แยกออกมา",
+          "start": 5.92,
+          "end": 6.75
+        }
+      ],
+      "duration": 7.14
     },
     {
       "type": "list",
@@ -52,13 +183,71 @@
         "ขายคืน = ของแถม"
       ],
       "narration": "สรุปง่ายๆ <short pause> ไฟโซลาร์ ใช้เองคุ้มที่สุด <short pause> ขาย เป็นแค่ของแถม",
-      "pose": "proud"
+      "pose": "proud",
+      "audio": "clips/solar-net-billing-myth/audio/s5-1796924284767.mp3",
+      "cues": [
+        {
+          "text": "สรุปง่ายๆ",
+          "start": 0,
+          "end": 0.93
+        },
+        {
+          "text": "ไฟโซลาร์",
+          "start": 1.33,
+          "end": 2.08
+        },
+        {
+          "text": "ใช้เองคุ้มที่สุด",
+          "start": 2.2,
+          "end": 3.32
+        },
+        {
+          "text": "ขาย เป็นแค่ของแถม",
+          "start": 3.72,
+          "end": 5.15
+        }
+      ],
+      "duration": 5.53
     },
     {
       "type": "end",
       "question": "บ้านคุณขายไฟได้เดือนละกี่บาท?",
       "narration": "บ้านไหนขายไฟอยู่ ได้เดือนละกี่บาท <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร",
-      "pose": "wave"
+      "pose": "wave",
+      "audio": "clips/solar-net-billing-myth/audio/s6-1796924291931.mp3",
+      "cues": [
+        {
+          "text": "บ้านไหนขายไฟอยู่",
+          "start": 0,
+          "end": 1.23
+        },
+        {
+          "text": "ได้เดือนละกี่บาท",
+          "start": 1.35,
+          "end": 2.37
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.77,
+          "end": 4.35
+        },
+        {
+          "text": "ตอนหน้า",
+          "start": 5.05,
+          "end": 5.69
+        },
+        {
+          "text": "โซลาร์ปั๊มน้ำเกษตร",
+          "start": 5.81,
+          "end": 7.04
+        },
+        {
+          "text": "ต้องรู้อะไร",
+          "start": 7.16,
+          "end": 8.06
+        }
+      ],
+      "duration": 8.44
     }
   ],
   "factChecks": [

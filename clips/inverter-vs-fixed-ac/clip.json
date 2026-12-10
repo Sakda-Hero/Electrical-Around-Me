@@ -15,7 +15,36 @@
       "big": "อินเวอร์เตอร์ vs ธรรมดา",
       "sub": "แอร์ 12,000 BTU",
       "narration": "แอร์ 12,000 บีทียู เท่ากัน <short pause> อินเวอร์เตอร์ กับแอร์ธรรมดา <short pause> ค่าไฟต่างกันเท่าไหร่",
-      "pose": "curious"
+      "pose": "curious",
+      "audio": "clips/inverter-vs-fixed-ac/audio/s1-1796924799714.mp3",
+      "cues": [
+        {
+          "text": "แอร์ 12,000 บีทียู",
+          "start": 0,
+          "end": 1.63
+        },
+        {
+          "text": "เท่ากัน",
+          "start": 1.91,
+          "end": 2.54
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 2.94,
+          "end": 3.8
+        },
+        {
+          "text": "กับแอร์ธรรมดา",
+          "start": 4.08,
+          "end": 5.07
+        },
+        {
+          "text": "ค่าไฟต่างกันเท่าไหร่",
+          "start": 5.47,
+          "end": 6.79
+        }
+      ],
+      "duration": 7.19
     },
     {
       "type": "media",
@@ -25,7 +54,36 @@
       "artText": "SEER",
       "caption": "ดูค่า SEER บนฉลาก",
       "narration": "ไฟแลบมาแล้วครับ <short pause> คำตอบอยู่ที่ ค่า SEER บนฉลาก <short pause> ยิ่งสูง ยิ่งประหยัด",
-      "pose": "point"
+      "pose": "point",
+      "audio": "clips/inverter-vs-fixed-ac/audio/s2-1796924805881.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 0.98
+        },
+        {
+          "text": "คำตอบอยู่ที่",
+          "start": 1.38,
+          "end": 2.39
+        },
+        {
+          "text": "ค่า SEER",
+          "start": 2.51,
+          "end": 3.2
+        },
+        {
+          "text": "บนฉลาก",
+          "start": 3.48,
+          "end": 4.11
+        },
+        {
+          "text": "ยิ่งสูง ยิ่งประหยัด",
+          "start": 4.51,
+          "end": 5.69
+        }
+      ],
+      "duration": 6.06
     },
     {
       "type": "calc",
@@ -34,7 +92,66 @@
         "อินเวอร์เตอร์: 12,000 ÷ 19 ≈ 0.63 kW"
       ],
       "narration": "แอร์ธรรมดา SEER ราว 12.5 <short pause> 12,000 หาร 12.5 <short pause> กินไฟเฉลี่ย 0.96 กิโลวัตต์ <short pause> อินเวอร์เตอร์ SEER 19 <short pause> เหลือ 0.63 กิโลวัตต์",
-      "pose": "idea"
+      "pose": "idea",
+      "audio": "clips/inverter-vs-fixed-ac/audio/s3-1796924820399.mp3",
+      "cues": [
+        {
+          "text": "แอร์ธรรมดา",
+          "start": 0,
+          "end": 0.87
+        },
+        {
+          "text": "SEER",
+          "start": 0.99,
+          "end": 1.56
+        },
+        {
+          "text": "ราว 12.5",
+          "start": 1.84,
+          "end": 3.14
+        },
+        {
+          "text": "12,000",
+          "start": 3.54,
+          "end": 4.65
+        },
+        {
+          "text": "หาร 12.5",
+          "start": 4.93,
+          "end": 6.27
+        },
+        {
+          "text": "กินไฟเฉลี่ย",
+          "start": 6.67,
+          "end": 7.61
+        },
+        {
+          "text": "0.96 กิโลวัตต์",
+          "start": 7.73,
+          "end": 9.13
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 9.53,
+          "end": 10.33
+        },
+        {
+          "text": "SEER",
+          "start": 10.61,
+          "end": 11.15
+        },
+        {
+          "text": "19",
+          "start": 11.43,
+          "end": 12.19
+        },
+        {
+          "text": "เหลือ 0.63 กิโลวัตต์",
+          "start": 12.59,
+          "end": 14.11
+        }
+      ],
+      "duration": 14.51
     },
     {
       "type": "calc",
@@ -44,7 +161,46 @@
         "ต่าง ≈ 78 หน่วย"
       ],
       "narration": "เปิดคืนละ 8 ชั่วโมง 30 คืน <short pause> ธรรมดา 230 หน่วย <short pause> อินเวอร์เตอร์ 152 หน่วย <short pause> ต่างกัน 78 หน่วย",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "audio": "clips/inverter-vs-fixed-ac/audio/s4-1796924829121.mp3",
+      "cues": [
+        {
+          "text": "เปิดคืนละ",
+          "start": 0,
+          "end": 0.83
+        },
+        {
+          "text": "8 ชั่วโมง",
+          "start": 0.95,
+          "end": 2.02
+        },
+        {
+          "text": "30 คืน",
+          "start": 2.3,
+          "end": 3.27
+        },
+        {
+          "text": "ธรรมดา 230 หน่วย",
+          "start": 3.67,
+          "end": 5.36
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 5.76,
+          "end": 6.5
+        },
+        {
+          "text": "152 หน่วย",
+          "start": 6.78,
+          "end": 8.36
+        },
+        {
+          "text": "ต่างกัน 78 หน่วย",
+          "start": 8.76,
+          "end": 10.34
+        }
+      ],
+      "duration": 10.72
     },
     {
       "type": "counter",
@@ -53,13 +209,76 @@
       "suffix": "/เดือน",
       "label": "ส่วนต่างค่าไฟ (ตัวอย่าง)",
       "narration": "ราว 320 บาทต่อเดือน <short pause> แอร์ใช้กันเป็นสิบปี <short pause> ส่วนต่างนี้ ไม่ใช่น้อยๆ",
-      "pose": "shock"
+      "pose": "shock",
+      "audio": "clips/inverter-vs-fixed-ac/audio/s5-1796924834691.mp3",
+      "cues": [
+        {
+          "text": "ราว 320 บาทต่อเดือน",
+          "start": 0,
+          "end": 1.75
+        },
+        {
+          "text": "แอร์ใช้กันเป็นสิบปี",
+          "start": 2.15,
+          "end": 3.45
+        },
+        {
+          "text": "ส่วนต่างนี้",
+          "start": 3.85,
+          "end": 4.79
+        },
+        {
+          "text": "ไม่ใช่น้อยๆ",
+          "start": 4.91,
+          "end": 5.86
+        }
+      ],
+      "duration": 6.25
     },
     {
       "type": "end",
       "question": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา?",
       "narration": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่",
-      "pose": "wave"
+      "pose": "wave",
+      "audio": "clips/inverter-vs-fixed-ac/audio/s6-1796924844117.mp3",
+      "cues": [
+        {
+          "text": "แอร์บ้านคุณ",
+          "start": 0,
+          "end": 0.84
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 0.96,
+          "end": 1.78
+        },
+        {
+          "text": "หรือธรรมดา",
+          "start": 2.06,
+          "end": 2.96
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 3.36,
+          "end": 4.92
+        },
+        {
+          "text": "ตอนหน้า",
+          "start": 5.62,
+          "end": 6.27
+        },
+        {
+          "text": "หม้อหุงข้าวกดอุ่นทั้งวัน",
+          "start": 6.39,
+          "end": 7.77
+        },
+        {
+          "text": "กินไฟเท่าไหร่",
+          "start": 7.89,
+          "end": 8.87
+        }
+      ],
+      "duration": 9.25
     }
   ],
   "factChecks": [

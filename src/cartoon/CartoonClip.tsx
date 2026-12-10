@@ -140,13 +140,18 @@ const Logo: React.FC<{size: number}> = ({size}) => (
 
 // ----- board contents -----
 
+// Thai marks above/below a consonant take no width; count only the letters that do.
+const baseLen = (t: string) => t.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g, '').length;
+// Big hook text: as large as fits in at most two lines on the board.
+const hookSize = (t: string) => Math.max(90, Math.min(230, Math.floor((2 * 860) / (baseLen(t) * 0.62)), Math.floor(860 / (Math.max(...t.split(' ').map(baseLen)) * 0.6))));
+
 const Hook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const p = pop(f, fps, 0, 9);
   return (
     <div style={{textAlign: 'center', transform: `scale(${0.5 + 0.5 * p}) rotate(${(1 - p) * -8}deg)`}}>
-      <div style={{fontSize: 230, fontWeight: 700, color: C.ink, lineHeight: 1, textShadow: `8px 8px 0 ${C.yellow}`}}>{s.big}</div>
+      <div style={{fontSize: hookSize(s.big), fontWeight: 700, color: C.ink, lineHeight: 1.05, textShadow: `8px 8px 0 ${C.yellow}`, maxWidth: 900}}>{s.big}</div>
       {s.sub && (
         <div style={{display: 'inline-block', marginTop: 40, fontSize: 66, fontWeight: 700, color: C.ink, background: C.yellow, padding: '8px 30px', borderRadius: 20, border: `6px solid ${C.ink}`, transform: 'rotate(-2deg)'}}>
           {s.sub}
@@ -299,6 +304,9 @@ const Calc: React.FC<{s: Extract<Scene, {type: 'calc'}>; dur: number}> = ({s, du
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const times = lineTimes(s.lines, s.cues, dur, fps);
+  // shrink every line together so the longest one fits the board width
+  const longest = Math.max(...s.lines.map(baseLen));
+  const k = Math.min(1, 860 / (longest * 0.6 * 70));
   return (
     <div style={{width: 860}}>
       {times.map((t, i) => (i ? <Sfx key={`s${i}`} name="pop" at={t} volume={0.3} /> : null))}
@@ -309,7 +317,7 @@ const Calc: React.FC<{s: Extract<Scene, {type: 'calc'}>; dur: number}> = ({s, du
         return (
           <div key={i} style={{opacity: p, transform: `translateY(${(1 - p) * 30}px)`, margin: '22px 0', position: 'relative'}}>
             {last && <div style={{position: 'absolute', left: -10, bottom: 6, height: 40, width: `${mark}%`, background: C.yellow, borderRadius: 12}} />}
-            <span style={{position: 'relative', fontSize: last ? 70 : 54, fontWeight: 700, color: C.ink, whiteSpace: 'nowrap'}}>{l}</span>
+            <span style={{position: 'relative', fontSize: Math.round((last ? 70 : 54) * k), fontWeight: 700, color: C.ink, whiteSpace: 'nowrap'}}>{l}</span>
           </div>
         );
       })}
