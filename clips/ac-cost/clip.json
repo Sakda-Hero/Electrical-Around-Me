@@ -9,7 +9,9 @@
       "big": "฿???",
       "sub": "แอร์ 12,000 BTU เปิดทุกคืน",
       "narration": "แอร์ 12,000 บีทียู เปิดทุกคืน คืนละ 8 ชั่วโมง เดือนนึงจ่ายเท่าไหร่กันแน่",
-      "voice": "asker"
+      "voice": "asker",
+      "audio": "clips/ac-cost/audio/s1-1796894328253.mp3",
+      "duration": 6.2
     },
     {
       "type": "media",
@@ -17,14 +19,20 @@
       "real": false,
       "stockQuery": "split air conditioner wall bedroom night",
       "aiPrompt": "photorealistic wall-mounted split air conditioner in a Thai bedroom at night, soft warm lamp light, vertical 9:16",
-      "narration": "ลองคิดตามนะ ไม่ยากเลย"
+      "narration": "ลองคิดตามนะ ไม่ยากเลย",
+      "src": "clips/ac-cost/s2-pixabay-7267527.jpg",
+      "credit": "WebTechExperts / Pixabay https://pixabay.com/photos/air-conditioner-man-sofa-7267527/",
+      "audio": "clips/ac-cost/audio/s2-1796894345451.mp3",
+      "duration": 2.1
     },
     {
       "type": "media",
       "need": "ภาพฉลากประหยัดไฟเบอร์ 5 ข้างแอร์ที่บ้าน (ถ่ายเอง)",
       "real": true,
       "caption": "ดูกำลังไฟบนฉลาก",
-      "narration": "ก่อนอื่น ดูฉลากข้างแอร์ก่อน แอร์อินเวอร์เตอร์ขนาดนี้ ใช้งานจริงกินไฟเฉลี่ยราว 0.8 กิโลวัตต์"
+      "narration": "ก่อนอื่น ดูฉลากข้างแอร์ก่อน แอร์อินเวอร์เตอร์ขนาดนี้ ใช้งานจริงกินไฟเฉลี่ยราว 0.8 กิโลวัตต์",
+      "audio": "clips/ac-cost/audio/s3-1796894404389.mp3",
+      "duration": 7.11
     },
     {
       "type": "calc",
@@ -33,7 +41,9 @@
         "6.4 × 30 คืน = 192 หน่วย",
         "192 × 4.2 บาท ≈ 806 บาท"
       ],
-      "narration": "0.8 คูณ 8 ชั่วโมง ได้ 6.4 หน่วยต่อคืน คูณ 30 คืน เป็น 192 หน่วย หน่วยละ 4.2 บาท <short pause> ก็ประมาณ 806 บาท"
+      "narration": "0.8 คูณ 8 ชั่วโมง ได้ 6.4 หน่วยต่อคืน คูณ 30 คืน เป็น 192 หน่วย หน่วยละ 4.2 บาท <short pause> ก็ประมาณ 806 บาท",
+      "audio": "clips/ac-cost/audio/s4-1796894407890.mp3",
+      "duration": 12.03
     },
     {
       "type": "counter",
@@ -41,7 +51,9 @@
       "prefix": "฿",
       "suffix": "/เดือน",
       "label": "ค่าไฟแอร์อย่างเดียว",
-      "narration": "แปลว่าแอร์ตัวเดียว กินเงินเดือนละราว 806 บาท"
+      "narration": "แปลว่าแอร์ตัวเดียว กินเงินเดือนละราว 806 บาท",
+      "audio": "clips/ac-cost/audio/s5-1796894412472.mp3",
+      "duration": 3.83
     },
     {
       "type": "list",
@@ -51,13 +63,17 @@
         "ล้างแผ่นกรองทุก 2 สัปดาห์",
         "ใช้พัดลมช่วย"
       ],
-      "narration": "อยากลดล่ะก็ ตั้ง 26 ถึง 27 องศา ล้างแผ่นกรองทุกสองอาทิตย์ แล้วเปิดพัดลมช่วยอีกแรง"
+      "narration": "อยากลดล่ะก็ ตั้ง 26 ถึง 27 องศา ล้างแผ่นกรองทุกสองอาทิตย์ แล้วเปิดพัดลมช่วยอีกแรง",
+      "audio": "clips/ac-cost/audio/s6-1796894415624.mp3",
+      "duration": 6.92
     },
     {
       "type": "end",
       "question": "บ้านคุณแอร์กี่ตัว ค่าไฟเดือนละเท่าไหร่?",
       "narration": "แล้วบ้านคุณล่ะ มีแอร์กี่ตัว ค่าไฟเดือนละเท่าไหร่ เล่าให้ฟังหน่อย",
-      "voice": "asker"
+      "voice": "asker",
+      "audio": "clips/ac-cost/audio/s7-1796894451376.mp3",
+      "duration": 5.03
     }
   ],
   "factChecks": [

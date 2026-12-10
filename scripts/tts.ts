@@ -52,7 +52,7 @@ const VOICES = {
   chirp: {narrator: opt.narrator ?? 'th-TH-Chirp3-HD-Charon', asker: opt.asker ?? 'th-TH-Chirp3-HD-Kore'},
 };
 
-async function gemini(text: string, role: 'narrator' | 'asker', out: string) {
+async function gemini(text: string, role: 'narrator' | 'asker', out: string, attempt = 0): Promise<void> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error('GEMINI_API_KEY is not set');
   const res = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
@@ -70,6 +70,16 @@ async function gemini(text: string, role: 'narrator' | 'asker', out: string) {
       generation_config: {speech_config: [{voice: VOICES.gemini[role]}]},
     }),
   });
+  // Free tier allows 3 requests a minute: wait as long as the error asks, then retry.
+  if (res.status === 429 && attempt < 5) {
+    const msg = await res.text();
+    // The daily quota (10 requests on the free tier) resets in hours: give up and let the caller pick --engine edge.
+    if (/per day/.test(msg)) throw new Error(`Gemini TTS daily quota used up, try --engine edge: ${msg}`);
+    const secs = Number(/retry in (\d+(?:\.\d+)?)s/.exec(msg)?.[1] ?? 30) + 2;
+    console.log(`  rate limited, waiting ${secs}s`);
+    await new Promise((r) => setTimeout(r, secs * 1000));
+    return gemini(text, role, out, attempt + 1);
+  }
   if (!res.ok) throw new Error(`Gemini TTS ${res.status}: ${await res.text()}`);
   // The audio arrives as base64 WAV somewhere in the output items; find the first audio payload.
   const body = await res.json();
@@ -180,8 +190,9 @@ for (const [i, scene] of clip.scenes.entries()) {
   scene.audio = rel;
   scene.duration = Math.round((secs + 0.25) * 100) / 100; // short breath between scenes
   console.log(`scene ${i + 1} (${role}): ${scene.duration}s`);
+  fs.writeFileSync(file, JSON.stringify(clip, null, 2) + '\n'); // keep progress if a later scene fails
 }
 
-fs.writeFileSync(file, JSON.stringify(clip, null, 2));
+fs.writeFileSync(file, JSON.stringify(clip, null, 2) + '\n');
 const total = clip.scenes.reduce((a: number, s: {duration?: number}) => a + (s.duration ?? 0), 0);
 console.log(`voiced ${chars} characters with ${opt.engine}; clip length ${total.toFixed(1)}s`);

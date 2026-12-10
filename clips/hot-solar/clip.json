@@ -25,7 +25,9 @@
       "caption": "ความจริงคือ…",
       "stockQuery": "solar panels rooftop hot sun heat haze",
       "aiPrompt": "photorealistic rooftop solar panels on a Thai house under harsh midday sun, visible heat haze, vertical 9:16",
-      "narration": "แต่ความจริงคือ <short pause> แผงที่ร้อนเกินไป ผลิตไฟได้น้อยลง"
+      "narration": "แต่ความจริงคือ <short pause> แผงที่ร้อนเกินไป ผลิตไฟได้น้อยลง",
+      "src": "clips/hot-solar/s3-pixabay-2813032.jpg",
+      "credit": "plonk66 / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-sun-2813032/"
     },
     {
       "type": "calc",
