@@ -93,6 +93,8 @@ export const clipSchema = z.object({
   style: z.string(), // one of the 6 channel styles
   // classic: photos + text cards (first prototype). cartoon: the FaiLab scientist host in his lab.
   template: z.enum(['classic', 'cartoon']).default('classic'),
+  // Cartoon template: which host design presents the clip (see src/cartoon/Scientist.tsx LOOKS).
+  host: z.enum(['lab', 'prof', 'girl', 'bot', 'bulb', 'flask']).default('lab'),
   safetyNote: z.boolean().default(false), // show "งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ"
   scenes: z.array(sceneSchema).min(2),
   // Every number in the clip with where it came from, for the review step.

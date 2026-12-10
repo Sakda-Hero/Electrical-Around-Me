@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, use
 import {useAudioData} from '@remotion/media-utils';
 import {loadFont} from '@remotion/fonts';
 import {ClipSpec, Scene} from '../schema';
-import {INK, Pose, Scientist} from './Scientist';
+import {INK, Look, Pose, Scientist} from './Scientist';
 import {Art} from './Art';
 
 // Cartoon template for the FaiLab (ไฟแลบ) channel: a cartoon scientist presents every clip in his lab.
@@ -439,12 +439,15 @@ const TalkingHost: React.FC<{s: Scene; prev?: Scene; audio: string}> = ({s, prev
 const Host: React.FC<{s: Scene; prev?: Scene}> = ({s, prev}) =>
   s.audio ? <TalkingHost s={s} prev={prev} audio={s.audio} /> : <HostAt s={s} prev={prev} mouth={0} />;
 
+const HostLook = React.createContext<Look>('lab');
+
 const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number}> = ({s, prev, mouth}) => {
+  const host = React.useContext(HostLook);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   return (
     <div style={{position: 'absolute', left: HOST.x, top: HOST.y, width: HOST.w, height: (HOST.w * 900) / 600}}>
-      <Scientist pose={poseOf(s)} from={prev ? poseOf(prev) : 'idle'} frame={f} fps={fps} mouth={mouth} />
+      <Scientist look={host} pose={poseOf(s)} from={prev ? poseOf(prev) : 'idle'} frame={f} fps={fps} mouth={mouth} />
     </div>
   );
 };
@@ -485,6 +488,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number}> = ({s, prev, du
 export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number}> = ({sceneFrames, ...clip}) => {
   let from = 0;
   return (
+    <HostLook.Provider value={clip.host}>
     <AbsoluteFill style={{fontFamily: font, background: C.wall}}>
       <Lab />
       {clip.scenes.map((s, i) => {
@@ -506,5 +510,6 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         <div style={{position: 'absolute', top: 180, left: 70, right: 160, textAlign: 'center', fontSize: 32, color: '#9FB0C8'}}>งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ</div>
       )}
     </AbsoluteFill>
+    </HostLook.Provider>
   );
 };
