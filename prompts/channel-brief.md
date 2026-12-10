@@ -10,6 +10,20 @@ systems), so clips can use real production graphs, bills and equipment photos. V
   (the pronunciation dictionary converts kWh, BTU, °C, % automatically, so plain symbols are fine).
 - Separate phrases with spaces; subtitles are split at spaces. Keep each phrase under ~24 characters.
 
+## Sounding human, not AI
+- Write the way a Thai person talks, not the way they write: short clauses, the odd question back to the
+  viewer ("รู้มั้ย", "ลองคิดดู"), and polite particles used sparingly (นะ, ครับ), not on every sentence.
+- Vary sentence length. Three sentences of the same length in a row sounds synthetic.
+- Put `<short pause>` right before a reveal (the answer, the big number). Never more than one per scene.
+- Two voices: `voice: "asker"` for the hook question and the myth; `voice: "narrator"` for everything else.
+  Calculation scenes always use the narrator alone (one voice is easier to follow for dense information).
+- No hype words (สุดยอด, ช็อก, ห้ามพลาด). Calm confidence holds viewers better than shouting.
+
+## Images
+- `media` scenes with `real: false` need `stockQuery` (3–6 English keywords for a licensed stock photo,
+  e.g. "air conditioner wall unit bedroom Thailand") and `aiPrompt` (a photorealistic image prompt used
+  only when stock has nothing fitting). Prefer stock photos of real things over AI images.
+
 ## Structure
 - Scene 1 is always `hook`: a number or a question on screen from the first frame. No intro, no logo.
 - Change the visual every 2–4 seconds of narration (split long explanations into several scenes).

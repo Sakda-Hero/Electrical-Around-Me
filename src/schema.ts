@@ -5,6 +5,9 @@ import {z} from 'zod/v4';
 
 const base = {
   narration: z.string(),
+  // Two voices hold attention better than one on simple messages: the "asker" voices hooks and myths,
+  // the "narrator" explains. Calculation-heavy scenes should stay with one narrator.
+  voice: z.enum(['narrator', 'asker']).default('narrator'),
   // Seconds. Filled in by the TTS step from the real audio length; estimated if absent.
   duration: z.number().optional(),
   // Path under public/ to this scene's voice file, filled in by the TTS step.
@@ -20,6 +23,10 @@ export const sceneSchema = z.discriminatedUnion('type', [
     src: z.string().optional(),
     need: z.string(), // what the image should show, e.g. "screenshot of the inverter production graph"
     real: z.boolean().default(false), // true = must be the person's own footage (channel originality)
+    // For real=false: English keywords to find a licensed stock photo on Magnific/Freepik,
+    // and a fallback prompt to generate an illustration on Magnific if stock has nothing fitting.
+    stockQuery: z.string().optional(),
+    aiPrompt: z.string().optional(),
     caption: z.string().optional(),
     ...base,
   }),
@@ -62,4 +69,4 @@ export const FPS = 30;
 
 // Thai TTS speaks roughly 13 characters a second; used only until real audio exists.
 export const estimateSeconds = (s: Scene) =>
-  s.duration ?? Math.max(2, s.narration.replace(/\s/g, '').length / 13 + 0.4);
+  s.duration ?? Math.max(2, s.narration.replace(/<[^>]+>/g, '').replace(/\s/g, '').length / 13 + 0.4);

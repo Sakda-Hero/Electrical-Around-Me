@@ -226,7 +226,7 @@ export const Clip: React.FC<ClipSpec> = (clip) => {
                 <SceneView s={s} dur={dur} />
               </div>
             )}
-            <Subtitles text={s.narration} dur={dur} />
+            <Subtitles text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} />
             {s.audio && <Audio src={staticFile(s.audio)} />}
           </Sequence>
         );
