@@ -124,6 +124,10 @@ export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly
 export const MAN_LOOKS = ['stache', 'bald', 'undercut', 'headlamp', 'engineer', 'smart'] as const;
 export const HUMAN_LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart'] as const;
 export type Look = (typeof LOOKS)[number];
+export const HAIRS = ['fringe', 'spiky', 'curtain', 'sidepart', 'curly', 'buzz'] as const;
+export type Hair = (typeof HAIRS)[number];
+export const OUTFITS = ['vest', 'polo', 'coverall', 'jacket'] as const;
+export type Outfit = (typeof OUTFITS)[number];
 
 export const Scientist: React.FC<{
   look?: Look;
@@ -133,7 +137,9 @@ export const Scientist: React.FC<{
   mouth: number; // 0 closed .. 1 wide open, from the voice level
   from?: Pose; // pose of the previous scene, to blend from
   view?: 'front' | 'threeq' | 'side'; // turnaround views for the character sheet (chibi only)
-}> = ({look: design = 'lab', pose, frame, fps, mouth, from = 'idle', view = 'front'}) => {
+  hair?: Hair; // young engineer only
+  outfit?: Outfit; // young engineer only
+}> = ({look: design = 'lab', pose, frame, fps, mouth, from = 'idle', view = 'front', hair = 'fringe', outfit = 'vest'}) => {
   // Blend into the new pose over the first ~8 frames with a little overshoot.
   const t = Math.min(1, frame / 8);
   const ease = 1 - Math.pow(1 - t, 3) + Math.sin(t * Math.PI) * 0.08;
@@ -587,7 +593,7 @@ export const Scientist: React.FC<{
   const hand = isBot ? '#C9D4E5' : isFlask || design === 'bulb' ? '#FFFFFF' : ({prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', engineer: '#E2AE84', chang: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C'} as Record<string, string>)[design];
 
   if (design === 'chibi' || design === 'young') {
-    return <ChibiFigure young={design === 'young'} {...{pose, frame, view, face, mouthEl, l, r, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp}} />;
+    return <ChibiFigure young={design === 'young'} hair={hair} outfit={outfit} {...{pose, frame, view, face, mouthEl, l, r, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp}} />;
   }
 
   return (
@@ -670,6 +676,8 @@ const HEAD_T = 'translate(300 487) scale(1.25) translate(-300 -430)';
 
 type ChibiProps = {
   young?: boolean; // the young, clean-shaven engineer in a safety vest (no lab coat)
+  hair?: Hair;
+  outfit?: Outfit;
   pose: Pose;
   frame: number;
   view: 'front' | 'threeq' | 'side';
@@ -712,7 +720,7 @@ const Multimeter: React.FC = () => (
 );
 
 const ChibiFigure: React.FC<ChibiProps> = (p) => {
-  const {young = false, pose, frame, view, face, mouthEl, l, r: r0, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp} = p;
+  const {young = false, hair = 'fringe', outfit = 'vest', pose, frame, view, face, mouthEl, l, r: r0, waveRot, tilt, shake, bob, fx, m, blink, eyeScale, brows, browUp} = p;
   // the big chibi head sits lower, so the thinking hand goes up to the chin
   const r: ArmPose = pose === 'think' ? {...r0, hand: [r0.hand[0] - 10, r0.hand[1] - 56]} : r0;
   const side = view === 'side';
@@ -748,9 +756,40 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   );
   const JAW = 'M146,290 Q146,156 300,152 Q454,156 454,290 Q454,392 372,436 Q300,466 228,436 Q146,392 146,290 Z';
   // swept fringe peeking out under the hat brim
-  const fringe = (
-    <path d="M150,190 L452,190 Q458,224 440,236 Q430,214 404,210 Q360,206 330,214 Q300,206 262,212 Q226,218 204,248 Q192,270 168,266 Q150,240 150,190 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
-  );
+  // Each hairstyle has a front layer (bangs under the brim) and an optional back layer that shows
+  // around the sides of the face, so the styles still read clearly under the hard hat.
+  const HAIR_D: Record<Hair, string> = {
+    fringe: 'M150,190 L452,190 Q458,224 440,236 Q430,214 404,210 Q360,206 330,214 Q300,206 262,212 Q226,218 204,248 Q192,270 168,266 Q150,240 150,190 Z',
+    spiky: 'M150,190 L452,190 L452,252 L426,222 L414,262 L388,218 L366,256 L342,216 L318,258 L294,216 L268,254 L244,214 L218,256 L196,218 L170,266 L150,232 Z',
+    curtain: 'M150,190 L452,190 Q462,240 438,272 Q424,226 372,216 Q330,210 308,236 L300,204 L292,236 Q270,210 228,216 Q176,226 162,272 Q138,240 150,190 Z',
+    sidepart: 'M150,190 L452,190 Q470,230 450,256 Q420,214 360,216 Q290,222 240,262 Q206,290 172,300 Q190,268 186,250 Q160,262 150,190 Z',
+    curly: 'M150,190 L452,190 L452,222 A22,22 0 0 1 416,240 A22,22 0 0 1 376,238 A22,22 0 0 1 338,238 A22,22 0 0 1 300,240 A22,22 0 0 1 262,238 A22,22 0 0 1 224,240 A22,22 0 0 1 186,240 A22,22 0 0 1 150,222 Z',
+    buzz: 'M156,190 L446,190 Q448,210 430,216 Q300,204 170,216 Q154,210 156,190 Z',
+  };
+  const HAIR_BACK: Partial<Record<Hair, React.ReactNode>> = {
+    spiky: (
+      <>
+        <path d="M156,196 L96,206 L136,232 L84,254 L134,268 L100,300 L160,300 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M444,196 L504,206 L464,232 L516,254 L466,268 L500,300 L440,300 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      </>
+    ),
+    curtain: (
+      <>
+        <path d="M150,190 Q112,300 146,384 L196,350 Q176,262 184,196 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M450,190 Q488,300 454,384 L404,350 Q424,262 416,196 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      </>
+    ),
+    sidepart: <path d="M450,190 Q486,260 462,318 L420,300 Q432,240 416,196 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />,
+    curly: (
+      <>
+        {[[136, 214], [118, 256], [126, 300], [464, 214], [482, 256], [474, 300]].map(([x, y]) => (
+          <circle key={`${x}-${y}`} cx={x} cy={y} r={30} fill={HAIRC} stroke={INK} strokeWidth={6} />
+        ))}
+      </>
+    ),
+  };
+  const fringe = <path d={HAIR_D[hair]} fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />;
+  const backHair = young ? HAIR_BACK[hair] ?? null : null;
   const features = young ? (
     <>
       {face({browH: 16, eyes: 1.22, cheeks: false})}
@@ -801,6 +840,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       <>
         <Pencil x={146} y={262} rot={-118} />
         {ear(166)}
+        {backHair}
         {young ? <path d={JAW} transform="translate(8 0)" fill={SK} {...s8} /> : <ellipse cx={306} cy={302} rx={152} ry={148} fill={SK} {...s8} />}
         {sideburn(178, 1)}
         {young && <g transform="translate(316 0) scale(0.94 1) translate(-300 0)">{fringe}</g>}
@@ -815,6 +855,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
         <Pencil x={132} y={262} rot={-118} />
         {ear(150)}
         {ear(450)}
+        {backHair}
         {young ? <path d={JAW} fill={SK} {...s8} /> : <ellipse cx={300} cy={302} rx={156} ry={148} fill={SK} {...s8} />}
         {!young && <path d="M182,392 Q206,448 300,452 Q394,448 418,392 Q396,432 300,436 Q204,432 182,392 Z" fill={SH} opacity={0.35} />}
         {sideburn(166, 1)}
@@ -862,6 +903,58 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   const SHIRT = '#D6E6F7';
   const band = (x: number, y: number, w: number) => (
     <rect x={x} y={y} width={w} height={22} fill="#E9EEF5" stroke={C_NAVY} strokeWidth={5} />
+  );
+  const torso = 'M196,472 Q300,452 404,472 L446,768 Q300,796 154,768 Z';
+  const boltBadge = (x: number, y: number, r = 24) => (
+    <g>
+      <circle cx={x} cy={y} r={r} fill={C_YEL} stroke={INK} strokeWidth={5} />
+      <path d={`M${x + 5},${y - 18} L${x - 10},${y + 4} L${x},${y + 4} L${x - 7},${y + 20} L${x + 12},${y - 4} L${x + 2},${y - 4} L${x + 10},${y - 18} Z`} fill={C_NAVY} />
+    </g>
+  );
+  const frontPolo = (dx: number) => (
+    <>
+      <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d={torso} fill="#1F3156" {...s8} />
+      <g transform={`translate(${dx} 0)`}>
+        <path d="M252,462 L292,510 L300,476 Z M348,462 L308,510 L300,476 Z" fill={C_YEL} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        <path d="M300,478 L300,560" stroke="#2C4066" strokeWidth={6} />
+        {[500, 530].map((y) => <circle key={y} cx={300} cy={y} r={6} fill={C_YEL} />)}
+        {boltBadge(370, 560)}
+        <path d="M160,744 Q300,770 440,744" fill="none" stroke={C_YEL} strokeWidth={10} />
+      </g>
+    </>
+  );
+  const frontCoverall = (dx: number) => (
+    <>
+      <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d={torso} fill="#24375C" {...s8} />
+      <g transform={`translate(${dx} 0)`}>
+        <path d="M254,462 L300,512 L346,462 L330,458 L300,490 L270,458 Z" fill="#24375C" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        <path d="M300,500 L300,782" stroke={C_YEL} strokeWidth={6} />
+        <rect x={330} y={540} width={70} height={60} rx={8} fill="#2C4370" stroke={INK} strokeWidth={5} />
+        <path d="M346,520 L346,556" stroke={C_YEL} strokeWidth={8} strokeLinecap="round" />
+        <rect x={210} y={540} width={64} height={22} rx={4} fill="#fff" stroke={INK} strokeWidth={4} />
+        <rect x={218} y={547} width={30} height={8} rx={3} fill={C_NAVY} />
+        <rect x={176} y={684} width={248} height={14} fill={C_YEL} />
+        <rect x={172} y={708} width={256} height={14} fill="#E9EEF5" />
+        <rect x={168} y={732} width={264} height={14} fill={C_YEL} />
+      </g>
+    </>
+  );
+  const frontJacket = (dx: number) => (
+    <>
+      <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d={torso} fill="#fff" {...s8} />
+      <path d={`M196,472 Q236,462 ${270 + dx},466 L${288 + dx},776 Q220,790 154,768 Z`} fill="#1F3156" {...s8} />
+      <path d={`M404,472 Q364,462 ${330 + dx},466 L${312 + dx},776 Q380,790 446,768 Z`} fill="#1F3156" {...s8} />
+      <path d={`M${270 + dx},466 L${288 + dx},776 M${330 + dx},466 L${312 + dx},776`} stroke={C_YEL} strokeWidth={8} strokeLinecap="round" />
+      <path d="M196,472 Q236,458 270,464 L262,500 Q226,492 200,510 Z M404,472 Q364,458 330,464 L338,500 Q374,492 400,510 Z" fill={C_YEL} stroke={INK} strokeWidth={5} strokeLinejoin="round" transform={`translate(${dx / 2} 0)`} />
+      <g transform={`translate(${dx} 0)`}>
+        {boltBadge(370, 580, 22)}
+        <path d="M292,500 L312,500 L304,528 L316,528 L294,560 L298,536 L286,536 Z" fill={C_NAVY} />
+      </g>
+      <rect x={156} y={748} width={290} height={22} rx={8} fill={C_YEL} stroke={INK} strokeWidth={5} />
+    </>
   );
   const frontVest = (dx: number) => (
     <>
@@ -1011,19 +1104,19 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       )}
       <g transform={BODY_T}>
         {legs}
-        {young ? (side ? sideVest : frontVest(tq ? 22 : 0)) : side ? sideCoat : frontCoat(tq ? 22 : 0)}
+        {young ? (side ? sideVest : ({vest: frontVest, polo: frontPolo, coverall: frontCoverall, jacket: frontJacket} as const)[outfit](tq ? 22 : 0)) : side ? sideCoat : frontCoat(tq ? 22 : 0)}
       </g>
       <g transform={HEAD_T}>
         <g transform={`rotate(${tilt} 300 430)`}>{head}</g>
       </g>
       <g transform={BODY_T}>
         {side ? (
-          <Arm shoulder={[300, 500]} a={sideArm} wave={0} sleeve={young ? SHIRT : COAT} width={58} hand={SK} />
+          <Arm shoulder={[300, 500]} a={sideArm} wave={0} sleeve={young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} />
         ) : (
           <>
             {prop}
-            <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={young ? SHIRT : COAT} width={58} hand={SK} />
-            <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={young ? SHIRT : COAT} width={58} hand={SK} />
+            <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} />
+            <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} />
           </>
         )}
       </g>
