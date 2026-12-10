@@ -17,7 +17,11 @@ function tts(id: string) {
   return npm('tts', id, ...(engine ? ['--engine', engine] : []));
 }
 
+// On a host without the pipeline's dependencies (e.g. Render), STUDIO_PIPELINE=off keeps the dashboard read-only.
+export const PIPELINE_OFF = process.env.STUDIO_PIPELINE === 'off';
+
 export function createJob(kind: JobKind, payload: Record<string, any>): Job {
+  if (PIPELINE_OFF) throw new Error('เซิร์ฟเวอร์นี้ปิดการสั่งผลิตคลิปไว้ สั่งงานจากแดชบอร์ดที่รันบนเครื่องของคุณ');
   const db = getDb();
   const id = payload.clipId as string | undefined;
   let steps: Job['steps'];

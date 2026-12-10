@@ -43,7 +43,10 @@ export function Studio({s}: {s: State}) {
         </div>
       </header>
 
-      {missing.length > 0 && !s.dryRun && (
+      {s.pipelineOff && (
+        <div className="callout">แดชบอร์ดออนไลน์นี้ดูข้อมูล คอมเมนต์ อนุมัติ และบันทึกการโพสต์ได้ แต่การสั่งผลิตคลิปต้องทำจากแดชบอร์ดที่รันบนเครื่องของคุณ (ต้องใช้ Chrome และ CPU สำหรับเรนเดอร์)</div>
+      )}
+      {missing.length > 0 && !s.dryRun && !s.pipelineOff && (
         <div className="callout callout-warn">
           ยังไม่ได้ตั้งค่า {missing.map((k) => k.key).join(', ')} งานที่สั่งจะล้มเหลวจนกว่าจะใส่คีย์ในไฟล์ <code>.env</code> ของ repo แล้วเปิดแดชบอร์ดใหม่ · <a href="#/settings">ดูการตั้งค่า</a>
         </div>

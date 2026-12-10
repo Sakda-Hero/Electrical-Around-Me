@@ -1,0 +1,19 @@
+# Render Blueprint for the Clip Studio dashboard (dashboard/).
+# Free plan: the disk is not kept, so entered data resets when the service restarts or redeploys.
+# To keep data, switch to a paid plan and add a disk mounted at /var/data (STUDIO_DATA_DIR below).
+services:
+  - type: web
+    name: clip-studio-dashboard
+    runtime: node
+    plan: free
+    rootDir: dashboard
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DASHBOARD_PASSWORD
+        generateValue: true
+      - key: STUDIO_PIPELINE
+        value: "off"

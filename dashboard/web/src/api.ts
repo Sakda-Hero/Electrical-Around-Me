@@ -29,6 +29,7 @@ export interface State {
   connectors: {id: string; platform: string; label: string; needs: string; configured: boolean}[];
   adapters: {id: string; label: string; platform?: string; hint: string; columns: string}[];
   dryRun: boolean;
+  pipelineOff: boolean;
   hasSample: boolean;
 }
 

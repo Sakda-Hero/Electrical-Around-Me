@@ -4,7 +4,7 @@ import crypto from 'node:crypto';
 import express from 'express';
 import {getDb, save, newId, nowIso, REPO_ROOT, DASHBOARD_ROOT} from './store';
 import {listIdeas} from './repo';
-import {createJob, cancelJob, recoverJobs, activeJobFor} from './jobs';
+import {createJob, cancelJob, recoverJobs, activeJobFor, PIPELINE_OFF} from './jobs';
 import {syncClipsFromRepo, clipView} from './clips';
 import {ADAPTERS, CONNECTORS, TEMPLATE_CSV, type ImportResult} from './adapters';
 import {loadSample, clearSample} from './sample';
@@ -16,6 +16,8 @@ for (const f of [path.join(REPO_ROOT, '.env'), path.join(DASHBOARD_ROOT, '.env')
 
 const app = express();
 app.use(express.json({limit: '20mb'}));
+
+app.get('/healthz', (_req, res) => res.send('ok'));
 
 // Optional password (set DASHBOARD_PASSWORD when the dashboard is reachable from the internet).
 const PASSWORD = process.env.DASHBOARD_PASSWORD;
@@ -61,6 +63,7 @@ app.get('/api/state', (_req, res) => {
     connectors: CONNECTORS.map(({sync, configured, ...c}) => ({...c, configured: configured()})),
     adapters: ADAPTERS.map(({parse, ...a}) => a),
     dryRun: process.env.STUDIO_DRY_RUN === '1',
+    pipelineOff: PIPELINE_OFF,
     hasSample: db.income.some((i) => i.origin === 'sample') || Object.values(db.clips).some((c) => c.sample),
   });
 });
