@@ -1,0 +1,39 @@
+# Clip Studio dashboard
+
+เว็บแดชบอร์ดของช่อง: รายได้แยกแพลตฟอร์ม/แหล่งรายได้, ยอดวิวรายแพลตฟอร์ม/รายคลิป,
+บอร์ดการผลิตคลิป (ไอเดีย → สคริปต์ → ผลิต → ตรวจ → อนุมัติ → โพสต์) และสั่ง pipeline ในโฟลเดอร์แม่ผ่านเว็บ
+
+## รัน
+```bash
+cd dashboard
+npm install
+npm run build        # สร้างหน้าเว็บไปที่ dist/
+npm start            # http://localhost:8787
+# ระหว่างแก้โค้ด: npm run dev  (Vite ที่ :5173 + API ที่ :8787)
+```
+คีย์ของ pipeline (`ANTHROPIC_API_KEY`, `PIXABAY_API_KEY`, `GEMINI_API_KEY`, `BOTNOI_API_KEY`, `CHROME_PATH` …)
+อ่านจาก environment หรือไฟล์ `.env` ที่ root ของ repo (ไม่ถูก commit) งานที่สั่งจากเว็บคือ `npm run ideas|script|stock|tts|render|revise`
+ตัวเดียวกับที่ใช้ใน command line รันทีละงานตามคิว log ดูได้ในหน้า "งานที่สั่ง"
+
+ตัวแปรอื่น
+- `PORT` (8787), `DASHBOARD_PASSWORD` (เปิด Basic auth เมื่อขึ้นอินเทอร์เน็ต)
+- `STUDIO_DATA_DIR` ที่เก็บ `studio.json` (ค่าเริ่มต้น `dashboard/data/`)
+- `STUDIO_SAMPLE=0` ไม่โหลดข้อมูลตัวอย่างตอนเปิดครั้งแรก, `STUDIO_DRY_RUN=1` แสดงคำสั่งแต่ไม่รันจริง
+
+## ข้อมูล
+- เก็บใน `data/studio.json` (สถานะคลิป, คอมเมนต์, ลิงก์โพสต์, รายได้, ยอดวิว, งาน) สคริปต์คลิปยังอยู่ที่ `clips/<id>/clip.json`
+- ทุกแถวมี `origin`: `manual`, `csv:<adapter>`, `api:<connector>` หรือ `sample` ข้อมูลตัวอย่างลบได้ปุ่มเดียว
+- ยอดวิวเป็น "ยอดในช่วงวันที่" (periodStart..date) แล้วนำมารวมกัน นำเข้า แพลตฟอร์ม+คลิป+วันที่สิ้นสุด ซ้ำจะแทนที่ของเดิม
+
+## นำเข้า / adapter
+`server/adapters/index.ts` มี adapter ต่อแพลตฟอร์ม (YouTube Studio, TikTok Studio, Meta Business Suite สำหรับ Facebook/Instagram)
+และแม่แบบ CSV ของระบบ ชื่อคอลัมน์ของไฟล์ export แต่ละแพลตฟอร์มเป็นค่าที่คาดไว้พร้อมชื่อสำรองหลายแบบ
+ถ้าไฟล์จริงต่างไป ให้เพิ่มชื่อคอลัมน์ใน alias หรือใช้แม่แบบ CSV ไปก่อน
+
+`CONNECTORS` ในไฟล์เดียวกันคือที่ต่อ API ภายหลัง (YouTube Analytics API, TikTok Display API, Meta Graph API):
+ใส่ฟังก์ชัน `sync(since)` ที่คืนแถวรูปแบบเดียวกับ CSV แล้วบันทึกด้วย origin `api:<id>`
+
+## Deploy (เช่น Render)
+Build `cd dashboard && npm install && npm run build`, start `cd dashboard && npm start`, ตั้ง `DASHBOARD_PASSWORD`
+และ persistent disk ให้ `STUDIO_DATA_DIR` (ดิสก์ของ Render แบบฟรีหายทุกครั้งที่ deploy)
+การเรนเดอร์วิดีโอต้องใช้ Chrome และ CPU มาก แนะนำให้รันแดชบอร์ดบนเครื่องตัวเองเมื่อจะสั่งผลิตคลิป

@@ -1,0 +1,51 @@
+// JSON file store. One person uses this dashboard, so a single file written atomically is enough;
+// swap this module for SQLite/Postgres if it ever needs more.
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import type {Db} from './types';
+
+export const DASHBOARD_ROOT = path.resolve(import.meta.dirname, '..');
+// The clip pipeline (package.json with ideas/script/stock/tts/render/revise) lives one level up.
+export const REPO_ROOT = path.resolve(process.env.STUDIO_REPO ?? path.join(DASHBOARD_ROOT, '..'));
+export const DATA_DIR = path.resolve(process.env.STUDIO_DATA_DIR ?? path.join(DASHBOARD_ROOT, 'data'));
+const FILE = path.join(DATA_DIR, 'studio.json');
+
+const empty = (): Db => ({
+  clips: {},
+  income: [],
+  views: [],
+  jobs: [],
+  sampleIdeas: [],
+  settings: {ttsEngine: '', usdToThb: 35},
+});
+
+let db: Db | null = null;
+
+export function getDb(): Db {
+  if (!db) {
+    db = fs.existsSync(FILE) ? {...empty(), ...JSON.parse(fs.readFileSync(FILE, 'utf8'))} : empty();
+  }
+  return db!;
+}
+
+let timer: NodeJS.Timeout | null = null;
+export function save(now = false) {
+  const write = () => {
+    fs.mkdirSync(DATA_DIR, {recursive: true});
+    const tmp = `${FILE}.tmp`;
+    fs.writeFileSync(tmp, JSON.stringify(getDb(), null, 1));
+    fs.renameSync(tmp, FILE);
+  };
+  if (now) return write();
+  if (timer) clearTimeout(timer);
+  timer = setTimeout(write, 200);
+}
+
+export function replaceDb(next: Db) {
+  db = next;
+  save(true);
+}
+
+export const newId = () => crypto.randomUUID().slice(0, 8);
+export const nowIso = () => new Date().toISOString();

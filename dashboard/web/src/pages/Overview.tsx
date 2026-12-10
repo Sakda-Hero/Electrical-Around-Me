@@ -1,0 +1,151 @@
+import type {State} from '../api';
+import {Card, Stat, StatusPill, SampleTag, PlatformDot, Empty} from '../ui';
+import {StackedBars, BarList, Legend, Sparkline} from '../charts';
+import {baht, compact, int, monthsBack, monthLong, today, ym, ago} from '../format';
+import {byMonth, platformSeries, sum, inMonth, change, totalsBy, clipViews} from '../stats';
+import {INCOME_SOURCE_LABEL, CLIP_STATUSES, type ClipStatus, type IncomeSource, type Platform} from '../../../server/types';
+import {PLATFORM_COLOR, PLATFORM_ORDER} from '../format';
+
+export function Overview({s}: {s: State}) {
+  const months = monthsBack(6);
+  const cur = ym(today());
+  const prev = months[months.length - 2];
+  const incCur = sum(s.income.filter(inMonth(cur)), (i) => i.amount);
+  // Compare the month so far with the same days of last month, not with a whole month.
+  const day = Number(today().slice(8, 10));
+  const samePart = (r: {date: string}) => ym(r.date) === prev && Number(r.date.slice(8, 10)) <= day;
+  const incPrev = sum(s.income.filter(samePart), (i) => i.amount);
+  const viewsCur = sum(s.views.filter(inMonth(cur)), (v) => v.views);
+  const viewsPrev = sum(s.views.filter(samePart), (v) => v.views);
+  const incByMonth = months.map((m) => sum(s.income.filter(inMonth(m)), (i) => i.amount));
+  const viewsByMonth = months.map((m) => sum(s.views.filter(inMonth(m)), (v) => v.views));
+  const incTotal = sum(s.income, (i) => i.amount);
+  const published = s.clips.filter((c) => c.status === 'published');
+  const sample = s.hasSample;
+
+  const sixMonthIncome = s.income.filter((i) => ym(i.date) >= months[0]);
+  const bySource = totalsBy(sixMonthIncome, (i) => i.source, (i) => i.amount);
+  const viewsByPlatform = totalsBy(s.views.filter(inMonth(cur)), (v) => v.platform, (v) => v.views);
+
+  const counts = Object.fromEntries(CLIP_STATUSES.map((st) => [st, 0])) as Record<ClipStatus, number>;
+  counts.idea = s.ideas.filter((i) => !i.pickedClipId).length;
+  s.clips.forEach((c) => counts[c.status]++);
+
+  const top = published
+    .map((c) => ({c, per: clipViews(s.views.filter((v) => v.date >= months[0]), c.id)}))
+    .map((x) => ({...x, total: sum(Object.values(x.per), (v) => v)}))
+    .sort((a, b) => b.total - a.total)
+    .slice(0, 5);
+
+  return (
+    <div className="page">
+      <header className="page-head">
+        <div>
+          <h1>ภาพรวมช่อง</h1>
+          <p>
+            {monthLong(cur)} · ข้อมูลถึงวันที่ {day} {sample && <SampleTag />}
+          </p>
+        </div>
+        <div className="head-actions">
+          <a className="btn" href="#/import">
+            + บันทึกรายได้ / นำเข้า CSV
+          </a>
+          <a className="btn btn-primary" href="#/studio">
+            สั่งทำคลิป
+          </a>
+        </div>
+      </header>
+
+      <div className="stats">
+        <Stat label="รายได้เดือนนี้" value={baht(incCur)} delta={change(incCur, incPrev)} deltaLabel={`เทียบ ${baht(incPrev)} ช่วงเดียวกันเดือนก่อน`}>
+          <Sparkline values={incByMonth} />
+        </Stat>
+        <Stat label="รายได้สะสม" value={baht(incTotal)} foot={<span className="muted">ตั้งแต่เริ่มบันทึก</span>} />
+        <Stat label="ยอดวิวเดือนนี้" value={compact(viewsCur)} delta={change(viewsCur, viewsPrev)} deltaLabel="เทียบช่วงเดียวกันเดือนก่อน">
+          <Sparkline values={viewsByMonth} color="#00a888" />
+        </Stat>
+        <Stat label="คลิปที่เผยแพร่" value={int(published.length)} foot={<a href="#/studio">{counts.review} คลิปรอตรวจ →</a>} />
+      </div>
+
+      <div className="grid grid-2-1">
+        <Card title="รายได้รายเดือน แยกตามแพลตฟอร์ม" sub="6 เดือนล่าสุด (บาท) · ชี้ที่แท่งเพื่อดูรายละเอียด" action={<a href="#/income">ดูทั้งหมด →</a>}>
+          <Legend series={platformSeries(s.income.some((i) => i.platform === 'none'))} />
+          <StackedBars buckets={byMonth(s.income, months, (i) => i.amount)} series={platformSeries(true)} format={(n) => baht(n)} axisFormat={(n) => compact(n)} highlightLast={cur} />
+        </Card>
+        <Card title="รายได้มาจากไหน" sub="6 เดือนล่าสุด">
+          {Object.keys(bySource).length ? (
+            <BarList
+              format={(n) => baht(n)}
+              rows={(Object.entries(bySource) as [IncomeSource, number][])
+                .sort((a, b) => b[1] - a[1])
+                .map(([k, v]) => ({key: k, label: INCOME_SOURCE_LABEL[k], value: v}))}
+            />
+          ) : (
+            <Empty>ยังไม่มีรายได้ <a href="#/import">บันทึกรายได้</a></Empty>
+          )}
+        </Card>
+      </div>
+
+      <div className="grid grid-3">
+        <Card title="ยอดวิวเดือนนี้ แยกแพลตฟอร์ม" action={<a href="#/views">ยอดวิวรายคลิป →</a>}>
+          {viewsCur ? (
+            <BarList
+              format={compact}
+              rows={PLATFORM_ORDER.filter((p) => viewsByPlatform[p]).map((p) => ({key: p, label: <PlatformDot p={p} />, value: viewsByPlatform[p], color: PLATFORM_COLOR[p]}))}
+            />
+          ) : (
+            <Empty>ยังไม่มียอดวิวเดือนนี้</Empty>
+          )}
+        </Card>
+        <Card title="สถานะการผลิตคลิป" action={<a href="#/studio">ไปที่บอร์ด →</a>}>
+          <ol className="pipeline">
+            {CLIP_STATUSES.map((st) => (
+              <li key={st} className={counts[st] ? '' : 'zero'}>
+                <StatusPill s={st} />
+                <b>{counts[st]}</b>
+              </li>
+            ))}
+          </ol>
+          <RecentJobs s={s} />
+        </Card>
+        <Card title="คลิปยอดวิวสูงสุด" sub="6 เดือนล่าสุด ทุกแพลตฟอร์ม" action={top.some((t) => t.c.sample) ? <SampleTag /> : undefined}>
+          {top.length ? (
+            <ol className="toplist">
+              {top.map(({c, per, total}, i) => (
+                <li key={c.id}>
+                  <span className="rank">{i + 1}</span>
+                  <a href={`#/clip/${c.id}`}>
+                    {c.title}
+                  </a>
+                  <b>{compact(total)}</b>
+                  <div className="mini-stack">
+                    {PLATFORM_ORDER.map((p) => (per[p as Platform] ? <i key={p} style={{flex: per[p as Platform], background: PLATFORM_COLOR[p]}} title={`${p} ${int(per[p as Platform])}`} /> : null))}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <Empty>ยังไม่มีคลิปที่เผยแพร่</Empty>
+          )}
+        </Card>
+      </div>
+    </div>
+  );
+}
+
+function RecentJobs({s}: {s: State}) {
+  const jobs = s.jobs.slice(0, 3);
+  if (!jobs.length) return null;
+  return (
+    <div className="recent-jobs">
+      <h3>งานล่าสุด</h3>
+      {jobs.map((j) => (
+        <a key={j.id} href={`#/jobs/${j.id}`} className="recent-job">
+          <span className={`dot dot-${j.status}`} />
+          <span className="ellipsis">{j.title}</span>
+          <small>{ago(j.createdAt)}</small>
+        </a>
+      ))}
+    </div>
+  );
+}

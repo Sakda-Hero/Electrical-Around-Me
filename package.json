@@ -10,7 +10,8 @@
     "stock": "tsx scripts/stock.ts",
     "tts": "tsx scripts/tts.ts",
     "render": "node scripts/render.mjs",
-    "typecheck": "tsc -p ."
+    "typecheck": "tsc -p .",
+    "dashboard": "npm --prefix dashboard start"
   },
   "keywords": [],
   "author": "",
