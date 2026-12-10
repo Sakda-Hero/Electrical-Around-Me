@@ -1,5 +1,5 @@
 // Thai voiceover for a clip, one audio file per scene.
-//   npx tsx scripts/tts.ts <clipId> [--engine gemini|edge|azure|chirp] [--narrator NAME] [--asker NAME]
+//   npx tsx scripts/tts.ts <clipId> [--engine gemini|botnoi|edge|azure|chirp] [--narrator NAME] [--asker NAME]
 //
 // Without --engine: gemini if GEMINI_API_KEY is set, else azure if AZURE_SPEECH_KEY is set, else edge.
 // gemini: see below. Free tier in Google AI Studio (no card), Thai supported on gemini-3.8-flash-tts.
@@ -9,6 +9,10 @@
 //   Needs AZURE_SPEECH_KEY and AZURE_SPEECH_REGION (e.g. southeastasia). Free tier F0: 0.5M characters/month.
 // gemini: Gemini 3.8 Flash TTS with a style direction, so the voice sounds like a person
 //   talking rather than reading. Needs GEMINI_API_KEY (Google AI Studio). ~$0.01 per 30 s clip.
+// botnoi: Botnoi Voice (Thai company, many natural Thai voices). Needs BOTNOI_API_KEY (voice.botnoi.ai ->
+//   Developer -> API) and the speaker IDs of the two voices you picked in its voice marketplace:
+//   --narrator <id> --asker <id>, or BOTNOI_NARRATOR / BOTNOI_ASKER. New accounts get 2,000 free points;
+//   API use costs about 0.1-0.2 point per letter. Needs api-voice.botnoi.ai and the host of the returned audio_url.
 // chirp: Google Cloud Chirp 3 HD, no style control. Needs GOOGLE_TTS_API_KEY. Free up to 1M chars/month.
 //
 // Writes public/clips/<id>/audio/*.mp3 and fills `audio` + `duration` in clip.json.
@@ -30,7 +34,7 @@ const {values: opt, positionals} = parseArgs({
 });
 const id = positionals[0];
 if (!id) {
-  console.error('usage: npx tsx scripts/tts.ts <clipId> [--engine gemini|edge|azure|chirp] [--narrator NAME] [--asker NAME]');
+  console.error('usage: npx tsx scripts/tts.ts <clipId> [--engine gemini|botnoi|edge|azure|chirp] [--narrator NAME] [--asker NAME]');
   process.exit(1);
 }
 
@@ -49,6 +53,7 @@ const VOICES = {
   edge: {narrator: opt.narrator ?? 'th-TH-NiwatNeural', asker: opt.asker ?? 'th-TH-PremwadeeNeural'},
   azure: {narrator: opt.narrator ?? 'th-TH-NiwatNeural', asker: opt.asker ?? 'th-TH-PremwadeeNeural'},
   gemini: {narrator: opt.narrator ?? 'Charon', asker: opt.asker ?? 'Kore'},
+  botnoi: {narrator: opt.narrator ?? process.env.BOTNOI_NARRATOR, asker: opt.asker ?? process.env.BOTNOI_ASKER},
   chirp: {narrator: opt.narrator ?? 'th-TH-Chirp3-HD-Charon', asker: opt.asker ?? 'th-TH-Chirp3-HD-Kore'},
 };
 
@@ -149,6 +154,39 @@ async function edge(text: string, role: 'narrator' | 'asker', out: string) {
   ]);
 }
 
+async function botnoi(text: string, role: 'narrator' | 'asker', out: string) {
+  const key = process.env.BOTNOI_API_KEY;
+  if (!key) throw new Error('BOTNOI_API_KEY is not set');
+  const speaker = VOICES.botnoi[role];
+  if (!speaker) throw new Error(`Pick a Botnoi voice: --${role} <speaker id> or BOTNOI_${role.toUpperCase()}`);
+  const res = await fetch('https://api-voice.botnoi.ai/openapi/v1/generate_audio_v2', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json', 'Botnoi-Token': key},
+    body: JSON.stringify({
+      // Botnoi has no pause tags; a space reads as a short pause.
+      text: text.replace(/<[^>]+>/g, ' '),
+      speaker: String(speaker),
+      volume: 1,
+      speed: role === 'narrator' ? 1.05 : 1,
+      type_media: 'mp3',
+      save_file: true,
+      language: 'th',
+    }),
+  });
+  if (!res.ok) throw new Error(`Botnoi ${res.status}: ${await res.text()}`);
+  const type = res.headers.get('content-type') ?? '';
+  if (type.startsWith('audio')) {
+    fs.writeFileSync(out, Buffer.from(await res.arrayBuffer()));
+    return;
+  }
+  const body = (await res.json()) as {audio_url?: string; point?: number};
+  if (!body.audio_url) throw new Error(`No audio_url from Botnoi: ${JSON.stringify(body).slice(0, 500)}`);
+  const audio = await fetch(body.audio_url);
+  if (!audio.ok) throw new Error(`Botnoi audio download ${audio.status}: ${body.audio_url}`);
+  fs.writeFileSync(out, Buffer.from(await audio.arrayBuffer()));
+  if (body.point !== undefined) console.log(`  botnoi points left: ${body.point}`);
+}
+
 async function chirp(text: string, role: 'narrator' | 'asker', out: string) {
   const key = process.env.GOOGLE_TTS_API_KEY;
   if (!key) throw new Error('GOOGLE_TTS_API_KEY is not set');
@@ -171,7 +209,7 @@ const file = path.join(root, 'clips', id, 'clip.json');
 const clip = JSON.parse(fs.readFileSync(file, 'utf8'));
 fs.mkdirSync(path.join(root, 'public', 'clips', id, 'audio'), {recursive: true});
 opt.engine ??= process.env.GEMINI_API_KEY ? 'gemini' : process.env.AZURE_SPEECH_KEY ? 'azure' : 'edge';
-const engine = {gemini, edge, azure, chirp}[opt.engine as 'gemini' | 'edge' | 'azure' | 'chirp'];
+const engine = {gemini, botnoi, edge, azure, chirp}[opt.engine as 'gemini' | 'botnoi' | 'edge' | 'azure' | 'chirp'];
 if (!engine) throw new Error(`unknown engine ${opt.engine}`);
 console.log(`engine: ${opt.engine}`);
 
