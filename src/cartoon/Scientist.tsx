@@ -14,7 +14,11 @@ const COAT_SHADE = '#DCE3EE';
 const YELLOW = '#FFC629';
 const TROUSERS = '#2A3A5C';
 
-export type Pose = 'idle' | 'talk' | 'point' | 'think' | 'shock' | 'idea' | 'wave' | 'thumbs';
+export const POSES = [
+  'idle', 'talk', 'present', 'point', 'think', 'idea', 'shock', 'scared', 'happy', 'proud', 'thumbs',
+  'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh',
+] as const;
+export type Pose = (typeof POSES)[number];
 type Hand = 'open' | 'point' | 'fist' | 'thumb' | 'up';
 type ArmPose = {elbow: [number, number]; hand: [number, number]; type: Hand};
 
@@ -31,9 +35,22 @@ const ARMS: Record<Pose, {l: ArmPose; r: ArmPose}> = {
   idea: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [480, 545], hand: [488, 405], type: 'up'}},
   wave: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [486, 470], hand: [520, 330], type: 'open'}},
   thumbs: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [470, 600], hand: [410, 545], type: 'thumb'}},
+  present: {l: {elbow: [120, 590], hand: [70, 490], type: 'open'}, r: {elbow: [480, 590], hand: [530, 490], type: 'open'}},
+  scared: {l: {elbow: [176, 600], hand: [262, 470], type: 'fist'}, r: {elbow: [424, 600], hand: [338, 470], type: 'fist'}},
+  happy: {l: {elbow: [118, 440], hand: [120, 300], type: 'fist'}, r: {elbow: [482, 440], hand: [480, 300], type: 'fist'}},
+  proud: {l: {elbow: [112, 610], hand: [190, 690], type: 'fist'}, r: {elbow: [488, 610], hand: [410, 690], type: 'fist'}},
+  warn: {l: {elbow: [112, 610], hand: [190, 690], type: 'fist'}, r: {elbow: [490, 500], hand: [500, 360], type: 'up'}},
+  confused: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [520, 380], hand: [452, 210], type: 'open'}},
+  shrug: {l: {elbow: [132, 600], hand: [96, 520], type: 'open'}, r: {elbow: [468, 600], hand: [504, 520], type: 'open'}},
+  sad: {l: {elbow: [196, 630], hand: [220, 730], type: 'fist'}, r: {elbow: [404, 630], hand: [380, 730], type: 'fist'}},
+  angry: {l: {elbow: [140, 600], hand: [170, 520], type: 'fist'}, r: {elbow: [460, 600], hand: [430, 520], type: 'fist'}},
+  laugh: {l: {elbow: [170, 620], hand: [250, 640], type: 'fist'}, r: {elbow: [470, 520], hand: [500, 390], type: 'open'}},
 };
 
-type Face = {brows: number; browUp: number; eyes: number; look: [number, number]};
+type EyeType = 'normal' | 'happy' | 'squint' | 'sad';
+type MouthType = 'smile' | 'grin' | 'frown' | 'wavy' | 'o' | 'smirk' | 'flat';
+type Fx = 'sweat' | 'anger' | 'tears' | 'question' | 'sparkle' | 'none';
+type Face = {brows: number; browUp: number; eyes: number; look: [number, number]; eye?: EyeType; mouth?: MouthType; fx?: Fx};
 const FACES: Record<Pose, Face> = {
   idle: {brows: 0, browUp: 0, eyes: 1, look: [0, 0]},
   talk: {brows: -4, browUp: 4, eyes: 1, look: [4, 0]},
@@ -42,7 +59,17 @@ const FACES: Record<Pose, Face> = {
   shock: {brows: -14, browUp: 22, eyes: 1.25, look: [0, 0]},
   idea: {brows: -10, browUp: 16, eyes: 1.1, look: [6, -10]},
   wave: {brows: -6, browUp: 8, eyes: 1, look: [0, 2]},
-  thumbs: {brows: -6, browUp: 6, eyes: 1, look: [2, 0]},
+  thumbs: {brows: -6, browUp: 6, eyes: 1, look: [2, 0], mouth: 'grin'},
+  present: {brows: -8, browUp: 10, eyes: 1.05, look: [0, 0], mouth: 'grin'},
+  scared: {brows: -18, browUp: 18, eyes: 1.2, look: [-6, 0], mouth: 'wavy', fx: 'sweat'},
+  happy: {brows: -8, browUp: 14, eyes: 1, look: [0, 0], eye: 'happy', mouth: 'grin', fx: 'sparkle'},
+  proud: {brows: 4, browUp: 6, eyes: 1, look: [0, 0], eye: 'happy', mouth: 'smirk', fx: 'sparkle'},
+  warn: {brows: 16, browUp: 0, eyes: 1, look: [0, 0], eye: 'squint', mouth: 'flat', fx: 'anger'},
+  confused: {brows: 0, browUp: 10, eyes: 1, look: [8, -10], mouth: 'wavy', fx: 'question'},
+  shrug: {brows: -14, browUp: 14, eyes: 1, look: [0, 0], mouth: 'flat'},
+  sad: {brows: -18, browUp: 4, eyes: 0.95, look: [0, 8], eye: 'sad', mouth: 'frown', fx: 'tears'},
+  angry: {brows: 22, browUp: -4, eyes: 1, look: [0, 0], eye: 'squint', mouth: 'frown', fx: 'anger'},
+  laugh: {brows: -8, browUp: 12, eyes: 1, look: [0, 0], eye: 'happy', mouth: 'grin'},
 };
 
 const mix = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -85,7 +112,7 @@ const Arm: React.FC<{shoulder: [number, number]; a: ArmPose; wave: number; sleev
 };
 
 // Character designs that share one rig (poses, lip-flap, blink), so any of them drops into the clips.
-export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'bot', 'bulb', 'flask'] as const;
+export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'bot', 'bulb', 'flask'] as const;
 export const MAN_LOOKS = ['stache', 'bald', 'undercut', 'headlamp', 'engineer', 'smart'] as const;
 export const HUMAN_LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart'] as const;
 export type Look = (typeof LOOKS)[number];
@@ -111,7 +138,9 @@ export const Scientist: React.FC<{
     type: t > 0.5 ? a1.type : a0.type,
   });
   const l = arm(A0.l, A1.l, pose === 'shock' ? Math.sin(frame * 1.7) * 6 * Math.max(0, 1 - frame / 20) : 0);
-  const r = arm(A0.r, A1.r, gesture);
+  const wag = pose === 'warn' ? Math.sin(frame / 3) * 18 : 0;
+  const r0 = arm(A0.r, A1.r, gesture);
+  const r = pose === 'warn' ? {...r0, hand: [r0.hand[0] + wag, r0.hand[1]] as [number, number]} : r0;
   const F0 = FACES[from];
   const F1 = FACES[pose];
   const brows = mix(F0.brows, F1.brows, ease);
@@ -125,16 +154,40 @@ export const Scientist: React.FC<{
   const blink = pose !== 'shock' && frame % cycle >= cycle - 4 ? 0.12 : 1;
 
   // Breathing bob, a bounce on stressed syllables, and a little head tilt while talking.
-  const bob = Math.sin(frame / 12) * 4 - mouth * 6;
-  const tilt = Math.sin(frame / 17) * 2.5 * talking + (pose === 'think' ? -5 : 0);
-  const shake = pose === 'shock' ? Math.sin(frame * 2.1) * 5 * Math.max(0, 1 - frame / 18) : 0;
+  const bob =
+    Math.sin(frame / 12) * 4 - mouth * 6 +
+    (pose === 'happy' || pose === 'laugh' ? -Math.abs(Math.sin(frame / 5)) * 22 : 0) +
+    (pose === 'sad' ? 14 : 0);
+  const tilt = Math.sin(frame / 17) * 2.5 * talking + (pose === 'think' ? -5 : pose === 'confused' ? 8 : pose === 'sad' ? -4 : 0);
+  const shake =
+    pose === 'shock' ? Math.sin(frame * 2.1) * 5 * Math.max(0, 1 - frame / 18) : pose === 'scared' ? Math.sin(frame * 2.7) * 3 : pose === 'angry' ? Math.sin(frame * 3.1) * 2 : 0;
 
   const m = Math.max(0, Math.min(1, mouth));
+  const FX = t > 0.5 ? F1 : F0;
+  const mType: MouthType = FX.mouth ?? 'smile';
+  const eType: EyeType = FX.eye ?? 'normal';
+  const fx: Fx = FX.fx ?? 'none';
   const mouthEl =
-    pose === 'shock' && m < 0.15 ? (
+    (pose === 'shock' || mType === 'o') && m < 0.15 ? (
       <ellipse cx={300} cy={400} rx={20} ry={26} fill="#7A1F2B" stroke={INK} strokeWidth={8} />
     ) : m < 0.08 ? (
-      <path d="M252,388 Q300,430 348,388" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+      mType === 'grin' ? (
+        <g>
+          <path d="M246,384 Q300,388 354,384 Q346,446 300,448 Q254,446 246,384 Z" fill="#7A1F2B" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+          <path d="M256,388 Q300,392 344,388 L340,404 Q300,410 260,404 Z" fill="#fff" />
+          <ellipse cx={300} cy={432} rx={22} ry={9} fill="#E86A78" />
+        </g>
+      ) : mType === 'frown' ? (
+        <path d="M262,414 Q300,384 338,414" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+      ) : mType === 'wavy' ? (
+        <path d="M256,404 q11,-12 22,0 t22,0 t22,0 t22,0" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" />
+      ) : mType === 'flat' ? (
+        <path d="M268,402 L332,402" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+      ) : mType === 'smirk' ? (
+        <path d="M258,398 Q310,420 350,384" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+      ) : (
+        <path d="M252,388 Q300,430 348,388" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+      )
     ) : (
       <g>
         <path
@@ -151,6 +204,7 @@ export const Scientist: React.FC<{
 
   const glow = 0.5 + 0.5 * m;
   const isBot = design === 'bot';
+  const skinOf = ({lab: SKIN, prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', kid: SKIN, engineer: '#E2AE84', chang: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C', bulb: '#FFE27A', flask: '#EAF3FF'} as Record<string, string>)[design] ?? SKIN;
   const isFlask = design === 'flask';
 
   // Shared cartoon face (brows, eyes, cheeks, mouth) in head coordinates; each design adds its own extras.
@@ -159,10 +213,18 @@ export const Scientist: React.FC<{
       <rect x={206} y={222 - browUp} width={66} height={o.browH ?? 15} rx={(o.browH ?? 15) / 2} fill={o.brow ?? HAIR} stroke={o.brow && o.brow !== HAIR ? INK : 'none'} strokeWidth={4} transform={`rotate(${brows} 239 ${230 - browUp})`} />
       <rect x={328} y={222 - browUp} width={66} height={o.browH ?? 15} rx={(o.browH ?? 15) / 2} fill={o.brow ?? HAIR} stroke={o.brow && o.brow !== HAIR ? INK : 'none'} strokeWidth={4} transform={`rotate(${-brows} 361 ${230 - browUp})`} />
       {[240, 360].map((cx) => (
-        <g key={cx} transform={`translate(${cx} 302) scale(${eyeScale * (o.eyes ?? 1)} ${eyeScale * (o.eyes ?? 1) * blink})`}>
-          <ellipse rx={24} ry={28} fill="#fff" stroke={INK} strokeWidth={o.lashes ? 5 : 0} />
-          <circle cx={look[0] * 0.8} cy={look[1] * 0.8} r={pose === 'shock' ? 9 : 13} fill={INK} />
-          <circle cx={look[0] * 0.8 + 5} cy={look[1] * 0.8 - 6} r={4} fill="#fff" />
+        <g key={cx} transform={`translate(${cx} 302) scale(${eyeScale * (o.eyes ?? 1)} ${eyeScale * (o.eyes ?? 1) * (eType === 'happy' ? 1 : blink)})`}>
+          {eType === 'happy' ? (
+            <path d="M-22,8 Q0,-22 22,8" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+          ) : (
+            <>
+              <ellipse rx={24} ry={28} fill="#fff" stroke={INK} strokeWidth={o.lashes ? 5 : 0} />
+              <circle cx={look[0] * 0.8} cy={look[1] * 0.8} r={pose === 'shock' || pose === 'scared' ? 9 : 13} fill={INK} />
+              <circle cx={look[0] * 0.8 + 5} cy={look[1] * 0.8 - 6} r={4} fill="#fff" />
+              {eType === 'squint' && <path d="M-28,-30 L28,-30 L28,-6 Q0,-14 -28,-6 Z" fill={skinOf} />}
+              {eType === 'sad' && <path d={cx < 300 ? 'M-28,-32 L28,-32 L28,-24 Q0,-4 -28,-14 Z' : 'M-28,-32 L28,-32 L28,-14 Q0,-4 -28,-24 Z'} fill={skinOf} />}
+            </>
+          )}
           {o.lashes && (
             <path d={cx < 300 ? 'M-22,-16 L-36,-26 M-14,-24 L-22,-38' : 'M22,-16 L36,-26 M14,-24 L22,-38'} stroke={INK} strokeWidth={5} strokeLinecap="round" />
           )}
@@ -296,6 +358,7 @@ export const Scientist: React.FC<{
       );
       break;
     case 'engineer':
+    case 'chang':
       head = (
         <>
           {skinHead('#E2AE84', 148)}
@@ -306,7 +369,7 @@ export const Scientist: React.FC<{
           <path d="M240,104 L216,150 L232,150 L222,186 L256,138 L240,138 L252,104 Z" fill={INK} />
           {face({browH: 20})}
           {nose}
-          <path d="M300,360 Q250,340 214,368 Q226,384 250,380 Q280,384 300,372 Q320,384 350,380 Q374,384 386,368 Q350,340 300,360 Z" fill={HAIR} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <path transform="translate(0 -14)" d="M300,360 Q250,340 214,368 Q226,384 250,380 Q280,384 300,372 Q320,384 350,380 Q374,384 386,368 Q350,340 300,360 Z" fill={HAIR} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
         </>
       );
       break;
@@ -478,7 +541,7 @@ export const Scientist: React.FC<{
           <circle r={12} fill={YELLOW} stroke={INK} strokeWidth={5} />
         </g>
       )}
-      {design !== 'bulb' && <rect x={274} y={420} width={52} height={56} fill={isBot ? '#9FB0C8' : ({girl: '#EBBE97', auntie: '#D9AE8B', curly: '#9E6A48', smart: '#DDB08C', stache: '#D6A27A', bald: '#C9936B', undercut: '#DDAE88', headlamp: '#D3A07A'} as Record<string, string>)[design] ?? SKIN_SHADE} stroke={INK} strokeWidth={7} />}
+      {design !== 'bulb' && <rect x={274} y={420} width={52} height={56} fill={isBot ? '#9FB0C8' : ({girl: '#EBBE97', auntie: '#D9AE8B', chang: '#D09A70', curly: '#9E6A48', smart: '#DDB08C', stache: '#D6A27A', bald: '#C9936B', undercut: '#DDAE88', headlamp: '#D3A07A'} as Record<string, string>)[design] ?? SKIN_SHADE} stroke={INK} strokeWidth={7} />}
     </>
   );
 
@@ -512,7 +575,7 @@ export const Scientist: React.FC<{
   );
   const sleeve = isFlask ? INK : design === 'engineer' ? TROUSERS : COAT;
   const armW = isFlask ? 26 : 58;
-  const hand = isBot ? '#C9D4E5' : isFlask || design === 'bulb' ? '#FFFFFF' : ({prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', engineer: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C'} as Record<string, string>)[design];
+  const hand = isBot ? '#C9D4E5' : isFlask || design === 'bulb' ? '#FFFFFF' : ({prof: '#F3C9A2', girl: '#F9D3B0', auntie: '#EBC3A0', engineer: '#E2AE84', chang: '#E2AE84', curly: '#B9805A', smart: '#F1C8A4', stache: '#E8B78F', bald: '#DDA77E', undercut: '#F0C29C', headlamp: '#E6B48C'} as Record<string, string>)[design];
 
   return (
     <svg viewBox="0 0 600 900" width="100%" height="100%" style={{overflow: 'visible'}}>
@@ -536,6 +599,35 @@ export const Scientist: React.FC<{
         <g transform={`rotate(${tilt} 300 ${isFlask ? 700 : 420})`}>{head}</g>
         <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={sleeve} width={armW} hand={hand} />
         <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={sleeve} width={armW} hand={hand} />
+        {fx === 'sweat' && (
+          <path transform={`translate(452 ${200 + (frame % 30)})`} d="M0,-26 Q18,0 12,12 Q0,26 -12,12 Q-18,0 0,-26 Z" fill="#7FD3FF" stroke={INK} strokeWidth={5} />
+        )}
+        {fx === 'tears' && (
+          <g fill="#7FD3FF" stroke={INK} strokeWidth={4}>
+            {[214, 386].map((x) => (
+              <path key={x} transform={`translate(${x} ${336 + ((frame * 2) % 50)})`} d="M0,-16 Q12,0 8,8 Q0,16 -8,8 Q-12,0 0,-16 Z" />
+            ))}
+          </g>
+        )}
+        {fx === 'anger' && (
+          <g transform={`translate(440 186) scale(${1 + 0.12 * Math.sin(frame / 2)})`} stroke="#FF5C5C" strokeWidth={10} strokeLinecap="round" fill="none">
+            <path d="M-26,-8 Q-10,-8 -8,-26 M26,-8 Q10,-8 8,-26 M-26,8 Q-10,8 -8,26 M26,8 Q10,8 8,26" />
+          </g>
+        )}
+        {fx === 'question' && (
+          <text x={480} y={150 + Math.sin(frame / 6) * 6} fontSize={110} fontWeight={800} fill={YELLOW} stroke={INK} strokeWidth={6} paintOrder="stroke" fontFamily="sans-serif">?</text>
+        )}
+        {fx === 'sparkle' &&
+          [[110, 170, 0], [500, 140, 2], [520, 330, 4]].map(([x, y, ph], i) => (
+            <path
+              key={i}
+              transform={`translate(${x} ${y}) scale(${0.6 + 0.4 * Math.abs(Math.sin(frame / 6 + ph))})`}
+              d="M0,-30 Q4.8,-4.8 30,0 Q4.8,4.8 0,30 Q-4.8,4.8 -30,0 Q-4.8,-4.8 0,-30Z"
+              fill={YELLOW}
+              stroke={INK}
+              strokeWidth={4}
+            />
+          ))}
         {pose === 'shock' && frame < 30 && (
           <g stroke={YELLOW} strokeWidth={10} strokeLinecap="round" opacity={1 - frame / 30}>
             <line x1={90} y1={180} x2={50} y2={150} />

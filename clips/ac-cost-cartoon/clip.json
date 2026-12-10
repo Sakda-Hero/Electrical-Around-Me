@@ -9,7 +9,7 @@
       "type": "hook",
       "big": "฿???",
       "sub": "แอร์ 9,500 BTU เปิดทุกคืน",
-      "pose": "think",
+      "pose": "confused",
       "narration": "แอร์ 9,500 บีทียู เปิดทุกคืน คืนละ 8 ชั่วโมง เดือนนึงจ่ายค่าไฟเท่าไหร่กันนะ",
       "audio": "clips/ac-cost-cartoon/audio/s1-1796914927676.mp3",
       "duration": 5.97
@@ -18,7 +18,7 @@
       "type": "media",
       "need": "ห้องนอนตอนกลางคืน แอร์ติดผนังเปิดอยู่",
       "art": "ac-bedroom",
-      "pose": "talk",
+      "pose": "present",
       "narration": "มาทดลองคิดกับผมครับ ไม่ยากเลย",
       "audio": "clips/ac-cost-cartoon/audio/s2-1796912971678.mp3",
       "duration": 2.57,
@@ -81,7 +81,7 @@
     },
     {
       "type": "calc",
-      "pose": "talk",
+      "pose": "idea",
       "lines": [
         "9,500 BTU ÷ SEER 17.20",
         "≈ 552 วัตต์",
@@ -117,7 +117,7 @@
     {
       "type": "list",
       "title": "สูตรลดค่าไฟ",
-      "pose": "idea",
+      "pose": "proud",
       "items": [
         "ตั้ง 26–27 องศา",
         "ล้างแผ่นกรองทุก 2 สัปดาห์",
@@ -160,5 +160,6 @@
     "#ค่าไฟ",
     "#แอร์",
     "#ประหยัดไฟ"
-  ]
+  ],
+  "host": "chang"
 }
