@@ -124,7 +124,7 @@ export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly
 export const MAN_LOOKS = ['stache', 'bald', 'undercut', 'headlamp', 'engineer', 'smart'] as const;
 export const HUMAN_LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart'] as const;
 export type Look = (typeof LOOKS)[number];
-export const HAIRS = ['fringe', 'spiky', 'curtain', 'sidepart', 'curly', 'buzz'] as const;
+export const HAIRS = ['fringe', 'spiky', 'curtain', 'sidepart', 'curly', 'buzz', 'comma', 'twoblock', 'anime', 'quiff', 'wavy', 'messy'] as const;
 export type Hair = (typeof HAIRS)[number];
 export const OUTFITS = ['vest', 'polo', 'coverall', 'jacket'] as const;
 export type Outfit = (typeof OUTFITS)[number];
@@ -730,15 +730,27 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   const HAIRC = young ? '#231A22' : C_HAIR;
 
   // ---- head ----
+  // the young engineer wears a white hard hat with a yellow bolt; the uncle a yellow one with a navy bolt
+  const HAT = young ? '#F8FAFD' : C_YEL;
   const hat = (shift = 0, peak = false) => (
     <>
-      <path d={`M150,200 Q148,60 ${300 + shift / 2},54 Q452,60 450,200 Z`} fill={C_YEL} {...s8} />
-      <path d="M190,128 Q214,84 262,70" fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6} />
-      <path d={`M${318 + shift},72 L${276 + shift},136 L${300 + shift},136 L${284 + shift},186 L${336 + shift},116 L${310 + shift},116 L${330 + shift},72 Z`} fill={C_NAVY} />
-      {peak ? (
-        <path d="M120,186 L470,186 Q540,190 548,206 Q540,216 470,216 L120,216 Q108,201 120,186 Z" fill={C_YEL} {...s8} />
+      <path d={`M150,200 Q148,60 ${300 + shift / 2},54 Q452,60 450,200 Z`} fill={HAT} {...s8} />
+      {young ? (
+        <path d="M404,92 Q440,130 442,192" fill="none" stroke="#D5DDE9" strokeWidth={16} strokeLinecap="round" />
       ) : (
-        <rect x={116 + shift / 3} y={184} width={368} height={30} rx={15} fill={C_YEL} {...s8} />
+        <path d="M190,128 Q214,84 262,70" fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6} />
+      )}
+      <path
+        d={`M${318 + shift},72 L${276 + shift},136 L${300 + shift},136 L${284 + shift},186 L${336 + shift},116 L${310 + shift},116 L${330 + shift},72 Z`}
+        fill={young ? C_YEL : C_NAVY}
+        stroke={young ? INK : 'none'}
+        strokeWidth={5}
+        strokeLinejoin="round"
+      />
+      {peak ? (
+        <path d="M120,186 L470,186 Q540,190 548,206 Q540,216 470,216 L120,216 Q108,201 120,186 Z" fill={HAT} {...s8} />
+      ) : (
+        <rect x={116 + shift / 3} y={184} width={368} height={30} rx={15} fill={HAT} {...s8} />
       )}
     </>
   );
@@ -765,6 +777,12 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
     sidepart: 'M150,190 L452,190 Q470,230 450,256 Q420,214 360,216 Q290,222 240,262 Q206,290 172,300 Q190,268 186,250 Q160,262 150,190 Z',
     curly: 'M150,190 L452,190 L452,222 A22,22 0 0 1 416,240 A22,22 0 0 1 376,238 A22,22 0 0 1 338,238 A22,22 0 0 1 300,240 A22,22 0 0 1 262,238 A22,22 0 0 1 224,240 A22,22 0 0 1 186,240 A22,22 0 0 1 150,222 Z',
     buzz: 'M156,190 L446,190 Q448,210 430,216 Q300,204 170,216 Q154,210 156,190 Z',
+    comma: 'M150,190 L452,190 Q460,226 440,240 Q428,212 396,210 Q340,208 300,224 Q252,244 226,266 Q208,282 216,298 Q186,294 184,272 Q182,252 198,240 Q170,240 160,262 Q144,232 150,190 Z',
+    twoblock: 'M154,190 L446,190 L448,232 L424,214 L410,236 L384,212 L364,232 L338,210 L314,234 L290,210 L266,232 L242,210 L218,232 L196,212 L172,234 L152,224 Z',
+    anime: 'M148,190 L452,190 L458,300 L438,252 L426,226 L406,252 L392,212 L366,244 L350,210 L318,266 L306,212 L282,242 L262,210 L238,246 L222,214 L196,252 L176,230 L164,300 L144,240 Z',
+    quiff: 'M156,190 L444,190 Q448,208 428,212 Q380,200 330,208 Q300,196 274,206 Q222,216 176,214 Q156,208 156,190 Z',
+    wavy: 'M150,190 L452,190 Q462,232 432,252 Q422,222 382,222 Q342,222 318,242 Q306,222 300,212 Q294,222 282,242 Q258,222 218,222 Q178,222 168,252 Q138,232 150,190 Z',
+    messy: 'M148,190 L452,190 L458,238 L434,218 L428,248 L402,214 L388,240 L360,214 L344,246 L326,212 L300,238 L284,212 L258,248 L242,214 L214,242 L204,218 L176,254 L168,226 L146,240 Z',
   };
   const HAIR_BACK: Partial<Record<Hair, React.ReactNode>> = {
     spiky: (
@@ -780,6 +798,36 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       </>
     ),
     sidepart: <path d="M450,190 Q486,260 462,318 L420,300 Q432,240 416,196 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />,
+    comma: (
+      <>
+        <path d="M150,196 Q132,250 150,292 L174,282 Q164,240 178,198 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M450,196 Q468,250 450,292 L426,282 Q436,240 422,198 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      </>
+    ),
+    twoblock: (
+      <>
+        <path d="M152,200 Q138,252 152,290 L176,282 Q168,240 178,204 Z" fill="#6B5D6B" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M448,200 Q462,252 448,290 L424,282 Q432,240 422,204 Z" fill="#6B5D6B" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      </>
+    ),
+    quiff: (
+      <>
+        <path d="M152,198 Q138,248 152,286 L174,278 Q166,240 176,202 Z" fill="#6B5D6B" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M448,198 Q462,248 448,286 L426,278 Q434,240 424,202 Z" fill="#6B5D6B" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      </>
+    ),
+    wavy: (
+      <>
+        <path d="M148,192 Q108,262 134,312 Q112,352 150,394 L196,356 Q180,300 190,260 Q176,226 184,196 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M452,192 Q492,262 466,312 Q488,352 450,394 L404,356 Q420,300 410,260 Q424,226 416,196 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      </>
+    ),
+    messy: (
+      <>
+        <path d="M154,196 L112,214 L144,236 L108,262 L156,272 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M446,196 L488,214 L456,236 L492,262 L444,272 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      </>
+    ),
     curly: (
       <>
         {[[136, 214], [118, 256], [126, 300], [464, 214], [482, 256], [474, 300]].map(([x, y]) => (
@@ -788,11 +836,17 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       </>
     ),
   };
-  const fringe = <path d={HAIR_D[hair]} fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />;
+  const fringe = (
+    <g>
+      <path d={HAIR_D[hair]} fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      {young && hair !== 'buzz' && hair !== 'quiff' && <path d="M330,200 Q370,198 404,204" fill="none" stroke="#5B4A5A" strokeWidth={7} strokeLinecap="round" />}
+      {hair === 'quiff' && <path d="M300,204 Q276,232 292,262 Q296,238 318,212 Z" fill={HAIRC} stroke={INK} strokeWidth={5} strokeLinejoin="round" />}
+    </g>
+  );
   const backHair = young ? HAIR_BACK[hair] ?? null : null;
   const features = young ? (
     <>
-      {face({browH: 16, eyes: 1.22, cheeks: false})}
+      {face({brow: '#2E2230', browH: 16, eyes: 1.22, cheeks: false})}
       <ellipse cx={196} cy={366} rx={26} ry={14} fill={C_CHEEK} opacity={0.45} />
       <ellipse cx={404} cy={366} rx={26} ry={14} fill={C_CHEEK} opacity={0.45} />
       <path d="M302,318 Q316,340 296,346" fill="none" stroke={SH} strokeWidth={8} strokeLinecap="round" />
@@ -819,7 +873,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
         {young && (
           <path d="M196,190 L446,190 Q454,222 432,228 Q410,212 380,214 Q340,216 310,232 Q280,214 250,226 Q220,240 208,262 Q190,236 196,190 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
         )}
-        <Pencil x={280} y={258} rot={152} />
+        {!young && <Pencil x={280} y={258} rot={152} />}
         {ear(276)}
         <rect x={360} y={222 - browUp} width={60} height={20} rx={10} fill={HAIRC} transform={`rotate(${-brows} 390 ${232 - browUp})`} />
         <g transform={`translate(394 302) scale(${eyeScale * 1.1} ${eyeScale * 1.1 * blink})`}>
@@ -838,7 +892,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   } else if (tq) {
     head = (
       <>
-        <Pencil x={146} y={262} rot={-118} />
+        {!young && <Pencil x={146} y={262} rot={-118} />}
         {ear(166)}
         {backHair}
         {young ? <path d={JAW} transform="translate(8 0)" fill={SK} {...s8} /> : <ellipse cx={306} cy={302} rx={152} ry={148} fill={SK} {...s8} />}
@@ -852,7 +906,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   } else {
     head = (
       <>
-        <Pencil x={132} y={262} rot={-118} />
+        {!young && <Pencil x={132} y={262} rot={-118} />}
         {ear(150)}
         {ear(450)}
         {backHair}
