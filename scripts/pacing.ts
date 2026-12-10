@@ -16,6 +16,7 @@
 // Only jargon the viewer is learning, not everyday words like ค่าไฟ (a beat there sounds choppy).
 export const TERMS = [
   'กำลังไฟเฉลี่ย', 'หน่วยต่อคืน', 'กิโลวัตต์ชั่วโมง', 'ค่า SEER', 'SEER', 'ฉลากเบอร์ 5', 'ค่าเอฟที', 'อินเวอร์เตอร์',
+  'หน่วยต่อปี', 'เครื่องตัดไฟรั่ว', 'มิเตอร์ TOU', 'ขั้นบันได', 'เกินพิกัด', 'ลัดวงจร', 'ปลั๊กวัดไฟ', 'กระแสสูงสุด',
 ];
 
 export const GAP = {word: 0.12, term: 0.28, short: 0.4, long: 0.7, scene: 0.35};
@@ -27,7 +28,8 @@ export type Phrase = {text: string; slow: boolean; gapAfter: number};
 const esc = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const TERM_RE = new RegExp(`(${[...TERMS].sort((a, b) => b.length - a.length).map(esc).join('|')})`, 'g');
 // unit words that belong to the number before them
-const UNITS = ['บีทียู', 'กิโลวัตต์', 'วัตต์', 'ชั่วโมง', 'ชม.', 'หน่วย', 'บาท', 'คืน', 'องศา', 'เปอร์เซ็นต์', 'ตัว', 'ปี', 'เดือน', 'วัน', 'kW', 'BTU', 'W'];
+const UNITS = ['บีทียู', 'กิโลวัตต์', 'วัตต์', 'ชั่วโมง', 'ชม.', 'หน่วย', 'บาท', 'คืน', 'องศา', 'เปอร์เซ็นต์', 'ตัว', 'ปี', 'เดือน', 'วัน', 'kW', 'BTU', 'W',
+  'แอมป์', 'โวลต์', 'มิลลิแอมป์', 'กิโลเมตร', 'กิโล', 'ลิตร', 'ครั้ง', 'นาที', 'วินาที', 'สตางค์', 'เท่า', 'นิ้ว', 'A', 'V', 'mA'];
 const NBSP = '\u00a0';
 const isNum = (w: string) => /^[\d,.]+$/.test(w) || /^\d/.test(w);
 const hasTerm = (w: string) => TERMS.some((t) => w.includes(t));
