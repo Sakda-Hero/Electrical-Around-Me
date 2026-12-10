@@ -1,7 +1,11 @@
 // Thai voiceover for a clip, one audio file per scene.
-//   npx tsx scripts/tts.ts <clipId> [--engine azure|gemini|chirp] [--narrator NAME] [--asker NAME]
+//   npx tsx scripts/tts.ts <clipId> [--engine gemini|edge|azure|chirp] [--narrator NAME] [--asker NAME]
 //
-// azure (default): Azure AI Speech neural voices, Thai female asker (Premwadee) and male narrator (Niwat).
+// Without --engine: gemini if GEMINI_API_KEY is set, else azure if AZURE_SPEECH_KEY is set, else edge.
+// gemini: see below. Free tier in Google AI Studio (no card), Thai supported on gemini-3.8-flash-tts.
+// edge: the Azure Thai neural voices through Microsoft Edge's read-aloud service, no key. Unofficial and
+//   can stop working without notice; needs the `edge-tts` CLI (pip install edge-tts) and speech.platform.bing.com.
+// azure: Azure AI Speech neural voices, Thai female asker (Premwadee) and male narrator (Niwat).
 //   Needs AZURE_SPEECH_KEY and AZURE_SPEECH_REGION (e.g. southeastasia). Free tier F0: 0.5M characters/month.
 // gemini: Gemini 3.8 Flash TTS with a style direction, so the voice sounds like a person
 //   talking rather than reading. Needs GEMINI_API_KEY (Google AI Studio). ~$0.01 per 30 s clip.
@@ -19,14 +23,14 @@ const root = path.resolve(import.meta.dirname, '..');
 const {values: opt, positionals} = parseArgs({
   allowPositionals: true,
   options: {
-    engine: {type: 'string', default: 'azure'},
+    engine: {type: 'string'},
     narrator: {type: 'string'},
     asker: {type: 'string'},
   },
 });
 const id = positionals[0];
 if (!id) {
-  console.error('usage: npx tsx scripts/tts.ts <clipId> [--engine azure|gemini|chirp] [--narrator NAME] [--asker NAME]');
+  console.error('usage: npx tsx scripts/tts.ts <clipId> [--engine gemini|edge|azure|chirp] [--narrator NAME] [--asker NAME]');
   process.exit(1);
 }
 
@@ -42,6 +46,7 @@ const STYLE = {
 };
 
 const VOICES = {
+  edge: {narrator: opt.narrator ?? 'th-TH-NiwatNeural', asker: opt.asker ?? 'th-TH-PremwadeeNeural'},
   azure: {narrator: opt.narrator ?? 'th-TH-NiwatNeural', asker: opt.asker ?? 'th-TH-PremwadeeNeural'},
   gemini: {narrator: opt.narrator ?? 'Charon', asker: opt.asker ?? 'Kore'},
   chirp: {narrator: opt.narrator ?? 'th-TH-Chirp3-HD-Charon', asker: opt.asker ?? 'th-TH-Chirp3-HD-Kore'},
@@ -121,6 +126,19 @@ async function azure(text: string, role: 'narrator' | 'asker', out: string) {
   fs.writeFileSync(out, Buffer.from(await res.arrayBuffer()));
 }
 
+// Edge read-aloud takes plain text only (no SSML), so pause tags become a comma.
+async function edge(text: string, role: 'narrator' | 'asker', out: string) {
+  // edge-tts takes pitch in Hz, not percent.
+  const pitch = role === 'asker' ? '+5Hz' : '+0Hz';
+  execFileSync('edge-tts', [
+    '--voice', VOICES.edge[role],
+    `--rate=${PROSODY[role].rate}`,
+    `--pitch=${pitch}`,
+    '--text', text.replace(/<[^>]+>/g, ', '),
+    '--write-media', out,
+  ]);
+}
+
 async function chirp(text: string, role: 'narrator' | 'asker', out: string) {
   const key = process.env.GOOGLE_TTS_API_KEY;
   if (!key) throw new Error('GOOGLE_TTS_API_KEY is not set');
@@ -142,8 +160,10 @@ async function chirp(text: string, role: 'narrator' | 'asker', out: string) {
 const file = path.join(root, 'clips', id, 'clip.json');
 const clip = JSON.parse(fs.readFileSync(file, 'utf8'));
 fs.mkdirSync(path.join(root, 'public', 'clips', id, 'audio'), {recursive: true});
-const engine = {azure, gemini, chirp}[opt.engine as 'azure' | 'gemini' | 'chirp'];
+opt.engine ??= process.env.GEMINI_API_KEY ? 'gemini' : process.env.AZURE_SPEECH_KEY ? 'azure' : 'edge';
+const engine = {gemini, edge, azure, chirp}[opt.engine as 'gemini' | 'edge' | 'azure' | 'chirp'];
 if (!engine) throw new Error(`unknown engine ${opt.engine}`);
+console.log(`engine: ${opt.engine}`);
 
 let chars = 0;
 for (const [i, scene] of clip.scenes.entries()) {
