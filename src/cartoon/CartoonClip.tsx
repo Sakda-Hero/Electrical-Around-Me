@@ -143,7 +143,7 @@ const Logo: React.FC<{size: number}> = ({size}) => (
 // Thai marks above/below a consonant take no width; count only the letters that do.
 const baseLen = (t: string) => t.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g, '').length;
 // Big hook text: as large as fits in at most two lines on the board.
-const hookSize = (t: string) => Math.max(90, Math.min(230, Math.floor((2 * 860) / (baseLen(t) * 0.62)), Math.floor(860 / (Math.max(...t.split(' ').map(baseLen)) * 0.6))));
+const hookSize = (t: string) => Math.max(90, Math.min(230, Math.floor((2 * 860) / (baseLen(t) * 0.75)), Math.floor(860 / (Math.max(...t.split(' ').map(baseLen)) * 0.75))));
 
 const Hook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
   const f = useCurrentFrame();
@@ -372,7 +372,7 @@ const List: React.FC<{s: Extract<Scene, {type: 'list'}>; dur: number}> = ({s, du
   })();
   const at = (i: number) => itemTimes[i];
   // shrink items so the longest fits beside the checkbox (760px of text room)
-  const itemSize = Math.max(38, Math.min(60, Math.floor(760 / (Math.max(...s.items.map(baseLen)) * 0.58))));
+  const itemSize = Math.max(32, Math.min(60, Math.floor(760 / (Math.max(...s.items.map(baseLen)) * 0.72))));
   return (
     <div style={{width: 860}}>
       {s.items.map((_, i) => <Sfx key={`t${i}`} name="tick" at={at(i) + 8} volume={0.3} />)}
