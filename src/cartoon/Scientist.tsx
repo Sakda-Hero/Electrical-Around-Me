@@ -18,8 +18,17 @@ export const POSES = [
   'idle', 'talk', 'present', 'point', 'think', 'idea', 'shock', 'scared', 'happy', 'proud', 'thumbs',
   'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh', 'worried', 'holdBulb', 'holdPlug', 'chart',
   'curious', 'surprised', 'pointUp', 'presentSide', 'holdMeter', 'facepalm', 'screwdriver', 'pliers',
+  // work scenes drawn only for the 'changfai' picture character; the drawn hosts use RIG_ALIAS
+  'ladder', 'fixLight', 'cutWire', 'fixLamp', 'panel', 'panelCheck', 'panelFix', 'socket', 'carryLadder', 'toolbox', 'cables',
 ] as const;
 export type Pose = (typeof POSES)[number];
+// closest drawn pose for the work-scene poses
+type WorkPose = 'ladder' | 'fixLight' | 'cutWire' | 'fixLamp' | 'panel' | 'panelCheck' | 'panelFix' | 'socket' | 'carryLadder' | 'toolbox' | 'cables';
+type RigPose = Exclude<Pose, WorkPose>;
+const RIG_ALIAS: Record<WorkPose, RigPose> = {
+  ladder: 'pointUp', fixLight: 'holdBulb', cutWire: 'pliers', fixLamp: 'holdBulb', panel: 'holdMeter', panelCheck: 'holdMeter',
+  panelFix: 'screwdriver', socket: 'screwdriver', carryLadder: 'thumbs', toolbox: 'wave', cables: 'holdPlug',
+};
 type Hand = 'open' | 'point' | 'fist' | 'thumb' | 'up';
 type ArmPose = {elbow: [number, number]; hand: [number, number]; type: Hand};
 
@@ -27,7 +36,7 @@ type ArmPose = {elbow: [number, number]; hand: [number, number]; type: Hand};
 const L_SHOULDER: [number, number] = [210, 500];
 const R_SHOULDER: [number, number] = [390, 500];
 
-const ARMS: Record<Pose, {l: ArmPose; r: ArmPose}> = {
+const ARMS: Record<RigPose, {l: ArmPose; r: ArmPose}> = {
   idle: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [420, 615], hand: [404, 712], type: 'fist'}},
   talk: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [478, 585], hand: [520, 470], type: 'open'}},
   point: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [478, 450], hand: [548, 345], type: 'point'}},
@@ -65,7 +74,7 @@ export type EyeStyle = 'round' | 'anime' | 'cool';
 type MouthType = 'smile' | 'grin' | 'frown' | 'wavy' | 'o' | 'smirk' | 'flat';
 type Fx = 'sweat' | 'anger' | 'tears' | 'question' | 'sparkle' | 'none';
 type Face = {brows: number; browUp: number; eyes: number; look: [number, number]; eye?: EyeType; mouth?: MouthType; fx?: Fx};
-const FACES: Record<Pose, Face> = {
+const FACES: Record<RigPose, Face> = {
   idle: {brows: 0, browUp: 0, eyes: 1, look: [0, 0]},
   talk: {brows: -4, browUp: 4, eyes: 1, look: [4, 0]},
   point: {brows: -6, browUp: 6, eyes: 1, look: [10, -8]},
@@ -192,7 +201,9 @@ export const Scientist: React.FC<{
   ystyle?: YoungStyle; // young engineer only
   viseme?: Viseme; // force a lip-sync mouth shape (character sheet)
   blinkAt?: number; // force the eyelids: 1 open .. 0.1 closed (character sheet)
-}> = ({look: lookIn = 'lab', pose, frame, fps, mouth, from = 'idle', view = 'front', hair: hairIn, outfit: outfitIn, ystyle: ysIn, viseme, blinkAt}) => {
+}> = ({look: lookIn = 'lab', pose: poseIn, frame, fps, mouth, from: fromIn = 'idle', view = 'front', hair: hairIn, outfit: outfitIn, ystyle: ysIn, viseme, blinkAt}) => {
+  const pose: RigPose = (RIG_ALIAS as Record<string, RigPose>)[poseIn] ?? (poseIn as RigPose);
+  const from: RigPose = (RIG_ALIAS as Record<string, RigPose>)[fromIn] ?? (fromIn as RigPose);
   // "FaiLab Engineer": the channel mascot, the young engineer with the spec's fixed look.
   const fl = lookIn === 'failab';
   const cf = lookIn === 'changfai';

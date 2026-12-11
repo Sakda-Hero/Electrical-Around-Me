@@ -5,6 +5,7 @@ import {loadFont} from '@remotion/fonts';
 import {ClipSpec, Scene} from '../schema';
 import {INK, Look, Pose, Scientist} from './Scientist';
 import {Art, ArtKey} from './Art';
+import {SpriteHost} from './SpriteHost';
 
 // Cartoon template for the FaiLab (ไฟแลบ) channel: a cartoon scientist presents every clip in his lab.
 // Layout (1080x1920): the lab board holds the visual (top), the scientist stands bottom-left, and the
@@ -567,6 +568,8 @@ const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number}> = ({s, prev, mou
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const H = host === 'chibi' || host === 'young' || host === 'failab' || host === 'changfai' ? HOST_CHIBI : HOST;
+  if (host === 'changfai')
+    return <SpriteHost pose={poseOf(s)} from={prev ? poseOf(prev) : undefined} frame={f} mouth={mouth} left={H.x + 20} bottom={H.y + (H.w * 900) / 600 - 14} />;
   return (
     <div style={{position: 'absolute', left: H.x, top: H.y, width: H.w, height: (H.w * 900) / 600}}>
       <Scientist look={host} pose={poseOf(s)} from={prev ? poseOf(prev) : 'idle'} frame={f} fps={fps} mouth={mouth} />

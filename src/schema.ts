@@ -6,7 +6,7 @@ import {z} from 'zod/v4';
 const base = {
   narration: z.string(),
   // Cartoon template only: what the scientist host does in this scene (defaults per scene type).
-  pose: z.enum(['idle', 'talk', 'present', 'point', 'think', 'idea', 'shock', 'scared', 'happy', 'proud', 'thumbs', 'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh', 'worried', 'holdBulb', 'holdPlug', 'chart', 'curious', 'surprised', 'pointUp', 'presentSide', 'holdMeter', 'facepalm', 'screwdriver', 'pliers']).optional(),
+  pose: z.enum(['idle', 'talk', 'present', 'point', 'think', 'idea', 'shock', 'scared', 'happy', 'proud', 'thumbs', 'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh', 'worried', 'holdBulb', 'holdPlug', 'chart', 'curious', 'surprised', 'pointUp', 'presentSide', 'holdMeter', 'facepalm', 'screwdriver', 'pliers', 'ladder', 'fixLight', 'cutWire', 'fixLamp', 'panel', 'panelCheck', 'panelFix', 'socket', 'carryLadder', 'toolbox', 'cables']).optional(),
   // Two voices hold attention better than one on simple messages: the "asker" voices hooks and myths,
   // the "narrator" explains. Calculation-heavy scenes should stay with one narrator.
   voice: z.enum(['narrator', 'asker']).default('narrator'),
