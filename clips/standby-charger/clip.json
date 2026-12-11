@@ -18,26 +18,7 @@
       "bg": {
         "src": "clips/standby-charger/bg-s1-4715347.jpg",
         "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
-      },
-      "audio": "clips/standby-charger/audio/s1-1796958884892.fix.mp3",
-      "cues": [
-        {
-          "text": "หัวชาร์จมือถือ",
-          "start": 0,
-          "end": 1.21
-        },
-        {
-          "text": "เสียบคาปลั๊กไว้ทั้งวัน",
-          "start": 1.21,
-          "end": 2.68
-        },
-        {
-          "text": "ค่าไฟพุ่ง จริงหรือมั่ว",
-          "start": 2.68,
-          "end": 4.51
-        }
-      ],
-      "duration": 4.86
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> คำตอบคือ มั่ว",
@@ -55,21 +36,7 @@
       },
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "เสียบที่ชาร์จทิ้งไว้ ค่าไฟพุ่ง",
-      "audio": "clips/standby-charger/audio/s2-1796958885674.fix.mp3",
-      "cues": [
-        {
-          "text": "ไฟแลบมาแล้วครับ",
-          "start": 0,
-          "end": 1.49
-        },
-        {
-          "text": "คำตอบคือ มั่ว",
-          "start": 1.49,
-          "end": 2.98
-        }
-      ],
-      "duration": 3.33
+      "sub": "เสียบที่ชาร์จทิ้งไว้ ค่าไฟพุ่ง"
     },
     {
       "type": "myth",
@@ -87,26 +54,7 @@
       "photo": {
         "src": "clips/standby-charger/ph-s2-3509490.jpg",
         "credit": "ReadyElements / Pixabay https://pixabay.com/photos/two-pin-two-pin-plug-accessories-3509490/"
-      },
-      "audio": "clips/standby-charger/audio/s3-1796958886710.mp3",
-      "cues": [
-        {
-          "text": "ตอนไม่ได้ต่อมือถือ",
-          "start": 0,
-          "end": 1.56
-        },
-        {
-          "text": "หัวชาร์จดีๆ กินไฟ",
-          "start": 1.56,
-          "end": 2.54
-        },
-        {
-          "text": "ไม่ถึงครึ่งวัตต์",
-          "start": 2.54,
-          "end": 3.86
-        }
-      ],
-      "duration": 4.21
+      }
     },
     {
       "type": "calc",
@@ -121,36 +69,7 @@
       "bg": {
         "src": "clips/standby-charger/bg-s3-5084284.jpg",
         "credit": "foto-retusz / Pixabay https://pixabay.com/photos/clock-time-watch-business-minutes-5084284/"
-      },
-      "audio": "clips/standby-charger/audio/s4-1796958887688.fix.mp3",
-      "cues": [
-        {
-          "text": "คิดแบบเผื่อสุดๆ",
-          "start": 0,
-          "end": 1.51
-        },
-        {
-          "text": "0.5 วัตต์",
-          "start": 1.51,
-          "end": 3.11
-        },
-        {
-          "text": "เสียบทั้งเดือน",
-          "start": 3.11,
-          "end": 4.07
-        },
-        {
-          "text": "ได้ 0.36 หน่วย",
-          "start": 4.07,
-          "end": 6.27
-        },
-        {
-          "text": "ค่าไฟแค่ บาทครึ่ง",
-          "start": 6.27,
-          "end": 8.02
-        }
-      ],
-      "duration": 8.37
+      }
     },
     {
       "type": "media",
@@ -177,26 +96,7 @@
       "photo": {
         "src": "clips/standby-charger/ph-s4-167969.jpg",
         "credit": "AlexanderStein / Pixabay https://pixabay.com/photos/current-meter-euro-coin-energy-167969/"
-      },
-      "audio": "clips/standby-charger/audio/s5-1796958888434.fix.mp3",
-      "cues": [
-        {
-          "text": "อยากรู้ค่าจริงที่บ้าน",
-          "start": 0,
-          "end": 1.67
-        },
-        {
-          "text": "ใช้ ปลั๊กวัดไฟ",
-          "start": 1.67,
-          "end": 3.14
-        },
-        {
-          "text": "แบบนี้",
-          "start": 3.14,
-          "end": 3.67
-        }
-      ],
-      "duration": 4.02
+      }
     },
     {
       "type": "media",
@@ -217,31 +117,7 @@
       "photo": {
         "src": "clips/standby-charger/ph-s4-167969.jpg",
         "credit": "AlexanderStein / Pixabay https://pixabay.com/photos/current-meter-euro-coin-energy-167969/"
-      },
-      "audio": "clips/standby-charger/audio/s6-1796958889258.fix.mp3",
-      "cues": [
-        {
-          "text": "เสียบแล้วเห็นเลย",
-          "start": 0,
-          "end": 1.66
-        },
-        {
-          "text": "เครื่องไหนกินกี่วัตต์",
-          "start": 1.66,
-          "end": 2.66
-        },
-        {
-          "text": "ตัวที่ผมใช้",
-          "start": 2.66,
-          "end": 3.38
-        },
-        {
-          "text": "อยู่ในตะกร้าครับ",
-          "start": 3.38,
-          "end": 5.11
-        }
-      ],
-      "duration": 5.46
+      }
     },
     {
       "type": "list",
@@ -261,21 +137,7 @@
       "photo": {
         "src": "clips/standby-charger/ph-s5-2784907.jpg",
         "credit": "jarmoluk / Pixabay https://pixabay.com/photos/cyberspace-data-wire-electronic-2784907/"
-      },
-      "duration": 3.93,
-      "audio": "clips/standby-charger/audio/s7-1796959030202.mp3",
-      "cues": [
-        {
-          "text": "ตัวกินไฟเงียบๆ ตัวจริง",
-          "start": 0,
-          "end": 1.89
-        },
-        {
-          "text": "คือของที่ทำงานตลอด",
-          "start": 1.89,
-          "end": 3.58
-        }
-      ]
+      }
     },
     {
       "type": "list",
@@ -295,26 +157,7 @@
       "photo": {
         "src": "clips/standby-charger/ph-s5-2784907.jpg",
         "credit": "jarmoluk / Pixabay https://pixabay.com/photos/cyberspace-data-wire-electronic-2784907/"
-      },
-      "audio": "clips/standby-charger/audio/s8-1796958890869.fix.mp3",
-      "cues": [
-        {
-          "text": "เราเตอร์ กล่องทีวี",
-          "start": 0,
-          "end": 1.51
-        },
-        {
-          "text": "และ หม้อหุงข้าว",
-          "start": 1.51,
-          "end": 2.91
-        },
-        {
-          "text": "ที่กดอุ่นไว้ทั้งวัน",
-          "start": 2.91,
-          "end": 4.27
-        }
-      ],
-      "duration": 4.62
+      }
     },
     {
       "type": "list",
@@ -334,21 +177,7 @@
       "photo": {
         "src": "clips/standby-charger/ph-s6-1794616.jpg",
         "credit": "markusspiske / Pixabay https://pixabay.com/photos/power-outlet-electricity-energy-1794616/"
-      },
-      "audio": "clips/standby-charger/audio/s9-1796958891625.mp3",
-      "cues": [
-        {
-          "text": "แต่หัวชาร์จ ควรถอด",
-          "start": 0,
-          "end": 1.56
-        },
-        {
-          "text": "ถ้าร้อนผิดปกติ",
-          "start": 1.56,
-          "end": 3.02
-        }
-      ],
-      "duration": 3.37
+      }
     },
     {
       "type": "list",
@@ -368,31 +197,7 @@
       "photo": {
         "src": "clips/standby-charger/ph-s6-1794616.jpg",
         "credit": "markusspiske / Pixabay https://pixabay.com/photos/power-outlet-electricity-energy-1794616/"
-      },
-      "audio": "clips/standby-charger/audio/s10-1796958892526.fix.mp3",
-      "cues": [
-        {
-          "text": "หรือเป็นของถูก ไม่มี",
-          "start": 0,
-          "end": 1.54
-        },
-        {
-          "text": "มอก.",
-          "start": 1.54,
-          "end": 2.26
-        },
-        {
-          "text": "อันนี้",
-          "start": 2.26,
-          "end": 3.55
-        },
-        {
-          "text": "เรื่องความปลอดภัย",
-          "start": 3.55,
-          "end": 4.27
-        }
-      ],
-      "duration": 4.62
+      }
     },
     {
       "type": "hook",
@@ -404,26 +209,7 @@
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
       },
       "big": "บ้านคุณเสียบอะไรทิ้งไว้ 24 ชม.?",
-      "sub": "บอกไฟแลบในคอมเมนต์",
-      "audio": "clips/standby-charger/audio/s11-1796958893356.fix.mp3",
-      "cues": [
-        {
-          "text": "บ้านคุณ",
-          "start": 0,
-          "end": 0.38
-        },
-        {
-          "text": "เสียบอะไรทิ้งไว้บ้าง",
-          "start": 0.38,
-          "end": 2.44
-        },
-        {
-          "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 2.44,
-          "end": 4.51
-        }
-      ],
-      "duration": 4.86
+      "sub": "บอกไฟแลบในคอมเมนต์"
     },
     {
       "type": "end",

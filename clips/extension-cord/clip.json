@@ -24,26 +24,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s1-6966011.jpg",
         "credit": "Engin_Akyurt / Pixabay https://pixabay.com/photos/electric-kettle-tea-boiling-water-6966011/"
-      },
-      "audio": "clips/extension-cord/audio/s1-1796958902490.fix.mp3",
-      "cues": [
-        {
-          "text": "กาต้มน้ำ กับเตารีด",
-          "start": 0,
-          "end": 1.82
-        },
-        {
-          "text": "เสียบปลั๊กพ่วงตัวเดียวกัน",
-          "start": 1.82,
-          "end": 4.11
-        },
-        {
-          "text": "สายอาจร้อน จนละลาย",
-          "start": 4.11,
-          "end": 6.31
-        }
-      ],
-      "duration": 6.66
+      }
     },
     {
       "type": "media",
@@ -64,21 +45,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s2-4821773.jpg",
         "credit": "papazachariasa / Pixabay https://pixabay.com/photos/connection-plug-socket-cables-4821773/"
-      },
-      "audio": "clips/extension-cord/audio/s2-1796958903323.fix.mp3",
-      "cues": [
-        {
-          "text": "ไฟแลบมาแล้วครับ",
-          "start": 0,
-          "end": 1.51
-        },
-        {
-          "text": "พลิกดูหลังปลั๊กพ่วง",
-          "start": 1.51,
-          "end": 3.46
-        }
-      ],
-      "duration": 3.81
+      }
     },
     {
       "type": "media",
@@ -99,31 +66,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s2-4821773.jpg",
         "credit": "papazachariasa / Pixabay https://pixabay.com/photos/connection-plug-socket-cables-4821773/"
-      },
-      "audio": "clips/extension-cord/audio/s3-1796958904274.fix.mp3",
-      "cues": [
-        {
-          "text": "ตัวเลข 10A",
-          "start": 0,
-          "end": 0.71
-        },
-        {
-          "text": "หรือ 16A",
-          "start": 0.71,
-          "end": 2.42
-        },
-        {
-          "text": "คือ กระแสสูงสุด",
-          "start": 2.42,
-          "end": 3.91
-        },
-        {
-          "text": "ที่รับได้",
-          "start": 3.91,
-          "end": 4.9
-        }
-      ],
-      "duration": 5.25
+      }
     },
     {
       "type": "calc",
@@ -143,36 +86,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s3-164672.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/ironing-iron-close-up-isolated-164672/"
-      },
-      "audio": "clips/extension-cord/audio/s4-1796958905212.fix.mp3",
-      "cues": [
-        {
-          "text": "ปลั๊กพ่วง",
-          "start": 0,
-          "end": 0.28
-        },
-        {
-          "text": "10 แอมป์",
-          "start": 0.28,
-          "end": 0.83
-        },
-        {
-          "text": "คูณไฟบ้าน",
-          "start": 0.83,
-          "end": 3.13
-        },
-        {
-          "text": "230 โวลต์",
-          "start": 3.13,
-          "end": 3.82
-        },
-        {
-          "text": "รับได้ 2,300 วัตต์",
-          "start": 3.82,
-          "end": 6.02
-        }
-      ],
-      "duration": 6.37
+      }
     },
     {
       "type": "calc",
@@ -191,36 +105,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s3-164672.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/ironing-iron-close-up-isolated-164672/"
-      },
-      "audio": "clips/extension-cord/audio/s5-1796958906071.fix.mp3",
-      "cues": [
-        {
-          "text": "กาต้มน้ำ",
-          "start": 0,
-          "end": 1.16
-        },
-        {
-          "text": "1,800",
-          "start": 1.16,
-          "end": 1.91
-        },
-        {
-          "text": "บวกเตารีด",
-          "start": 1.91,
-          "end": 2.65
-        },
-        {
-          "text": "1,200",
-          "start": 2.65,
-          "end": 3.88
-        },
-        {
-          "text": "รวม 3,000 วัตต์",
-          "start": 3.88,
-          "end": 5.14
-        }
-      ],
-      "duration": 5.49
+      }
     },
     {
       "type": "counter",
@@ -240,16 +125,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s4-359970.jpg",
         "credit": "Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/"
-      },
-      "duration": 1.84,
-      "audio": "clips/extension-cord/audio/s6-1796959037153.fix.mp3",
-      "cues": [
-        {
-          "text": "เกินไป 700 วัตต์",
-          "start": 0,
-          "end": 1.49
-        }
-      ]
+      }
     },
     {
       "narration": "เบรกเกอร์ไม่ตัด ไม่ได้แปลว่าปลอดภัย",
@@ -267,21 +143,7 @@
       },
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "เบรกเกอร์ไม่ตัด แปลว่าไม่เป็นไร",
-      "duration": 3.37,
-      "audio": "clips/extension-cord/audio/s7-1796959038113.fix.mp3",
-      "cues": [
-        {
-          "text": "เบรกเกอร์ไม่ตัด",
-          "start": 0,
-          "end": 1.12
-        },
-        {
-          "text": "ไม่ได้แปลว่าปลอดภัย",
-          "start": 1.12,
-          "end": 3.02
-        }
-      ]
+      "sub": "เบรกเกอร์ไม่ตัด แปลว่าไม่เป็นไร"
     },
     {
       "type": "myth",
@@ -299,31 +161,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s5-1080585.jpg",
         "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
-      },
-      "duration": 7.09,
-      "audio": "clips/extension-cord/audio/s8-1796959039063.fix.mp3",
-      "cues": [
-        {
-          "text": "เพราะเบรกเกอร์บ้าน",
-          "start": 0,
-          "end": 1.43
-        },
-        {
-          "text": "รับได้มากกว่าปลั๊กพ่วง",
-          "start": 1.43,
-          "end": 3.45
-        },
-        {
-          "text": "สายอาจร้อนจนละลาย",
-          "start": 3.45,
-          "end": 5.7
-        },
-        {
-          "text": "ก่อนมันจะตัด",
-          "start": 5.7,
-          "end": 6.74
-        }
-      ]
+      }
     },
     {
       "type": "list",
@@ -343,26 +181,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s6-2147450.jpg",
         "credit": "Bru-nO / Pixabay https://pixabay.com/photos/cables-cable-cable-drum-electricity-2147450/"
-      },
-      "audio": "clips/extension-cord/audio/s9-1796958909489.fix.mp3",
-      "cues": [
-        {
-          "text": "จำไว้ 3 ข้อ",
-          "start": 0,
-          "end": 1.43
-        },
-        {
-          "text": "ของทำความร้อน",
-          "start": 1.43,
-          "end": 2.94
-        },
-        {
-          "text": "เสียบทีละอย่าง",
-          "start": 2.94,
-          "end": 3.72
-        }
-      ],
-      "duration": 4.07
+      }
     },
     {
       "type": "list",
@@ -383,36 +202,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s6-2147450.jpg",
         "credit": "Bru-nO / Pixabay https://pixabay.com/photos/cables-cable-cable-drum-electricity-2147450/"
-      },
-      "audio": "clips/extension-cord/audio/s10-1796958910295.fix.mp3",
-      "cues": [
-        {
-          "text": "แอร์",
-          "start": 0,
-          "end": 0.39
-        },
-        {
-          "text": "กับเครื่องทำน้ำอุ่น",
-          "start": 0.39,
-          "end": 2.06
-        },
-        {
-          "text": "ห้ามใช้ปลั๊กพ่วง",
-          "start": 2.06,
-          "end": 3.08
-        },
-        {
-          "text": "และคลายม้วนสาย",
-          "start": 3.08,
-          "end": 5.12
-        },
-        {
-          "text": "ออกให้หมด",
-          "start": 5.12,
-          "end": 5.22
-        }
-      ],
-      "duration": 5.53
+      }
     },
     {
       "type": "media",
@@ -439,31 +229,7 @@
       "photo": {
         "src": "clips/extension-cord/ph-s7-4805387.jpg",
         "credit": "congerdesign / Pixabay https://pixabay.com/photos/cable-connection-cable-salad-4805387/"
-      },
-      "audio": "clips/extension-cord/audio/s11-1796958911144.fix.mp3",
-      "cues": [
-        {
-          "text": "ซื้อใหม่ ดูที่ มอก.",
-          "start": 0,
-          "end": 1.13
-        },
-        {
-          "text": "กับ 16A",
-          "start": 1.13,
-          "end": 2.58
-        },
-        {
-          "text": "ตัวที่ผมใช้",
-          "start": 2.58,
-          "end": 3.26
-        },
-        {
-          "text": "อยู่ในตะกร้าครับ",
-          "start": 3.26,
-          "end": 4.87
-        }
-      ],
-      "duration": 5.22
+      }
     },
     {
       "type": "hook",
@@ -475,26 +241,7 @@
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
       },
       "big": "ปลั๊กพ่วงบ้านคุณ 10A หรือ 16A?",
-      "sub": "บอกไฟแลบในคอมเมนต์",
-      "audio": "clips/extension-cord/audio/s12-1796958911991.fix.mp3",
-      "cues": [
-        {
-          "text": "ปลั๊กพ่วงบ้านคุณ",
-          "start": 0,
-          "end": 0.29
-        },
-        {
-          "text": "เขียนกี่แอมป์",
-          "start": 0.29,
-          "end": 2.4
-        },
-        {
-          "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 2.4,
-          "end": 4.51
-        }
-      ],
-      "duration": 4.86
+      "sub": "บอกไฟแลบในคอมเมนต์"
     },
     {
       "type": "end",
