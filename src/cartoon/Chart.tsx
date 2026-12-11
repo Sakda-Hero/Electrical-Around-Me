@@ -28,9 +28,9 @@ const niceAxis = (max: number) => {
 };
 
 const Header: React.FC<{title: string; unit: string}> = ({title, unit}) => (
-  <div style={{display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 14, marginTop: 34, paddingLeft: 150}}>
-    <div style={{fontSize: Math.min(46, Math.floor(Math.min(480, 700 - baseLen('หน่วย: ' + unit) * 20) / (baseLen(title) * 0.72))), fontWeight: 700, color: C.ink, whiteSpace: 'nowrap'}}>{title}</div>
-    <div style={{fontSize: 30, fontWeight: 600, color: C.muted, whiteSpace: 'nowrap', marginLeft: 16}}>หน่วย: {unit}</div>
+  <div style={{marginTop: 6, marginBottom: 12}}>
+    <div style={{fontSize: Math.max(32, Math.min(44, Math.floor(840 / (baseLen(title) * 0.72)))), lineHeight: 1.2, fontWeight: 800, color: C.ink, textAlign: 'center'}}>{title}</div>
+    <div style={{fontSize: 26, fontWeight: 600, color: C.muted, textAlign: 'right', marginTop: 4}}>หน่วย: {unit}</div>
   </div>
 );
 
@@ -84,15 +84,19 @@ const Bars: React.FC<{s: Extract<ChartSpec, {kind: 'bar'}>; dur: number}> = ({s,
 
 const Lines: React.FC<{s: Extract<ChartSpec, {kind: 'line'}>; dur: number}> = ({s, dur}) => {
   const f = useCurrentFrame();
-  const max = Math.max(...s.series.flatMap((x) => x.values));
-  const {step, top} = niceAxis(max * 1.18);
+  const all = s.series.flatMap((x) => x.values);
+  const max = Math.max(...all);
+  const lo = Math.min(0, ...all);
+  // negative values (e.g. an AC wave) get an axis symmetric around zero
+  const {step, top} = niceAxis(Math.max(max, -lo) * 1.18);
+  const bot = lo < 0 ? -top : 0;
   const L = 80;
   const B = 44;
   const pw = W - L - 20;
   const ph = H - 190;
   const n = s.x.length;
   const px = (i: number) => L + (pw * i) / Math.max(1, n - 1);
-  const py = (v: number) => ph - (ph * v) / top;
+  const py = (v: number) => ph - (ph * (v - bot)) / (top - bot);
   const draw = interpolate(f, [4, Math.max(20, dur * 0.55)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const labelEvery = Math.ceil(n / 7);
   return (
@@ -104,17 +108,17 @@ const Lines: React.FC<{s: Extract<ChartSpec, {kind: 'line'}>; dur: number}> = ({
             <rect x={0} y={-40} width={L + pw * draw + 2} height={ph + 80} />
           </clipPath>
         </defs>
-        {Array.from({length: Math.round(top / step) + 1}, (_, i) => (
+        {Array.from({length: Math.round((top - bot) / step) + 1}, (_, i) => (
           <g key={i}>
-            <line x1={L} x2={L + pw} y1={py(i * step)} y2={py(i * step)} stroke={C.grid} strokeWidth={2} />
-            <text x={L - 12} y={py(i * step) + 8} textAnchor="end" fontSize={22} fill={C.muted}>
-              {fmt(i * step, step < 1 ? 1 : 0)}
+            <line x1={L} x2={L + pw} y1={py(bot + i * step)} y2={py(bot + i * step)} stroke={bot + i * step === 0 && bot < 0 ? C.muted : C.grid} strokeWidth={2} />
+            <text x={L - 12} y={py(bot + i * step) + 8} textAnchor="end" fontSize={22} fill={C.muted}>
+              {fmt(bot + i * step, step < 1 ? 1 : 0)}
             </text>
           </g>
         ))}
         {s.x.map((x, i) =>
           i % labelEvery === 0 || i === n - 1 ? (
-            <text key={i} x={px(i)} y={ph + 34} textAnchor="middle" fontSize={22} fill={C.muted}>
+            <text key={i} x={px(i)} y={ph + 34} textAnchor={i === n - 1 && n > 2 ? 'end' : i === 0 ? 'start' : 'middle'} fontSize={22} fill={C.muted}>
               {x}
             </text>
           ) : null,
