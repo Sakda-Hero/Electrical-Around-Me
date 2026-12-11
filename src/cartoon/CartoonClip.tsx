@@ -321,8 +321,10 @@ const Calc: React.FC<{s: Extract<Scene, {type: 'calc'}>; dur: number}> = ({s, du
   const {fps} = useVideoConfig();
   const times = lineTimes(s.lines, s.cues, dur, fps);
   // shrink every line together so the longest one fits the board width
-  const longest = Math.max(...s.lines.map(baseLen));
-  const k = Math.min(1, 860 / (longest * 0.6 * 70));
+  // estimated width in em: Thai letters run wider than digits and Latin in this bold face
+  const em = (t: string) => [...t.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g, '')].reduce((w, ch) => w + (/[\u0E00-\u0E7F]/.test(ch) ? 0.72 : ch === ' ' ? 0.3 : 0.6), 0);
+  const longest = Math.max(...s.lines.map(em));
+  const k = Math.min(1, 780 / (longest * 70));
   return (
     <div style={{width: 860}}>
       {times.map((t, i) => (i ? <Sfx key={`s${i}`} name="pop" at={t} volume={0.3} /> : null))}
