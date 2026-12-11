@@ -119,27 +119,8 @@
       "duration": 5.34
     },
     {
-      "type": "chart",
-      "kind": "bar",
-      "title": "ระดับกันน้ำ (เลขตัวที่สอง)",
-      "unit": "ระดับ",
-      "data": [
-        {
-          "label": "4: น้ำกระเซ็น",
-          "value": 4
-        },
-        {
-          "label": "5: ฉีดน้ำ",
-          "value": 5
-        },
-        {
-          "label": "6: ฉีดน้ำแรง",
-          "value": 6,
-          "highlight": true
-        }
-      ],
+      "type": "list",
       "narration": "นอกบ้านใต้ชายคา อย่างน้อย ไอพี 44 <short pause> โดนฝนตรงๆ <short pause> ใช้ ไอพี 55 ขึ้นไป",
-      "source": "IEC 60529",
       "pose": "point",
       "bgQuery": "id:2672839",
       "bg": {
@@ -184,7 +165,13 @@
           "end": 6.77
         }
       ],
-      "duration": 7.12
+      "duration": 7.12,
+      "title": "ระดับกันน้ำ IP (เลขตัวที่สอง)",
+      "items": [
+        "IPx4: กันน้ำกระเซ็น",
+        "IPx5: กันน้ำฉีด",
+        "IPx6: กันน้ำฉีดแรง"
+      ]
     },
     {
       "type": "list",
