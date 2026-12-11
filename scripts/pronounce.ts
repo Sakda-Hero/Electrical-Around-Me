@@ -1,6 +1,7 @@
 // Google's Thai voices have no custom pronunciation support, so technical terms are spelled out
 // before synthesis. Subtitles keep the original text. Add words here when a voice reads one wrong.
 const RULES: [RegExp, string][] = [
+  [/\b1669\b/g, 'หนึ่ง หก หก เก้า'], // hotlines are read digit by digit
   [/(\d[\d,.]*)\s*kWh/gi, '$1 กิโลวัตต์ชั่วโมง'],
   [/(\d[\d,.]*)\s*kWp/gi, '$1 กิโลวัตต์พีค'],
   [/(\d[\d,.]*)\s*kW/gi, '$1 กิโลวัตต์'],

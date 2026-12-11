@@ -14,7 +14,7 @@
       "type": "hook",
       "big": "อินเวอร์เตอร์ vs ธรรมดา",
       "sub": "แอร์ 12,000 BTU",
-      "narration": "แอร์ 12,000 บีทียู เท่ากัน <short pause> อินเวอร์เตอร์ กับแอร์ธรรมดา <short pause> ค่าไฟต่างกันเท่าไหร่",
+      "narration": "แอร์ 12,000 บีทียู เท่ากัน อินเวอร์เตอร์ กับแอร์ธรรมดา <short pause> ค่าไฟต่างกัน เท่าไหร่",
       "pose": "curious",
       "bgQuery": "air conditioner room",
       "bg": {
@@ -29,7 +29,7 @@
       "art": "energy-label",
       "artText": "SEER",
       "caption": "ดูค่า SEER บนฉลาก",
-      "narration": "ไฟแลบมาแล้วครับ <short pause> คำตอบอยู่ที่ ค่า SEER บนฉลาก <short pause> ยิ่งสูง ยิ่งประหยัด",
+      "narration": "ไฟแลบมาแล้วครับ คำตอบอยู่ที่ ค่า SEER บนฉลาก <short pause> ยิ่งสูง ยิ่งประหยัด",
       "pose": "point",
       "bgQuery": "air conditioner",
       "photoQuery": "split air conditioner",
@@ -49,7 +49,7 @@
         "ธรรมดา: 12,000 ÷ 12.5 ≈ 0.96 kW",
         "อินเวอร์เตอร์: 12,000 ÷ 19 ≈ 0.63 kW"
       ],
-      "narration": "แอร์ธรรมดา SEER ราว 12.5 <short pause> 12,000 หาร 12.5 <short pause> กินไฟเฉลี่ย 0.96 กิโลวัตต์ <short pause> อินเวอร์เตอร์ SEER 19 <short pause> เหลือ 0.63 กิโลวัตต์",
+      "narration": "ตัวอย่างจากฉลาก แอร์ธรรมดา ค่า SEER ราว 12.5 <short pause> 12,000 ÷ 12.5 ได้ กำลังไฟเฉลี่ย 0.96 กิโลวัตต์ <short pause> อินเวอร์เตอร์ ค่า SEER 19 เหลือ 0.63 กิโลวัตต์",
       "pose": "idea",
       "bgQuery": "air conditioner outdoor unit",
       "photoQuery": "air conditioner outdoor unit",
@@ -70,7 +70,7 @@
         "อินเวอร์เตอร์ ≈ 152 หน่วย/เดือน",
         "ต่าง ≈ 78 หน่วย"
       ],
-      "narration": "เปิดคืนละ 8 ชั่วโมง 30 คืน <short pause> ธรรมดา 230 หน่วย <short pause> อินเวอร์เตอร์ 152 หน่วย <short pause> ต่างกัน 78 หน่วย",
+      "narration": "สมมติเปิดคืนละ 8 ชั่วโมง 30 คืน <short pause> แอร์ธรรมดา 230 หน่วย <short pause> อินเวอร์เตอร์ 152 หน่วย <short pause> ต่างกัน 78 หน่วย",
       "pose": "pointUp",
       "bgQuery": "id:6778193",
       "bg": {
@@ -84,7 +84,7 @@
       "prefix": "฿",
       "suffix": "/เดือน",
       "label": "ส่วนต่างค่าไฟ (ตัวอย่าง)",
-      "narration": "ราว 320 บาทต่อเดือน <short pause> แอร์ใช้กันเป็นสิบปี <short pause> ส่วนต่างนี้ ไม่ใช่น้อยๆ",
+      "narration": "คูณค่าไฟเฉลี่ย ราว 320 บาทต่อเดือน <short pause> แอร์ใช้กันเป็นสิบปี ส่วนต่างนี้ ไม่ใช่น้อยๆ",
       "pose": "shock",
       "bgQuery": "thai baht coins",
       "bg": {
@@ -95,7 +95,7 @@
     {
       "type": "end",
       "question": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา?",
-      "narration": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่",
+      "narration": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า หม้อหุงข้าว กดอุ่นทั้งวัน กินไฟเท่าไหร่",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {

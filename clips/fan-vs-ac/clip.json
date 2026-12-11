@@ -12,7 +12,7 @@
       "type": "hook",
       "big": "กี่เท่า?",
       "sub": "พัดลม vs แอร์ เปิดทั้งคืน",
-      "narration": "พัดลม กับแอร์ เปิดทั้งคืน <short pause> ค่าไฟต่างกัน กี่เท่า <short pause> ทายไว้ก่อนเลย",
+      "narration": "พัดลม กับแอร์ เปิดทั้งคืน ค่าไฟต่างกัน กี่เท่า <short pause> ลองทายดูก่อนนะ",
       "pose": "curious",
       "bgQuery": "id:6778193",
       "bg": {
@@ -25,7 +25,7 @@
       "need": "ป้ายสเปกใต้ฐานพัดลมที่บ้าน ให้เห็นกำลังไฟ (W) แล้วแก้ 45 W ตามป้ายจริง",
       "real": true,
       "caption": "พัดลม 16 นิ้ว ~45 W",
-      "narration": "ไฟแลบมาแล้วครับ <short pause> เริ่มที่พัดลมตั้งพื้น 16 นิ้ว <short pause> ป้ายใต้ฐานบอกว่า กินไฟราว 45 วัตต์",
+      "narration": "ไฟแลบมาแล้วครับ เริ่มที่ พัดลมตั้งพื้น 16 นิ้ว <short pause> ป้ายใต้ฐานบอกว่า กินไฟ 45 วัตต์",
       "pose": "point",
       "art": "fan",
       "artText": "45 W",
@@ -48,7 +48,7 @@
         "0.36 × 30 ≈ 10.8 หน่วย",
         "10.8 × 4.13 ≈ 45 บาท"
       ],
-      "narration": "45 วัตต์ คืนละ 8 ชั่วโมง <short pause> ได้ 0.36 หน่วยต่อคืน <short pause> ทั้งเดือน ราว 10.8 หน่วย <short pause> คูณ 4.13 บาท <short pause> แค่ 45 บาท",
+      "narration": "45 วัตต์ เปิดคืนละ 8 ชั่วโมง ได้ 0.36 หน่วยต่อคืน <short pause> ทั้งเดือน 10.8 หน่วย <short pause> คูณ ค่าไฟเฉลี่ยงวดนี้ 4.13 บาท <short pause> แค่ราว 45 บาท",
       "pose": "idea",
       "bgQuery": "bedroom night lamp",
       "photoQuery": "electric fan",
@@ -68,7 +68,7 @@
         "แอร์ 9,500 BTU ≈ 132 หน่วย/เดือน",
         "132 × 4.13 ≈ 545 บาท"
       ],
-      "narration": "ส่วนแอร์ 9,500 บีทียู จากตอนแรก <short pause> เดือนละ 132 หน่วย <short pause> ราว 545 บาท",
+      "narration": "ส่วนแอร์ 9,500 บีทียู จากฉลากคลิปก่อน เดือนนึงใช้ 132 หน่วย <short pause> ราว 545 บาท",
       "pose": "think",
       "bgQuery": "air conditioner room",
       "photoQuery": "split air conditioner",
@@ -87,7 +87,7 @@
       "to": 12,
       "suffix": " เท่า",
       "label": "แอร์ ÷ พัดลม",
-      "narration": "หารกันดู <short pause> แอร์แพงกว่าพัดลม <short pause> ราว 12 เท่า",
+      "narration": "หารกันดู <short pause> แอร์แพงกว่าพัดลม ราว 12 เท่า",
       "pose": "shock",
       "bgQuery": "air conditioner indoor unit",
       "bg": {
@@ -103,7 +103,7 @@
         "คืนไม่ร้อน ใช้พัดลมพอ",
         "ตั้งเวลาปิดแอร์ตอนเช้ามืด"
       ],
-      "narration": "แต่ไม่ต้องทนร้อนนะครับ <short pause> เปิดแอร์ 26 องศา <short pause> แล้วเปิดพัดลมช่วย <short pause> ลมพัดผ่านตัว ทำให้เย็นขึ้น <short pause> ตั้งแอร์สูงขึ้นได้ โดยไม่ร้อน",
+      "narration": "แต่ไม่ต้องทนร้อนนะ เปิดแอร์ 26 องศา แล้วเปิดพัดลมช่วย <short pause> คืนไหนไม่ร้อน พัดลมก็พอ <short pause> แล้วตั้งเวลา ปิดแอร์ตอนเช้ามืด",
       "pose": "proud",
       "bgQuery": "living room sofa",
       "photoQuery": "air conditioner remote control",
@@ -120,7 +120,7 @@
     {
       "type": "end",
       "question": "บ้านคุณเปิดแอร์กี่องศา?",
-      "narration": "บ้านคุณเปิดแอร์กี่องศา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า ตู้เย็นที่ไม่เคยปิด กินเงินเท่าไหร่",
+      "narration": "บ้านคุณ เปิดแอร์กี่องศา บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า ตู้เย็นที่ไม่เคยปิด กินเงินเท่าไหร่",
       "pose": "wave",
       "bgQuery": "bedroom interior",
       "bg": {

@@ -8,6 +8,7 @@ Shared with the owner as the doc "Prompt พากษ์เสียง AI ใ�
 - Botnoi takes no prompt; only pronounce.ts + pacing.ts apply there
 
 ## Writing for the voice
+- Owner's full script-writing prompt: prompts/script-writer.md (the rules below summarise it).
 - Spoken Thai, short clauses; ครับ/นะ on some sentences, not all; vary sentence length; ask the viewer back once or twice.
 - Separate phrases with spaces, each under ~22 characters. A number always sits next to its unit ("0.55 กิโลวัตต์").
 - Never glue a technical term to the words around it: "จะได้ กำลังไฟเฉลี่ย ประมาณ", not "ได้กำลังไฟเฉลี่ยราว".
