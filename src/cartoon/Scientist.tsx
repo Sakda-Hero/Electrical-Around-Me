@@ -17,7 +17,7 @@ const TROUSERS = '#2A3A5C';
 export const POSES = [
   'idle', 'talk', 'present', 'point', 'think', 'idea', 'shock', 'scared', 'happy', 'proud', 'thumbs',
   'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh', 'worried', 'holdBulb', 'holdPlug', 'chart',
-  'curious', 'surprised', 'pointUp', 'presentSide', 'holdMeter', 'facepalm',
+  'curious', 'surprised', 'pointUp', 'presentSide', 'holdMeter', 'facepalm', 'screwdriver', 'pliers',
 ] as const;
 export type Pose = (typeof POSES)[number];
 type Hand = 'open' | 'point' | 'fist' | 'thumb' | 'up';
@@ -56,6 +56,8 @@ const ARMS: Record<Pose, {l: ArmPose; r: ArmPose}> = {
   presentSide: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [480, 580], hand: [580, 500], type: 'open'}},
   holdMeter: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [480, 600], hand: [530, 520], type: 'fist'}},
   facepalm: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [470, 470], hand: [380, 250], type: 'open'}},
+  screwdriver: {l: {elbow: [180, 615], hand: [196, 712], type: 'fist'}, r: {elbow: [486, 560], hand: [520, 440], type: 'fist'}},
+  pliers: {l: {elbow: [150, 610], hand: [250, 560], type: 'fist'}, r: {elbow: [450, 610], hand: [350, 560], type: 'fist'}},
 };
 
 type EyeType = 'normal' | 'happy' | 'squint' | 'sad';
@@ -92,6 +94,8 @@ const FACES: Record<Pose, Face> = {
   presentSide: {brows: -6, browUp: 8, eyes: 1, look: [12, 0], mouth: 'grin'},
   holdMeter: {brows: 6, browUp: 4, eyes: 1, look: [10, 0], mouth: 'smile'},
   facepalm: {brows: -12, browUp: 6, eyes: 1, look: [0, 6], eye: 'squint', mouth: 'wavy', fx: 'sweat'},
+  screwdriver: {brows: -6, browUp: 10, eyes: 1, look: [10, -6], mouth: 'grin'},
+  pliers: {brows: 4, browUp: 6, eyes: 1, look: [0, 10], mouth: 'smile'},
 };
 
 const mix = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -144,13 +148,13 @@ const Arm: React.FC<{shoulder: [number, number]; a: ArmPose; wave: number; sleev
 };
 
 // Character designs that share one rig (poses, lip-flap, blink), so any of them drops into the clips.
-export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'young', 'failab', 'bot', 'bulb', 'flask'] as const;
+export const LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'young', 'failab', 'changfai', 'bot', 'bulb', 'flask'] as const;
 export const MAN_LOOKS = ['stache', 'bald', 'undercut', 'headlamp', 'engineer', 'smart'] as const;
 export const HUMAN_LOOKS = ['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart'] as const;
 export type Look = (typeof LOOKS)[number];
 export const HAIRS = ['fringe', 'spiky', 'curtain', 'sidepart', 'curly', 'buzz', 'comma', 'twoblock', 'anime', 'quiff', 'wavy', 'messy', 'mullet', 'shaggy', 'locs', 'slick'] as const;
 export type Hair = (typeof HAIRS)[number];
-export const OUTFITS = ['vest', 'polo', 'coverall', 'jacket', 'navyvest'] as const;
+export const OUTFITS = ['vest', 'polo', 'coverall', 'jacket', 'navyvest', 'overalls'] as const;
 export type Outfit = (typeof OUTFITS)[number];
 // Extra design knobs for the young engineer, so many distinct characters can be drawn on one rig.
 export type YoungStyle = {
@@ -162,11 +166,17 @@ export type YoungStyle = {
   face?: 'jaw' | 'oval' | 'round';
   glasses?: boolean;
   goggles?: boolean;
+  hat?: string; // hard hat colour (default white)
+  hatShade?: string;
+  gloves?: string; // work gloves instead of bare hands
 };
 
 export const VISEMES = ['closed', 'A', 'E', 'O', 'U', 'MB'] as const;
 export type Viseme = (typeof VISEMES)[number];
 export const FAILAB_STYLE: YoungStyle = {skin: '#EDBB8F', shade: '#D9A070', hairColor: '#2A1E1E', eyes: 'anime', iris: '#5A3A22', face: 'jaw'};
+// "ช่างไฟแลบ": the cheerful electrician mascot. Orange hard hat with the FaiLab bolt, orange work shirt,
+// royal-blue bib overalls, orange gloves, a tool belt and boots. Round face, big smile.
+export const CHANGFAI_STYLE: YoungStyle = {skin: '#F2C29A', shade: '#DFA57A', hairColor: '#2B1D18', eyes: 'anime', iris: '#6B3E1E', face: 'round', hat: '#FF8A1F', hatShade: '#E06A0A', gloves: '#FF9A2E'};
 
 export const Scientist: React.FC<{
   look?: Look;
@@ -184,10 +194,11 @@ export const Scientist: React.FC<{
 }> = ({look: lookIn = 'lab', pose, frame, fps, mouth, from = 'idle', view = 'front', hair: hairIn, outfit: outfitIn, ystyle: ysIn, viseme, blinkAt}) => {
   // "FaiLab Engineer": the channel mascot, the young engineer with the spec's fixed look.
   const fl = lookIn === 'failab';
-  const design: Look = fl ? 'young' : lookIn;
-  const hair: Hair = hairIn ?? (fl ? 'comma' : 'fringe');
-  const outfit: Outfit = outfitIn ?? (fl ? 'navyvest' : 'vest');
-  const ystyle: YoungStyle = ysIn ?? (fl ? FAILAB_STYLE : {});
+  const cf = lookIn === 'changfai';
+  const design: Look = fl || cf ? 'young' : lookIn;
+  const hair: Hair = hairIn ?? (fl ? 'comma' : cf ? 'comma' : 'fringe');
+  const outfit: Outfit = outfitIn ?? (fl ? 'navyvest' : cf ? 'overalls' : 'vest');
+  const ystyle: YoungStyle = ysIn ?? (fl ? FAILAB_STYLE : cf ? CHANGFAI_STYLE : {});
   // Blend into the new pose over the first ~8 frames with a little overshoot.
   const t = Math.min(1, frame / 8);
   const ease = 1 - Math.pow(1 - t, 3) + Math.sin(t * Math.PI) * 0.08;
@@ -832,21 +843,26 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
 
   // ---- head ----
   // the young engineer wears a white hard hat with a yellow bolt; the uncle a yellow one with a navy bolt
-  const HAT = young ? '#F8FAFD' : C_YEL;
+  const HAT = young ? ys.hat ?? '#F8FAFD' : C_YEL;
+  const HAT_SH = ys.hatShade ?? '#D5DDE9';
+  const ov = young && outfit === 'overalls';
   const hat = (shift = 0, peak = false) => (
     <>
       <path d={`M150,200 Q148,60 ${300 + shift / 2},54 Q452,60 450,200 Z`} fill={HAT} {...s8} />
       {young ? (
         <>
-          <path d="M404,92 Q440,130 442,192" fill="none" stroke="#D5DDE9" strokeWidth={16} strokeLinecap="round" />
-          <path d="M192,132 Q210,92 250,76" fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" />
-          <circle cx={186} cy={156} r={7} fill="#fff" />
+          <path d="M404,92 Q440,130 442,192" fill="none" stroke={HAT_SH} strokeWidth={16} strokeLinecap="round" />
+          {ov && <path d={`M${232 + shift / 2},66 Q${236 + shift / 2},120 ${240 + shift / 3},186 M${368 + shift / 2},66 Q${364 + shift / 2},120 ${360 + shift / 3},186`} fill="none" stroke={HAT_SH} strokeWidth={10} strokeLinecap="round" />}
+          <path d="M192,132 Q210,92 250,76" fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={ov ? 0.55 : 1} />
+          <circle cx={186} cy={156} r={7} fill="#fff" opacity={ov ? 0.6 : 1} />
         </>
       ) : (
         <path d="M190,128 Q214,84 262,70" fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6} />
       )}
+      {ov && <circle cx={306 + shift} cy={128} r={50} fill={C_NAVY} stroke={INK} strokeWidth={6} />}
       <path
         d={`M${318 + shift},72 L${276 + shift},136 L${300 + shift},136 L${284 + shift},186 L${336 + shift},116 L${310 + shift},116 L${330 + shift},72 Z`}
+        transform={ov ? `translate(${306 + shift} 128) scale(0.78) translate(${-306 - shift} -128)` : undefined}
         fill={young ? C_YEL : C_NAVY}
         stroke={young ? INK : 'none'}
         strokeWidth={5}
@@ -1007,10 +1023,10 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
         <path d="M146,196 L454,196 Q462,320 424,374 Q364,404 300,398 Q236,404 176,374 Q138,320 146,196 Z" fill={HAIRC} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
         <path d="M228,262 Q262,250 290,262 M318,300 Q350,288 380,300" fill="none" stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={0.2} />
         <g transform={young ? 'translate(0 -16)' : undefined}>
-          <path d="M150,200 Q148,60 300,54 Q452,60 450,200 Z" fill={young ? '#F8FAFD' : C_YEL} {...s8} />
-          <path d="M300,58 L300,196" stroke="#D5DDE9" strokeWidth={14} />
-          <path d="M404,92 Q440,130 442,192" fill="none" stroke="#D5DDE9" strokeWidth={16} strokeLinecap="round" />
-          <rect x={116} y={184} width={368} height={30} rx={15} fill={young ? '#F8FAFD' : C_YEL} {...s8} />
+          <path d="M150,200 Q148,60 300,54 Q452,60 450,200 Z" fill={young ? HAT : C_YEL} {...s8} />
+          <path d="M300,58 L300,196" stroke={HAT_SH} strokeWidth={14} />
+          <path d="M404,92 Q440,130 442,192" fill="none" stroke={HAT_SH} strokeWidth={16} strokeLinecap="round" />
+          <rect x={116} y={184} width={368} height={30} rx={15} fill={young ? HAT : C_YEL} {...s8} />
         </g>
       </>
     );
@@ -1273,6 +1289,73 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       <path d="M332,466 L350,470 L340,500 Z" fill="#EEF4FB" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
     </>
   );
+
+  // ช่างไฟแลบ: orange work shirt under royal-blue bib overalls, a tool belt with a pouch of tools.
+  const OSH = '#FF8A1F';
+  const OSH_D = '#E06A0A';
+  const DEN = '#2F64B5';
+  const DEN_D = '#244E92';
+  const BELT = '#6B4226';
+  const strap = (x1: number, x2: number) => (
+    <>
+      <path d={`M${x1},468 L${x2},566`} stroke={INK} strokeWidth={42} strokeLinecap="round" />
+      <path d={`M${x1},468 L${x2},566`} stroke={DEN} strokeWidth={28} strokeLinecap="round" />
+      <circle cx={x2} cy={566} r={11} fill={C_YEL} stroke={INK} strokeWidth={4} />
+    </>
+  );
+  const toolPouch = (x: number) => (
+    <g>
+      <rect x={x + 8} y={672} width={12} height={52} rx={4} fill="#B9C3D2" stroke={INK} strokeWidth={4} />
+      <rect x={x + 4} y={650} width={20} height={34} rx={7} fill="#E5484D" stroke={INK} strokeWidth={4} />
+      <path d={`M${x + 44},726 L${x + 44},660 m-12,0 a12,12 0 1 1 24,0 l-6,0 l0,10 l-12,0 l0,-10 Z`} fill="#B9C3D2" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+      <path d={`M${x - 6},718 L${x + 70},718 L${x + 64},800 Q${x + 32},810 ${x},800 Z`} fill={OSH} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      <path d={`M${x - 6},718 L${x + 70},718 L${x + 68},740 L${x - 4},740 Z`} fill={OSH_D} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+    </g>
+  );
+  const frontOveralls = (dx: number) => (
+    <>
+      <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d={torso} fill={OSH} {...s8} />
+      <g transform={`translate(${dx} 0)`}>
+        <path d="M256,462 L290,506 L300,474 Z M344,462 L310,506 L300,474 Z" fill={OSH_D} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        <path d="M300,478 L300,560" stroke={OSH_D} strokeWidth={5} />
+        <path d="M212,556 L388,556 L432,768 Q300,794 168,768 Z" fill={DEN} {...s8} />
+        <path d="M196,640 Q190,700 184,760" fill="none" stroke={DEN_D} strokeWidth={14} strokeLinecap="round" />
+        <rect x={258} y={584} width={84} height={66} rx={10} fill={DEN_D} stroke={INK} strokeWidth={5} />
+        {boltBadge(300, 616, 22)}
+      </g>
+      {strap(232 + dx / 2, 228 + dx)}
+      {strap(368 + dx / 2, 372 + dx)}
+      <rect x={162} y={690} width={276} height={34} rx={8} fill={BELT} stroke={INK} strokeWidth={6} />
+      <rect x={282 + dx} y={686} width={36} height={42} rx={6} fill={C_YEL} stroke={INK} strokeWidth={5} />
+      <rect x={292 + dx} y={698} width={16} height={18} rx={3} fill={BELT} />
+      {toolPouch(178)}
+      <rect x={370} y={712} width={44} height={56} rx={8} fill={BELT} stroke={INK} strokeWidth={5} />
+    </>
+  );
+  const sideOveralls = (
+    <>
+      <rect x={278} y={420} width={48} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d="M244,472 Q300,456 356,472 L384,768 Q300,792 214,768 Z" fill={OSH} {...s8} />
+      <path d="M232,600 L366,556 L384,768 Q300,792 214,768 Z" fill={DEN} {...s8} />
+      <path d="M300,466 L352,574" stroke={INK} strokeWidth={40} strokeLinecap="round" />
+      <path d="M300,466 L352,574" stroke={DEN} strokeWidth={26} strokeLinecap="round" />
+      <circle cx={352} cy={574} r={10} fill={C_YEL} stroke={INK} strokeWidth={4} />
+      <rect x={210} y={690} width={180} height={34} rx={8} fill={BELT} stroke={INK} strokeWidth={6} />
+      {toolPouch(218)}
+    </>
+  );
+  const backOveralls = (
+    <>
+      <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
+      <path d={torso} fill={OSH} {...s8} />
+      <path d="M190,640 L410,640 L446,768 Q300,796 154,768 Z" fill={DEN} {...s8} />
+      <path d="M232,468 L380,640 M368,468 L220,640" stroke={INK} strokeWidth={40} strokeLinecap="round" />
+      <path d="M232,468 L380,640 M368,468 L220,640" stroke={DEN} strokeWidth={26} strokeLinecap="round" />
+      <rect x={162} y={690} width={276} height={34} rx={8} fill={BELT} stroke={INK} strokeWidth={6} />
+      <path d="M240,612 L262,640 L284,612 Z" fill={DEN_D} stroke={INK} strokeWidth={4} />
+    </>
+  );
   const sideCoat = (
     <>
       <rect x={278} y={420} width={48} height={60} fill={SH} stroke={INK} strokeWidth={7} />
@@ -1293,7 +1376,27 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       <rect x={x + (x < 300 ? 6 : 26)} y={782} width={38} height={36} rx={6} fill="#24375E" stroke={INK} strokeWidth={5} />
     </g>
   );
-  const legs = nv ? (
+  const ovLeg = (x: number) => (
+    <g>
+      <rect x={x} y={735} width={70} height={124} rx={14} fill={DEN} {...s8} />
+      <rect x={x + 10} y={772} width={50} height={36} rx={14} fill={DEN_D} stroke={INK} strokeWidth={4} strokeDasharray="8 6" />
+    </g>
+  );
+  const legs = ov ? (
+    side ? (
+      <>
+        {ovLeg(264)}
+        {boot(306)}
+      </>
+    ) : (
+      <>
+        {ovLeg(216)}
+        {ovLeg(314)}
+        {boot(250 + (tq ? 10 : 0), -1)}
+        {boot(350 + (tq ? 14 : 0), 1)}
+      </>
+    )
+  ) : nv ? (
     side ? (
       <>
         {cargo(264)}
@@ -1358,6 +1461,12 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
         <circle cx={0} cy={-34} r={24} fill={C_NAVY} stroke={INK} strokeWidth={5} />
         <path d="M0,-34 L14,-48" stroke="#fff" strokeWidth={6} strokeLinecap="round" />
       </g>
+    ) : pose === 'screwdriver' ? (
+      <g transform={`translate(${hx} ${hy})`}>
+        {[0, 1, 2].map((i) => (
+          <path key={i} d="M0,-14 L-8,2 L0,2 L-6,16" transform={`translate(${-20 + i * 30} ${-150 - (i % 2) * 20}) scale(${1 + 0.4 * Math.abs(Math.sin(frame / 4 + i))})`} fill="none" stroke={C_YEL} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />
+        ))}
+      </g>
     ) : pose === 'chart' ? (
       <g transform={`translate(${hx - 60} ${hy - 250}) scale(1.35)`}>
         <rect x={-60} y={0} width={190} height={170} rx={14} fill="#fff" {...s8} />
@@ -1368,6 +1477,30 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
         <path d="M80,16 L100,14 L96,34" fill="none" stroke="#E5484D" strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
       </g>
     ) : null;
+
+  // tools drawn over the gloved hands
+  const screwEl = (
+    <g transform={`translate(${hx} ${hy}) rotate(${-8 + Math.sin(frame / 3) * 10}) scale(1.35)`}>
+      <rect x={-7} y={-126} width={14} height={80} rx={4} fill="#C9D4E5" stroke={INK} strokeWidth={5} />
+      <path d="M-7,-126 L0,-140 L7,-126 Z" fill="#C9D4E5" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <rect x={-17} y={-60} width={34} height={70} rx={12} fill="#E5484D" stroke={INK} strokeWidth={6} />
+      <rect x={-17} y={-30} width={34} height={10} fill={C_YEL} />
+    </g>
+  );
+  const pc = mixP(l.hand, r.hand, 0.5);
+  const snip = Math.sin(frame / 3) * 6;
+  const pliersEl = (
+    <g transform={`translate(${pc[0]} ${pc[1] + 40}) scale(0.8)`}>
+      <path d={`M-60,40 Q-30,${-10 - snip} 0,-60 M60,40 Q30,${-10 - snip} 0,-60`} fill="none" stroke={INK} strokeWidth={26} strokeLinecap="round" />
+      <path d={`M-60,40 Q-30,${-10 - snip} 0,-60 M60,40 Q30,${-10 - snip} 0,-60`} fill="none" stroke="#E5484D" strokeWidth={14} strokeLinecap="round" />
+      <path d={`M-8,-56 L${-14 - snip},-110 M8,-56 L${14 + snip},-110`} stroke="#9FB0C8" strokeWidth={14} strokeLinecap="round" />
+      <circle cx={0} cy={-58} r={9} fill="#9FB0C8" stroke={INK} strokeWidth={4} />
+      <path d="M-120,-116 Q-40,-90 0,-112 Q50,-134 130,-112" fill="none" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+      <path d="M-120,-116 Q-40,-90 0,-112 Q50,-134 130,-112" fill="none" stroke="#3B82F6" strokeWidth={7} strokeLinecap="round" />
+      <path d="M-110,-96 Q-30,-74 4,-96 Q50,-116 120,-96" fill="none" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+      <path d="M-110,-96 Q-30,-74 4,-96 Q50,-116 120,-96" fill="none" stroke="#E5484D" strokeWidth={7} strokeLinecap="round" />
+    </g>
+  );
 
   const fxEl = (
     <>
@@ -1404,6 +1537,8 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   );
 
   const sideArm: ArmPose = {elbow: [316, 615], hand: [332, 712], type: 'fist'};
+  const SLEEVE = ov ? '#FF8A1F' : nv ? LB : young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT;
+  const HANDC = ys.gloves ?? SK;
   const figure = (
     <g transform={`translate(${shake} ${bob})`}>
       {pose === 'idea' && (
@@ -1419,26 +1554,30 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       )}
       <g transform={BODY_T}>
         {legs}
-        {nv
+        {ov
+          ? back ? backOveralls : side ? sideOveralls : frontOveralls(tq ? 22 : 0)
+          : nv
           ? back ? backNavyVest : side ? sideNavyVest : frontNavyVest(tq ? 22 : 0)
-          : young ? (side ? sideVest : ({vest: frontVest, polo: frontPolo, coverall: frontCoverall, jacket: frontJacket, navyvest: frontNavyVest} as const)[outfit](tq ? 22 : 0)) : side ? sideCoat : frontCoat(tq ? 22 : 0)}
+          : young ? (side ? sideVest : ({vest: frontVest, polo: frontPolo, coverall: frontCoverall, jacket: frontJacket, navyvest: frontNavyVest, overalls: frontOveralls} as const)[outfit](tq ? 22 : 0)) : side ? sideCoat : frontCoat(tq ? 22 : 0)}
       </g>
       <g transform={HEAD_T}>
         <g transform={`rotate(${tilt} 300 430)`}>{head}</g>
       </g>
       <g transform={BODY_T}>
         {side ? (
-          <Arm shoulder={[300, 500]} a={sideArm} wave={0} sleeve={nv ? LB : young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} short={nv} />
+          <Arm shoulder={[300, 500]} a={sideArm} wave={0} sleeve={SLEEVE} width={58} hand={HANDC} short={nv} />
         ) : back ? (
           <>
-            <Arm shoulder={L_SHOULDER} a={ARMS.idle.l} wave={0} sleeve={nv ? LB : COAT} width={58} hand={SK} short={nv} />
-            <Arm shoulder={R_SHOULDER} a={ARMS.idle.r} wave={0} sleeve={nv ? LB : COAT} width={58} hand={SK} short={nv} />
+            <Arm shoulder={L_SHOULDER} a={ARMS.idle.l} wave={0} sleeve={ov ? SLEEVE : nv ? LB : COAT} width={58} hand={HANDC} short={nv} />
+            <Arm shoulder={R_SHOULDER} a={ARMS.idle.r} wave={0} sleeve={ov ? SLEEVE : nv ? LB : COAT} width={58} hand={HANDC} short={nv} />
           </>
         ) : (
           <>
             {prop}
-            <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={nv ? LB : young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} short={nv} />
-            <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={nv ? LB : young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT} width={58} hand={SK} short={nv} />
+            <Arm shoulder={L_SHOULDER} a={l} wave={0} sleeve={SLEEVE} width={58} hand={HANDC} short={nv} />
+            {pose === 'pliers' && pliersEl}
+            <Arm shoulder={R_SHOULDER} a={r} wave={waveRot} sleeve={SLEEVE} width={58} hand={HANDC} short={nv} />
+            {pose === 'screwdriver' && screwEl}
           </>
         )}
       </g>

@@ -4,3 +4,4 @@ public/clips/*/audio/
 .env
 .impeccable/
 .preview/
+.sheet.html

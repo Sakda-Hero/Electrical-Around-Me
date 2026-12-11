@@ -6,7 +6,7 @@ import {z} from 'zod/v4';
 const base = {
   narration: z.string(),
   // Cartoon template only: what the scientist host does in this scene (defaults per scene type).
-  pose: z.enum(['idle', 'talk', 'present', 'point', 'think', 'idea', 'shock', 'scared', 'happy', 'proud', 'thumbs', 'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh', 'worried', 'holdBulb', 'holdPlug', 'chart', 'curious', 'surprised', 'pointUp', 'presentSide', 'holdMeter', 'facepalm']).optional(),
+  pose: z.enum(['idle', 'talk', 'present', 'point', 'think', 'idea', 'shock', 'scared', 'happy', 'proud', 'thumbs', 'wave', 'warn', 'confused', 'shrug', 'sad', 'angry', 'laugh', 'worried', 'holdBulb', 'holdPlug', 'chart', 'curious', 'surprised', 'pointUp', 'presentSide', 'holdMeter', 'facepalm', 'screwdriver', 'pliers']).optional(),
   // Two voices hold attention better than one on simple messages: the "asker" voices hooks and myths,
   // the "narrator" explains. Calculation-heavy scenes should stay with one narrator.
   voice: z.enum(['narrator', 'asker']).default('narrator'),
@@ -111,7 +111,7 @@ export const clipSchema = z.object({
   // classic: photos + text cards (first prototype). cartoon: the FaiLab scientist host in his lab.
   template: z.enum(['classic', 'cartoon']).default('classic'),
   // Cartoon template: which host design presents the clip (see src/cartoon/Scientist.tsx LOOKS).
-  host: z.enum(['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'young', 'failab', 'bot', 'bulb', 'flask']).default('lab'),
+  host: z.enum(['lab', 'prof', 'girl', 'auntie', 'kid', 'engineer', 'curly', 'smart', 'stache', 'bald', 'undercut', 'headlamp', 'chang', 'chibi', 'young', 'failab', 'changfai', 'bot', 'bulb', 'flask']).default('lab'),
   safetyNote: z.boolean().default(false), // show "งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ"
   // Cartoon template retention devices: an open loop promised in the first seconds ("ท้ายคลิป: ...") and the
   // next episode teased on the end screen ("ตอนหน้า: ...").
