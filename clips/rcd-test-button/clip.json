@@ -32,7 +32,12 @@
           "end": 4.23
         }
       ],
-      "duration": 4.62
+      "duration": 4.62,
+      "bgQuery": "electrical panel",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s1-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "media",
@@ -81,7 +86,18 @@
           "end": 8.66
         }
       ],
-      "duration": 9.04
+      "duration": 9.04,
+      "bgQuery": "fuse box",
+      "photoQuery": "residual current device",
+      "photoLabel": "เครื่องตัดไฟรั่ว",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s2-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "photo": {
+        "src": "clips/rcd-test-button/ph-s2-1167327.jpg",
+        "credit": "Diermaier / Pixabay https://pixabay.com/photos/circuit-breaker-fi-switch-1167327/"
+      }
     },
     {
       "type": "calc",
@@ -125,7 +141,12 @@
           "end": 9.49
         }
       ],
-      "duration": 9.88
+      "duration": 9.88,
+      "bgQuery": "electricity cable",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s3-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "type": "media",
@@ -159,7 +180,18 @@
           "end": 5.91
         }
       ],
-      "duration": 6.3
+      "duration": 6.3,
+      "bgQuery": "fuse box",
+      "photoQuery": "circuit breaker switch",
+      "photoLabel": "กดปุ่ม T",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s4-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      },
+      "photo": {
+        "src": "clips/rcd-test-button/ph-s4-1096398.jpg",
+        "credit": "Turmfalke / Pixabay https://pixabay.com/photos/backup-fuses-outsider-switched-off-1096398/"
+      }
     },
     {
       "type": "myth",
@@ -190,7 +222,18 @@
           "end": 5.52
         }
       ],
-      "duration": 5.92
+      "duration": 5.92,
+      "bgQuery": "electrician",
+      "photoQuery": "electrician",
+      "photoLabel": "ช่างไฟ",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s5-1080570.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electrician-electric-electricity-1080570/"
+      },
+      "photo": {
+        "src": "clips/rcd-test-button/ph-s5-1080554.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electrician-repair-electricity-1080554/"
+      }
     },
     {
       "type": "list",
@@ -230,7 +273,12 @@
           "end": 6.76
         }
       ],
-      "duration": 7.14
+      "duration": 7.14,
+      "bgQuery": "home interior",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s6-10441688.jpg",
+        "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
+      }
     },
     {
       "type": "end",
@@ -265,7 +313,12 @@
           "end": 7.33
         }
       ],
-      "duration": 7.72
+      "duration": 7.72,
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

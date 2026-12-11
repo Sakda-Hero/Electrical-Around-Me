@@ -16,6 +16,15 @@ const base = {
   audio: z.string().optional(),
   // Phrase timings in the scene's audio (seconds), filled in by the TTS step; drive the speech bubble.
   cues: z.array(z.object({text: z.string(), start: z.number(), end: z.number()})).optional(),
+  // Cartoon template: a real photo behind the whole scene that matches its situation (bedroom at night, a
+  // rooftop with solar panels...), and a real photo of the example or demonstration the narration talks about,
+  // shown as a polaroid. Both come from a commercially usable licence (Pixabay Content License) and are
+  // fetched by scripts/scene-photos.ts from bgQuery / photoQuery; credits go to CREDITS.md.
+  bgQuery: z.string().optional(),
+  photoQuery: z.string().optional(),
+  photoLabel: z.string().optional(),
+  bg: z.object({src: z.string(), credit: z.string()}).optional(),
+  photo: z.object({src: z.string(), credit: z.string()}).optional(),
   // Cartoon template: a shoppable product card that slides in over the board (affiliate / TikTok Shop item).
   // `image` is a product photo under public/ the owner is allowed to use (from the shop's own listing);
   // without it a drawn icon is shown. `at` = seconds into the scene.

@@ -37,7 +37,12 @@
           "end": 4.82
         }
       ],
-      "duration": 5.2
+      "duration": 5.2,
+      "bgQuery": "sun sky heat",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s1-410193.jpg",
+        "credit": "joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/"
+      }
     },
     {
       "type": "media",
@@ -76,7 +81,12 @@
           "end": 6.04
         }
       ],
-      "duration": 6.42
+      "duration": 6.42,
+      "bgQuery": "thai baht",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s2-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     },
     {
       "type": "calc",
@@ -125,7 +135,12 @@
           "end": 9.92
         }
       ],
-      "duration": 10.31
+      "duration": 10.31,
+      "bgQuery": "calculator",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s3-2505345.jpg",
+        "credit": "True3DNow / Pixabay https://pixabay.com/photos/solar-calculator-pi-math-office-2505345/"
+      }
     },
     {
       "type": "calc",
@@ -168,7 +183,18 @@
           "end": 9.28
         }
       ],
-      "duration": 9.66
+      "duration": 9.66,
+      "bgQuery": "id:5680429",
+      "photoQuery": "split air conditioner",
+      "photoLabel": "แอร์ทำงานหนัก",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "photo": {
+        "src": "clips/bill-tiers-summer/ph-s4-6605973.jpg",
+        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+      }
     },
     {
       "type": "counter",
@@ -200,7 +226,12 @@
           "end": 5.97
         }
       ],
-      "duration": 6.35
+      "duration": 6.35,
+      "bgQuery": "thai baht coins",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s5-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "list",
@@ -260,7 +291,18 @@
           "end": 10.62
         }
       ],
-      "duration": 11.01
+      "duration": 11.01,
+      "bgQuery": "air conditioner",
+      "photoQuery": "air conditioner cleaning",
+      "photoLabel": "ล้างแอร์",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "photo": {
+        "src": "clips/bill-tiers-summer/ph-s6-6605973.jpg",
+        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+      }
     },
     {
       "type": "end",
@@ -305,7 +347,12 @@
           "end": 9.77
         }
       ],
-      "duration": 10.14
+      "duration": 10.14,
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

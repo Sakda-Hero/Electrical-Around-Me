@@ -25,7 +25,7 @@ const RULES: [RegExp, string][] = [
   [/มอก\./g, 'มอกอ'],
   [/(^|[^A-Za-z])T(?![A-Za-z])/g, '$1ที'], // the TEST button on an RCD ("ปุ่ม T")
   [/กม\./g, 'กิโลเมตร'],
-  [/\bSEER\b/g, 'ซีร์'],
+  [/\bSEER\b/g, 'ซีเออร์'],
   [/ชม\./g, 'ชั่วโมง'],
   [/÷/g, ' หารด้วย '],
   [/×/g, ' คูณ '],
@@ -59,7 +59,10 @@ const NUMBERS: [RegExp, (m: string) => string][] = [[/\d+(\.\d+)?/g, (m) => thai
 
 // Spoken Thai says วัตต์ with a rising tone (กิโลหวัด), but TTS reads the spelling as "วัด". Applied last so it
 // also catches the words the unit rules above produce.
-const SPOKEN: [RegExp, string][] = [[/วัตต์/g, 'หวัด']];
+const SPOKEN: [RegExp, string][] = [
+  [/วัตต์/g, 'หวัด'],
+  [/โซล[่]?าร์?|[Ss]olar/g, 'โซลา'], // โซล่าร์/โซลาร์ is read โซ-ลา, never โซ-ล่า
+];
 
 export const pronounce = (text: string) => {
   let t = RULES.reduce((acc, [re, to]) => acc.replace(re, to), text);

@@ -32,7 +32,12 @@
           "end": 4.06
         }
       ],
-      "duration": 4.43
+      "duration": 4.43,
+      "bgQuery": "solar panels roof",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s1-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "media",
@@ -76,7 +81,18 @@
           "end": 7.87
         }
       ],
-      "duration": 8.25
+      "duration": 8.25,
+      "bgQuery": "solar panels house",
+      "photoQuery": "solar panels roof",
+      "photoLabel": "โซลาร์บนหลังคา",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-payback-5kw/ph-s2-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      }
     },
     {
       "type": "calc",
@@ -135,7 +151,18 @@
           "end": 13.09
         }
       ],
-      "duration": 13.48
+      "duration": 13.48,
+      "bgQuery": "solar panel sun",
+      "photoQuery": "solar inverter",
+      "photoLabel": "อินเวอร์เตอร์",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s3-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "photo": {
+        "src": "clips/solar-payback-5kw/ph-s3-1035177.jpg",
+        "credit": "tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/"
+      }
     },
     {
       "type": "calc",
@@ -184,7 +211,18 @@
           "end": 11.16
         }
       ],
-      "duration": 11.53
+      "duration": 11.53,
+      "bgQuery": "power lines",
+      "photoQuery": "electricity meter",
+      "photoLabel": "มิเตอร์ไฟ",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s4-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      },
+      "photo": {
+        "src": "clips/solar-payback-5kw/ph-s4-96863.jpg",
+        "credit": "geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/"
+      }
     },
     {
       "type": "counter",
@@ -216,7 +254,12 @@
           "end": 4.52
         }
       ],
-      "duration": 4.91
+      "duration": 4.91,
+      "bgQuery": "solar installation",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s5-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "myth",
@@ -262,7 +305,18 @@
           "end": 8.91
         }
       ],
-      "duration": 9.3
+      "duration": 9.3,
+      "bgQuery": "id:2111430",
+      "photoQuery": "suburban house night",
+      "photoLabel": "กลางคืนไม่มีแดด",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s6-2111430.jpg",
+        "credit": "PaulSchneider / Pixabay https://pixabay.com/photos/barmstedt-city-road-cobblestones-2111430/"
+      },
+      "photo": {
+        "src": "clips/solar-payback-5kw/ph-s6-2111430.jpg",
+        "credit": "PaulSchneider / Pixabay https://pixabay.com/photos/barmstedt-city-road-cobblestones-2111430/"
+      }
     },
     {
       "type": "end",
@@ -302,7 +356,12 @@
           "end": 8.24
         }
       ],
-      "duration": 8.63
+      "duration": 8.63,
+      "bgQuery": "house exterior",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s7-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     }
   ],
   "factChecks": [

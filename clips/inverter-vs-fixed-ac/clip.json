@@ -44,7 +44,12 @@
           "end": 6.79
         }
       ],
-      "duration": 7.19
+      "duration": 7.19,
+      "bgQuery": "air conditioner room",
+      "bg": {
+        "src": "clips/inverter-vs-fixed-ac/bg-s1-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "media",
@@ -83,7 +88,18 @@
           "end": 5.69
         }
       ],
-      "duration": 6.06
+      "duration": 6.06,
+      "bgQuery": "air conditioner",
+      "photoQuery": "split air conditioner",
+      "photoLabel": "แอร์ 12,000 บีทียู",
+      "bg": {
+        "src": "clips/inverter-vs-fixed-ac/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "photo": {
+        "src": "clips/inverter-vs-fixed-ac/ph-s2-6605973.jpg",
+        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+      }
     },
     {
       "type": "calc",
@@ -151,7 +167,18 @@
           "end": 14.11
         }
       ],
-      "duration": 14.51
+      "duration": 14.51,
+      "bgQuery": "air conditioner outdoor unit",
+      "photoQuery": "air conditioner outdoor unit",
+      "photoLabel": "คอมเพรสเซอร์แอร์",
+      "bg": {
+        "src": "clips/inverter-vs-fixed-ac/bg-s3-5910031.jpg",
+        "credit": "Jose_pachecoph / Pixabay https://pixabay.com/photos/man-mask-maintenance-work-5910031/"
+      },
+      "photo": {
+        "src": "clips/inverter-vs-fixed-ac/ph-s3-6605975.jpg",
+        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/condenser-unit-6605975/"
+      }
     },
     {
       "type": "calc",
@@ -200,7 +227,12 @@
           "end": 10.34
         }
       ],
-      "duration": 10.72
+      "duration": 10.72,
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/inverter-vs-fixed-ac/bg-s4-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "counter",
@@ -233,7 +265,12 @@
           "end": 5.86
         }
       ],
-      "duration": 6.25
+      "duration": 6.25,
+      "bgQuery": "thai baht coins",
+      "bg": {
+        "src": "clips/inverter-vs-fixed-ac/bg-s5-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     },
     {
       "type": "end",
@@ -278,7 +315,12 @@
           "end": 8.87
         }
       ],
-      "duration": 9.25
+      "duration": 9.25,
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/inverter-vs-fixed-ac/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

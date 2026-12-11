@@ -32,3 +32,25 @@ second, <long pause> = one second. Questions to the viewer rise at the end. Thai
 | `<short pause>` | 0.40 |
 | `<long pause>` | 0.70 |
 | between scenes | 0.35 |
+
+## Character: วิศวกรไฟแลบ (how he talks)
+Every script is written in his voice, whatever the engine. The engine direction is in prompts/voice-direction.txt.
+- Who: วิศวกรไฟฟ้าอายุปลาย 20 ทำงานโซลาร์จริง ชอบอธิบาย ใจดี ไม่อวดรู้ ไม่ขายของ เหมือนน้องข้างบ้านที่เป็นวิศวะ
+- Talks to ONE person: "คุณ", "บ้านคุณ"; calls himself "ผม". Never "ทุกคน/ท่านผู้ชม".
+- Tone: อยากรู้ไปด้วยกัน -> ตื่นเต้นเบาๆ ตอนเฉลย -> แนะนำแบบคนเคยทำเอง. Never scare, never sell.
+- Signature lines (use at most ONE per clip, rotate, never all):
+  - opener: "มาลองคิดไปพร้อมกับผมนะครับ" / "เคยสงสัยไหมครับ ว่า..."
+  - reveal: "โห <short pause> ..." / "ผลออกมาแล้วครับ"
+  - safety: "อันนี้ให้ช่างไฟทำนะครับ อย่าลองเอง"
+  - outro (fixed, the brand sign-off): "ไฟแลบ <short pause> แล้วเจอกันคลิปหน้าครับ" (only on clips over 30 s)
+- Sentence shapes: short clauses, one idea per breath; ask back once ("ลองเดาก่อนไหม?") before a reveal;
+  end with a question the viewer can answer in one line.
+- Particles: ครับ on about one sentence in three, นะ for softening; no ค่ะ/คะ (wrong gender), no มากๆๆ hype.
+- Avoid: ภาษาเขียน (ดังนั้น, อย่างไรก็ตาม, ซึ่ง), long lists in one breath, English jargon without the Thai word next to it.
+
+## Engine notes (Dec 2026, tested on ac-cost-cartoon)
+- Gemini 3.8 Flash TTS reads the whole clip in one take (scripts/tts.ts whole-clip mode): one request per
+  clip, steady voice, pauses honoured (each <long pause> came out as a 0.7-1.0 s silence), every word read
+  correctly (checked with gemini-3.5-transcribe). Free tier: 10 requests/day, shared by everything using the key.
+- Botnoi phrase-by-phrase: very clear numbers but the voice resets every few words, which is what sounds "read".
+- SEER is spoken ซีเออร์ (ซีร์ came out as "ซี").

@@ -649,6 +649,34 @@ const ProductCard: React.FC<{p: NonNullable<Scene['product']>}> = ({p: prod}) =>
   );
 };
 
+// Real photo behind the scene, matching its situation. Darkened and softly blurred so the board, host and
+// bubble stay the focus; fades in over the whip transition and drifts slowly so it never feels static.
+const SceneBg: React.FC<{src: string; dur: number; first: boolean}> = ({src, dur, first}) => {
+  const f = useCurrentFrame();
+  const o = first ? 1 : interpolate(f, [0, 8], [0, 1], {extrapolateRight: 'clamp'});
+  const z = 1.08 + 0.06 * (f / Math.max(1, dur));
+  return (
+    <AbsoluteFill style={{opacity: o, overflow: 'hidden'}}>
+      <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})`, filter: 'blur(3px) brightness(0.62) saturate(1.05)'}} />
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(23,39,68,0.55) 0%, rgba(23,39,68,0.15) 45%, rgba(23,39,68,0.6) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+
+// Real photo of the example or demonstration in the narration, as a polaroid where the lab bench was.
+const PhotoCard: React.FC<{src: string; label?: string}> = ({src, label}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const p = pop(f, fps, 10);
+  return (
+    <div style={{position: 'absolute', right: 34, top: 1300, width: 500, transform: `scale(${0.6 + 0.4 * p}) rotate(${3 - (1 - p) * 8}deg)`, opacity: Math.min(1, p * 1.4), background: '#fff', padding: '18px 18px 14px', borderRadius: 10, border: `6px solid ${C.ink}`, boxShadow: `10px 12px 0 rgba(10,18,36,0.55)`}}>
+      <Sfx name="pop" at={10} volume={0.3} />
+      <Img src={staticFile(src)} style={{width: '100%', height: 320, objectFit: 'cover', borderRadius: 4, display: 'block'}} />
+      <div style={{fontSize: 34, fontWeight: 700, color: C.ink, textAlign: 'center', marginTop: 8, whiteSpace: 'nowrap', overflow: 'hidden'}}>{label ?? 'ภาพตัวอย่าง'}</div>
+    </div>
+  );
+};
+
 const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean}> = ({s, prev, dur, first}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -664,6 +692,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean}>
   const streak = first ? 0 : Math.max(0, 1 - f / 9) + exit;
   return (
     <AbsoluteFill style={{transform: `translateX(${shake}px)`}}>
+      {s.bg && <SceneBg src={s.bg.src} dur={dur} first={first} />}
       {!first && <Sfx name="whoosh" at={0} volume={0.3} />}
       <div
         style={{
@@ -697,6 +726,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean}>
         <Logo size={64} />
         <span style={{fontSize: 40, fontWeight: 700, color: C.yellow}}>ไฟแลบ</span>
       </div>
+      {s.photo && <PhotoCard src={s.photo.src} label={s.photoLabel} />}
       <Host s={s} prev={prev} />
       <Bubble text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} cues={s.cues} />
       {s.product && <ProductCard p={s.product} />}

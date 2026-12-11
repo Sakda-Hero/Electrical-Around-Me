@@ -32,7 +32,12 @@
           "end": 4.4
         }
       ],
-      "duration": 4.79
+      "duration": 4.79,
+      "bgQuery": "wall socket plug",
+      "bg": {
+        "src": "clips/standby-charger/bg-s1-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "type": "myth",
@@ -68,7 +73,18 @@
           "end": 7.06
         }
       ],
-      "duration": 7.45
+      "duration": 7.45,
+      "bgQuery": "smartphone charging",
+      "photoQuery": "phone charger plug",
+      "photoLabel": "หัวชาร์จมือถือ",
+      "bg": {
+        "src": "clips/standby-charger/bg-s2-7093444.jpg",
+        "credit": "LUNEMax / Pixabay https://pixabay.com/photos/smartphone-mobile-phone-earphones-7093444/"
+      },
+      "photo": {
+        "src": "clips/standby-charger/ph-s2-3509490.jpg",
+        "credit": "ReadyElements / Pixabay https://pixabay.com/photos/two-pin-two-pin-plug-accessories-3509490/"
+      }
     },
     {
       "type": "calc",
@@ -107,7 +123,12 @@
           "end": 7.03
         }
       ],
-      "duration": 7.41
+      "duration": 7.41,
+      "bgQuery": "bedside table night",
+      "bg": {
+        "src": "clips/standby-charger/bg-s3-5084284.jpg",
+        "credit": "foto-retusz / Pixabay https://pixabay.com/photos/clock-time-watch-business-minutes-5084284/"
+      }
     },
     {
       "type": "media",
@@ -162,7 +183,18 @@
           "end": 8.98
         }
       ],
-      "duration": 9.37
+      "duration": 9.37,
+      "bgQuery": "electrical outlet wall",
+      "photoQuery": "energy meter plug",
+      "photoLabel": "ปลั๊กวัดไฟ",
+      "bg": {
+        "src": "clips/standby-charger/bg-s4-4934377.jpg",
+        "credit": "MLN_2306 / Pixabay https://pixabay.com/photos/old-plug-electric-4934377/"
+      },
+      "photo": {
+        "src": "clips/standby-charger/ph-s4-167969.jpg",
+        "credit": "AlexanderStein / Pixabay https://pixabay.com/photos/current-meter-euro-coin-energy-167969/"
+      }
     },
     {
       "type": "list",
@@ -201,7 +233,18 @@
           "end": 7.26
         }
       ],
-      "duration": 7.65
+      "duration": 7.65,
+      "bgQuery": "living room tv",
+      "photoQuery": "internet router",
+      "photoLabel": "เราเตอร์",
+      "bg": {
+        "src": "clips/standby-charger/bg-s5-403583.jpg",
+        "credit": "mojzagrebinfo / Pixabay https://pixabay.com/photos/children-tv-child-television-home-403583/"
+      },
+      "photo": {
+        "src": "clips/standby-charger/ph-s5-2784907.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/cyberspace-data-wire-electronic-2784907/"
+      }
     },
     {
       "type": "list",
@@ -245,7 +288,18 @@
           "end": 7.67
         }
       ],
-      "duration": 8.05
+      "duration": 8.05,
+      "bgQuery": "electrical outlet",
+      "photoQuery": "charger plug socket",
+      "photoLabel": "หัวชาร์จ",
+      "bg": {
+        "src": "clips/standby-charger/bg-s6-3285039.jpg",
+        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/charger-power-outlet-power-strip-3285039/"
+      },
+      "photo": {
+        "src": "clips/standby-charger/ph-s6-1794616.jpg",
+        "credit": "markusspiske / Pixabay https://pixabay.com/photos/power-outlet-electricity-energy-1794616/"
+      }
     },
     {
       "type": "end",
@@ -290,7 +344,12 @@
           "end": 8.25
         }
       ],
-      "duration": 8.63
+      "duration": 8.63,
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/standby-charger/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

@@ -34,7 +34,12 @@
           "end": 4.75
         }
       ],
-      "duration": 5.15
+      "duration": 5.15,
+      "bgQuery": "electric cable danger",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s1-2654084.jpg",
+        "credit": "AbsolutVision / Pixabay https://pixabay.com/photos/electrical-cable-mess-energy-2654084/"
+      }
     },
     {
       "type": "list",
@@ -72,7 +77,18 @@
           "end": 6.87
         }
       ],
-      "duration": 7.26
+      "duration": 7.26,
+      "bgQuery": "fuse box",
+      "photoQuery": "circuit breaker",
+      "photoLabel": "ตัดไฟที่เบรกเกอร์",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s2-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "photo": {
+        "src": "clips/shock-rescue/ph-s2-1080585.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
+      }
     },
     {
       "type": "list",
@@ -122,7 +138,18 @@
           "end": 9.01
         }
       ],
-      "duration": 9.4
+      "duration": 9.4,
+      "bgQuery": "wooden floor",
+      "photoQuery": "wooden broom",
+      "photoLabel": "ไม้แห้ง",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s3-3117027.jpg",
+        "credit": "sabinevanerp / Pixabay https://pixabay.com/photos/doors-indoors-house-wood-window-3117027/"
+      },
+      "photo": {
+        "src": "clips/shock-rescue/ph-s3-6940275.jpg",
+        "credit": "manfredrichter / Pixabay https://pixabay.com/photos/broom-bristles-house-broom-cleaning-6940275/"
+      }
     },
     {
       "type": "calc",
@@ -175,7 +202,18 @@
           "end": 10.36
         }
       ],
-      "duration": 10.74
+      "duration": 10.74,
+      "bgQuery": "ambulance emergency",
+      "photoQuery": "cpr training",
+      "photoLabel": "กดหน้าอก ซีพีอาร์",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s4-3065190.jpg",
+        "credit": "PixelHeini / Pixabay https://pixabay.com/photos/vehicle-ambulance-medicine-rescue-3065190/"
+      },
+      "photo": {
+        "src": "clips/shock-rescue/ph-s4-850489.jpg",
+        "credit": "succo / Pixabay https://pixabay.com/photos/first-aid-rescue-savior-accident-850489/"
+      }
     },
     {
       "type": "media",
@@ -219,7 +257,18 @@
           "end": 7.29
         }
       ],
-      "duration": 7.67
+      "duration": 7.67,
+      "bgQuery": "electrical panel",
+      "photoQuery": "residual current device",
+      "photoLabel": "เครื่องตัดไฟรั่ว",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s5-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      },
+      "photo": {
+        "src": "clips/shock-rescue/ph-s5-1167327.jpg",
+        "credit": "Diermaier / Pixabay https://pixabay.com/photos/circuit-breaker-fi-switch-1167327/"
+      }
     },
     {
       "type": "end",
@@ -259,7 +308,12 @@
           "end": 7.33
         }
       ],
-      "duration": 7.72
+      "duration": 7.72,
+      "bgQuery": "family home",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s6-10187349.jpg",
+        "credit": "knuckles_echidna / Pixabay https://pixabay.com/photos/spring-rabbit-lady-girl-portrait-10187349/"
+      }
     }
   ],
   "factChecks": [

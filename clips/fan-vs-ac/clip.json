@@ -37,7 +37,12 @@
           "end": 5.59
         }
       ],
-      "duration": 5.97
+      "duration": 5.97,
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "media",
@@ -81,7 +86,18 @@
           "end": 7.44
         }
       ],
-      "duration": 7.84
+      "duration": 7.84,
+      "bgQuery": "id:926202",
+      "photoQuery": "electric fan",
+      "photoLabel": "พัดลมตั้งพื้น",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s2-926202.jpg",
+        "credit": "StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/"
+      },
+      "photo": {
+        "src": "clips/fan-vs-ac/ph-s2-926202.jpg",
+        "credit": "StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/"
+      }
     },
     {
       "type": "calc",
@@ -130,7 +146,18 @@
           "end": 10.36
         }
       ],
-      "duration": 10.74
+      "duration": 10.74,
+      "bgQuery": "bedroom night lamp",
+      "photoQuery": "electric fan",
+      "photoLabel": "พัดลม 45 วัตต์",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s3-2791292.jpg",
+        "credit": "Arcaion / Pixabay https://pixabay.com/photos/replacement-lamp-night-light-brown-2791292/"
+      },
+      "photo": {
+        "src": "clips/fan-vs-ac/ph-s3-2260.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/air-blade-blowing-chrome-cool-2260/"
+      }
     },
     {
       "type": "calc",
@@ -168,7 +195,18 @@
           "end": 7.76
         }
       ],
-      "duration": 8.15
+      "duration": 8.15,
+      "bgQuery": "air conditioner room",
+      "photoQuery": "split air conditioner",
+      "photoLabel": "แอร์ติดผนัง",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s4-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      },
+      "photo": {
+        "src": "clips/fan-vs-ac/ph-s4-6605973.jpg",
+        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+      }
     },
     {
       "type": "counter",
@@ -195,7 +233,12 @@
           "end": 4.07
         }
       ],
-      "duration": 4.45
+      "duration": 4.45,
+      "bgQuery": "air conditioner indoor unit",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s5-5910031.jpg",
+        "credit": "Jose_pachecoph / Pixabay https://pixabay.com/photos/man-mask-maintenance-work-5910031/"
+      }
     },
     {
       "type": "list",
@@ -250,7 +293,18 @@
           "end": 10.35
         }
       ],
-      "duration": 10.74
+      "duration": 10.74,
+      "bgQuery": "living room sofa",
+      "photoQuery": "air conditioner remote control",
+      "photoLabel": "ตั้งแอร์ 26 องศา",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "photo": {
+        "src": "clips/fan-vs-ac/ph-s6-7267527.jpg",
+        "credit": "WebTechExperts / Pixabay https://pixabay.com/photos/air-conditioner-man-sofa-7267527/"
+      }
     },
     {
       "type": "end",
@@ -285,7 +339,12 @@
           "end": 7.08
         }
       ],
-      "duration": 7.45
+      "duration": 7.45,
+      "bgQuery": "bedroom interior",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s7-4597415.jpg",
+        "credit": "fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/"
+      }
     }
   ],
   "factChecks": [

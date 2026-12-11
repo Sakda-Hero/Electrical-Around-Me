@@ -32,7 +32,18 @@
           "end": 4.84
         }
       ],
-      "duration": 5.22
+      "duration": 5.22,
+      "bgQuery": "kitchen counter",
+      "photoQuery": "electric kettle",
+      "photoLabel": "กาต้มน้ำ",
+      "bg": {
+        "src": "clips/extension-cord/bg-s1-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s1-6966011.jpg",
+        "credit": "Engin_Akyurt / Pixabay https://pixabay.com/photos/electric-kettle-tea-boiling-water-6966011/"
+      }
     },
     {
       "type": "media",
@@ -76,7 +87,18 @@
           "end": 8.29
         }
       ],
-      "duration": 8.68
+      "duration": 8.68,
+      "bgQuery": "power strip",
+      "photoQuery": "power strip",
+      "photoLabel": "ปลั๊กพ่วง",
+      "bg": {
+        "src": "clips/extension-cord/bg-s2-3285039.jpg",
+        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/charger-power-outlet-power-strip-3285039/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s2-4821773.jpg",
+        "credit": "papazachariasa / Pixabay https://pixabay.com/photos/connection-plug-socket-cables-4821773/"
+      }
     },
     {
       "type": "calc",
@@ -140,7 +162,18 @@
           "end": 12.3
         }
       ],
-      "duration": 12.69
+      "duration": 12.69,
+      "bgQuery": "kitchen interior",
+      "photoQuery": "id:164672",
+      "photoLabel": "เตารีด",
+      "bg": {
+        "src": "clips/extension-cord/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s3-164672.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/ironing-iron-close-up-isolated-164672/"
+      }
     },
     {
       "type": "counter",
@@ -158,7 +191,18 @@
           "end": 1.3
         }
       ],
-      "duration": 1.69
+      "duration": 1.69,
+      "bgQuery": "fire smoke",
+      "photoQuery": "id:359970",
+      "photoLabel": "สายร้อนจนไหม้",
+      "bg": {
+        "src": "clips/extension-cord/bg-s4-359970.jpg",
+        "credit": "Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s4-359970.jpg",
+        "credit": "Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/"
+      }
     },
     {
       "type": "myth",
@@ -199,7 +243,18 @@
           "end": 7.99
         }
       ],
-      "duration": 8.39
+      "duration": 8.39,
+      "bgQuery": "electrical panel",
+      "photoQuery": "circuit breaker",
+      "photoLabel": "เบรกเกอร์",
+      "bg": {
+        "src": "clips/extension-cord/bg-s5-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s5-1080585.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
+      }
     },
     {
       "type": "list",
@@ -259,7 +314,18 @@
           "end": 9.54
         }
       ],
-      "duration": 9.93
+      "duration": 9.93,
+      "bgQuery": "home interior",
+      "photoQuery": "cable reel",
+      "photoLabel": "ม้วนสายไฟ",
+      "bg": {
+        "src": "clips/extension-cord/bg-s6-10441688.jpg",
+        "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s6-2147450.jpg",
+        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/cables-cable-cable-drum-electricity-2147450/"
+      }
     },
     {
       "type": "media",
@@ -299,7 +365,18 @@
           "end": 4.96
         }
       ],
-      "duration": 5.34
+      "duration": 5.34,
+      "bgQuery": "power strip plug",
+      "photoQuery": "power strip",
+      "photoLabel": "ปลั๊กพ่วง",
+      "bg": {
+        "src": "clips/extension-cord/bg-s7-5123473.jpg",
+        "credit": "AJS1 / Pixabay https://pixabay.com/photos/charger-telephone-drums-smartphone-5123473/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s7-4805387.jpg",
+        "credit": "congerdesign / Pixabay https://pixabay.com/photos/cable-connection-cable-salad-4805387/"
+      }
     },
     {
       "type": "end",
@@ -339,7 +416,12 @@
           "end": 8.23
         }
       ],
-      "duration": 8.61
+      "duration": 8.61,
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/extension-cord/bg-s8-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

@@ -39,7 +39,12 @@
           "end": 4.77
         }
       ],
-      "duration": 5.15
+      "duration": 5.15,
+      "bgQuery": "sunny house",
+      "bg": {
+        "src": "clips/solar-blackout/bg-s1-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "myth",
@@ -90,7 +95,18 @@
           "end": 10.1
         }
       ],
-      "duration": 10.48
+      "duration": 10.48,
+      "bgQuery": "solar panels",
+      "photoQuery": "solar inverter",
+      "photoLabel": "ระบบออนกริด",
+      "bg": {
+        "src": "clips/solar-blackout/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "photo": {
+        "src": "clips/solar-blackout/ph-s2-1035177.jpg",
+        "credit": "tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/"
+      }
     },
     {
       "type": "media",
@@ -133,7 +149,18 @@
           "end": 9.5
         }
       ],
-      "duration": 9.88
+      "duration": 9.88,
+      "bgQuery": "power lines",
+      "photoQuery": "lineman power line",
+      "photoLabel": "ช่างซ่อมสายไฟ",
+      "bg": {
+        "src": "clips/solar-blackout/bg-s3-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      },
+      "photo": {
+        "src": "clips/solar-blackout/ph-s3-3771316.jpg",
+        "credit": "alcangel144 / Pixabay https://pixabay.com/photos/electrician-employee-job-3771316/"
+      }
     },
     {
       "type": "list",
@@ -183,7 +210,18 @@
           "end": 9.93
         }
       ],
-      "duration": 10.31
+      "duration": 10.31,
+      "bgQuery": "solar panels roof",
+      "photoQuery": "battery storage",
+      "photoLabel": "แบตเตอรี่",
+      "bg": {
+        "src": "clips/solar-blackout/bg-s4-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-blackout/ph-s4-2476790.jpg",
+        "credit": "Akela999 / Pixabay https://pixabay.com/photos/data-center-engine-room-2476790/"
+      }
     },
     {
       "type": "end",
@@ -228,7 +266,12 @@
           "end": 9.02
         }
       ],
-      "duration": 9.4
+      "duration": 9.4,
+      "bgQuery": "power outage candle",
+      "bg": {
+        "src": "clips/solar-blackout/bg-s5-10321791.jpg",
+        "credit": "Couleur / Pixabay https://pixabay.com/photos/candles-fire-lighting-atmosphere-10321791/"
+      }
     }
   ],
   "factChecks": [

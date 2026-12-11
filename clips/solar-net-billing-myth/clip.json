@@ -49,7 +49,12 @@
           "end": 7.04
         }
       ],
-      "duration": 7.43
+      "duration": 7.43,
+      "bgQuery": "solar panels sunset",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s1-5377543.jpg",
+        "credit": "AveCalvar / Pixabay https://pixabay.com/photos/lighthouse-sea-island-ocean-sky-5377543/"
+      }
     },
     {
       "type": "myth",
@@ -90,7 +95,18 @@
           "end": 8.02
         }
       ],
-      "duration": 8.41
+      "duration": 8.41,
+      "bgQuery": "solar house",
+      "photoQuery": "solar panels roof",
+      "photoLabel": "โซลาร์บนหลังคา",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-net-billing-myth/ph-s2-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      }
     },
     {
       "type": "calc",
@@ -134,7 +150,18 @@
           "end": 8.19
         }
       ],
-      "duration": 8.58
+      "duration": 8.58,
+      "bgQuery": "electricity meter",
+      "photoQuery": "electricity meter",
+      "photoLabel": "มิเตอร์ไฟ",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s3-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      },
+      "photo": {
+        "src": "clips/solar-net-billing-myth/ph-s3-96863.jpg",
+        "credit": "geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/"
+      }
     },
     {
       "type": "media",
@@ -173,7 +200,12 @@
           "end": 6.75
         }
       ],
-      "duration": 7.14
+      "duration": 7.14,
+      "bgQuery": "thai baht",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s4-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     },
     {
       "type": "list",
@@ -207,7 +239,12 @@
           "end": 5.15
         }
       ],
-      "duration": 5.53
+      "duration": 5.53,
+      "bgQuery": "solar panels",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s5-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "end",
@@ -247,7 +284,12 @@
           "end": 8.06
         }
       ],
-      "duration": 8.44
+      "duration": 8.44,
+      "bgQuery": "house exterior",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s6-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     }
   ],
   "factChecks": [
