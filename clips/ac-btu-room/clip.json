@@ -20,7 +20,31 @@
       "bg": {
         "src": "clips/ac-btu-room/bg-s1-4597415.jpg",
         "credit": "fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/"
-      }
+      },
+      "audio": "clips/ac-btu-room/audio/s1-1796985698943.mp3",
+      "cues": [
+        {
+          "text": "ห้องนอนบ้านคุณ",
+          "start": 0,
+          "end": 1.37
+        },
+        {
+          "text": "ต้องใช้แอร์ กี่บีทียู",
+          "start": 1.37,
+          "end": 3.26
+        },
+        {
+          "text": "คิดได้ใน",
+          "start": 3.26,
+          "end": 3.74
+        },
+        {
+          "text": "10 วินาที",
+          "start": 3.74,
+          "end": 5.11
+        }
+      ],
+      "duration": 5.46
     },
     {
       "type": "calc",
@@ -33,7 +57,46 @@
       "bg": {
         "src": "clips/ac-btu-room/bg-s2-1850893.jpg",
         "credit": "Pexels / Pixabay https://pixabay.com/photos/morning-bedroom-bed-door-girl-1850893/"
-      }
+      },
+      "audio": "clips/ac-btu-room/audio/s2-1796985699958.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.41
+        },
+        {
+          "text": "วัดห้อง กว้างคูณยาว",
+          "start": 1.41,
+          "end": 2.7
+        },
+        {
+          "text": "สมมติ 3",
+          "start": 2.7,
+          "end": 3.79
+        },
+        {
+          "text": "คูณ 4",
+          "start": 3.79,
+          "end": 5.07
+        },
+        {
+          "text": "เมตร",
+          "start": 5.07,
+          "end": 6.22
+        },
+        {
+          "text": "ได้ 12",
+          "start": 6.22,
+          "end": 7.25
+        },
+        {
+          "text": "ตารางเมตร",
+          "start": 7.25,
+          "end": 8.18
+        }
+      ],
+      "duration": 8.53
     },
     {
       "type": "calc",
@@ -46,7 +109,31 @@
       "bg": {
         "src": "clips/ac-btu-room/bg-s3-6830011.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/bed-furniture-interior-room-home-6830011/"
-      }
+      },
+      "audio": "clips/ac-btu-room/audio/s3-1796985700915.fix.mp3",
+      "cues": [
+        {
+          "text": "ห้องไม่โดนแดด คูณ",
+          "start": 0,
+          "end": 1.56
+        },
+        {
+          "text": "700",
+          "start": 1.56,
+          "end": 2.3
+        },
+        {
+          "text": "โดนแดดบ่าย คูณ",
+          "start": 2.3,
+          "end": 3.67
+        },
+        {
+          "text": "800",
+          "start": 3.67,
+          "end": 4.42
+        }
+      ],
+      "duration": 4.77
     },
     {
       "type": "calc",
@@ -54,13 +141,37 @@
         "โดนแดด: 12 × 800 = 9,600",
         "→ แอร์ ≈ 9,000 BTU"
       ],
-      "narration": "ได้ราว 8,400 ถึง 9,600 บีทียู <short pause> เลือกแอร์ 9,000 บีทียู",
+      "narration": "ได้ราว 8,400 <short pause> ถึง 9,600 บีทียู <short pause> เลือกแอร์ 9,000 บีทียู",
       "pose": "think",
       "bgQuery": "id:6572403",
       "bg": {
         "src": "clips/ac-btu-room/bg-s4-6572403.jpg",
         "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
-      }
+      },
+      "duration": 6.33,
+      "audio": "clips/ac-btu-room/audio/s4-1796985970853.mp3",
+      "cues": [
+        {
+          "text": "ได้ราว 8,400",
+          "start": 0,
+          "end": 1.89
+        },
+        {
+          "text": "ถึง 9,600 บีทียู",
+          "start": 1.89,
+          "end": 4.13
+        },
+        {
+          "text": "เลือกแอร์",
+          "start": 4.13,
+          "end": 5.05
+        },
+        {
+          "text": "9,000 บีทียู",
+          "start": 5.05,
+          "end": 5.98
+        }
+      ]
     },
     {
       "narration": "ใหญ่ไว้ก่อน ไม่ได้ดีเสมอ <short pause> แอร์ใหญ่เกิน เย็นเร็ว ตัดบ่อย",
@@ -72,7 +183,31 @@
       "bg": {
         "src": "clips/ac-btu-room/bg-s5-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/ac-btu-room/audio/s5-1796985702559.fix.mp3",
+      "cues": [
+        {
+          "text": "ใหญ่ไว้ก่อน",
+          "start": 0,
+          "end": 0.51
+        },
+        {
+          "text": "ไม่ได้ดีเสมอ",
+          "start": 0.51,
+          "end": 2.11
+        },
+        {
+          "text": "แอร์ใหญ่เกิน เย็นเร็ว",
+          "start": 2.11,
+          "end": 3.75
+        },
+        {
+          "text": "ตัดบ่อย",
+          "start": 3.75,
+          "end": 4.37
+        }
+      ],
+      "duration": 4.72
     },
     {
       "type": "myth",
@@ -84,7 +219,21 @@
       "bg": {
         "src": "clips/ac-btu-room/bg-s6-6893084.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-sofa-living-room-table-6893084/"
-      }
+      },
+      "audio": "clips/ac-btu-room/audio/s6-1796985703331.fix.mp3",
+      "cues": [
+        {
+          "text": "ความชื้นไม่ค่อยลด",
+          "start": 0,
+          "end": 1.66
+        },
+        {
+          "text": "ห้องเย็นแต่เหนียวตัว",
+          "start": 1.66,
+          "end": 2.57
+        }
+      ],
+      "duration": 2.92
     },
     {
       "type": "media",
@@ -105,7 +254,31 @@
       "photo": {
         "src": "clips/ac-btu-room/ph-s7-6605973.jpg",
         "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
-      }
+      },
+      "audio": "clips/ac-btu-room/audio/s7-1796985704246.fix.mp3",
+      "cues": [
+        {
+          "text": "ส่วนแอร์เล็กเกิน",
+          "start": 0,
+          "end": 1.5
+        },
+        {
+          "text": "ต้องทำงานเต็มที่",
+          "start": 1.5,
+          "end": 2.9
+        },
+        {
+          "text": "ตลอดเวลา",
+          "start": 2.9,
+          "end": 4.18
+        },
+        {
+          "text": "ไม่เย็นพอ และเปลืองไฟ",
+          "start": 4.18,
+          "end": 6.14
+        }
+      ],
+      "duration": 6.49
     },
     {
       "type": "hook",
@@ -117,7 +290,26 @@
       "bg": {
         "src": "clips/ac-btu-room/bg-s8-4668440.jpg",
         "credit": "elvina1332 / Pixabay https://pixabay.com/photos/sneakers-shoes-laces-glow-neon-4668440/"
-      }
+      },
+      "audio": "clips/ac-btu-room/audio/s8-1796985705082.mp3",
+      "cues": [
+        {
+          "text": "ห้องนอนคุณ",
+          "start": 0,
+          "end": 1.29
+        },
+        {
+          "text": "ใช้แอร์กี่บีทียู",
+          "start": 1.29,
+          "end": 2.27
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.27,
+          "end": 4.06
+        }
+      ],
+      "duration": 4.41
     },
     {
       "type": "end",
@@ -128,7 +320,37 @@
       "bg": {
         "src": "clips/ac-btu-room/bg-s9-4455195.jpg",
         "credit": "ryypurnama / Pixabay https://pixabay.com/photos/space-cyberpunk-reading-fantasy-4455195/"
-      }
+      },
+      "duration": 6.4,
+      "audio": "clips/ac-btu-room/audio/s9-1796985901089.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.99
+        },
+        {
+          "text": "เพิ่มแอร์",
+          "start": 0.99,
+          "end": 2.23
+        },
+        {
+          "text": "1 องศา",
+          "start": 2.23,
+          "end": 2.75
+        },
+        {
+          "text": "ประหยัดได้กี่บาท",
+          "start": 2.75,
+          "end": 3.96
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.96,
+          "end": 6.05
+        }
+      ],
+      "tail": true
     }
   ],
   "factChecks": [

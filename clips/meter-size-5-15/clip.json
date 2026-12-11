@@ -20,7 +20,41 @@
       "bg": {
         "src": "clips/meter-size-5-15/bg-s1-5229752.jpg",
         "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
-      }
+      },
+      "audio": "clips/meter-size-5-15/audio/s1-1796985565236.fix.mp3",
+      "cues": [
+        {
+          "text": "มิเตอร์บ้านเขียนว่า",
+          "start": 0,
+          "end": 0.73
+        },
+        {
+          "text": "5",
+          "start": 0.73,
+          "end": 2.09
+        },
+        {
+          "text": "วงเล็บ 15 แอมป์",
+          "start": 2.09,
+          "end": 3.33
+        },
+        {
+          "text": "ติดแอร์ 2 ตัว",
+          "start": 3.33,
+          "end": 4.85
+        },
+        {
+          "text": "กับเครื่องทำน้ำอุ่น",
+          "start": 4.85,
+          "end": 6.16
+        },
+        {
+          "text": "ไหวมั้ย",
+          "start": 6.16,
+          "end": 7.22
+        }
+      ],
+      "duration": 7.57
     },
     {
       "type": "media",
@@ -41,7 +75,21 @@
       "photo": {
         "src": "clips/meter-size-5-15/ph-s2-96863.jpg",
         "credit": "geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/"
-      }
+      },
+      "audio": "clips/meter-size-5-15/audio/s2-1796985566072.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.43
+        },
+        {
+          "text": "ดูที่หน้ามิเตอร์",
+          "start": 1.43,
+          "end": 2.93
+        }
+      ],
+      "duration": 3.28
     },
     {
       "type": "media",
@@ -62,7 +110,26 @@
       "photo": {
         "src": "clips/meter-size-5-15/ph-s3-1867380.jpg",
         "credit": "Pexels / Pixabay https://pixabay.com/photos/adult-woman-showering-shower-fresh-1867380/"
-      }
+      },
+      "audio": "clips/meter-size-5-15/audio/s3-1796985566891.fix.mp3",
+      "cues": [
+        {
+          "text": "ตัวเลข ในวงเล็บ",
+          "start": 0,
+          "end": 1.31
+        },
+        {
+          "text": "คือ กระแสสูงสุด",
+          "start": 1.31,
+          "end": 2.75
+        },
+        {
+          "text": "ที่มิเตอร์รับได้",
+          "start": 2.75,
+          "end": 4.13
+        }
+      ],
+      "duration": 4.48
     },
     {
       "type": "calc",
@@ -75,7 +142,31 @@
       "bg": {
         "src": "clips/meter-size-5-15/bg-s4-7405403.jpg",
         "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
-      }
+      },
+      "audio": "clips/meter-size-5-15/audio/s4-1796985567831.fix.mp3",
+      "cues": [
+        {
+          "text": "15 แอมป์",
+          "start": 0,
+          "end": 0.86
+        },
+        {
+          "text": "คูณ 230 โวลต์",
+          "start": 0.86,
+          "end": 2.83
+        },
+        {
+          "text": "รับได้ราว",
+          "start": 2.83,
+          "end": 3.35
+        },
+        {
+          "text": "3,450 วัตต์",
+          "start": 3.35,
+          "end": 5.45
+        }
+      ],
+      "duration": 5.8
     },
     {
       "type": "calc",
@@ -89,7 +180,36 @@
       "bg": {
         "src": "clips/meter-size-5-15/bg-s5-2672839.jpg",
         "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
-      }
+      },
+      "audio": "clips/meter-size-5-15/audio/s5-1796985568758.fix.mp3",
+      "cues": [
+        {
+          "text": "แอร์ 2 ตัว",
+          "start": 0,
+          "end": 0.77
+        },
+        {
+          "text": "ตอนเริ่มเย็น ราว",
+          "start": 0.77,
+          "end": 2.07
+        },
+        {
+          "text": "2,400",
+          "start": 2.07,
+          "end": 3.11
+        },
+        {
+          "text": "เครื่องทำน้ำอุ่น",
+          "start": 3.11,
+          "end": 5.34
+        },
+        {
+          "text": "3,500",
+          "start": 5.34,
+          "end": 5.44
+        }
+      ],
+      "duration": 5.75
     },
     {
       "type": "counter",
@@ -102,7 +222,26 @@
       "bg": {
         "src": "clips/meter-size-5-15/bg-s6-2672839.jpg",
         "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
-      }
+      },
+      "audio": "clips/meter-size-5-15/audio/s6-1796985569443.fix.mp3",
+      "cues": [
+        {
+          "text": "รวมเกือบ",
+          "start": 0,
+          "end": 0.84
+        },
+        {
+          "text": "6,000 วัตต์",
+          "start": 0.84,
+          "end": 1.69
+        },
+        {
+          "text": "เกินไปเยอะ",
+          "start": 1.69,
+          "end": 2.9
+        }
+      ],
+      "duration": 3.25
     },
     {
       "type": "list",
@@ -116,7 +255,36 @@
       "bg": {
         "src": "clips/meter-size-5-15/bg-s7-6572403.jpg",
         "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
-      }
+      },
+      "audio": "clips/meter-size-5-15/audio/s7-1796985570418.fix.mp3",
+      "cues": [
+        {
+          "text": "ทางแก้",
+          "start": 0,
+          "end": 1.05
+        },
+        {
+          "text": "ติดต่อการไฟฟ้า",
+          "start": 1.05,
+          "end": 2.56
+        },
+        {
+          "text": "ขอเปลี่ยนเป็นมิเตอร์",
+          "start": 2.56,
+          "end": 3.57
+        },
+        {
+          "text": "15",
+          "start": 3.57,
+          "end": 4.05
+        },
+        {
+          "text": "วงเล็บ 45 แอมป์",
+          "start": 4.05,
+          "end": 6.12
+        }
+      ],
+      "duration": 6.47
     },
     {
       "type": "list",
@@ -124,13 +292,32 @@
       "items": [
         "ช่างตรวจสายเมนและตู้ไฟ"
       ],
-      "narration": "และให้ช่างไฟ ตรวจสายเมน กับตู้ไฟ ให้รับไหวด้วย",
+      "narration": "และให้ช่างไฟ <short pause> ตรวจสายเมน กับตู้ไฟ ให้รับไหวด้วย",
       "pose": "proud",
       "bgQuery": "id:6572403",
       "bg": {
         "src": "clips/meter-size-5-15/bg-s8-6572403.jpg",
         "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
-      }
+      },
+      "duration": 4.09,
+      "audio": "clips/meter-size-5-15/audio/s8-1796985952780.mp3",
+      "cues": [
+        {
+          "text": "และให้ช่างไฟ",
+          "start": 0,
+          "end": 1.22
+        },
+        {
+          "text": "ตรวจสายเมน กับตู้ไฟ",
+          "start": 1.22,
+          "end": 3.09
+        },
+        {
+          "text": "ให้รับไหวด้วย",
+          "start": 3.09,
+          "end": 3.74
+        }
+      ]
     },
     {
       "type": "hook",
@@ -142,7 +329,26 @@
       "bg": {
         "src": "clips/meter-size-5-15/bg-s9-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/meter-size-5-15/audio/s9-1796985572033.fix.mp3",
+      "cues": [
+        {
+          "text": "มิเตอร์บ้านคุณ",
+          "start": 0,
+          "end": 1.61
+        },
+        {
+          "text": "เขียนว่ากี่แอมป์",
+          "start": 1.61,
+          "end": 2.42
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.42,
+          "end": 4.56
+        }
+      ],
+      "duration": 4.91
     },
     {
       "type": "end",
@@ -153,7 +359,32 @@
       "bg": {
         "src": "clips/meter-size-5-15/bg-s10-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/meter-size-5-15/audio/s10-1796985572827.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.79
+        },
+        {
+          "text": "ค่าเอฟที",
+          "start": 0.79,
+          "end": 1.39
+        },
+        {
+          "text": "ในบิล คืออะไร",
+          "start": 1.39,
+          "end": 3.14
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.14,
+          "end": 5.04
+        }
+      ],
+      "duration": 5.39,
+      "tail": true
     }
   ],
   "factChecks": [

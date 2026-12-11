@@ -20,7 +20,26 @@
       "bg": {
         "src": "clips/energy-label-stars/bg-s1-9288111.jpg",
         "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
-      }
+      },
+      "audio": "clips/energy-label-stars/audio/s1-1796985666222.mp3",
+      "cues": [
+        {
+          "text": "ฉลากเบอร์ 5",
+          "start": 0,
+          "end": 1.19
+        },
+        {
+          "text": "ตอนนี้มีดาวด้วย",
+          "start": 1.19,
+          "end": 2.81
+        },
+        {
+          "text": "อ่านยังไง",
+          "start": 2.81,
+          "end": 3.82
+        }
+      ],
+      "duration": 4.17
     },
     {
       "type": "media",
@@ -41,7 +60,26 @@
       "photo": {
         "src": "clips/energy-label-stars/ph-s2-1940174.jpg",
         "credit": "shadowfirearts / Pixabay https://pixabay.com/photos/kitchen-interior-design-room-home-1940174/"
-      }
+      },
+      "audio": "clips/energy-label-stars/audio/s2-1796985667056.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "ฉลากเบอร์ 5",
+          "start": 1.52,
+          "end": 3.35
+        },
+        {
+          "text": "รุ่นใหม่",
+          "start": 3.35,
+          "end": 3.5
+        }
+      ],
+      "duration": 3.85
     },
     {
       "type": "media",
@@ -62,7 +100,36 @@
       "photo": {
         "src": "clips/energy-label-stars/ph-s3-6605973.jpg",
         "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
-      }
+      },
+      "duration": 5.53,
+      "audio": "clips/energy-label-stars/audio/s3-1796985963283.fix.mp3",
+      "cues": [
+        {
+          "text": "มีดาว 1 ถึง 3 ดวง",
+          "start": 0,
+          "end": 1.98
+        },
+        {
+          "text": "ยิ่งดาวเยอะ",
+          "start": 1.98,
+          "end": 3.35
+        },
+        {
+          "text": "ยิ่งประหยัดกว่าเบอร์",
+          "start": 3.35,
+          "end": 4.48
+        },
+        {
+          "text": "5",
+          "start": 4.48,
+          "end": 4.84
+        },
+        {
+          "text": "ปกติ",
+          "start": 4.84,
+          "end": 5.18
+        }
+      ]
     },
     {
       "type": "calc",
@@ -75,7 +142,31 @@
       "bg": {
         "src": "clips/energy-label-stars/bg-s4-7697238.jpg",
         "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
-      }
+      },
+      "audio": "clips/energy-label-stars/audio/s4-1796985668998.mp3",
+      "cues": [
+        {
+          "text": "บนฉลาก มีตัวเลข",
+          "start": 0,
+          "end": 1.16
+        },
+        {
+          "text": "หน่วยต่อปี",
+          "start": 1.16,
+          "end": 2.2
+        },
+        {
+          "text": "สมมติ ตู้เย็นเขียนว่า",
+          "start": 2.2,
+          "end": 4.68
+        },
+        {
+          "text": "250 หน่วยต่อปี",
+          "start": 4.68,
+          "end": 5.54
+        }
+      ],
+      "duration": 5.89
     },
     {
       "type": "calc",
@@ -88,7 +179,26 @@
       "bg": {
         "src": "clips/energy-label-stars/bg-s5-6572403.jpg",
         "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
-      }
+      },
+      "audio": "clips/energy-label-stars/audio/s5-1796985669726.fix.mp3",
+      "cues": [
+        {
+          "text": "หาร 12",
+          "start": 0,
+          "end": 1.27
+        },
+        {
+          "text": "เดือนละราว",
+          "start": 1.27,
+          "end": 2.55
+        },
+        {
+          "text": "21 หน่วย",
+          "start": 2.55,
+          "end": 3.19
+        }
+      ],
+      "duration": 3.54
     },
     {
       "type": "calc",
@@ -101,7 +211,36 @@
       "bg": {
         "src": "clips/energy-label-stars/bg-s6-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/energy-label-stars/audio/s6-1796985670942.fix.mp3",
+      "cues": [
+        {
+          "text": "21 หน่วย",
+          "start": 0,
+          "end": 0.98
+        },
+        {
+          "text": "คูณ 4.13 บาท",
+          "start": 0.98,
+          "end": 2.95
+        },
+        {
+          "text": "ราว 86 บาทต่อเดือน",
+          "start": 2.95,
+          "end": 4.54
+        },
+        {
+          "text": "เทียบรุ่น",
+          "start": 4.54,
+          "end": 5.42
+        },
+        {
+          "text": "ที่หน้าร้านได้เลย",
+          "start": 5.42,
+          "end": 7.58
+        }
+      ],
+      "duration": 7.93
     },
     {
       "type": "list",
@@ -116,7 +255,26 @@
       "bg": {
         "src": "clips/energy-label-stars/bg-s7-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/energy-label-stars/audio/s7-1796985671802.mp3",
+      "cues": [
+        {
+          "text": "เวลาเทียบ",
+          "start": 0,
+          "end": 1.02
+        },
+        {
+          "text": "เทียบขนาดเดียวกัน",
+          "start": 1.02,
+          "end": 2.6
+        },
+        {
+          "text": "ส่วนต่างค่าไฟต่อปี",
+          "start": 2.6,
+          "end": 4.39
+        }
+      ],
+      "duration": 4.74
     },
     {
       "type": "list",
@@ -130,7 +288,26 @@
       "bg": {
         "src": "clips/energy-label-stars/bg-s8-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/energy-label-stars/audio/s8-1796985672598.fix.mp3",
+      "cues": [
+        {
+          "text": "คูณจำนวนปีที่ใช้",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "แล้วเทียบกับ",
+          "start": 1.52,
+          "end": 2.22
+        },
+        {
+          "text": "ส่วนต่างราคา",
+          "start": 2.22,
+          "end": 3.07
+        }
+      ],
+      "duration": 3.42
     },
     {
       "type": "hook",
@@ -142,18 +319,67 @@
       "bg": {
         "src": "clips/energy-label-stars/bg-s9-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/energy-label-stars/audio/s9-1796985673467.fix.mp3",
+      "cues": [
+        {
+          "text": "ตู้เย็นบ้านคุณ",
+          "start": 0,
+          "end": 0.82
+        },
+        {
+          "text": "เขียนกี่",
+          "start": 0.82,
+          "end": 1.83
+        },
+        {
+          "text": "หน่วยต่อปี",
+          "start": 1.83,
+          "end": 2.77
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.77,
+          "end": 4.8
+        }
+      ],
+      "duration": 5.15
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ตู้เย็นตั้งชิดผนัง กินไฟเพิ่มไหม?",
-      "narration": "ตอนหน้า เรื่อง ตู้เย็นตั้งชิดผนัง กินไฟเพิ่มมั้ย <short pause> ฝากติดตามด้วยนะครับ",
+      "narration": "ตอนหน้า เรื่อง ตู้เย็นตั้งชิดผนัง <short pause> กินไฟเพิ่มมั้ย <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "id:10505991",
       "bg": {
         "src": "clips/energy-label-stars/bg-s10-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      }
+      },
+      "duration": 6.35,
+      "audio": "clips/energy-label-stars/audio/s10-1796985964168.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.23
+        },
+        {
+          "text": "ตู้เย็นตั้งชิดผนัง",
+          "start": 1.23,
+          "end": 2.44
+        },
+        {
+          "text": "กินไฟเพิ่มมั้ย",
+          "start": 2.44,
+          "end": 4.22
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.22,
+          "end": 6
+        }
+      ],
+      "tail": true
     }
   ],
   "factChecks": [
