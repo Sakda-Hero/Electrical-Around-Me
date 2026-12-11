@@ -18,7 +18,26 @@
       "bg": {
         "src": "clips/rcd-test-button/bg-s1-2652780.jpg",
         "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s1-1796958968042.mp3",
+      "cues": [
+        {
+          "text": "ปุ่มเล็กๆ ที่เขียนว่า",
+          "start": 0,
+          "end": 1.63
+        },
+        {
+          "text": "T บนตู้ไฟบ้านคุณ",
+          "start": 1.63,
+          "end": 2.77
+        },
+        {
+          "text": "เคยกดมั้ยครับ",
+          "start": 2.77,
+          "end": 4.01
+        }
+      ],
+      "duration": 4.36
     },
     {
       "type": "media",
@@ -39,7 +58,31 @@
       "photo": {
         "src": "clips/rcd-test-button/ph-s2-1167327.jpg",
         "credit": "Diermaier / Pixabay https://pixabay.com/photos/circuit-breaker-fi-switch-1167327/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s2-1796958968977.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "นี่คือ เครื่องตัดไฟรั่ว",
+          "start": 1.52,
+          "end": 2.88
+        },
+        {
+          "text": "หรือที่เรียกกันว่า",
+          "start": 2.88,
+          "end": 4.69
+        },
+        {
+          "text": "กันดูด",
+          "start": 4.69,
+          "end": 5.18
+        }
+      ],
+      "duration": 5.53
     },
     {
       "type": "media",
@@ -60,7 +103,26 @@
       "photo": {
         "src": "clips/rcd-test-button/ph-s2-1167327.jpg",
         "credit": "Diermaier / Pixabay https://pixabay.com/photos/circuit-breaker-fi-switch-1167327/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s3-1796958969719.fix.mp3",
+      "cues": [
+        {
+          "text": "ดูตัวเลข",
+          "start": 0,
+          "end": 0.26
+        },
+        {
+          "text": "30mA",
+          "start": 0.26,
+          "end": 1.91
+        },
+        {
+          "text": "บนตัวมัน",
+          "start": 1.91,
+          "end": 2.54
+        }
+      ],
+      "duration": 2.89
     },
     {
       "type": "calc",
@@ -73,7 +135,21 @@
       "bg": {
         "src": "clips/rcd-test-button/bg-s3-4892237.jpg",
         "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s4-1796958970570.fix.mp3",
+      "cues": [
+        {
+          "text": "ถ้ามีไฟรั่ว ผ่านตัวคน",
+          "start": 0,
+          "end": 1.33
+        },
+        {
+          "text": "ถึง 30 มิลลิแอมป์",
+          "start": 1.33,
+          "end": 2.9
+        }
+      ],
+      "duration": 3.25
     },
     {
       "type": "calc",
@@ -87,7 +163,31 @@
       "bg": {
         "src": "clips/rcd-test-button/bg-s3-4892237.jpg",
         "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s5-1796958971527.mp3",
+      "cues": [
+        {
+          "text": "มันจะตัดไฟ ภายใน",
+          "start": 0,
+          "end": 1.51
+        },
+        {
+          "text": "0.3 วินาที",
+          "start": 1.51,
+          "end": 2.87
+        },
+        {
+          "text": "ช่วยลดโอกาส",
+          "start": 2.87,
+          "end": 3.95
+        },
+        {
+          "text": "อันตรายถึงชีวิต ได้มาก",
+          "start": 3.95,
+          "end": 5.57
+        }
+      ],
+      "duration": 5.92
     },
     {
       "type": "media",
@@ -108,7 +208,31 @@
       "photo": {
         "src": "clips/rcd-test-button/ph-s4-1096398.jpg",
         "credit": "Turmfalke / Pixabay https://pixabay.com/photos/backup-fuses-outsider-switched-off-1096398/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s6-1796958972535.mp3",
+      "cues": [
+        {
+          "text": "วิธีเช็ค",
+          "start": 0,
+          "end": 0.9
+        },
+        {
+          "text": "กดปุ่ม T หนึ่งครั้ง",
+          "start": 0.9,
+          "end": 2.66
+        },
+        {
+          "text": "คันโยกต้องตกลง ทันที",
+          "start": 2.66,
+          "end": 4.74
+        },
+        {
+          "text": "แล้วยกกลับขึ้น ตามเดิม",
+          "start": 4.74,
+          "end": 6.6
+        }
+      ],
+      "duration": 6.95
     },
     {
       "type": "myth",
@@ -126,7 +250,31 @@
       "photo": {
         "src": "clips/rcd-test-button/ph-s5-1080554.jpg",
         "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electrician-repair-electricity-1080554/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s7-1796958973536.fix.mp3",
+      "cues": [
+        {
+          "text": "ถ้ากดแล้วไม่ตัด",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "แปลว่ามันเสีย",
+          "start": 1.52,
+          "end": 3.2
+        },
+        {
+          "text": "ไม่ได้ปกป้องเราแล้ว",
+          "start": 3.2,
+          "end": 4.67
+        },
+        {
+          "text": "ให้ช่างไฟมาเปลี่ยนนะ",
+          "start": 4.67,
+          "end": 6.55
+        }
+      ],
+      "duration": 6.9
     },
     {
       "type": "list",
@@ -140,7 +288,21 @@
       "bg": {
         "src": "clips/rcd-test-button/bg-s6-10441688.jpg",
         "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s8-1796958974236.mp3",
+      "cues": [
+        {
+          "text": "จำง่ายๆ",
+          "start": 0,
+          "end": 1.08
+        },
+        {
+          "text": "กดเทส เดือนละครั้ง",
+          "start": 1.08,
+          "end": 2.69
+        }
+      ],
+      "duration": 3.04
     },
     {
       "type": "list",
@@ -155,7 +317,26 @@
       "bg": {
         "src": "clips/rcd-test-button/bg-s6-10441688.jpg",
         "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s9-1796958975052.fix.mp3",
+      "cues": [
+        {
+          "text": "บอกคนในบ้านก่อน",
+          "start": 0,
+          "end": 1.29
+        },
+        {
+          "text": "เพราะไฟจะดับ",
+          "start": 1.29,
+          "end": 2.4
+        },
+        {
+          "text": "และมือต้องแห้งเสมอ",
+          "start": 2.4,
+          "end": 4.22
+        }
+      ],
+      "duration": 4.57
     },
     {
       "type": "hook",
@@ -167,7 +348,26 @@
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
       },
       "big": "กด T แล้ว บ้านคุณตัดไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "audio": "clips/rcd-test-button/audio/s10-1796958975948.fix.mp3",
+      "cues": [
+        {
+          "text": "กด T แล้ว",
+          "start": 0,
+          "end": 0.23
+        },
+        {
+          "text": "บ้านคุณตัดไหม",
+          "start": 0.23,
+          "end": 2.16
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.16,
+          "end": 4.18
+        }
+      ],
+      "duration": 4.53
     },
     {
       "type": "end",
@@ -178,7 +378,27 @@
       "bg": {
         "src": "clips/rcd-test-button/bg-s7-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      }
+      },
+      "audio": "clips/rcd-test-button/audio/s11-1796974632559.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง สายดิน",
+          "start": 0,
+          "end": 1.66
+        },
+        {
+          "text": "ทำไมปลั๊กสามขา สำคัญ",
+          "start": 1.66,
+          "end": 4.02
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.02,
+          "end": 5.78
+        }
+      ],
+      "duration": 6.13,
+      "tail": true
     }
   ],
   "factChecks": [

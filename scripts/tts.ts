@@ -268,7 +268,9 @@ if (opt.engine === 'gemini' && !opt.phrases) {
   if (todo.length) {
     // the pacing rules (scripts/pacing.ts) become pause tags inside the take: a pause around every number and
     // term, so numbers never run into the next word, while plain connecting words still flow together
-    const tag = (g: number) => (g >= GAP.long ? ' <long pause> ' : g >= GAP.term ? ' <short pause> ' : ' ');
+    // only the script's own pauses become tags: tagging every number/term beat made Gemini pause ~1 s each time
+    // (an 85 s take for a 50 s script); voicecheck widens any beat that comes out too short
+    const tag = (g: number) => (g >= GAP.long ? ' <long pause> ' : g >= GAP.short ? ' <short pause> ' : ' ');
     const spoken = todo.map(({s}: {s: {narration: string}}) =>
       phrases(s.narration).map((p, k, a) => pronounce(p.text) + (k < a.length - 1 ? tag(p.gapAfter) : '')).join('').replace(/\s+/g, ' ').trim(),
     );
