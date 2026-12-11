@@ -2,9 +2,17 @@
 // a photo of the example or demonstration the narration talks about (scene.photoQuery).
 //   npx tsx scripts/scene-photos.ts <clipId> [--redo bg3,ph2] [--pick bg3=2,ph2=4]
 //
-// Source: Pixabay (PIXABAY_API_KEY). Pixabay Content License: free for commercial use, no attribution
-// required, no selling unaltered copies; we still credit every photo in CREDITS.md and in scene.bg/photo.credit.
-// Photos are downloaded (Pixabay forbids hotlinking) to public/clips/<id>/bg-s<n>-<photoId>.jpg / ph-s<n>-...
+// Sources, in order:
+//   1. Freepik free (non-premium) photos. Free Freepik content may be used commercially, including on social
+//      media, as long as the author is credited ("Image by <author> on Freepik"). Two ways in:
+//      - scripts/freepik-picks.json: query -> candidates found with the Magnific/Freepik stock_search connector
+//        (only free, non-premium photos with no readable brand logo go in this file);
+//      - the Freepik API, when FREEPIK_API_KEY is set (filters to free photos only).
+//      "fp:<freepik id>" as bgQuery/photoQuery reuses one exact Freepik photo from the picks file.
+//   2. Pixabay (PIXABAY_API_KEY), Pixabay Content License: free for commercial use, attribution not required.
+//   "id:<pixabay id>" reuses one exact Pixabay photo.
+// Every photo is credited in CREDITS.md and scene.bg/photo.credit, and downloaded to
+// public/clips/<id>/bg-s<n>-<source><photoId>.jpg / ph-s<n>-... (no hotlinking).
 // Scenes that already have bg/photo are skipped unless listed in --redo; --pick takes the N-th search result.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,15 +29,60 @@ if (!id) {
   process.exit(1);
 }
 const key = process.env.PIXABAY_API_KEY;
-if (!key) throw new Error('PIXABAY_API_KEY is not set');
+const fpKey = process.env.FREEPIK_API_KEY;
 const redo = new Set(opt.redo.split(',').filter(Boolean));
 const pick = Object.fromEntries(opt.pick.split(',').filter(Boolean).map((p) => p.split('=')).map(([k, v]) => [k, Number(v) - 1]));
 
-type Hit = {id: number; pageURL: string; user: string; largeImageURL: string; imageWidth: number; imageHeight: number};
+// one search result, whatever the source; id is "fp123" or "px123" so ids from both never collide
+type Hit = {id: string; page: string; credit: string; url: string};
+type Pick = {id: number | string; title?: string; author: string; page: string; url: string; orientation?: string; premium?: boolean};
+
+const picksFile = path.join(root, 'scripts', 'freepik-picks.json');
+const picks: Record<string, Pick[]> = fs.existsSync(picksFile) ? JSON.parse(fs.readFileSync(picksFile, 'utf8')) : {};
+const fpHit = (p: Pick): Hit => ({id: `fp${p.id}`, page: p.page, url: p.url, credit: `Image by ${p.author} on Freepik ${p.page}`});
+
+async function freepik(q: string, orientation: 'vertical' | 'horizontal' | 'all'): Promise<Hit[]> {
+  if (q.startsWith('fp:')) {
+    const p = Object.values(picks).flat().find((x) => String(x.id) === q.slice(3));
+    if (!p) throw new Error(`${q} is not in scripts/freepik-picks.json`);
+    return [fpHit(p)];
+  }
+  if (picks[q]?.length) {
+    const free = picks[q].filter((p) => !p.premium);
+    const want = orientation === 'vertical' ? 'portrait' : orientation === 'horizontal' ? 'landscape' : '';
+    // prefer the orientation the slot needs, but keep the rest as fallbacks
+    return [...free.filter((p) => !want || p.orientation === want), ...free.filter((p) => want && p.orientation !== want)].map(fpHit);
+  }
+  if (!fpKey || q.startsWith('id:')) return [];
+  const u = new URL('https://api.freepik.com/v1/resources');
+  u.search = new URLSearchParams({
+    term: q,
+    limit: '20',
+    order: 'relevance',
+    'filters[content_type][photo]': '1',
+    'filters[license][freemium]': '1',
+    ...(orientation === 'vertical' ? {'filters[orientation][portrait]': '1'} : orientation === 'horizontal' ? {'filters[orientation][landscape]': '1'} : {}),
+  }).toString();
+  const res = await fetch(u, {headers: {'x-freepik-api-key': fpKey, 'Accept-Language': 'en-US'}});
+  if (!res.ok) throw new Error(`Freepik ${res.status}: ${await res.text()}`);
+  type R = {id: number; url: string; author: {name: string}; image: {source: {url: string}}; licenses?: {type: string}[]};
+  const data = ((await res.json()) as {data: R[]}).data ?? [];
+  return data
+    .filter((r) => !r.licenses || r.licenses.every((l) => l.type === 'freemium'))
+    .map((r) => ({id: `fp${r.id}`, page: r.url, url: r.image.source.url, credit: `Image by ${r.author.name} on Freepik ${r.url}`}));
+}
+
 const cache = new Map<string, Hit[]>();
 async function search(q: string, orientation: 'vertical' | 'horizontal' | 'all'): Promise<Hit[]> {
+  const fp = await freepik(q, orientation);
+  return fp.length ? fp : pixabay(q, orientation);
+}
+
+type PxHit = {id: number; pageURL: string; user: string; largeImageURL: string};
+async function pixabay(q: string, orientation: 'vertical' | 'horizontal' | 'all'): Promise<Hit[]> {
   const k = `${q}|${orientation}`;
   if (cache.has(k)) return cache.get(k)!;
+  if (!key) throw new Error(`no Freepik result for "${q}" and PIXABAY_API_KEY is not set`);
   const u = new URL('https://pixabay.com/api/');
   // "id:<pixabay id>" reuses one exact photo (e.g. the same bedroom in two scenes)
   const params: Record<string, string> = q.startsWith('id:')
@@ -38,9 +91,10 @@ async function search(q: string, orientation: 'vertical' | 'horizontal' | 'all')
   u.search = new URLSearchParams(params).toString();
   const res = await fetch(u);
   if (!res.ok) throw new Error(`Pixabay ${res.status}: ${await res.text()}`);
-  let hits = ((await res.json()) as {hits: Hit[]}).hits;
+  const raw = ((await res.json()) as {hits: PxHit[]}).hits;
+  let hits: Hit[] = raw.map((h) => ({id: `px${h.id}`, page: h.pageURL, url: h.largeImageURL, credit: `${h.user} / Pixabay ${h.pageURL}`}));
   // a portrait background needs a vertical photo; fall back to any orientation if there is none
-  if (!hits.length && orientation !== 'all') hits = await search(q, 'all');
+  if (!hits.length && orientation !== 'all') hits = await pixabay(q, 'all');
   cache.set(k, hits);
   return hits;
 }
@@ -49,7 +103,7 @@ const file = path.join(root, 'clips', id, 'clip.json');
 const clip = JSON.parse(fs.readFileSync(file, 'utf8'));
 const dir = path.join(root, 'public', 'clips', id);
 fs.mkdirSync(dir, {recursive: true});
-const used = new Set<number>();
+const used = new Set<string>();
 const credits: string[] = [];
 
 for (const [i, s] of clip.scenes.entries()) {
@@ -59,13 +113,15 @@ for (const [i, s] of clip.scenes.entries()) {
     const tag = `${kind}${i + 1}`;
     if (!q) continue;
     if (s[field] && !redo.has(tag)) {
-      used.add(Number(String(s[field].src).match(/-(\d+)\.jpg$/)?.[1]));
+      // old files are named <kind>-s<n>-<pixabay id>.jpg, new ones <kind>-s<n>-<fp|px><id>.jpg
+      const m = String(s[field].src).match(/-([a-z]*)(\d+)\.jpg$/);
+      if (m) used.add(`${m[1] || 'px'}${m[2]}`);
       credits.push(`- scene ${i + 1} ${field}: ${s[field].credit}`);
       continue;
     }
     const hits = await search(q, kind === 'bg' ? 'vertical' : 'horizontal');
     // don't show the same photo twice in one clip
-    const free = q.startsWith('id:') ? hits : hits.filter((h) => !used.has(h.id));
+    const free = /^(id|fp):/.test(q) ? hits : hits.filter((h) => !used.has(h.id));
     const h = free[pick[tag] ?? 0] ?? hits[0];
     if (!h) {
       console.warn(`  ${tag}: nothing for "${q}"`);
@@ -73,13 +129,13 @@ for (const [i, s] of clip.scenes.entries()) {
     }
     used.add(h.id);
     const name = `${kind}-s${i + 1}-${h.id}.jpg`;
-    const img = await fetch(h.largeImageURL);
-    if (!img.ok) throw new Error(`download ${h.largeImageURL}: ${img.status}`);
+    const img = await fetch(h.url);
+    if (!img.ok) throw new Error(`download ${h.url}: ${img.status}`);
     for (const old of fs.readdirSync(dir).filter((f) => f.startsWith(`${kind}-s${i + 1}-`))) fs.unlinkSync(path.join(dir, old));
     fs.writeFileSync(path.join(dir, name), Buffer.from(await img.arrayBuffer()));
-    s[field] = {src: `clips/${id}/${name}`, credit: `${h.user} / Pixabay ${h.pageURL}`};
+    s[field] = {src: `clips/${id}/${name}`, credit: h.credit};
     credits.push(`- scene ${i + 1} ${field}: ${s[field].credit}`);
-    console.log(`  ${tag}: "${q}" -> ${h.pageURL}`);
+    console.log(`  ${tag}: "${q}" -> ${h.page}`);
   }
 }
 fs.writeFileSync(file, JSON.stringify(clip, null, 2) + '\n');
@@ -88,7 +144,12 @@ fs.writeFileSync(file, JSON.stringify(clip, null, 2) + '\n');
 const cf = path.join(root, 'CREDITS.md');
 let md = fs.existsSync(cf)
   ? fs.readFileSync(cf, 'utf8')
-  : '# Photo credits\n\nScene photos are from Pixabay under the Pixabay Content License (free for commercial use, attribution not required; credited here anyway).\n';
+  : '# Photo credits\n';
+const header =
+  '# Photo credits\n\nScene photos come from Freepik (free, non-premium photos; free Freepik content may be used commercially ' +
+  'and on social media with attribution, given below as "Image by <author> on Freepik") and from Pixabay under the Pixabay ' +
+  'Content License (free for commercial use, attribution not required; credited here anyway).\n';
+md = md.replace(/^# Photo credits\n[\s\S]*?(?=\n## |$)/, header);
 md = md.replace(new RegExp(`\\n## ${id}\\n[\\s\\S]*?(?=\\n## |$)`), '');
 md = md.trimEnd() + `\n\n## ${id}\n${credits.join('\n')}\n`;
 fs.writeFileSync(cf, md);

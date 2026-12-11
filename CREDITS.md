@@ -1,6 +1,6 @@
 # Photo credits
 
-Scene photos are from Pixabay under the Pixabay Content License (free for commercial use, attribution not required; credited here anyway).
+Scene photos come from Freepik (free, non-premium photos; free Freepik content may be used commercially and on social media with attribution, given below as "Image by <author> on Freepik") and from Pixabay under the Pixabay Content License (free for commercial use, attribution not required; credited here anyway).
 
 ## rcd-test-button
 - scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
@@ -48,19 +48,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 5 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
 - scene 5 photo: Diermaier / Pixabay https://pixabay.com/photos/circuit-breaker-fi-switch-1167327/
 - scene 6 bg: knuckles_echidna / Pixabay https://pixabay.com/photos/spring-rabbit-lady-girl-portrait-10187349/
-
-## fan-vs-ac
-- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
-- scene 2 bg: StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/
-- scene 2 photo: StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/
-- scene 3 bg: Arcaion / Pixabay https://pixabay.com/photos/replacement-lamp-night-light-brown-2791292/
-- scene 3 photo: PublicDomainPictures / Pixabay https://pixabay.com/photos/air-blade-blowing-chrome-cool-2260/
-- scene 4 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
-- scene 4 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
-- scene 5 bg: Jose_pachecoph / Pixabay https://pixabay.com/photos/man-mask-maintenance-work-5910031/
-- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
-- scene 6 photo: WebTechExperts / Pixabay https://pixabay.com/photos/air-conditioner-man-sofa-7267527/
-- scene 7 bg: fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/
 
 ## solar-payback-5kw
 - scene 1 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
@@ -122,3 +109,23 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 7 bg: AJS1 / Pixabay https://pixabay.com/photos/charger-telephone-drums-smartphone-5123473/
 - scene 7 photo: congerdesign / Pixabay https://pixabay.com/photos/cable-connection-cable-salad-4805387/
 - scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## fan-vs-ac
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/
+- scene 2 photo: StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/
+- scene 3 bg: StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/
+- scene 3 photo: StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/
+- scene 4 bg: Arcaion / Pixabay https://pixabay.com/photos/replacement-lamp-night-light-brown-2791292/
+- scene 4 photo: PublicDomainPictures / Pixabay https://pixabay.com/photos/air-blade-blowing-chrome-cool-2260/
+- scene 5 bg: Arcaion / Pixabay https://pixabay.com/photos/replacement-lamp-night-light-brown-2791292/
+- scene 5 photo: PublicDomainPictures / Pixabay https://pixabay.com/photos/air-blade-blowing-chrome-cool-2260/
+- scene 6 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 6 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
+- scene 7 bg: Jose_pachecoph / Pixabay https://pixabay.com/photos/man-mask-maintenance-work-5910031/
+- scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 8 photo: WebTechExperts / Pixabay https://pixabay.com/photos/air-conditioner-man-sofa-7267527/
+- scene 9 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 9 photo: WebTechExperts / Pixabay https://pixabay.com/photos/air-conditioner-man-sofa-7267527/
+- scene 10 bg: fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/
+- scene 11 bg: fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/
