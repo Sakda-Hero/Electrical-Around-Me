@@ -177,10 +177,10 @@
       ],
       "narration": "ประหยัดภาษี 20,000 บาท <short pause> ขั้น 20 เปอร์เซ็นต์ ประหยัด 40,000 บาท",
       "pose": "idea",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2696219",
       "bg": {
-        "src": "clips/solar-tax-deduction/bg-s5-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-tax-deduction/bg-s5-2696219.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/"
       },
       "audio": "clips/solar-tax-deduction/audio/s5-1796994343068.fix.mp3",
       "cues": [
@@ -215,10 +215,10 @@
       ],
       "narration": "เงื่อนไขหลัก <short pause> ติดตั้งและจ่ายเงิน ช่วง 3 มีนาคม 2569 ถึงสิ้นปี 2571",
       "pose": "think",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2696219",
       "bg": {
-        "src": "clips/solar-tax-deduction/bg-s6-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-tax-deduction/bg-s6-2696219.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/"
       },
       "audio": "clips/solar-tax-deduction/audio/s6-1796994344195.fix.mp3",
       "cues": [
@@ -263,10 +263,10 @@
       ],
       "narration": "บ้านที่อยู่จริง ระบบออนกริด",
       "pose": "think",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2696219",
       "bg": {
-        "src": "clips/solar-tax-deduction/bg-s7-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-tax-deduction/bg-s7-2696219.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/"
       },
       "audio": "clips/solar-tax-deduction/audio/s7-1796994345034.fix.mp3",
       "cues": [
@@ -292,12 +292,12 @@
       "caption": "ต้องมีใบนี้",
       "narration": "และต้องได้ ใบกำกับภาษีอิเล็กทรอนิกส์",
       "pose": "warn",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2696219",
       "photoQuery": "calculator tax",
       "photoLabel": "ลดหย่อนภาษี",
       "bg": {
-        "src": "clips/solar-tax-deduction/bg-s8-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-tax-deduction/bg-s8-2696219.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/"
       },
       "photo": {
         "src": "clips/solar-tax-deduction/ph-s8-385506.jpg",

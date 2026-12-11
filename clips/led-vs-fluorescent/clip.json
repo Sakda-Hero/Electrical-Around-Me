@@ -300,10 +300,10 @@
       "fact": "บางรางต้องแก้วงจร ให้ช่างไฟทำ",
       "narration": "ถ้าไม่แน่ใจ ให้ช่างไฟเปลี่ยนให้",
       "pose": "warn",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:1015125",
       "bg": {
-        "src": "clips/led-vs-fluorescent/bg-s8-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/led-vs-fluorescent/bg-s8-1015125.jpg",
+        "credit": "stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/"
       },
       "audio": "clips/led-vs-fluorescent/audio/s8-1796985628794.mp3",
       "cues": [
@@ -326,10 +326,10 @@
       "pose": "curious",
       "big": "บ้านคุณ ยังเหลือหลอดนีออนกี่หลอด?",
       "sub": "บอกไฟแลบในคอมเมนต์",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:1015125",
       "bg": {
-        "src": "clips/led-vs-fluorescent/bg-s9-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/led-vs-fluorescent/bg-s9-1015125.jpg",
+        "credit": "stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/"
       },
       "duration": 5.32,
       "audio": "clips/led-vs-fluorescent/audio/s9-1796985865608.fix.mp3",

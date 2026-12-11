@@ -145,10 +145,10 @@
       ],
       "narration": "ที่น่ากลัวกว่า <short pause> ของไม่มีมาตรฐาน เสียบไว้ทั้งวัน <short pause> เสี่ยง ลัดวงจร",
       "pose": "idea",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2696219",
       "bg": {
-        "src": "clips/power-saver-scam/bg-s4-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/power-saver-scam/bg-s4-2696219.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/"
       },
       "audio": "clips/power-saver-scam/audio/s4-1797005309896.mp3",
       "cues": [
@@ -202,10 +202,10 @@
       "narration": "อยากลดจริง <short pause> ปรับวิธีใช้ไฟ ได้ผลกว่าเยอะ",
       "source": "ตัวเลขประมาณการตัวอย่าง ขึ้นกับการใช้งานจริง",
       "pose": "point",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2696219",
       "bg": {
-        "src": "clips/power-saver-scam/bg-s5-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/power-saver-scam/bg-s5-2696219.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/"
       },
       "audio": "clips/power-saver-scam/audio/s5-1797005310655.fix.mp3",
       "cues": [

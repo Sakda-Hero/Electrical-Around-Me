@@ -75,17 +75,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 6 photo: PaulSchneider / Pixabay https://pixabay.com/photos/barmstedt-city-road-cobblestones-2111430/
 - scene 7 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
 
-## bill-tiers-summer
-- scene 1 bg: joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/
-- scene 2 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 3 bg: True3DNow / Pixabay https://pixabay.com/photos/solar-calculator-pi-math-office-2505345/
-- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
-- scene 4 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
-- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
-- scene 6 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
-- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
-
 ## solar-net-billing-myth
 - scene 1 bg: AveCalvar / Pixabay https://pixabay.com/photos/lighthouse-sea-island-ocean-sky-5377543/
 - scene 2 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
@@ -300,33 +289,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 9 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
 - scene 10 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
 
-## solar-bill-not-drop
-- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
-- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
-- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
-- scene 4 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
-- scene 5 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
-- scene 6 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 6 photo: tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/
-- scene 7 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 7 photo: AS_Photography / Pixabay https://pixabay.com/photos/digital-marketing-seo-google-1725340/
-- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 9 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
-- scene 10 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
-- scene 11 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
-
-## ft-explained
-- scene 1 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 2 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 2 photo: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 3 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 3 photo: Magnascan / Pixabay https://pixabay.com/photos/flame-gas-gas-flame-blue-hot-ring-580342/
-- scene 4 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 5 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
-- scene 6 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
-- scene 7 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
-- scene 8 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
-
 ## burning-outlet
 - scene 1 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
 - scene 2 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
@@ -340,19 +302,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 8 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
 - scene 9 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
 - scene 10 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
-
-## led-vs-fluorescent
-- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
-- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
-- scene 3 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
-- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
-- scene 5 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
-- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
-- scene 6 photo: AbigailGina / Pixabay https://pixabay.com/photos/led-led-strip-lights-festive-2953664/
-- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
-- scene 8 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 9 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 10 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
 
 ## solar-cloudy-day
 - scene 1 bg: ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/
@@ -815,35 +764,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 10 bg: ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/
 - scene 11 bg: ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/
 
-## solar-sizing
-- scene 1 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 2 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 2 photo: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 3 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 3 photo: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 4 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 5 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 6 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
-- scene 7 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
-- scene 8 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
-- scene 9 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
-- scene 10 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
-
-## solar-tax-deduction
-- scene 1 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
-- scene 2 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
-- scene 3 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
-- scene 4 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
-- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 6 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 7 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 8 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 8 photo: stevepb / Pixabay https://pixabay.com/photos/calculator-calculation-insurance-385506/
-- scene 9 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 9 photo: stevepb / Pixabay https://pixabay.com/photos/income-tax-calculator-accounting-4097292/
-- scene 10 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 11 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-
 ## solar-three-systems
 - scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
 - scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
@@ -882,18 +802,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 8 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
 - scene 9 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
 - scene 10 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
-
-## tou-meter-worth
-- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 2 photo: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/
-- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 6 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 9 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
 
 ## tv-cost
 - scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
@@ -934,20 +842,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 7 bg: sasint / Pixabay https://pixabay.com/photos/farmer-harvest-agriculture-rice-1822530/
 - scene 8 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
 - scene 9 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
-
-## watt-vs-unit
-- scene 1 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 2 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 3 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 5 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 6 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 6 photo: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/
-- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 7 photo: rgaudet17 / Pixabay https://pixabay.com/photos/meter-electrical-meter-power-3410068/
-- scene 8 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 9 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 10 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
 
 ## solar-hail-storm
 - scene 1 bg: ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/
@@ -1085,16 +979,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 7 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
 - scene 8 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
 
-## dorm-electric-rate
-- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 6 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-
 ## ac-remote-modes
 - scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
 - scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
@@ -1126,18 +1010,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
 - scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
 
-## smart-meter-read
-- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 2 photo: rgaudet17 / Pixabay https://pixabay.com/photos/meter-electrical-meter-power-3410068/
-- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 6 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 9 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-
 ## solar-shading
 - scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
 - scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
@@ -1167,15 +1039,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 5 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
 - scene 6 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
 - scene 7 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
-
-## meter-tampering
-- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 6 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
 
 ## solar-zero-export
 - scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
@@ -1611,15 +1474,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
 - scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
 
-## power-saver-scam
-- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
-- scene 6 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
-
 ## metal-gate-shock
 - scene 1 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
 - scene 2 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
@@ -1868,3 +1722,154 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
 - scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
 - scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## dorm-electric-rate
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 4 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 5 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 6 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## smart-meter-read
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 photo: rgaudet17 / Pixabay https://pixabay.com/photos/meter-electrical-meter-power-3410068/
+- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 4 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/
+- scene 5 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/
+- scene 6 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 9 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## meter-tampering
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 4 bg: Pixelharvester / Pixabay https://pixabay.com/photos/power-energy-electricity-counter-7776176/
+- scene 5 bg: Pixelharvester / Pixabay https://pixabay.com/photos/power-energy-electricity-counter-7776176/
+- scene 6 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## power-saver-scam
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 4 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 5 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 6 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## led-vs-fluorescent
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 photo: AbigailGina / Pixabay https://pixabay.com/photos/led-led-strip-lights-festive-2953664/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 8 bg: stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/
+- scene 9 bg: stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/
+- scene 10 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## solar-bill-not-drop
+- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 4 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 5 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 6 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/
+- scene 6 photo: tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/
+- scene 7 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/
+- scene 7 photo: AS_Photography / Pixabay https://pixabay.com/photos/digital-marketing-seo-google-1725340/
+- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 9 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 10 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 11 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+
+## solar-tax-deduction
+- scene 1 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
+- scene 2 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
+- scene 3 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
+- scene 4 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
+- scene 5 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 6 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 7 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 8 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 8 photo: stevepb / Pixabay https://pixabay.com/photos/calculator-calculation-insurance-385506/
+- scene 9 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 9 photo: stevepb / Pixabay https://pixabay.com/photos/income-tax-calculator-accounting-4097292/
+- scene 10 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 11 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## tou-meter-worth
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 photo: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/
+- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 4 bg: stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/
+- scene 5 bg: stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/
+- scene 6 bg: stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 9 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## watt-vs-unit
+- scene 1 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/
+- scene 2 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/
+- scene 3 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/
+- scene 4 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/
+- scene 5 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 6 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 6 photo: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 7 photo: rgaudet17 / Pixabay https://pixabay.com/photos/meter-electrical-meter-power-3410068/
+- scene 8 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 9 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 10 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+
+## bill-tiers-summer
+- scene 1 bg: joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/
+- scene 2 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 3 bg: True3DNow / Pixabay https://pixabay.com/photos/solar-calculator-pi-math-office-2505345/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
+- scene 5 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 5 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
+- scene 6 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 7 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
+- scene 8 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 8 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
+- scene 9 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 10 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## ft-explained
+- scene 1 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 2 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 2 photo: stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/
+- scene 3 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 3 photo: Magnascan / Pixabay https://pixabay.com/photos/flame-gas-gas-flame-blue-hot-ring-580342/
+- scene 4 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 5 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 6 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 7 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
+- scene 8 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
+
+## solar-sizing
+- scene 1 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 2 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 2 photo: stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/
+- scene 3 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 3 photo: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 4 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 5 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 6 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 7 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 8 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 9 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 10 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/

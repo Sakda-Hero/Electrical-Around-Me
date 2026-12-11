@@ -181,10 +181,10 @@
       "narration": "ต่างกันเดือนละ เกือบ 600 บาท <short pause> ปีนึง ก็หลายพัน",
       "source": "คำนวณ 150 หน่วย × อัตราต่อหน่วย",
       "pose": "point",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:1156121",
       "bg": {
-        "src": "clips/dorm-electric-rate/bg-s4-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/dorm-electric-rate/bg-s4-1156121.jpg",
+        "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
       "audio": "clips/dorm-electric-rate/audio/s4-1797004377175.fix.mp3",
       "cues": [
@@ -215,10 +215,10 @@
       ],
       "narration": "ถ้าสงสัย <short pause> ขอดูบิลของอาคารได้ <short pause> หรือร้องเรียน สคบ. <short pause> ที่สายด่วน 1166",
       "pose": "idea",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:1156121",
       "bg": {
-        "src": "clips/dorm-electric-rate/bg-s5-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/dorm-electric-rate/bg-s5-1156121.jpg",
+        "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
       "duration": 8.56,
       "audio": "clips/dorm-electric-rate/audio/s5-1797004390746.mp3",
@@ -256,10 +256,10 @@
       "fact": "ข้อสัญญาที่ขัดประกาศ ใช้บังคับไม่ได้ ผู้ฝ่าฝืนมีโทษจำคุกไม่เกิน 1 ปี หรือปรับไม่เกิน 1 แสนบาท",
       "narration": "แม้จะเซ็นสัญญาไปแล้ว <short pause> ข้อที่ขัดประกาศ <short pause> ใช้บังคับไม่ได้ครับ",
       "pose": "think",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:1156121",
       "bg": {
-        "src": "clips/dorm-electric-rate/bg-s6-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/dorm-electric-rate/bg-s6-1156121.jpg",
+        "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
       "audio": "clips/dorm-electric-rate/audio/s6-1797004378883.mp3",
       "cues": [

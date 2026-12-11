@@ -82,7 +82,11 @@
           "end": 6.82
         }
       ],
-      "duration": 7.17
+      "duration": 7.17,
+      "photo": {
+        "src": "clips/smart-meter-read/ph-s2-3410068.jpg",
+        "credit": "rgaudet17 / Pixabay https://pixabay.com/photos/meter-electrical-meter-power-3410068/"
+      }
     },
     {
       "type": "list",
@@ -126,10 +130,10 @@
       ],
       "narration": "สมมติ ต่างกัน 70 หน่วย <short pause> เฉลี่ย วันละ 10 หน่วย",
       "pose": "point",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:5229750",
       "bg": {
-        "src": "clips/smart-meter-read/bg-s4-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/smart-meter-read/bg-s4-5229750.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/"
       },
       "audio": "clips/smart-meter-read/audio/s4-1797004442918.fix.mp3",
       "cues": [
@@ -164,10 +168,10 @@
       ],
       "narration": "ทั้งเดือน ราว 300 หน่วย <short pause> ประมาณ 1,240 บาท",
       "pose": "point",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:5229750",
       "bg": {
-        "src": "clips/smart-meter-read/bg-s5-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/smart-meter-read/bg-s5-5229750.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/"
       },
       "audio": "clips/smart-meter-read/audio/s5-1797004443779.fix.mp3",
       "cues": [
@@ -220,10 +224,10 @@
       "narration": "จดทุกวัน จะเห็นเลย <short pause> เสาร์อาทิตย์ อยู่บ้าน เปิดแอร์ ใช้มากกว่า",
       "source": "ข้อมูลสมมติเพื่อสาธิต",
       "pose": "point",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:5229750",
       "bg": {
-        "src": "clips/smart-meter-read/bg-s6-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/smart-meter-read/bg-s6-5229750.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/"
       },
       "audio": "clips/smart-meter-read/audio/s6-1797004444622.fix.mp3",
       "cues": [

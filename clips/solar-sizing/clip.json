@@ -16,10 +16,10 @@
       "sub": "บิล 600 หน่วย/เดือน",
       "narration": "สมมติ ใช้ไฟเดือนละ 600 หน่วย <short pause> ควรติดโซลาร์ กี่กิโลวัตต์ <short pause> คิดเองได้ ใน 3 ขั้น",
       "pose": "think",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:1156121",
       "bg": {
-        "src": "clips/solar-sizing/bg-s1-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-sizing/bg-s1-1156121.jpg",
+        "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
       "audio": "clips/solar-sizing/audio/s1-1796994309339.mp3",
       "cues": [
@@ -65,16 +65,16 @@
       "caption": "ดูจำนวนหน่วยในบิล",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ขั้นแรก ดูหน่วยในบิล",
       "pose": "point",
-      "bgQuery": "id:2103627",
-      "photoQuery": "id:2103627",
+      "bgQuery": "id:1156121",
+      "photoQuery": "id:1015125",
       "photoLabel": "ค่าไฟ",
       "bg": {
-        "src": "clips/solar-sizing/bg-s2-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-sizing/bg-s2-1156121.jpg",
+        "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
       "photo": {
-        "src": "clips/solar-sizing/ph-s2-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-sizing/ph-s2-1015125.jpg",
+        "credit": "stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/"
       },
       "audio": "clips/solar-sizing/audio/s2-1796994310228.mp3",
       "cues": [
@@ -100,16 +100,16 @@
       "caption": "ดูจำนวนหน่วยในบิล",
       "narration": "แล้วถามตัวเองว่า กลางวันใช้ไฟ <short pause> ราวกี่เปอร์เซ็นต์",
       "pose": "point",
-      "bgQuery": "id:2103627",
-      "photoQuery": "id:2103627",
+      "bgQuery": "id:1156121",
+      "photoQuery": "id:1156121",
       "photoLabel": "ค่าไฟ",
       "bg": {
-        "src": "clips/solar-sizing/bg-s3-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-sizing/bg-s3-1156121.jpg",
+        "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
       "photo": {
-        "src": "clips/solar-sizing/ph-s3-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-sizing/ph-s3-1156121.jpg",
+        "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
       "duration": 4.43,
       "audio": "clips/solar-sizing/audio/s3-1796994329660.mp3",

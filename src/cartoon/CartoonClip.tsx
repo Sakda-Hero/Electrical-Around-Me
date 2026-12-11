@@ -829,7 +829,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         </Sequence>
       )}
       {clip.safetyNote && (
-        <div style={{position: 'absolute', top: 180, left: 70, right: 160, textAlign: 'center', fontSize: 32, color: '#9FB0C8'}}>งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ</div>
+        <div style={{position: 'absolute', top: 176, left: 300, right: 70, textAlign: 'right', fontSize: 28, color: '#9FB0C8'}}>งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ</div>
       )}
     </AbsoluteFill>
     </HostLook.Provider>

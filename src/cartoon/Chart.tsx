@@ -29,7 +29,7 @@ const niceAxis = (max: number) => {
 
 const Header: React.FC<{title: string; unit: string}> = ({title, unit}) => (
   <div style={{display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 14, marginTop: 34, paddingLeft: 150}}>
-    <div style={{fontSize: Math.min(46, Math.floor(480 / (baseLen(title) * 0.72))), fontWeight: 700, color: C.ink, whiteSpace: 'nowrap'}}>{title}</div>
+    <div style={{fontSize: Math.min(46, Math.floor(Math.min(480, 700 - baseLen('หน่วย: ' + unit) * 20) / (baseLen(title) * 0.72))), fontWeight: 700, color: C.ink, whiteSpace: 'nowrap'}}>{title}</div>
     <div style={{fontSize: 30, fontWeight: 600, color: C.muted, whiteSpace: 'nowrap', marginLeft: 16}}>หน่วย: {unit}</div>
   </div>
 );

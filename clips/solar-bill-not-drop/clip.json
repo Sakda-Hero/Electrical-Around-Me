@@ -177,12 +177,12 @@
       "caption": "ยอดผลิต 0 = ต้องเช็ค",
       "narration": "ข้อสี่ ที่หลายบ้านไม่รู้ตัว <short pause> อินเวอร์เตอร์ ดับ หรือขึ้น error มาหลายวัน",
       "pose": "chart",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2724241",
       "photoQuery": "solar inverter",
       "photoLabel": "อินเวอร์เตอร์",
       "bg": {
-        "src": "clips/solar-bill-not-drop/bg-s6-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-bill-not-drop/bg-s6-2724241.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/"
       },
       "photo": {
         "src": "clips/solar-bill-not-drop/ph-s6-1035177.jpg",
@@ -227,12 +227,12 @@
       "caption": "ยอดผลิต 0 = ต้องเช็ค",
       "narration": "เช็คง่ายๆ ในแอป <short pause> ว่ายอดผลิตวันนี้ ไม่ใช่ศูนย์",
       "pose": "chart",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2724241",
       "photoQuery": "smartphone chart graph",
       "photoLabel": "แอปมอนิเตอร์",
       "bg": {
-        "src": "clips/solar-bill-not-drop/bg-s7-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/solar-bill-not-drop/bg-s7-2724241.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/"
       },
       "photo": {
         "src": "clips/solar-bill-not-drop/ph-s7-1725340.jpg",

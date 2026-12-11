@@ -16,10 +16,10 @@
       "sub": "ไฟฟ้า 101",
       "narration": "วัตต์ กับ หน่วย <short pause> ต่างกันยังไง <short pause> ถ้าเข้าใจข้อนี้ คิดค่าไฟเองได้ทุกเครื่อง",
       "pose": "curious",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2724241",
       "bg": {
-        "src": "clips/watt-vs-unit/bg-s1-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/watt-vs-unit/bg-s1-2724241.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/"
       },
       "audio": "clips/watt-vs-unit/audio/s1-1796994601163.fix.mp3",
       "cues": [
@@ -53,10 +53,10 @@
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> วัตต์ คือ แรงกินไฟ ตอนเปิด",
       "pose": "idea",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2724241",
       "bg": {
-        "src": "clips/watt-vs-unit/bg-s2-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/watt-vs-unit/bg-s2-2724241.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/"
       },
       "audio": "clips/watt-vs-unit/audio/s2-1796994602003.fix.mp3",
       "cues": [
@@ -86,10 +86,10 @@
       ],
       "narration": "ส่วน หน่วย คือ ไฟที่ใช้ไปจริง <short pause> 1 หน่วย เท่ากับ 1,000 วัตต์ เปิด 1 ชั่วโมง",
       "pose": "idea",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2724241",
       "bg": {
-        "src": "clips/watt-vs-unit/bg-s3-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/watt-vs-unit/bg-s3-2724241.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/"
       },
       "audio": "clips/watt-vs-unit/audio/s3-1796994602924.fix.mp3",
       "cues": [
@@ -128,10 +128,10 @@
       ],
       "narration": "ตัวอย่าง <short pause> หลอดไฟ 10 วัตต์ ต้องเปิด 100 ชั่วโมง ถึงจะครบ 1 หน่วย",
       "pose": "pointUp",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:2724241",
       "bg": {
-        "src": "clips/watt-vs-unit/bg-s4-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/watt-vs-unit/bg-s4-2724241.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/"
       },
       "duration": 6.42,
       "audio": "clips/watt-vs-unit/audio/s4-1796994620950.fix.mp3",

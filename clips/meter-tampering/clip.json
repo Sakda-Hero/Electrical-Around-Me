@@ -131,10 +131,10 @@
       ],
       "narration": "ที่น่ากลัวกว่าคือ <short pause> สายช่วงก่อนมิเตอร์ ไม่มีอะไรตัดไฟ <short pause> ถ้าต่อหลวม ไฟไหม้ได้",
       "pose": "idea",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:7776176",
       "bg": {
-        "src": "clips/meter-tampering/bg-s4-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/meter-tampering/bg-s4-7776176.jpg",
+        "credit": "Pixelharvester / Pixabay https://pixabay.com/photos/power-energy-electricity-counter-7776176/"
       },
       "audio": "clips/meter-tampering/audio/s4-1797004511005.fix.mp3",
       "cues": [
@@ -164,8 +164,8 @@
     {
       "type": "chart",
       "kind": "bar",
-      "title": "ทางที่ถูกกฎหมาย ลดค่าไฟได้จริง",
-      "unit": "บาท/เดือน (ตัวอย่าง)",
+      "title": "ทางที่ถูกกฎหมาย ลดค่าไฟได้จริง (ตัวอย่าง)",
+      "unit": "บาท/เดือน",
       "data": [
         {
           "label": "ตั้งแอร์ 26°C + พัดลม",
@@ -183,10 +183,10 @@
       "narration": "อยากลดค่าไฟ <short pause> ทำแบบถูกกฎหมาย ก็ลดได้ <short pause> แถมไม่มีความเสี่ยง",
       "source": "ตัวเลขประมาณการตัวอย่าง ขึ้นกับการใช้งานจริง",
       "pose": "point",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:7776176",
       "bg": {
-        "src": "clips/meter-tampering/bg-s5-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/meter-tampering/bg-s5-7776176.jpg",
+        "credit": "Pixelharvester / Pixabay https://pixabay.com/photos/power-energy-electricity-counter-7776176/"
       },
       "audio": "clips/meter-tampering/audio/s5-1797004511884.mp3",
       "cues": [

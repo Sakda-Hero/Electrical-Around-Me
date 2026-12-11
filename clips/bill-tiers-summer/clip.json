@@ -225,10 +225,10 @@
       "label": "ใช้ 450 หน่วย",
       "narration": "ราว 1,800 บาท <short pause> เพิ่มมา 700 <short pause> เพราะหน่วยที่เพิ่ม เป็นหน่วยที่แพงที่สุด",
       "pose": "shock",
-      "bgQuery": "thai baht coins",
+      "bgQuery": "id:1156121",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s5-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/bill-tiers-summer/bg-s5-1156121.jpg",
+        "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
       "audio": "clips/bill-tiers-summer/audio/s6-1796958928940.fix.mp3",
       "cues": [

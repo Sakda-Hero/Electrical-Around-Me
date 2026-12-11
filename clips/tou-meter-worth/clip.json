@@ -140,10 +140,10 @@
       ],
       "narration": "แต่ช่วงออนพีค วันธรรมดา 9 โมง ถึง 4 ทุ่ม <short pause> ราว 6.4 บาทต่อหน่วย <short pause> แพงกว่าเท่าตัว",
       "pose": "think",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:1015125",
       "bg": {
-        "src": "clips/tou-meter-worth/bg-s4-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/tou-meter-worth/bg-s4-1015125.jpg",
+        "credit": "stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/"
       },
       "audio": "clips/tou-meter-worth/audio/s4-1796994461087.fix.mp3",
       "cues": [
@@ -192,10 +192,10 @@
       "label": "ใช้ไฟช่วงถูก อย่างน้อย",
       "narration": "คิดคร่าวๆ <short pause> ต้องใช้ไฟช่วงออฟพีค <short pause> เกินราวครึ่งนึง ถึงเริ่มคุ้ม",
       "pose": "shock",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:1015125",
       "bg": {
-        "src": "clips/tou-meter-worth/bg-s5-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/tou-meter-worth/bg-s5-1015125.jpg",
+        "credit": "stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/"
       },
       "audio": "clips/tou-meter-worth/audio/s5-1796994461977.mp3",
       "cues": [
@@ -231,10 +231,10 @@
       ],
       "narration": "เหมาะกับบ้าน ชาร์จรถไฟฟ้าตอนกลางคืน <short pause> หรือกลางวันไม่อยู่บ้าน",
       "pose": "warn",
-      "bgQuery": "id:2103627",
+      "bgQuery": "id:1015125",
       "bg": {
-        "src": "clips/tou-meter-worth/bg-s6-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/tou-meter-worth/bg-s6-1015125.jpg",
+        "credit": "stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/"
       },
       "audio": "clips/tou-meter-worth/audio/s6-1796994462668.fix.mp3",
       "cues": [
