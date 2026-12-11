@@ -91,20 +91,8 @@
       "duration": 7.67
     },
     {
-      "type": "chart",
-      "kind": "bar",
-      "title": "ผลวัดจริง อาคารในซานดิเอโก",
-      "unit": "ความต่าง",
-      "data": [
-        {
-          "label": "ฝ้าใต้แผง เย็นกว่า (°C)",
-          "value": 2.8,
-          "highlight": true
-        }
-      ],
+      "type": "counter",
       "narration": "งานวิจัย มหาวิทยาลัย ในซานดิเอโก <short pause> วัดได้ว่า ฝ้าใต้แผง เย็นกว่า ราว 3 องศา",
-      "source": "Dominguez, Kleissl, Luvall (2011) Solar Energy / UC San Diego",
-      "decimals": 1,
       "pose": "point",
       "bgQuery": "id:2672839",
       "bg": {
@@ -139,7 +127,12 @@
           "end": 5.91
         }
       ],
-      "duration": 6.23
+      "duration": 6.23,
+      "to": 2.8,
+      "decimals": 1,
+      "prefix": "−",
+      "suffix": " °C",
+      "label": "ฝ้าใต้แผง เย็นกว่า"
     },
     {
       "type": "calc",
