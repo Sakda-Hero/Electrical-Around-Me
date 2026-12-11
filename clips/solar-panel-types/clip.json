@@ -1,0 +1,107 @@
+{
+  "id": "solar-panel-types",
+  "title": "แผงโซลาร์ โมโน โพลี N-type ต่างกันยังไง",
+  "style": "2. ความเชื่อผิด vs ความจริง",
+  "series": "โซลาร์ไม่โม้",
+  "episode": 20,
+  "template": "cartoon",
+  "host": "failab",
+  "safetyNote": false,
+  "teaser": "ตัวเลขเดียวบนสเปก บอกว่าทนร้อนแค่ไหน",
+  "next": "แผงสองหน้า บนหลังคาบ้าน คุ้มไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "โมโน / โพลี / N-type",
+      "sub": "เลือกแผงแบบไหน",
+      "narration": "แผงโซลาร์ มีหลายแบบ <short pause> โมโน โพลี เอ็นไทป์ <short pause> เลือกแบบไหนดี",
+      "pose": "confused"
+    },
+    {
+      "type": "list",
+      "title": "แผงแต่ละแบบ",
+      "items": [
+        "โพลี: สีน้ำเงิน รุ่นเก่า"
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> แผงโพลี สีน้ำเงิน รุ่นเก่า ประสิทธิภาพต่ำกว่า",
+      "pose": "point"
+    },
+    {
+      "type": "list",
+      "title": "แผงแต่ละแบบ",
+      "items": [
+        "โมโน: สีดำ ตลาดหลักตอนนี้"
+      ],
+      "narration": "ตอนนี้ แทบไม่มีขายแล้ว <short pause> ส่วนใหญ่เป็นโมโน สีดำ",
+      "pose": "point"
+    },
+    {
+      "type": "list",
+      "title": "โมโน 2 แบบ",
+      "items": [
+        "P-type (PERC)"
+      ],
+      "narration": "โมโนก็แยกอีก <short pause> แบบพีป รุ่นที่ใช้กันมานาน",
+      "pose": "idea"
+    },
+    {
+      "type": "list",
+      "title": "โมโน 2 แบบ",
+      "items": [
+        "N-type (TOPCon) ใหม่กว่า"
+      ],
+      "narration": "กับแบบเอ็นไทป์ รุ่นใหม่ <short pause> ประสิทธิภาพสูงขึ้น และเสื่อมช้ากว่า",
+      "pose": "idea"
+    },
+    {
+      "type": "media",
+      "need": "ภาพป้ายสเปกหลังแผงหรือดาต้าชีต เห็นค่า Temperature coefficient of Pmax (ปิดชื่อร้านถ้ามี)",
+      "real": true,
+      "art": "solar-roof",
+      "artText": "−0.30%/°C",
+      "caption": "ยิ่งน้อย ยิ่งทนร้อน",
+      "narration": "ดูสเปกตรงนี้ <short pause> ค่าการเสียกำลัง เมื่อร้อนขึ้น",
+      "pose": "chart"
+    },
+    {
+      "type": "media",
+      "need": "ภาพป้ายสเปกหลังแผงหรือดาต้าชีต เห็นค่า Temperature coefficient of Pmax (ปิดชื่อร้านถ้ามี)",
+      "real": true,
+      "art": "solar-roof",
+      "artText": "−0.30%/°C",
+      "caption": "ยิ่งน้อย ยิ่งทนร้อน",
+      "narration": "ยิ่งเลขน้อย ยิ่งทนร้อน <short pause> เมืองไทยร้อน ข้อนี้สำคัญ",
+      "pose": "chart"
+    },
+    {
+      "type": "hook",
+      "narration": "บ้านคุณ ใช้แผงแบบไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "big": "บ้านคุณ ใช้แผงแบบไหน?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: แผงสองหน้า บนหลังคาบ้าน คุ้มไหม?",
+      "narration": "ตอนหน้า เรื่อง แผงสองหน้า บนหลังคาบ้าน คุ้มมั้ย <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave"
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "แผงโพลีคริสตัลลีนประสิทธิภาพต่ำกว่าและส่วนแบ่งตลาดเหลือน้อยมาก; โมโน (PERC/TOPCon) เป็นตลาดหลัก",
+      "source": "ITRPV (International Technology Roadmap for Photovoltaic) ฉบับล่าสุด"
+    },
+    {
+      "claim": "N-type TOPCon มีประสิทธิภาพสูงกว่า PERC และค่าสัมประสิทธิ์อุณหภูมิดีกว่า (~−0.29 ถึง −0.32%/°C เทียบ PERC ~−0.34 ถึง −0.37%/°C) และเสื่อมช้ากว่า",
+      "source": "ดาต้าชีตผู้ผลิตแผงรายใหญ่ (เทียบรุ่น PERC กับ TOPCon); ใช้ค่าจากดาต้าชีตจริงในคลิป"
+    }
+  ],
+  "caption": "แผงโซลาร์ โมโน โพลี N-type ต่างกันยังไง เลือกแบบไหน โซลาร์ไม่โม้ EP.20",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#โซลาร์เซลล์",
+    "#แผงโซลาร์",
+    "#โซลาร์รูฟ"
+  ]
+}

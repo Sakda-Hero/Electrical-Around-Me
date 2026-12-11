@@ -5,7 +5,7 @@
   "series": "ค่าไฟจริงของ...",
   "episode": 9,
   "template": "cartoon",
-  "host": "changfai",
+  "host": "failab",
   "safetyNote": false,
   "teaser": "ตัวเลขบนฉลากตัวเดียว บอกคำตอบ",
   "next": "หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่?",
@@ -20,36 +20,7 @@
       "bg": {
         "src": "clips/inverter-vs-fixed-ac/bg-s1-6572403.jpg",
         "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
-      },
-      "audio": "clips/inverter-vs-fixed-ac/audio/s1-1796958999200.fix.mp3",
-      "cues": [
-        {
-          "text": "แอร์ 12,000 บีทียู",
-          "start": 0,
-          "end": 2.31
-        },
-        {
-          "text": "เท่ากัน",
-          "start": 2.31,
-          "end": 3.04
-        },
-        {
-          "text": "อินเวอร์เตอร์",
-          "start": 3.04,
-          "end": 4.26
-        },
-        {
-          "text": "กับแอร์ธรรมดา",
-          "start": 4.26,
-          "end": 5.58
-        },
-        {
-          "text": "ค่าไฟต่างกันเท่าไหร่",
-          "start": 5.58,
-          "end": 7.42
-        }
-      ],
-      "duration": 7.77
+      }
     },
     {
       "type": "media",
@@ -70,36 +41,7 @@
       "photo": {
         "src": "clips/inverter-vs-fixed-ac/ph-s2-6605973.jpg",
         "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
-      },
-      "audio": "clips/inverter-vs-fixed-ac/audio/s2-1796959000327.fix.mp3",
-      "cues": [
-        {
-          "text": "ไฟแลบมาแล้วครับ",
-          "start": 0,
-          "end": 1.49
-        },
-        {
-          "text": "คำตอบอยู่ที่",
-          "start": 1.49,
-          "end": 2.08
-        },
-        {
-          "text": "ค่า SEER",
-          "start": 2.08,
-          "end": 2.82
-        },
-        {
-          "text": "บนฉลาก",
-          "start": 2.82,
-          "end": 4.48
-        },
-        {
-          "text": "ยิ่งสูง ยิ่งประหยัด",
-          "start": 4.48,
-          "end": 6.05
-        }
-      ],
-      "duration": 6.4
+      }
     },
     {
       "type": "calc",
@@ -118,46 +60,7 @@
       "photo": {
         "src": "clips/inverter-vs-fixed-ac/ph-s3-6605975.jpg",
         "credit": "AlfLucio / Pixabay https://pixabay.com/photos/condenser-unit-6605975/"
-      },
-      "audio": "clips/inverter-vs-fixed-ac/audio/s3-1796959001239.fix.mp3",
-      "cues": [
-        {
-          "text": "แอร์ธรรมดา",
-          "start": 0,
-          "end": 0.77
-        },
-        {
-          "text": "SEER",
-          "start": 0.77,
-          "end": 1.75
-        },
-        {
-          "text": "ราว 12.5",
-          "start": 1.75,
-          "end": 2.66
-        },
-        {
-          "text": "12,000",
-          "start": 2.66,
-          "end": 3.75
-        },
-        {
-          "text": "หาร 12.5",
-          "start": 3.75,
-          "end": 5.61
-        },
-        {
-          "text": "กินไฟเฉลี่ย",
-          "start": 5.61,
-          "end": 6.98
-        },
-        {
-          "text": "0.96 กิโลวัตต์",
-          "start": 6.98,
-          "end": 8.16
-        }
-      ],
-      "duration": 8.51
+      }
     },
     {
       "type": "calc",
@@ -176,31 +79,7 @@
       "photo": {
         "src": "clips/inverter-vs-fixed-ac/ph-s3-6605975.jpg",
         "credit": "AlfLucio / Pixabay https://pixabay.com/photos/condenser-unit-6605975/"
-      },
-      "audio": "clips/inverter-vs-fixed-ac/audio/s4-1796959002086.fix.mp3",
-      "cues": [
-        {
-          "text": "อินเวอร์เตอร์",
-          "start": 0,
-          "end": 0.59
-        },
-        {
-          "text": "SEER",
-          "start": 0.59,
-          "end": 1.62
-        },
-        {
-          "text": "19",
-          "start": 1.62,
-          "end": 2.47
-        },
-        {
-          "text": "เหลือ 0.63 กิโลวัตต์",
-          "start": 2.47,
-          "end": 4.99
-        }
-      ],
-      "duration": 5.34
+      }
     },
     {
       "type": "calc",
@@ -214,31 +93,7 @@
       "bg": {
         "src": "clips/inverter-vs-fixed-ac/bg-s4-6778193.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
-      },
-      "audio": "clips/inverter-vs-fixed-ac/audio/s5-1796959003053.fix.mp3",
-      "cues": [
-        {
-          "text": "สมมติ เปิดคืนละ",
-          "start": 0,
-          "end": 1.31
-        },
-        {
-          "text": "8 ชั่วโมง",
-          "start": 1.31,
-          "end": 2.54
-        },
-        {
-          "text": "30 คืน",
-          "start": 2.54,
-          "end": 3.29
-        },
-        {
-          "text": "ธรรมดา 230 หน่วย",
-          "start": 3.29,
-          "end": 5.57
-        }
-      ],
-      "duration": 5.92
+      }
     },
     {
       "type": "calc",
@@ -251,26 +106,7 @@
       "bg": {
         "src": "clips/inverter-vs-fixed-ac/bg-s4-6778193.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
-      },
-      "audio": "clips/inverter-vs-fixed-ac/audio/s6-1796959003960.fix.mp3",
-      "cues": [
-        {
-          "text": "อินเวอร์เตอร์",
-          "start": 0,
-          "end": 0.58
-        },
-        {
-          "text": "152 หน่วย",
-          "start": 0.58,
-          "end": 2.9
-        },
-        {
-          "text": "ต่างกัน 78 หน่วย",
-          "start": 2.9,
-          "end": 4.92
-        }
-      ],
-      "duration": 5.27
+      }
     },
     {
       "type": "counter",
@@ -284,31 +120,7 @@
       "bg": {
         "src": "clips/inverter-vs-fixed-ac/bg-s5-279374.jpg",
         "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
-      },
-      "audio": "clips/inverter-vs-fixed-ac/audio/s7-1796959005000.mp3",
-      "cues": [
-        {
-          "text": "ราว 320 บาทต่อเดือน",
-          "start": 0,
-          "end": 2.16
-        },
-        {
-          "text": "แอร์ใช้กันเป็นสิบปี",
-          "start": 2.16,
-          "end": 4
-        },
-        {
-          "text": "ส่วนต่างนี้",
-          "start": 4,
-          "end": 5.82
-        },
-        {
-          "text": "ไม่ใช่น้อยๆ",
-          "start": 5.82,
-          "end": 5.92
-        }
-      ],
-      "duration": 6.23
+      }
     },
     {
       "type": "hook",
@@ -320,36 +132,12 @@
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
       },
       "big": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา?",
-      "sub": "บอกไฟแลบในคอมเมนต์",
-      "duration": 5.85,
-      "audio": "clips/inverter-vs-fixed-ac/audio/s8-1796959051990.fix.mp3",
-      "cues": [
-        {
-          "text": "แอร์บ้านคุณ",
-          "start": 0,
-          "end": 0.61
-        },
-        {
-          "text": "อินเวอร์เตอร์",
-          "start": 0.61,
-          "end": 1.97
-        },
-        {
-          "text": "หรือธรรมดา",
-          "start": 1.97,
-          "end": 3.16
-        },
-        {
-          "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 3.16,
-          "end": 5.5
-        }
-      ]
+      "sub": "บอกไฟแลบในคอมเมนต์"
     },
     {
       "type": "end",
       "question": "ตอนหน้า: หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่?",
-      "narration": "ตอนหน้า เรื่อง หม้อหุงข้าว กดอุ่นทั้งวัน กินไฟเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
+      "narration": "ตอนหน้า เรื่อง หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {

@@ -5,7 +5,7 @@
   "series": "ค่าไฟจริงของ...",
   "episode": 6,
   "template": "cartoon",
-  "host": "changfai",
+  "host": "failab",
   "safetyNote": false,
   "scenes": [
     {
@@ -18,31 +18,7 @@
       "bg": {
         "src": "clips/bill-tiers-summer/bg-s1-410193.jpg",
         "credit": "joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/"
-      },
-      "audio": "clips/bill-tiers-summer/audio/s1-1796958924652.fix.mp3",
-      "cues": [
-        {
-          "text": "เดือนเมษา",
-          "start": 0,
-          "end": 1.14
-        },
-        {
-          "text": "ใช้ไฟเพิ่มแค่ครึ่งเดียว",
-          "start": 1.14,
-          "end": 2.5
-        },
-        {
-          "text": "แต่ทำไมบิล",
-          "start": 2.5,
-          "end": 3.63
-        },
-        {
-          "text": "พุ่งมากกว่านั้น",
-          "start": 3.63,
-          "end": 4.78
-        }
-      ],
-      "duration": 5.13
+      }
     },
     {
       "type": "media",
@@ -57,36 +33,7 @@
       "bg": {
         "src": "clips/bill-tiers-summer/bg-s2-279374.jpg",
         "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
-      },
-      "audio": "clips/bill-tiers-summer/audio/s2-1796958925578.mp3",
-      "cues": [
-        {
-          "text": "ไฟแลบมาแล้วครับ",
-          "start": 0,
-          "end": 1.31
-        },
-        {
-          "text": "ค่าไฟบ้าน คิดแบบ",
-          "start": 1.31,
-          "end": 2.63
-        },
-        {
-          "text": "ขั้นบันได",
-          "start": 2.63,
-          "end": 3.58
-        },
-        {
-          "text": "ยิ่งใช้มาก หน่วยหลังๆ",
-          "start": 3.58,
-          "end": 5.89
-        },
-        {
-          "text": "ยิ่งแพง",
-          "start": 5.89,
-          "end": 5.99
-        }
-      ],
-      "duration": 6.3
+      }
     },
     {
       "type": "calc",
@@ -101,46 +48,7 @@
       "bg": {
         "src": "clips/bill-tiers-summer/bg-s3-2505345.jpg",
         "credit": "True3DNow / Pixabay https://pixabay.com/photos/solar-calculator-pi-math-office-2505345/"
-      },
-      "audio": "clips/bill-tiers-summer/audio/s3-1796958926583.fix.mp3",
-      "cues": [
-        {
-          "text": "200 หน่วยแรก",
-          "start": 0,
-          "end": 1.39
-        },
-        {
-          "text": "ไม่เกิน 3 บาท",
-          "start": 1.39,
-          "end": 2.69
-        },
-        {
-          "text": "หน่วยที่",
-          "start": 2.69,
-          "end": 4.13
-        },
-        {
-          "text": "201 ถึง 400",
-          "start": 4.13,
-          "end": 5.54
-        },
-        {
-          "text": "ราว 4.6 บาท",
-          "start": 5.54,
-          "end": 6.66
-        },
-        {
-          "text": "เกิน 400",
-          "start": 6.66,
-          "end": 8.27
-        },
-        {
-          "text": "ราว 4.8 บาท",
-          "start": 8.27,
-          "end": 9.29
-        }
-      ],
-      "duration": 9.64
+      }
     },
     {
       "type": "calc",
@@ -159,26 +67,7 @@
       "photo": {
         "src": "clips/bill-tiers-summer/ph-s4-6605973.jpg",
         "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
-      },
-      "audio": "clips/bill-tiers-summer/audio/s4-1796958927358.fix.mp3",
-      "cues": [
-        {
-          "text": "สมมติ เดือนปกติ ใช้",
-          "start": 0,
-          "end": 1.28
-        },
-        {
-          "text": "300 หน่วย",
-          "start": 1.28,
-          "end": 2.71
-        },
-        {
-          "text": "จ่ายราว 1,100 บาท",
-          "start": 2.71,
-          "end": 4.9
-        }
-      ],
-      "duration": 5.25
+      }
     },
     {
       "type": "calc",
@@ -197,26 +86,7 @@
       "photo": {
         "src": "clips/bill-tiers-summer/ph-s4-6605973.jpg",
         "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
-      },
-      "audio": "clips/bill-tiers-summer/audio/s5-1796958928081.fix.mp3",
-      "cues": [
-        {
-          "text": "เดือนเมษา ใช้",
-          "start": 0,
-          "end": 1.89
-        },
-        {
-          "text": "450 หน่วย",
-          "start": 1.89,
-          "end": 2.54
-        },
-        {
-          "text": "ทายสิครับ จ่ายเท่าไหร่",
-          "start": 2.54,
-          "end": 4.46
-        }
-      ],
-      "duration": 4.81
+      }
     },
     {
       "type": "counter",
@@ -229,31 +99,7 @@
       "bg": {
         "src": "clips/bill-tiers-summer/bg-s5-2103627.jpg",
         "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
-      },
-      "audio": "clips/bill-tiers-summer/audio/s6-1796958928940.fix.mp3",
-      "cues": [
-        {
-          "text": "ราว 1,800 บาท",
-          "start": 0,
-          "end": 2.15
-        },
-        {
-          "text": "เพิ่มมา 700",
-          "start": 2.15,
-          "end": 3.16
-        },
-        {
-          "text": "เพราะหน่วยที่เพิ่ม",
-          "start": 3.16,
-          "end": 5.21
-        },
-        {
-          "text": "เป็นหน่วยที่แพงที่สุด",
-          "start": 5.21,
-          "end": 6.5
-        }
-      ],
-      "duration": 6.85
+      }
     },
     {
       "type": "list",
@@ -274,36 +120,7 @@
       "photo": {
         "src": "clips/bill-tiers-summer/ph-s6-6605973.jpg",
         "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
-      },
-      "audio": "clips/bill-tiers-summer/audio/s7-1796958929784.fix.mp3",
-      "cues": [
-        {
-          "text": "หน้าร้อนนี้ ลองทำ",
-          "start": 0,
-          "end": 1.89
-        },
-        {
-          "text": "3 อย่าง",
-          "start": 1.89,
-          "end": 3.05
-        },
-        {
-          "text": "ตั้งแอร์",
-          "start": 3.05,
-          "end": 3.57
-        },
-        {
-          "text": "26 องศา",
-          "start": 3.57,
-          "end": 4.03
-        },
-        {
-          "text": "คู่กับพัดลม",
-          "start": 4.03,
-          "end": 4.56
-        }
-      ],
-      "duration": 4.91
+      }
     },
     {
       "type": "list",
@@ -323,26 +140,7 @@
       "photo": {
         "src": "clips/bill-tiers-summer/ph-s6-6605973.jpg",
         "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
-      },
-      "audio": "clips/bill-tiers-summer/audio/s8-1796958930482.fix.mp3",
-      "cues": [
-        {
-          "text": "ปิดม่าน กันแดดตอนบ่าย",
-          "start": 0,
-          "end": 1.97
-        },
-        {
-          "text": "และล้างแอร์",
-          "start": 1.97,
-          "end": 3.03
-        },
-        {
-          "text": "ก่อนเข้าหน้าร้อน",
-          "start": 3.03,
-          "end": 4.27
-        }
-      ],
-      "duration": 4.62
+      }
     },
     {
       "type": "hook",
@@ -354,31 +152,12 @@
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
       },
       "big": "เดือนไหนค่าไฟบ้านคุณแพงสุด?",
-      "sub": "บอกไฟแลบในคอมเมนต์",
-      "audio": "clips/bill-tiers-summer/audio/s9-1796958931351.fix.mp3",
-      "cues": [
-        {
-          "text": "เดือนไหน",
-          "start": 0,
-          "end": 1.25
-        },
-        {
-          "text": "ค่าไฟบ้านคุณแพงสุด",
-          "start": 1.25,
-          "end": 2.31
-        },
-        {
-          "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 2.31,
-          "end": 4.39
-        }
-      ],
-      "duration": 4.74
+      "sub": "บอกไฟแลบในคอมเมนต์"
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: ซีรีส์ โซลาร์ไม่โม้: ตัดหน่วยแพงได้แค่ไหน",
-      "narration": "ตอนหน้า เรื่อง ซีรีส์ โซลาร์ไม่โม้ <short pause> ตัดหน่วยแพงได้แค่ไหน <short pause> ฝากติดตามด้วยนะครับ",
+      "question": "ตอนหน้า: โซลาร์ 5 kW คืนทุนกี่ปี?",
+      "narration": "ตอนหน้า เรื่อง ติดโซลาร์ 5 กิโลวัตต์ คืนทุนกี่ปี <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {
@@ -422,5 +201,5 @@
     "#หน้าร้อน"
   ],
   "teaser": "ความลับอยู่ในบิลที่คุณมีอยู่แล้ว",
-  "next": "ซีรีส์ โซลาร์ไม่โม้: ตัดหน่วยแพงได้แค่ไหน"
+  "next": "โซลาร์ 5 kW คืนทุนกี่ปี?"
 }
