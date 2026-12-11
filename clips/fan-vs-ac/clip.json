@@ -410,32 +410,13 @@
     {
       "type": "end",
       "question": "ตอนหน้า: ตู้เย็นไม่เคยปิด กินเงินเท่าไหร่?",
-      "narration": "ตอนหน้า ตู้เย็นที่ไม่เคยปิด กินเงินเท่าไหร่",
+      "narration": "ตอนหน้า เรื่อง ตู้เย็นที่ไม่เคยปิด กินเงินเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "bedroom interior",
       "bg": {
         "src": "clips/fan-vs-ac/bg-s7-4597415.jpg",
         "credit": "fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/"
-      },
-      "audio": "clips/fan-vs-ac/audio/s11-1796958876197.fix.mp3",
-      "cues": [
-        {
-          "text": "ตอนหน้า",
-          "start": 0,
-          "end": 0.56
-        },
-        {
-          "text": "ตู้เย็นที่ไม่เคยปิด",
-          "start": 0.56,
-          "end": 1.94
-        },
-        {
-          "text": "กินเงินเท่าไหร่",
-          "start": 1.94,
-          "end": 3
-        }
-      ],
-      "duration": 3.35
+      }
     }
   ],
   "factChecks": [

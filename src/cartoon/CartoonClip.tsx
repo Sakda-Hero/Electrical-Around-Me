@@ -682,14 +682,15 @@ const PhotoCard: React.FC<{src: string; label?: string; still?: boolean}> = ({sr
   );
 };
 
-const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean}> = ({s, prev, dur, first}) => {
+const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean; last?: boolean}> = ({s, prev, dur, first, last}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const shake = s.type === 'counter' ? Math.max(0, 1 - Math.abs(f - 40) / 10) * Math.sin(f * 2.3) * 6 : 0;
   // Whip-pan between scenes: the board swings in from the right and out to the left, with speed lines and a
   // whoosh; the host stays put so the cut feels continuous. The first scene shows its hook on frame one.
   const enter = first ? 1 : spring({frame: f, fps, config: {damping: 15, mass: 0.55}});
-  const exit = interpolate(f, [dur - 7, dur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  // the last scene holds its end card to the final frame (no swing-out, no speed lines)
+  const exit = last ? 0 : interpolate(f, [dur - 7, dur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const bx = (1 - enter) * 1150 - exit * exit * 1150;
   const brot = (1 - enter) * 5 - exit * 4;
   // slow push-in keeps a still board alive
@@ -786,7 +787,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         const dur = sceneFrames(s);
         const seq = (
           <Sequence key={i} from={from} durationInFrames={dur}>
-            <SceneView s={s} prev={clip.scenes[i - 1]} dur={dur} first={i === 0} />
+            <SceneView s={s} prev={clip.scenes[i - 1]} dur={dur} first={i === 0} last={i === clip.scenes.length - 1} />
             {s.audio && <Audio src={staticFile(s.audio)} />}
           </Sequence>
         );

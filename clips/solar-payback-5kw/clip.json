@@ -448,32 +448,13 @@
     {
       "type": "end",
       "question": "ตอนหน้า: แผงสกปรก ไฟหายไปกี่เปอร์เซ็นต์?",
-      "narration": "ตอนหน้า <short pause> แผงสกปรก ไฟหายไปกี่เปอร์เซ็นต์",
+      "narration": "ตอนหน้า เรื่อง แผงสกปรก ไฟหายไปกี่เปอร์เซ็นต์ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "house exterior",
       "bg": {
         "src": "clips/solar-payback-5kw/bg-s7-7405403.jpg",
         "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
-      },
-      "duration": 4.07,
-      "audio": "clips/solar-payback-5kw/audio/s12-1796959108566.fix.mp3",
-      "cues": [
-        {
-          "text": "ตอนหน้า",
-          "start": 0,
-          "end": 1
-        },
-        {
-          "text": "แผงสกปรก",
-          "start": 1,
-          "end": 1.8
-        },
-        {
-          "text": "ไฟหายไปกี่เปอร์เซ็นต์",
-          "start": 1.8,
-          "end": 3.72
-        }
-      ]
+      }
     }
   ],
   "factChecks": [

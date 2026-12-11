@@ -326,37 +326,13 @@
     {
       "type": "end",
       "question": "ตอนหน้า: ขายไฟคืน 2.20 บาท ต้องทำอะไรบ้าง?",
-      "narration": "ตอนหน้า ขายไฟคืน 2 บาท 20 สตางค์ <short pause> ต้องทำอะไรบ้าง",
+      "narration": "ตอนหน้า เรื่อง ขายไฟคืน 2 บาท 20 สตางค์ <short pause> ต้องทำอะไรบ้าง <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "power outage candle",
       "bg": {
         "src": "clips/solar-blackout/bg-s5-10321791.jpg",
         "credit": "Couleur / Pixabay https://pixabay.com/photos/candles-fire-lighting-atmosphere-10321791/"
-      },
-      "audio": "clips/solar-blackout/audio/s9-1796958948114.fix.mp3",
-      "cues": [
-        {
-          "text": "ตอนหน้า ขายไฟคืน",
-          "start": 0,
-          "end": 1.95
-        },
-        {
-          "text": "2 บาท",
-          "start": 1.95,
-          "end": 2.51
-        },
-        {
-          "text": "20 สตางค์",
-          "start": 2.51,
-          "end": 3.16
-        },
-        {
-          "text": "ต้องทำอะไรบ้าง",
-          "start": 3.16,
-          "end": 4.7
-        }
-      ],
-      "duration": 5.05
+      }
     }
   ],
   "factChecks": [

@@ -499,32 +499,13 @@
     {
       "type": "end",
       "question": "ตอนหน้า: แป๊ก! ไฟดับทั้งบ้าน เบรกเกอร์บอกอะไร?",
-      "narration": "ตอนหน้า แป๊ก ไฟดับทั้งบ้าน <short pause> เบรกเกอร์บอกอะไร",
+      "narration": "ตอนหน้า เรื่อง แป๊ก ไฟดับทั้งบ้าน <short pause> เบรกเกอร์บอกอะไร <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {
         "src": "clips/extension-cord/bg-s8-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      },
-      "audio": "clips/extension-cord/audio/s13-1796958912795.fix.mp3",
-      "cues": [
-        {
-          "text": "ตอนหน้า แป๊ก",
-          "start": 0,
-          "end": 0.79
-        },
-        {
-          "text": "ไฟดับทั้งบ้าน",
-          "start": 0.79,
-          "end": 2.27
-        },
-        {
-          "text": "เบรกเกอร์บอกอะไร",
-          "start": 2.27,
-          "end": 3.84
-        }
-      ],
-      "duration": 4.19
+      }
     }
   ],
   "factChecks": [

@@ -318,32 +318,13 @@
     {
       "type": "end",
       "question": "ตอนหน้า: โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร?",
-      "narration": "ตอนหน้า โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร",
+      "narration": "ตอนหน้า เรื่อง โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "house exterior",
       "bg": {
         "src": "clips/solar-net-billing-myth/bg-s6-7405403.jpg",
         "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
-      },
-      "audio": "clips/solar-net-billing-myth/audio/s9-1796958962498.fix.mp3",
-      "cues": [
-        {
-          "text": "ตอนหน้า",
-          "start": 0,
-          "end": 0.94
-        },
-        {
-          "text": "โซลาร์ปั๊มน้ำเกษตร",
-          "start": 0.94,
-          "end": 1.83
-        },
-        {
-          "text": "ต้องรู้อะไร",
-          "start": 1.83,
-          "end": 2.76
-        }
-      ],
-      "duration": 3.11
+      }
     }
   ],
   "factChecks": [

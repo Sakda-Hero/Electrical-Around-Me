@@ -393,32 +393,13 @@
     {
       "type": "end",
       "question": "ตอนหน้า: ชาร์จมือถือข้ามคืน อันตรายจริงไหม?",
-      "narration": "ตอนหน้า ชาร์จมือถือข้ามคืน <short pause> อันตรายจริงไหม",
+      "narration": "ตอนหน้า เรื่อง ชาร์จมือถือข้ามคืน <short pause> อันตรายจริงไหม <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "family home",
       "bg": {
         "src": "clips/shock-rescue/bg-s6-10187349.jpg",
         "credit": "knuckles_echidna / Pixabay https://pixabay.com/photos/spring-rabbit-lady-girl-portrait-10187349/"
-      },
-      "audio": "clips/shock-rescue/audio/s11-1796958992363.mp3",
-      "cues": [
-        {
-          "text": "ตอนหน้า",
-          "start": 0,
-          "end": 0.77
-        },
-        {
-          "text": "ชาร์จมือถือข้ามคืน",
-          "start": 0.77,
-          "end": 2.05
-        },
-        {
-          "text": "อันตรายจริงไหม",
-          "start": 2.05,
-          "end": 3.36
-        }
-      ],
-      "duration": 3.71
+      }
     }
   ],
   "factChecks": [

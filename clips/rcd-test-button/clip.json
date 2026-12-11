@@ -372,27 +372,13 @@
     {
       "type": "end",
       "question": "ตอนหน้า: สายดิน: ทำไมปลั๊ก 3 ขา สำคัญ",
-      "narration": "ตอนหน้า สายดิน <short pause> ทำไมปลั๊กสามขา สำคัญ",
+      "narration": "ตอนหน้า เรื่อง สายดิน <short pause> ทำไมปลั๊กสามขา สำคัญ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {
         "src": "clips/rcd-test-button/bg-s7-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      },
-      "audio": "clips/rcd-test-button/audio/s11-1796958976822.mp3",
-      "cues": [
-        {
-          "text": "ตอนหน้า สายดิน",
-          "start": 0,
-          "end": 1.23
-        },
-        {
-          "text": "ทำไมปลั๊กสามขา สำคัญ",
-          "start": 1.23,
-          "end": 3.22
-        }
-      ],
-      "duration": 3.57
+      }
     }
   ],
   "factChecks": [

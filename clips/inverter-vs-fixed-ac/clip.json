@@ -349,37 +349,13 @@
     {
       "type": "end",
       "question": "ตอนหน้า: หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่?",
-      "narration": "ตอนหน้า <short pause> หม้อหุงข้าว กดอุ่นทั้งวัน กินไฟเท่าไหร่",
+      "narration": "ตอนหน้า เรื่อง หม้อหุงข้าว กดอุ่นทั้งวัน กินไฟเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {
         "src": "clips/inverter-vs-fixed-ac/bg-s6-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      },
-      "duration": 3.9,
-      "audio": "clips/inverter-vs-fixed-ac/audio/s9-1796959049090.mp3",
-      "cues": [
-        {
-          "text": "ตอนหน้า",
-          "start": 0,
-          "end": 0.85
-        },
-        {
-          "text": "หม้อหุงข้าว",
-          "start": 0.85,
-          "end": 1.82
-        },
-        {
-          "text": "กดอุ่นทั้งวัน",
-          "start": 1.82,
-          "end": 3.06
-        },
-        {
-          "text": "กินไฟเท่าไหร่",
-          "start": 3.06,
-          "end": 3.55
-        }
-      ]
+      }
     }
   ],
   "factChecks": [

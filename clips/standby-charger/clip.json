@@ -428,37 +428,13 @@
     {
       "type": "end",
       "question": "ตอนหน้า: เปิดปิดแอร์บ่อย เปลืองกว่าจริงไหม?",
-      "narration": "ตอนหน้า เปิดปิดแอร์บ่อยๆ เปลืองกว่า จริงหรือมั่ว",
+      "narration": "ตอนหน้า เรื่อง เปิดปิดแอร์บ่อยๆ เปลืองกว่า จริงหรือมั่ว <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {
         "src": "clips/standby-charger/bg-s7-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      },
-      "duration": 4.26,
-      "audio": "clips/standby-charger/audio/s12-1796959033783.fix.mp3",
-      "cues": [
-        {
-          "text": "ตอนหน้า",
-          "start": 0,
-          "end": 0.63
-        },
-        {
-          "text": "เปิดปิดแอร์บ่อยๆ",
-          "start": 0.63,
-          "end": 2.2
-        },
-        {
-          "text": "เปลืองกว่า",
-          "start": 2.2,
-          "end": 2.96
-        },
-        {
-          "text": "จริงหรือมั่ว",
-          "start": 2.96,
-          "end": 3.91
-        }
-      ]
+      }
     }
   ],
   "factChecks": [
