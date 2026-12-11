@@ -53,3 +53,9 @@ systems), so clips can use real production graphs, bills and equipment photos. V
 
 ## Platform text
 - `caption`: one Thai sentence with one search keyword. `hashtags`: 3–5.
+
+## Real photos in every clip (owner's rule, 11 Dec 2026)
+- Whenever the narration gives an example or a demonstration, show a real photo of it, and give every scene a real
+  background photo that matches its situation (scene fields bgQuery / photoQuery, see scripts/scene-photos.ts).
+- Search the owner's connected sources first: Magnific/Freepik stock (free, non-premium assets that allow commercial
+  use), then Pixabay. Every photo is credited in CREDITS.md. No brand logos readable on the photo.
