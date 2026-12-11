@@ -9,14 +9,18 @@
       "big": "ร้อนจัด = ไฟเยอะ?",
       "sub": "คนติดโซลาร์เข้าใจผิดเยอะมาก",
       "narration": "แดดเปรี้ยงๆ แบบนี้ แผงโซลาร์ต้องผลิตไฟได้เยอะสุดแน่ๆ ใช่มั้ย",
-      "voice": "asker"
+      "voice": "asker",
+      "audio": "clips/hot-solar/audio/s1-1796976937955.mp3",
+      "duration": 4.79
     },
     {
       "type": "myth",
       "myth": "ยิ่งร้อน แผงยิ่งผลิตไฟได้มาก",
       "fact": "แผงร้อนเกินไป ผลิตไฟได้ลดลง",
       "narration": "ใครๆ ก็คิดว่า ยิ่งร้อน ยิ่งดี",
-      "voice": "asker"
+      "voice": "asker",
+      "audio": "clips/hot-solar/audio/s2-1796976941751.mp3",
+      "duration": 2.79
     },
     {
       "type": "media",
@@ -27,7 +31,9 @@
       "aiPrompt": "photorealistic rooftop solar panels on a Thai house under harsh midday sun, visible heat haze, vertical 9:16",
       "narration": "แต่ความจริงคือ <short pause> แผงที่ร้อนเกินไป ผลิตไฟได้น้อยลง",
       "src": "clips/hot-solar/s3-pixabay-2813032.jpg",
-      "credit": "plonk66 / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-sun-2813032/"
+      "credit": "plonk66 / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-sun-2813032/",
+      "audio": "clips/hot-solar/audio/s3-1796976944636.mp3",
+      "duration": 3.75
     },
     {
       "type": "calc",
@@ -36,14 +42,18 @@
         "แผงร้อน 65°C สูงกว่า 25°C อยู่ 40°C",
         "40 × 0.35% ≈ หายไป 14%"
       ],
-      "narration": "แผงทั่วไป เสียกำลังราว 0.35 เปอร์เซ็นต์ ทุกหนึ่งองศา ถ้าแผงร้อนถึง 65 องศา กำลังหายไปเกือบ 14 เปอร์เซ็นต์"
+      "narration": "แผงทั่วไป เสียกำลังราว 0.35 เปอร์เซ็นต์ ทุกหนึ่งองศา ถ้าแผงร้อนถึง 65 องศา กำลังหายไปเกือบ 14 เปอร์เซ็นต์",
+      "audio": "clips/hot-solar/audio/s4-1796976947754.mp3",
+      "duration": 8.87
     },
     {
       "type": "media",
       "need": "อัดหน้าจอกราฟผลิตไฟ วันร้อนจัด เทียบวันแดดดีอากาศเย็น (ปิดชื่อลูกค้า)",
       "real": true,
       "caption": "กราฟจริงจากระบบที่ดูแล",
-      "narration": "นี่กราฟจริงจากระบบที่ผมดูแล วันแดดดีแต่อากาศเย็น ยอดพีคสูงกว่าวันที่ร้อนจัดซะอีก"
+      "narration": "นี่กราฟจริงจากระบบที่ผมดูแล วันแดดดีแต่อากาศเย็น ยอดพีคสูงกว่าวันที่ร้อนจัดซะอีก",
+      "audio": "clips/hot-solar/audio/s5-1796976951839.mp3",
+      "duration": 7.19
     },
     {
       "type": "list",
@@ -53,13 +63,17 @@
         "ล้างแผงเมื่อฝุ่นเยอะ",
         "ดูค่า Temp. coefficient ก่อนซื้อ"
       ],
-      "narration": "ช่วยได้ไง ติดแผงให้ลมลอดใต้แผงได้ ฝุ่นเยอะก็ล้าง แล้วก่อนซื้อ ดูค่าสัมประสิทธิ์อุณหภูมิด้วย"
+      "narration": "ช่วยได้ไง ติดแผงให้ลมลอดใต้แผงได้ ฝุ่นเยอะก็ล้าง แล้วก่อนซื้อ ดูค่าสัมประสิทธิ์อุณหภูมิด้วย",
+      "audio": "clips/hot-solar/audio/s6-1796976965719.mp3",
+      "duration": 8.12
     },
     {
       "type": "end",
       "question": "เดือนไหนบ้านคุณผลิตไฟได้มากสุด?",
       "narration": "บ้านไหนติดโซลาร์ เดือนไหนผลิตได้มากสุด มาแชร์กันหน่อย",
-      "voice": "asker"
+      "voice": "asker",
+      "audio": "clips/hot-solar/audio/s7-1796976969669.mp3",
+      "duration": 4.23
     }
   ],
   "factChecks": [
