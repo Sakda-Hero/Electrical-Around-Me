@@ -290,6 +290,7 @@ if (opt.engine === 'gemini' && !opt.phrases) {
       const d = dur(abs);
       scene.cues = sceneCues(scene.narration, abs);
       scene.audio = rel;
+      delete scene.tail;
       scene.duration = Math.round((d + GAP.scene) * 100) / 100;
       console.log(`scene ${i + 1}: ${scene.duration}s`);
     }
@@ -324,6 +325,7 @@ if (opt.engine === 'azure' && !opt.phrases) {
     const abs = path.join(root, 'public', rel);
     ff(['-i', part, '-ar', '48000', '-b:a', '160k', abs]);
     scene.audio = rel;
+    delete scene.tail;
     scene.cues = sceneCues(scene.narration, abs);
     scene.duration = Math.round((dur(abs) + GAP.scene) * 100) / 100;
     console.log(`scene ${i + 1} (${role}): ${scene.duration}s`);
@@ -361,12 +363,19 @@ for (const [i, scene] of clip.scenes.entries()) {
   const abs = path.join(root, 'public', rel);
   ff(['-f', 'concat', '-safe', '0', '-i', listF, '-ar', '48000', '-b:a', '160k', abs]);
   scene.audio = rel;
+  delete scene.tail;
   scene.cues = cues;
   scene.duration = Math.round((dur(abs) + GAP.scene) * 100) / 100; // breath between scenes
   console.log(`scene ${i + 1} (${role}): ${scene.duration}s, ${list.length} phrases: ${list.map((p) => p.text).join(' | ')}`);
 }
 fs.rmSync(tmp, {recursive: true, force: true});
 
+// let the final line breathe: hold the end card ~1 s after the last word so the clip never feels cut off
+const lastScene = clip.scenes[clip.scenes.length - 1];
+if (lastScene.audio && !lastScene.tail) {
+  lastScene.duration = Math.round((lastScene.duration + 0.8) * 100) / 100;
+  lastScene.tail = true;
+}
 fs.writeFileSync(file, JSON.stringify(clip, null, 2));
 const total = clip.scenes.reduce((a: number, s: {duration?: number}) => a + (s.duration ?? 0), 0);
 console.log(`voiced ${chars} characters with ${opt.engine}; clip length ${total.toFixed(1)}s`);
