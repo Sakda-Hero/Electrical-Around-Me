@@ -18,7 +18,7 @@ const H = 560;
 
 const fmt = (v: number, d = 0) => v.toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
 // axis ticks: big numbers in short form (250K, 1M) so they never run into each other
-const tick = (v: number, step: number) => (step >= 10000 ? (v >= 1e6 ? `${fmt(v / 1e6, v % 1e6 ? 1 : 0)}M` : `${fmt(v / 1e3)}K`) : fmt(v, step < 1 ? 1 : 0));
+const tick = (v: number, step: number) => (step >= 10000 && v > 0 ? (v >= 1e6 ? `${fmt(v / 1e6, v % 1e6 ? 1 : 0)}M` : `${fmt(v / 1e3)}K`) : fmt(v, step < 1 ? 1 : 0));
 const baseLen = (t: string) => t.replace(/[ัิ-ฺ็-๎]/g, '').length;
 
 // "nice" axis maximum and step: 1, 2, 2.5 or 5 times a power of ten, 4-5 gridlines
