@@ -154,7 +154,7 @@
     {
       "type": "end",
       "question": "ตอนหน้า: ขายไฟคืน 2.20 บาท ต้องทำอะไรบ้าง?",
-      "narration": "ตอนหน้า ขายไฟคืน 2 บาท 20 สตางค์ <short pause> ต้องทำอะไรบ้าง",
+      "narration": "ตอนหน้า เรื่อง ขายไฟคืน 2 บาท 20 สตางค์ <short pause> ต้องทำอะไรบ้าง <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "power outage candle",
       "bg": {

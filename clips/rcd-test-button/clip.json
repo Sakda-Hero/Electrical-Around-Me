@@ -172,7 +172,7 @@
     {
       "type": "end",
       "question": "ตอนหน้า: สายดิน: ทำไมปลั๊ก 3 ขา สำคัญ",
-      "narration": "ตอนหน้า สายดิน <short pause> ทำไมปลั๊กสามขา สำคัญ",
+      "narration": "ตอนหน้า เรื่อง สายดิน <short pause> ทำไมปลั๊กสามขา สำคัญ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {

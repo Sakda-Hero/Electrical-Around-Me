@@ -246,7 +246,7 @@
     {
       "type": "end",
       "question": "ตอนหน้า: แป๊ก! ไฟดับทั้งบ้าน เบรกเกอร์บอกอะไร?",
-      "narration": "ตอนหน้า แป๊ก ไฟดับทั้งบ้าน <short pause> เบรกเกอร์บอกอะไร",
+      "narration": "ตอนหน้า เรื่อง แป๊ก ไฟดับทั้งบ้าน <short pause> เบรกเกอร์บอกอะไร <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {
