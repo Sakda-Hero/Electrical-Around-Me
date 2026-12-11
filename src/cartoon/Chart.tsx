@@ -143,7 +143,7 @@ const Lines: React.FC<{s: Extract<ChartSpec, {kind: 'line'}>; dur: number}> = ({
             return show ? (
               <g>
                 <circle cx={px(i)} cy={py(v[i])} r={11} fill="#fff" stroke={C.hi} strokeWidth={6} />
-                <text x={px(i)} y={py(v[i]) - 24} textAnchor="middle" fontSize={32} fontWeight={700} fill={C.ink}>
+                <text x={i === 0 ? px(i) - 6 : i === n - 1 ? px(i) + 6 : px(i)} y={py(v[i]) - 24} textAnchor={i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'} fontSize={32} fontWeight={700} fill={C.ink}>
                   {fmt(v[i], s.decimals ?? 0)}
                 </text>
               </g>
