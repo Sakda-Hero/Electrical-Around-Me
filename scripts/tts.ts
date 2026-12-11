@@ -69,33 +69,58 @@ const VOICES = {
   chirp: {narrator: opt.narrator ?? 'th-TH-Chirp3-HD-Charon', asker: opt.asker ?? 'th-TH-Chirp3-HD-Kore'},
 };
 
+// Each Gemini TTS model has its own free daily quota (10 requests a day each on the free tier), so when one
+// answers 429 the next is tried: 3.8 Flash first, then 3.1 Flash preview (passed the pacing check with no fixes
+// in the Dec 2026 test) and 2.5 Flash preview. Override with GEMINI_TTS_MODELS=a,b,c.
+// (3.8 Flash-Lite is left out: with the style in the prompt it ignored the script and improvised.)
+const GEMINI_MODELS = (process.env.GEMINI_TTS_MODELS ?? 'gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts').split(',');
+
 async function gemini(text: string, role: 'narrator' | 'asker', out: string) {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error('GEMINI_API_KEY is not set');
-  const res = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
-    method: 'POST',
-    headers: {'Content-Type': 'application/json', 'x-goog-api-key': key},
-    body: JSON.stringify({
-      model: 'gemini-3.8-flash-tts',
-      input: [
-        {
-          type: 'user_input',
-          content: [{type: 'text', text, annotations: [{type: 'speech_metadata', style: STYLE[role]}]}],
-        },
-      ],
-      response_format: {type: 'audio'},
-      generation_config: {speech_config: [{voice: VOICES.gemini[role]}]},
-    }),
-  });
-  if (!res.ok) throw new Error(`Gemini TTS ${res.status}: ${await res.text()}`);
-  // The audio arrives as base64 WAV somewhere in the output items; find the first audio payload.
-  const body = await res.json();
-  const b64 = findAudio(body);
-  if (!b64) throw new Error(`No audio in Gemini response: ${JSON.stringify(body).slice(0, 500)}`);
-  const wav = out.replace(/\.mp3$/, '.wav');
-  fs.writeFileSync(wav, Buffer.from(b64, 'base64'));
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-ar', '48000', '-b:a', '160k', out]);
-  fs.unlinkSync(wav);
+  const headers = {'Content-Type': 'application/json', 'x-goog-api-key': key};
+  let last = '';
+  for (const model of GEMINI_MODELS) {
+    // 3.8 uses the Interactions API (style as speech metadata); older models take the style inside the prompt
+    const res = model.startsWith('gemini-3.8')
+      ? await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            model,
+            input: [{type: 'user_input', content: [{type: 'text', text, annotations: [{type: 'speech_metadata', style: STYLE[role]}]}]}],
+            response_format: {type: 'audio'},
+            generation_config: {speech_config: [{voice: VOICES.gemini[role]}]},
+          }),
+        })
+      : await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            contents: [{parts: [{text: `${STYLE[role]}\n\nRead this aloud exactly as written, nothing else:\n${text}`}]}],
+            generationConfig: {responseModalities: ['AUDIO'], speechConfig: {voiceConfig: {prebuiltVoiceConfig: {voiceName: VOICES.gemini[role]}}}},
+          }),
+        });
+    if (res.status === 429) {
+      last = `${model}: daily quota used`;
+      console.warn(`  ${last}, trying the next model`);
+      continue;
+    }
+    if (!res.ok) throw new Error(`Gemini TTS ${model} ${res.status}: ${await res.text()}`);
+    const body = await res.json();
+    const b64 = findAudio(body);
+    if (!b64) throw new Error(`No audio in Gemini response: ${JSON.stringify(body).slice(0, 500)}`);
+    const mime = JSON.stringify(body).match(/"mime_?[tT]ype":\s*"([^"]+)"/)?.[1] ?? 'audio/wav';
+    const raw = out.replace(/\.mp3$/, '.raw');
+    fs.writeFileSync(raw, Buffer.from(b64, 'base64'));
+    // 3.8 returns WAV; the preview models return headerless 16-bit PCM at 24 kHz
+    const input = /l16|pcm/i.test(mime) ? ['-f', 's16le', '-ar', String(mime.match(/rate=(\d+)/)?.[1] ?? 24000), '-ac', '1', '-i', raw] : ['-i', raw];
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...input, '-ar', '48000', '-b:a', '160k', out]);
+    fs.unlinkSync(raw);
+    console.log(`  voiced with ${model}`);
+    return;
+  }
+  throw new Error(`Gemini TTS: every model is out of free quota today (${last}). Try tomorrow or another engine.`);
 }
 
 function findAudio(node: unknown): string | undefined {
