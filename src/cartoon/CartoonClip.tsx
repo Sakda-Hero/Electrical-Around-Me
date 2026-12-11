@@ -310,23 +310,26 @@ const lineTimes = (lines: string[], cues: {text: string; start: number}[] | unde
     return c ? c.start * fps : undefined;
   });
   // fill gaps between known times, keep the order
-  return t.map((v, i) => {
+  const out = t.map((v, i) => {
     if (v !== undefined) return Math.max(v, i ? (t[i - 1] ?? 0) : 0);
     const prev = i ? (t[i - 1] ?? even[i]) : 0;
     const next = t.slice(i + 1).find((x) => x !== undefined) ?? dur * 0.8;
     return (prev + next) / 2;
   });
+  // every line stays on screen long enough to read: the last pops at least 1.6 s before the scene ends
+  const latest = Math.max(0, dur - 1.6 * fps);
+  for (let i = out.length - 1; i >= 0; i--) out[i] = Math.min(out[i], latest - (out.length - 1 - i) * 0.5 * fps, i < out.length - 1 ? out[i + 1] : Infinity);
+  return out.map((v) => Math.max(0, v));
 };
 
 const Calc: React.FC<{s: Extract<Scene, {type: 'calc'}>; dur: number}> = ({s, dur}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const times = lineTimes(s.lines, s.cues, dur, fps);
-  // shrink every line together so the longest one fits the board width
   // estimated width in em: Thai letters run wider than digits and Latin in this bold face
   const em = (t: string) => [...t.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g, '')].reduce((w, ch) => w + (/[\u0E00-\u0E7F]/.test(ch) ? 0.72 : ch === ' ' ? 0.3 : 0.6), 0);
-  const longest = Math.max(...s.lines.map(em));
-  const k = Math.min(1, 780 / (longest * 70));
+  // each line fits on its own; a line that would drop below ~62% size wraps instead of shrinking further
+  const fit = (l: string, base: number) => Math.min(1, 780 / (em(l) * base));
   return (
     <div style={{width: 860}}>
       {times.map((t, i) => (i ? <Sfx key={`s${i}`} name="pop" at={t} volume={0.3} /> : null))}
@@ -337,7 +340,7 @@ const Calc: React.FC<{s: Extract<Scene, {type: 'calc'}>; dur: number}> = ({s, du
         return (
           <div key={i} style={{opacity: p, transform: `translateY(${(1 - p) * 30}px)`, margin: '22px 0', position: 'relative'}}>
             {last && <div style={{position: 'absolute', left: -10, bottom: 6, height: 40, width: `${mark}%`, background: C.yellow, borderRadius: 12}} />}
-            <span style={{position: 'relative', fontSize: Math.round((last ? 70 : 54) * k), fontWeight: 700, color: C.ink, whiteSpace: 'nowrap'}}>{l}</span>
+            <span style={{position: 'relative', fontSize: Math.round((last ? 70 : 54) * Math.max(0.85, fit(l, last ? 70 : 54))), lineHeight: 1.3, fontWeight: 700, color: C.ink, whiteSpace: fit(l, last ? 70 : 54) < 0.85 ? 'normal' : 'nowrap', display: 'inline-block', maxWidth: 820, textWrap: 'balance'} as React.CSSProperties}>{l.replace(/(\d) (?=\S)/g, '$1\u00a0')}</span>
           </div>
         );
       })}
