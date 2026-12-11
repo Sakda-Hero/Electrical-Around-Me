@@ -340,7 +340,7 @@ const Calc: React.FC<{s: Extract<Scene, {type: 'calc'}>; dur: number}> = ({s, du
         return (
           <div key={i} style={{opacity: p, transform: `translateY(${(1 - p) * 30}px)`, margin: '22px 0', position: 'relative'}}>
             {last && <div style={{position: 'absolute', left: -10, bottom: 6, height: 40, width: `${mark}%`, background: C.yellow, borderRadius: 12}} />}
-            <span style={{position: 'relative', fontSize: Math.round((last ? 70 : 54) * Math.max(0.85, fit(l, last ? 70 : 54))), lineHeight: 1.3, fontWeight: 700, color: C.ink, whiteSpace: fit(l, last ? 70 : 54) < 0.85 ? 'normal' : 'nowrap', display: 'inline-block', maxWidth: 820, textWrap: 'balance'} as React.CSSProperties}>{l.replace(/(\d) (?=\S)/g, '$1\u00a0')}</span>
+            <span style={{position: 'relative', fontSize: Math.round((last ? 70 : 54) * Math.max(last ? 0.75 : 0.85, fit(l, last ? 70 : 54))), lineHeight: 1.3, fontWeight: 700, color: C.ink, whiteSpace: fit(l, last ? 70 : 54) < (last ? 0.75 : 0.85) ? 'normal' : 'nowrap', display: 'inline-block', maxWidth: 820, textWrap: 'balance'} as React.CSSProperties}>{l.replace(/(\d) (?=\S)/g, '$1\u00a0')}</span>
           </div>
         );
       })}
