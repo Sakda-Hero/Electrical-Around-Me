@@ -1,0 +1,320 @@
+{
+  "id": "ev-charge-granny",
+  "title": "ชาร์จรถไฟฟ้าด้วยสายชาร์จพกพา เสียบปลั๊กบ้าน ปลอดภัยไหม",
+  "style": "3. อธิบายด้วยภาพ",
+  "series": "รถไฟฟ้า แบตเตอรี่",
+  "episode": 4,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": true,
+  "teaser": "สายชาร์จพกพา ใช้แทนเครื่องชาร์จติดผนังได้ตลอด",
+  "next": "หนูกัดสายไฟ ป้องกันยังไง?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "ชาร์จรถ",
+      "sub": "เสียบปลั๊กบ้าน?",
+      "narration": "สายชาร์จพกพา ที่แถมมากับรถ <short pause> เสียบปลั๊กบ้าน ทั้งคืน <short pause> ปลอดภัยไหม",
+      "pose": "curious",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-charge-granny/bg-s1-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/ev-charge-granny/audio/s1-1797005259056.fix.mp3",
+      "cues": [
+        {
+          "text": "สายชาร์จพกพา",
+          "start": 0,
+          "end": 1.31
+        },
+        {
+          "text": "ที่แถมมากับรถ",
+          "start": 1.31,
+          "end": 2.51
+        },
+        {
+          "text": "เสียบปลั๊กบ้าน ทั้งคืน",
+          "start": 2.51,
+          "end": 4.64
+        },
+        {
+          "text": "ปลอดภัยไหม",
+          "start": 4.64,
+          "end": 5.95
+        }
+      ],
+      "duration": 6.3
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "10 A × 230 V ≈ 2.3 kW",
+        "แบต 60 kWh ชาร์จ 20→80% = 36 kWh ≈ 16 ชม."
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ดึงไฟ ราว 10 แอมป์ <short pause> 2.3 กิโลวัตต์ <short pause> ชาร์จ 20 ถึง 80 เปอร์เซ็นต์ ราว 16 ชั่วโมง",
+      "pose": "point",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-charge-granny/bg-s2-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/ev-charge-granny/audio/s2-1797005259988.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.53
+        },
+        {
+          "text": "ดึงไฟ ราว",
+          "start": 1.53,
+          "end": 2.74
+        },
+        {
+          "text": "10 แอมป์",
+          "start": 2.74,
+          "end": 3.43
+        },
+        {
+          "text": "2.3 กิโลวัตต์",
+          "start": 3.43,
+          "end": 5.55
+        },
+        {
+          "text": "ชาร์จ 20 ถึง 80 เปอร์เซ็นต์",
+          "start": 5.55,
+          "end": 8
+        },
+        {
+          "text": "ราว 16 ชั่วโมง",
+          "start": 8,
+          "end": 9.53
+        }
+      ],
+      "duration": 9.88
+    },
+    {
+      "type": "list",
+      "title": "ปัญหาคือ ดึงไฟนานหลายชั่วโมง",
+      "items": [
+        "เต้ารับเก่า หน้าสัมผัสหลวม ร้อนสะสม",
+        "สายไฟวงจรเต้ารับ อาจเล็กเกิน"
+      ],
+      "narration": "ปัญหา ไม่ใช่ไฟเยอะ <short pause> แต่ดึงต่อเนื่อง หลายชั่วโมง <short pause> เต้ารับเก่า หน้าสัมผัสหลวม ก็ร้อนสะสม",
+      "pose": "idea",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-charge-granny/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/ev-charge-granny/audio/s3-1797005260933.fix.mp3",
+      "cues": [
+        {
+          "text": "ปัญหา ไม่ใช่ไฟเยอะ",
+          "start": 0,
+          "end": 1.7
+        },
+        {
+          "text": "แต่ดึงต่อเนื่อง",
+          "start": 1.7,
+          "end": 2.42
+        },
+        {
+          "text": "หลายชั่วโมง",
+          "start": 2.42,
+          "end": 3.88
+        },
+        {
+          "text": "เต้ารับเก่า",
+          "start": 3.88,
+          "end": 4.59
+        },
+        {
+          "text": "หน้าสัมผัสหลวม",
+          "start": 4.59,
+          "end": 6.16
+        },
+        {
+          "text": "ก็ร้อนสะสม",
+          "start": 6.16,
+          "end": 7.27
+        }
+      ],
+      "duration": 7.62
+    },
+    {
+      "type": "list",
+      "title": "ใช้ให้ปลอดภัย",
+      "items": [
+        "เต้ารับมีสายดิน และวงจรมีกันดูด",
+        "ห้ามต่อผ่านปลั๊กพ่วง",
+        "จับหัวปลั๊กดู ถ้าร้อน หยุดใช้"
+      ],
+      "narration": "ใช้เต้ารับ ที่มีสายดิน และกันดูด <short pause> ห้ามต่อผ่านปลั๊กพ่วง <short pause> ถ้าหัวปลั๊กร้อน หยุดทันที",
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-charge-granny/bg-s4-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "audio": "clips/ev-charge-granny/audio/s4-1797005261829.mp3",
+      "cues": [
+        {
+          "text": "ใช้เต้ารับ ที่มีสายดิน",
+          "start": 0,
+          "end": 0.66
+        },
+        {
+          "text": "และกันดูด",
+          "start": 0.66,
+          "end": 2.27
+        },
+        {
+          "text": "ห้ามต่อผ่านปลั๊กพ่วง",
+          "start": 2.27,
+          "end": 4.16
+        },
+        {
+          "text": "ถ้าหัวปลั๊กร้อน",
+          "start": 4.16,
+          "end": 5.54
+        },
+        {
+          "text": "หยุดทันที",
+          "start": 5.54,
+          "end": 6.22
+        }
+      ],
+      "duration": 6.57
+    },
+    {
+      "type": "myth",
+      "myth": "สายชาร์จพกพา ใช้แทนเครื่องชาร์จติดผนังได้ตลอด",
+      "fact": "เหมาะใช้ชั่วคราว ถ้าชาร์จทุกวัน ควรติดวงจรเฉพาะหรือเครื่องชาร์จติดผนัง",
+      "narration": "ใช้ชั่วคราวได้ <short pause> แต่ถ้าชาร์จทุกวัน <short pause> ให้ช่าง ทำวงจรเฉพาะ จะปลอดภัยกว่า",
+      "pose": "think",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-charge-granny/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "audio": "clips/ev-charge-granny/audio/s5-1797005262811.fix.mp3",
+      "cues": [
+        {
+          "text": "ใช้ชั่วคราวได้",
+          "start": 0,
+          "end": 1.46
+        },
+        {
+          "text": "แต่ถ้าชาร์จทุกวัน",
+          "start": 1.46,
+          "end": 3.23
+        },
+        {
+          "text": "ให้ช่าง ทำวงจรเฉพาะ",
+          "start": 3.23,
+          "end": 5.25
+        },
+        {
+          "text": "จะปลอดภัยกว่า",
+          "start": 5.25,
+          "end": 6.19
+        }
+      ],
+      "duration": 6.54
+    },
+    {
+      "type": "hook",
+      "big": "คุณชาร์จรถ ด้วยสายแบบไหน?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "คุณชาร์จรถ ด้วยสายแบบไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/ev-charge-granny/bg-s6-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "audio": "clips/ev-charge-granny/audio/s6-1797005263585.fix.mp3",
+      "cues": [
+        {
+          "text": "คุณชาร์จรถ",
+          "start": 0,
+          "end": 0.84
+        },
+        {
+          "text": "ด้วยสายแบบไหน",
+          "start": 0.84,
+          "end": 2.37
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.37,
+          "end": 4.49
+        }
+      ],
+      "duration": 4.84
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: หนูกัดสายไฟ ป้องกันยังไง?",
+      "narration": "ตอนหน้า เรื่อง หนูกัดสายไฟ <short pause> ป้องกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/ev-charge-granny/bg-s7-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "audio": "clips/ev-charge-granny/audio/s7-1797005264455.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.96
+        },
+        {
+          "text": "หนูกัดสายไฟ",
+          "start": 0.96,
+          "end": 2.13
+        },
+        {
+          "text": "ป้องกันยังไง",
+          "start": 2.13,
+          "end": 3.74
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.74,
+          "end": 5.59
+        }
+      ],
+      "duration": 5.94,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "สายชาร์จพกพา (Mode 2) ทั่วไปจำกัดกระแส 8–16 A ปรับได้",
+      "source": "IEC 61851-1 / คู่มือผู้ผลิตรถ"
+    },
+    {
+      "claim": "10×230=2,300 W; 60×0.6=36 kWh; 36/2.3≈15.7 ชม. (ไม่รวมการสูญเสีย)",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "การชาร์จต้องมีสายดินและอุปกรณ์ป้องกันไฟรั่ว; ห้ามใช้ปลั๊กพ่วง",
+      "source": "PEA MPESTD-001-2563 มาตรฐานการติดตั้งอุปกรณ์อัดประจุยานยนต์ไฟฟ้า"
+    },
+    {
+      "claim": "โหลดต่อเนื่องหลายชั่วโมงทำให้จุดสัมผัสที่หลวมร้อนสะสม",
+      "source": "คลิป burning-outlet / หลักการความร้อนจากความต้านทานหน้าสัมผัส"
+    }
+  ],
+  "caption": "ชาร์จรถไฟฟ้าด้วยสายชาร์จพกพา เสียบปลั๊กบ้าน ปลอดภัยไหม รถไฟฟ้า แบตเตอรี่ EP.4",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ไฟฟ้าปลอดภัย",
+    "#รถไฟฟ้า",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

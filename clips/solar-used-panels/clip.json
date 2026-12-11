@@ -1,0 +1,339 @@
+{
+  "id": "solar-used-panels",
+  "title": "แผงโซลาร์มือสอง ราคาถูก คุ้มไหม เช็คอะไรก่อนซื้อ",
+  "style": "3. อธิบายด้วยภาพ",
+  "series": "โซลาร์ก่อนตัดสินใจ",
+  "episode": 8,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "มือสอง ใช้ต่อระบบออนกริดได้เลย",
+  "next": "เครื่องชงกาแฟ เปิดทิ้งไว้ เปลืองไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "แผงมือสอง",
+      "sub": "ถูกครึ่งนึง คุ้ม?",
+      "narration": "แผงโซลาร์มือสอง ถูกกว่าครึ่ง <short pause> คุ้มไหม <short pause> ต้องเช็คอะไร",
+      "pose": "curious",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-used-panels/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "audio": "clips/solar-used-panels/audio/s1-1797004873792.mp3",
+      "cues": [
+        {
+          "text": "แผงโซลาร์มือสอง",
+          "start": 0,
+          "end": 1.37
+        },
+        {
+          "text": "ถูกกว่าครึ่ง",
+          "start": 1.37,
+          "end": 2.19
+        },
+        {
+          "text": "คุ้มไหม",
+          "start": 2.19,
+          "end": 3.31
+        },
+        {
+          "text": "ต้องเช็คอะไร",
+          "start": 3.31,
+          "end": 4.49
+        }
+      ],
+      "duration": 4.84
+    },
+    {
+      "type": "list",
+      "title": "ความเสี่ยงที่มองไม่เห็น",
+      "items": [
+        "รอยร้าวเล็กในเซลล์ ตาเปล่ามองไม่เห็น",
+        "ไม่มีประกันผู้ผลิต"
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ปัญหาใหญ่ คือ รอยร้าวเล็ก ในเซลล์ <short pause> ตาเปล่า มองไม่เห็น <short pause> และ ไม่มีประกัน",
+      "pose": "idea",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-used-panels/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "audio": "clips/solar-used-panels/audio/s2-1797004874751.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "ปัญหาใหญ่ คือ",
+          "start": 1.52,
+          "end": 2.56
+        },
+        {
+          "text": "รอยร้าวเล็ก ในเซลล์",
+          "start": 2.56,
+          "end": 4.5
+        },
+        {
+          "text": "ตาเปล่า มองไม่เห็น",
+          "start": 4.5,
+          "end": 6.47
+        },
+        {
+          "text": "และ ไม่มีประกัน",
+          "start": 6.47,
+          "end": 8.02
+        }
+      ],
+      "duration": 8.37
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "รอยร้าวเล็ก ต้องใช้เครื่องตรวจ",
+      "photoQuery": "solar panel closeup cells",
+      "photoLabel": "เซลล์แผงโซลาร์",
+      "boardPhoto": true,
+      "narration": "รอยร้าวพวกนี้ ต้องใช้เครื่องตรวจ <short pause> ถ่ายภาพเรืองแสง ถึงจะเห็น",
+      "pose": "point",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-used-panels/bg-s3-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "src": "clips/solar-used-panels/ph-s3-4045029.jpg",
+      "credit": "Bru-nO / Pixabay https://pixabay.com/photos/solar-cell-solar-panel-photovoltaic-4045029/",
+      "aspect": 1.501,
+      "audio": "clips/solar-used-panels/audio/s3-1797004875734.fix.mp3",
+      "cues": [
+        {
+          "text": "รอยร้าวพวกนี้",
+          "start": 0,
+          "end": 0.84
+        },
+        {
+          "text": "ต้องใช้เครื่องตรวจ",
+          "start": 0.84,
+          "end": 2.44
+        },
+        {
+          "text": "ถ่ายภาพเรืองแสง",
+          "start": 2.44,
+          "end": 4.75
+        },
+        {
+          "text": "ถึงจะเห็น",
+          "start": 4.75,
+          "end": 4.85
+        }
+      ],
+      "duration": 5.17
+    },
+    {
+      "type": "list",
+      "title": "เช็คก่อนซื้อ",
+      "items": [
+        "ขอผลวัดกำลังไฟจริง ของแต่ละแผง",
+        "ดูกรอบ กระจก กล่องต่อสายด้านหลัง",
+        "ปีผลิต จากป้ายหลังแผง"
+      ],
+      "narration": "ก่อนซื้อ <short pause> ขอผลวัดไฟจริง แต่ละแผง <short pause> ดูกระจก กรอบ กล่องต่อสาย <short pause> และปีผลิต",
+      "pose": "idea",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-used-panels/bg-s4-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "audio": "clips/solar-used-panels/audio/s4-1797004876610.mp3",
+      "cues": [
+        {
+          "text": "ก่อนซื้อ",
+          "start": 0,
+          "end": 0.86
+        },
+        {
+          "text": "ขอผลวัดไฟจริง แต่ละแผง",
+          "start": 0.86,
+          "end": 3.15
+        },
+        {
+          "text": "ดูกระจก กรอบ",
+          "start": 3.15,
+          "end": 4.18
+        },
+        {
+          "text": "กล่องต่อสาย",
+          "start": 4.18,
+          "end": 5.41
+        },
+        {
+          "text": "และปีผลิต",
+          "start": 5.41,
+          "end": 6.38
+        }
+      ],
+      "duration": 6.73
+    },
+    {
+      "type": "myth",
+      "myth": "มือสอง ใช้ต่อระบบออนกริดได้เลย",
+      "fact": "ระบบที่ขออนุญาตการไฟฟ้า ใช้เอกสารสเปกแผง มือสองอาจหาเอกสารไม่ได้",
+      "narration": "อีกเรื่อง <short pause> ถ้าจะขออนุญาต ต่อกับการไฟฟ้า <short pause> แผงมือสอง อาจหาเอกสารสเปกไม่ได้",
+      "pose": "think",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-used-panels/bg-s5-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      },
+      "audio": "clips/solar-used-panels/audio/s5-1797004877435.mp3",
+      "cues": [
+        {
+          "text": "อีกเรื่อง",
+          "start": 0,
+          "end": 0.8
+        },
+        {
+          "text": "ถ้าจะขออนุญาต",
+          "start": 0.8,
+          "end": 2.17
+        },
+        {
+          "text": "ต่อกับการไฟฟ้า",
+          "start": 2.17,
+          "end": 3.58
+        },
+        {
+          "text": "แผงมือสอง",
+          "start": 3.58,
+          "end": 5.5
+        },
+        {
+          "text": "อาจหาเอกสารสเปกไม่ได้",
+          "start": 5.5,
+          "end": 6.31
+        }
+      ],
+      "duration": 6.66
+    },
+    {
+      "type": "list",
+      "title": "เหมาะกับใคร",
+      "items": [
+        "ระบบเล็ก ออฟกริด ปั๊มน้ำ ไฟสวน",
+        "ยอมรับความเสี่ยงได้"
+      ],
+      "narration": "แผงมือสอง เหมาะกับ ระบบเล็ก ออฟกริด <short pause> เช่น ปั๊มน้ำ ไฟสวน",
+      "pose": "idea",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-used-panels/bg-s6-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      },
+      "audio": "clips/solar-used-panels/audio/s6-1797004878149.fix.mp3",
+      "cues": [
+        {
+          "text": "แผงมือสอง เหมาะกับ",
+          "start": 0,
+          "end": 1.65
+        },
+        {
+          "text": "ระบบเล็ก ออฟกริด",
+          "start": 1.65,
+          "end": 3.29
+        },
+        {
+          "text": "เช่น ปั๊มน้ำ ไฟสวน",
+          "start": 3.29,
+          "end": 4.61
+        }
+      ],
+      "duration": 4.96
+    },
+    {
+      "type": "hook",
+      "big": "เคยซื้อแผงมือสองมั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "เคยซื้อแผงมือสองมั้ยครับ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-used-panels/bg-s7-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      },
+      "audio": "clips/solar-used-panels/audio/s7-1797004878916.fix.mp3",
+      "cues": [
+        {
+          "text": "เคยซื้อแผงมือสองมั้ยครับ",
+          "start": 0,
+          "end": 2.11
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.11,
+          "end": 4.18
+        }
+      ],
+      "duration": 4.53
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: เครื่องชงกาแฟ เปิดทิ้งไว้ เปลืองไหม?",
+      "narration": "ตอนหน้า เรื่อง เครื่องชงกาแฟ <short pause> เปิดทิ้งไว้ เปลืองมั้ย <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-used-panels/bg-s8-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      },
+      "audio": "clips/solar-used-panels/audio/s8-1797004879794.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.08
+        },
+        {
+          "text": "เครื่องชงกาแฟ",
+          "start": 1.08,
+          "end": 3.29
+        },
+        {
+          "text": "เปิดทิ้งไว้ เปลืองมั้ย",
+          "start": 3.29,
+          "end": 4.23
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.23,
+          "end": 6.14
+        }
+      ],
+      "duration": 6.49,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "Microcracks ในเซลล์ตรวจด้วย Electroluminescence (EL) imaging",
+      "source": "IEA-PVPS Task 13 (2014) Review of Failures of PV Modules"
+    },
+    {
+      "claim": "การทดสอบ I-V curve ใช้วัดกำลังจริงของแผง",
+      "source": "IEA-PVPS Task 13"
+    },
+    {
+      "claim": "การยื่นขออนุญาตเชื่อมต่อระบบใช้เอกสารสเปกอุปกรณ์",
+      "source": "https://www.krungsri.com/th/krungsri-the-coach/loan/mortgages/solar-home-installation-permit"
+    }
+  ],
+  "caption": "แผงโซลาร์มือสอง ราคาถูก คุ้มไหม เช็คอะไรก่อนซื้อ โซลาร์ก่อนตัดสินใจ EP.8",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#โซลาร์เซลล์",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

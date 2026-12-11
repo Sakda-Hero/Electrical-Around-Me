@@ -1,0 +1,287 @@
+{
+  "id": "rodent-wiring",
+  "title": "หนูกัดสายไฟบนฝ้า สัญญาณเตือน และป้องกันยังไง",
+  "style": "4. ความปลอดภัย",
+  "series": "ปลอดภัยไว้ก่อน",
+  "episode": 5,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": true,
+  "teaser": "สายไฟกลิ่นแรง กันหนูได้",
+  "next": "ท่อแอร์ยาวเกิน ไม่เย็นจริงไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "หนูบนฝ้า กัดสายไฟ!",
+      "sub": "ต้นเหตุไฟไหม้",
+      "narration": "ได้ยินเสียงหนู วิ่งบนฝ้า <short pause> อย่ามองข้ามนะครับ",
+      "pose": "curious",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/rodent-wiring/bg-s1-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/rodent-wiring/audio/s1-1797005273526.mp3",
+      "cues": [
+        {
+          "text": "ได้ยินเสียงหนู",
+          "start": 0,
+          "end": 1.09
+        },
+        {
+          "text": "วิ่งบนฝ้า",
+          "start": 1.09,
+          "end": 1.97
+        },
+        {
+          "text": "อย่ามองข้ามนะครับ",
+          "start": 1.97,
+          "end": 3.34
+        }
+      ],
+      "duration": 3.69
+    },
+    {
+      "type": "list",
+      "title": "ทำไมหนูกัดสาย",
+      "items": [
+        "ฟันหนูยาวตลอด ต้องแทะ",
+        "ฉนวนสายไฟ แทะง่าย"
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ฟันหนู งอกตลอด <short pause> มันต้องแทะ <short pause> สายไฟ เลยโดนบ่อย",
+      "pose": "idea",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/rodent-wiring/bg-s2-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/rodent-wiring/audio/s2-1797005274517.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.47
+        },
+        {
+          "text": "ฟันหนู งอกตลอด",
+          "start": 1.47,
+          "end": 3.23
+        },
+        {
+          "text": "มันต้องแทะ",
+          "start": 3.23,
+          "end": 4.65
+        },
+        {
+          "text": "สายไฟ เลยโดนบ่อย",
+          "start": 4.65,
+          "end": 6.34
+        }
+      ],
+      "duration": 6.69
+    },
+    {
+      "type": "list",
+      "title": "สัญญาณเตือน",
+      "items": [
+        "ไฟติดๆ ดับๆ เฉพาะบางจุด",
+        "เบรกเกอร์ตัดโดยไม่มีสาเหตุ",
+        "กลิ่นไหม้ บนฝ้า"
+      ],
+      "narration": "สัญญาณเตือน <short pause> ไฟติดๆ ดับๆ บางจุด <short pause> เบรกเกอร์ตัดเอง <short pause> มีกลิ่นไหม้",
+      "pose": "idea",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/rodent-wiring/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/rodent-wiring/audio/s3-1797005275476.fix.mp3",
+      "cues": [
+        {
+          "text": "สัญญาณเตือน",
+          "start": 0,
+          "end": 1.33
+        },
+        {
+          "text": "ไฟติดๆ ดับๆ บางจุด",
+          "start": 1.33,
+          "end": 3.48
+        },
+        {
+          "text": "เบรกเกอร์ตัดเอง",
+          "start": 3.48,
+          "end": 5.26
+        },
+        {
+          "text": "มีกลิ่นไหม้",
+          "start": 5.26,
+          "end": 6.55
+        }
+      ],
+      "duration": 6.9
+    },
+    {
+      "type": "list",
+      "title": "ป้องกัน",
+      "items": [
+        "เดินสายในท่อร้อยสาย",
+        "อุดรูเข้าบ้าน กำจัดหนู",
+        "ให้ช่างตรวจสายบนฝ้า"
+      ],
+      "narration": "ป้องกัน <short pause> เดินสายในท่อ <short pause> อุดรู กำจัดหนู <short pause> แล้วให้ช่าง ตรวจบนฝ้า",
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/rodent-wiring/bg-s4-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "audio": "clips/rodent-wiring/audio/s4-1797005276414.mp3",
+      "cues": [
+        {
+          "text": "ป้องกัน",
+          "start": 0,
+          "end": 0.8
+        },
+        {
+          "text": "เดินสายในท่อ",
+          "start": 0.8,
+          "end": 2.29
+        },
+        {
+          "text": "อุดรู กำจัดหนู",
+          "start": 2.29,
+          "end": 3.95
+        },
+        {
+          "text": "แล้วให้ช่าง ตรวจบนฝ้า",
+          "start": 3.95,
+          "end": 5.76
+        }
+      ],
+      "duration": 6.11
+    },
+    {
+      "type": "myth",
+      "myth": "สายไฟกลิ่นแรง กันหนูได้",
+      "fact": "สารไล่หนูช่วยได้บ้าง แต่ท่อร้อยสายกันได้ดีกว่า",
+      "narration": "สายแบบกันหนู ช่วยได้บ้าง <short pause> แต่ท่อร้อยสาย <short pause> ยังกันได้ดีกว่า",
+      "pose": "think",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/rodent-wiring/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "audio": "clips/rodent-wiring/audio/s5-1797005277231.mp3",
+      "cues": [
+        {
+          "text": "สายแบบกันหนู",
+          "start": 0,
+          "end": 0.52
+        },
+        {
+          "text": "ช่วยได้บ้าง",
+          "start": 0.52,
+          "end": 1.9
+        },
+        {
+          "text": "แต่ท่อร้อยสาย",
+          "start": 1.9,
+          "end": 3.42
+        },
+        {
+          "text": "ยังกันได้ดีกว่า",
+          "start": 3.42,
+          "end": 4.8
+        }
+      ],
+      "duration": 5.15
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ มีหนูบนฝ้ามั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ มีหนู บนฝ้ามั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/rodent-wiring/bg-s6-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "audio": "clips/rodent-wiring/audio/s6-1797005277903.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ มีหนู",
+          "start": 0,
+          "end": 0.36
+        },
+        {
+          "text": "บนฝ้ามั้ย",
+          "start": 0.36,
+          "end": 2.03
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.03,
+          "end": 3.82
+        }
+      ],
+      "duration": 4.17
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: ท่อแอร์ยาวเกิน ไม่เย็นจริงไหม?",
+      "narration": "ตอนหน้า เรื่อง ท่อแอร์ยาวเกิน <short pause> ไม่เย็นจริงไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/rodent-wiring/bg-s7-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "audio": "clips/rodent-wiring/audio/s7-1797005278694.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.46
+        },
+        {
+          "text": "ท่อแอร์ยาวเกิน",
+          "start": 1.46,
+          "end": 2.14
+        },
+        {
+          "text": "ไม่เย็นจริงไหม",
+          "start": 2.14,
+          "end": 3.9
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.9,
+          "end": 5.81
+        }
+      ],
+      "duration": 6.16,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ฟันหน้าของสัตว์ฟันแทะงอกตลอดชีวิต จึงต้องแทะ",
+      "source": "ข้อมูลชีววิทยาสัตว์ฟันแทะ"
+    },
+    {
+      "claim": "สัตว์ฟันแทะกัดสายไฟเป็นสาเหตุหนึ่งของเพลิงไหม้จากไฟฟ้า",
+      "source": "NFPA / Insurance Information Institute"
+    },
+    {
+      "claim": "การเดินสายในท่อร้อยสายช่วยป้องกันความเสียหายทางกล",
+      "source": "มาตรฐานการติดตั้งทางไฟฟ้า วสท."
+    }
+  ],
+  "caption": "หนูกัดสายไฟบนฝ้า สัญญาณเตือน และป้องกันยังไง ปลอดภัยไว้ก่อน EP.5",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ไฟฟ้าปลอดภัย",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

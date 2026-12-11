@@ -1,0 +1,365 @@
+{
+  "id": "aquarium-cost",
+  "title": "ตู้ปลา ปั๊มลม ไฟ ฮีตเตอร์ เปิดทั้งวัน เดือนละเท่าไหร่",
+  "style": "1. คำนวณให้ดู",
+  "series": "ค่าไฟจริงของ...",
+  "episode": 33,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "ปั๊ม ไฟ กรอง",
+  "next": "ไฟฟ้าสถิต อันตรายไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "ตู้ปลา กี่บาท?",
+      "sub": "ปั๊ม ไฟ กรอง",
+      "narration": "ตู้ปลา 1 ตู้ <short pause> ปั๊ม กรอง ไฟ <short pause> เดือนนึงกี่บาท",
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/aquarium-cost/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/aquarium-cost/audio/s1-1797004704839.fix.mp3",
+      "cues": [
+        {
+          "text": "ตู้ปลา 1",
+          "start": 0,
+          "end": 0.69
+        },
+        {
+          "text": "ตู้",
+          "start": 0.69,
+          "end": 1.31
+        },
+        {
+          "text": "ปั๊ม กรอง ไฟ",
+          "start": 1.31,
+          "end": 2.75
+        },
+        {
+          "text": "เดือนนึงกี่บาท",
+          "start": 2.75,
+          "end": 3.96
+        }
+      ],
+      "duration": 4.31
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "ตู้ 36 นิ้ว",
+      "photoQuery": "aquarium fish tank",
+      "photoLabel": "ตู้ปลา",
+      "boardPhoto": true,
+      "narration": "ไฟแลบมาแล้วครับ <short pause> สมมติ ตู้ 36 นิ้ว <short pause> มี 3 อย่าง",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/aquarium-cost/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "src": "clips/aquarium-cost/ph-s2-5650174.jpg",
+      "credit": "joshuaclifford123 / Pixabay https://pixabay.com/photos/aquarium-fish-pet-betta-5650174/",
+      "aspect": 1.501,
+      "audio": "clips/aquarium-cost/audio/s2-1797004705806.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.31
+        },
+        {
+          "text": "สมมติ ตู้",
+          "start": 1.31,
+          "end": 2.01
+        },
+        {
+          "text": "36 นิ้ว",
+          "start": 2.01,
+          "end": 3.44
+        },
+        {
+          "text": "มี 3 อย่าง",
+          "start": 3.44,
+          "end": 4.51
+        }
+      ],
+      "duration": 4.86
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "กำลังไฟแต่ละชิ้น",
+      "unit": "วัตต์",
+      "data": [
+        {
+          "label": "ปั๊มกรอง",
+          "value": 25
+        },
+        {
+          "label": "ไฟ LED",
+          "value": 20
+        },
+        {
+          "label": "ปั๊มลม",
+          "value": 5
+        }
+      ],
+      "narration": "ปั๊มกรอง 25 วัตต์ <short pause> ไฟ แอลอีดี 20 วัตต์ <short pause> ปั๊มลม 5 วัตต์",
+      "source": "ค่าสมมติจากป้ายสเปก",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/aquarium-cost/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/aquarium-cost/audio/s3-1797004706713.mp3",
+      "cues": [
+        {
+          "text": "ปั๊มกรอง",
+          "start": 0,
+          "end": 0.59
+        },
+        {
+          "text": "25 วัตต์",
+          "start": 0.59,
+          "end": 1.55
+        },
+        {
+          "text": "ไฟ แอลอีดี",
+          "start": 1.55,
+          "end": 2.88
+        },
+        {
+          "text": "20 วัตต์",
+          "start": 2.88,
+          "end": 3.37
+        },
+        {
+          "text": "ปั๊มลม 5 วัตต์",
+          "start": 3.37,
+          "end": 4.54
+        }
+      ],
+      "duration": 4.89
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "ปั๊ม+ลม 30 W × 24 ชม. = 0.72 หน่วย",
+        "ไฟ 20 W × 8 ชม. = 0.16 หน่วย"
+      ],
+      "narration": "ปั๊ม เปิด 24 ชั่วโมง <short pause> 0.72 หน่วยต่อวัน <short pause> ไฟ วันละ 8 ชั่วโมง 0.16 หน่วย",
+      "pose": "point",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/aquarium-cost/bg-s4-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/aquarium-cost/audio/s4-1797004707623.fix.mp3",
+      "cues": [
+        {
+          "text": "ปั๊ม เปิด",
+          "start": 0,
+          "end": 0.32
+        },
+        {
+          "text": "24 ชั่วโมง",
+          "start": 0.32,
+          "end": 1.96
+        },
+        {
+          "text": "0.72 หน่วยต่อวัน",
+          "start": 1.96,
+          "end": 4.37
+        },
+        {
+          "text": "ไฟ วันละ",
+          "start": 4.37,
+          "end": 5.33
+        },
+        {
+          "text": "8 ชั่วโมง",
+          "start": 5.33,
+          "end": 6.54
+        },
+        {
+          "text": "0.16 หน่วย",
+          "start": 6.54,
+          "end": 7.63
+        }
+      ],
+      "duration": 7.98
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "0.88 × 30 ≈ 26 หน่วย",
+        "26 × 4.13 ≈ 109 บาท"
+      ],
+      "narration": "รวมเดือนนึง ราว 26 หน่วย <short pause> ราว 109 บาท",
+      "pose": "point",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/aquarium-cost/bg-s5-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/aquarium-cost/audio/s5-1797004708353.fix.mp3",
+      "cues": [
+        {
+          "text": "รวมเดือนนึง ราว",
+          "start": 0,
+          "end": 1.67
+        },
+        {
+          "text": "26 หน่วย",
+          "start": 1.67,
+          "end": 2.32
+        },
+        {
+          "text": "ราว 109 บาท",
+          "start": 2.32,
+          "end": 4.03
+        }
+      ],
+      "duration": 4.38
+    },
+    {
+      "type": "list",
+      "title": "ปลอดภัยไว้ก่อน",
+      "items": [
+        "ทำห่วงหยดน้ำ ที่สายไฟ",
+        "เสียบผ่าน เครื่องตัดไฟรั่ว"
+      ],
+      "narration": "เรื่องความปลอดภัย <short pause> ให้สายไฟ ห้อยเป็นห่วง ก่อนถึงปลั๊ก <short pause> น้ำจะได้ ไม่ไหลตามสาย",
+      "pose": "idea",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/aquarium-cost/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/aquarium-cost/audio/s6-1797004709133.fix.mp3",
+      "cues": [
+        {
+          "text": "เรื่องความปลอดภัย",
+          "start": 0,
+          "end": 1.65
+        },
+        {
+          "text": "ให้สายไฟ ห้อยเป็นห่วง",
+          "start": 1.65,
+          "end": 3.44
+        },
+        {
+          "text": "ก่อนถึงปลั๊ก",
+          "start": 3.44,
+          "end": 4.52
+        },
+        {
+          "text": "น้ำจะได้ ไม่ไหลตามสาย",
+          "start": 4.52,
+          "end": 6.84
+        }
+      ],
+      "duration": 7.19
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ เลี้ยงปลา กี่ตู้?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ เลี้ยงปลา กี่ตู้ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/aquarium-cost/bg-s7-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/aquarium-cost/audio/s7-1797004709850.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ เลี้ยงปลา",
+          "start": 0,
+          "end": 1.39
+        },
+        {
+          "text": "กี่ตู้",
+          "start": 1.39,
+          "end": 2.05
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.05,
+          "end": 4.15
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: ไฟฟ้าสถิต อันตรายไหม?",
+      "narration": "ตอนหน้า เรื่อง ไฟฟ้าสถิต <short pause> อันตรายมั้ย <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/aquarium-cost/bg-s8-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/aquarium-cost/audio/s8-1797004710721.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.33
+        },
+        {
+          "text": "ไฟฟ้าสถิต",
+          "start": 1.33,
+          "end": 1.82
+        },
+        {
+          "text": "อันตรายมั้ย",
+          "start": 1.82,
+          "end": 3.39
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.39,
+          "end": 5.28
+        }
+      ],
+      "duration": 5.63,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ปั๊มกรองตู้ 36 นิ้ว 15–35 W, ไฟ LED 15–30 W, ปั๊มลม 2–5 W",
+      "source": "สเปกผู้ผลิตทั่วไป (ค่าสมมติ)"
+    },
+    {
+      "claim": "0.03 × 24 = 0.72; 0.02 × 8 = 0.16; รวม 0.88 × 30 = 26.4; × 4.13 ≈ 109",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "ห่วงหยดน้ำ (drip loop) กันน้ำไหลตามสายเข้าปลั๊ก",
+      "source": "คำแนะนำความปลอดภัยตู้ปลาทั่วไป"
+    },
+    {
+      "claim": "เต้ารับบริเวณเปียกควรมีเครื่องตัดไฟรั่ว 30 mA",
+      "source": "Schneider Electric Thailand FAQ FA336027"
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "ตู้ปลา ปั๊มลม ไฟ ฮีตเตอร์ เปิดทั้งวัน เดือนละเท่าไหร่ ค่าไฟจริงของ... EP.33",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ค่าไฟ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

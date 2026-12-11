@@ -1,0 +1,318 @@
+{
+  "id": "console-cost",
+  "title": "เครื่องเล่นเกมคอนโซล เล่นวันละ 3 ชั่วโมง ค่าไฟเท่าไหร่",
+  "style": "1. คำนวณให้ดู",
+  "series": "ค่าไฟจริงของ...",
+  "episode": 34,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "โหมดพัก ไม่กินไฟ",
+  "next": "ปลั๊กมาตรฐานไทย หน้าตาแบบไหน?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "เล่นเกม กินไฟเท่าไหร่?",
+      "sub": "คอนโซล + ทีวี",
+      "narration": "เครื่องเล่นเกม <short pause> เล่นวันละ 3 ชั่วโมง <short pause> ค่าไฟเท่าไหร่",
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/console-cost/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/console-cost/audio/s1-1797004764568.fix.mp3",
+      "cues": [
+        {
+          "text": "เครื่องเล่นเกม",
+          "start": 0,
+          "end": 0.58
+        },
+        {
+          "text": "เล่นวันละ",
+          "start": 0.58,
+          "end": 1.28
+        },
+        {
+          "text": "3 ชั่วโมง",
+          "start": 1.28,
+          "end": 3.37
+        },
+        {
+          "text": "ค่าไฟเท่าไหร่",
+          "start": 3.37,
+          "end": 4.58
+        }
+      ],
+      "duration": 4.93
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "ตอนเล่น ~200 วัตต์",
+      "photoQuery": "game console controller",
+      "photoLabel": "เครื่องเล่นเกม",
+      "boardPhoto": true,
+      "narration": "ไฟแลบมาแล้วครับ <short pause> คอนโซลรุ่นใหม่ <short pause> ตอนเล่น ราว 200 วัตต์",
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/console-cost/bg-s2-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "src": "clips/console-cost/ph-s2-6603120.jpg",
+      "credit": "Sunriseforever / Pixabay https://pixabay.com/photos/game-console-sony-video-games-6603120/",
+      "aspect": 1.504,
+      "audio": "clips/console-cost/audio/s2-1797004765463.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.53
+        },
+        {
+          "text": "คอนโซลรุ่นใหม่",
+          "start": 1.53,
+          "end": 3.2
+        },
+        {
+          "text": "ตอนเล่น ราว",
+          "start": 3.2,
+          "end": 5.08
+        },
+        {
+          "text": "200 วัตต์",
+          "start": 5.08,
+          "end": 5.18
+        }
+      ],
+      "duration": 5.49
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "(0.2 + ทีวี 0.1) × 3 ชม. = 0.9 หน่วย",
+        "0.9 × 30 = 27 หน่วย",
+        "27 × 4.13 ≈ 112 บาท"
+      ],
+      "narration": "รวมทีวีอีก 100 วัตต์ <short pause> วันละ 0.9 หน่วย <short pause> เดือนละ ราว 112 บาท",
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/console-cost/bg-s3-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/console-cost/audio/s3-1797004766383.fix.mp3",
+      "cues": [
+        {
+          "text": "รวมทีวีอีก",
+          "start": 0,
+          "end": 0.88
+        },
+        {
+          "text": "100 วัตต์",
+          "start": 0.88,
+          "end": 1.87
+        },
+        {
+          "text": "วันละ 0.9 หน่วย",
+          "start": 1.87,
+          "end": 3.15
+        },
+        {
+          "text": "เดือนละ ราว",
+          "start": 3.15,
+          "end": 4.12
+        },
+        {
+          "text": "112 บาท",
+          "start": 4.12,
+          "end": 6.53
+        }
+      ],
+      "duration": 6.88
+    },
+    {
+      "type": "myth",
+      "myth": "โหมดพัก ไม่กินไฟ",
+      "fact": "โหมดพักแบบพร้อมเปิดเร็ว กินไฟตลอดเวลา",
+      "narration": "แต่ระวัง <short pause> โหมดพัก แบบเปิดเร็ว <short pause> ยังกินไฟ ตลอดทั้งวัน",
+      "pose": "think",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/console-cost/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/console-cost/audio/s4-1797004767163.fix.mp3",
+      "cues": [
+        {
+          "text": "แต่ระวัง",
+          "start": 0,
+          "end": 1.03
+        },
+        {
+          "text": "โหมดพัก แบบเปิดเร็ว",
+          "start": 1.03,
+          "end": 3.07
+        },
+        {
+          "text": "ยังกินไฟ ตลอดทั้งวัน",
+          "start": 3.07,
+          "end": 5.04
+        }
+      ],
+      "duration": 5.39
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "ค่าไฟโหมดพัก ทั้งเดือน",
+      "unit": "บาท/เดือน",
+      "data": [
+        {
+          "label": "โหมดเปิดเร็ว ~10 W",
+          "value": 30,
+          "highlight": true
+        },
+        {
+          "label": "โหมดประหยัด ~0.5 W",
+          "value": 1.5
+        }
+      ],
+      "narration": "ถ้าโหมดพัก กินราว 10 วัตต์ <short pause> เดือนละ 30 บาท <short pause> ตั้งเป็นโหมดประหยัด แทบเป็นศูนย์",
+      "source": "ค่าสมมติ 24 ชม. × 30 วัน × 4.13 บาท/หน่วย",
+      "decimals": 1,
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/console-cost/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "duration": 7.77,
+      "audio": "clips/console-cost/audio/s5-1797004777015.fix.mp3",
+      "cues": [
+        {
+          "text": "ถ้าโหมดพัก กินราว",
+          "start": 0,
+          "end": 1.84
+        },
+        {
+          "text": "10 วัตต์",
+          "start": 1.84,
+          "end": 2.43
+        },
+        {
+          "text": "เดือนละ 30 บาท",
+          "start": 2.43,
+          "end": 4.49
+        },
+        {
+          "text": "ตั้งเป็นโหมดประหยัด",
+          "start": 4.49,
+          "end": 6.44
+        },
+        {
+          "text": "แทบเป็นศูนย์",
+          "start": 6.44,
+          "end": 7.42
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "big": "คุณเล่นคอนโซล หรือคอม?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "คุณเล่นเกม บนคอนโซล <short pause> หรือบนคอม <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/console-cost/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/console-cost/audio/s6-1797004768831.fix.mp3",
+      "cues": [
+        {
+          "text": "คุณเล่นเกม บนคอนโซล",
+          "start": 0,
+          "end": 1.91
+        },
+        {
+          "text": "หรือบนคอม",
+          "start": 1.91,
+          "end": 3.41
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 3.41,
+          "end": 5.38
+        }
+      ],
+      "duration": 5.73
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: ปลั๊กมาตรฐานไทย หน้าตาแบบไหน?",
+      "narration": "ตอนหน้า เรื่อง ปลั๊กมาตรฐานไทย <short pause> หน้าตาแบบไหน <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/console-cost/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/console-cost/audio/s7-1797004769688.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.15
+        },
+        {
+          "text": "ปลั๊กมาตรฐานไทย",
+          "start": 1.15,
+          "end": 2.58
+        },
+        {
+          "text": "หน้าตาแบบไหน",
+          "start": 2.58,
+          "end": 4.47
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.47,
+          "end": 6.38
+        }
+      ],
+      "duration": 6.73,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "PS5/Xbox Series X ตอนเล่นเกม ~160–220 W",
+      "source": "การวัดของสื่อเทคโนโลยี เช่น Digital Foundry / Eurogamer"
+    },
+    {
+      "claim": "0.3 × 3 = 0.9; × 30 = 27; × 4.13 = 111.5",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "โหมดพักแบบพร้อมเปิด (Rest/Instant-on) กินไฟราว 5–15 W; โหมดประหยัด <1 W",
+      "source": "ข้อมูลผู้ผลิต/การวัดของสื่อ"
+    },
+    {
+      "claim": "0.01 × 24 × 30 × 4.13 = 29.7; 0.0005 × 720 × 4.13 = 1.5",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "เครื่องเล่นเกมคอนโซล เล่นวันละ 3 ชั่วโมง ค่าไฟเท่าไหร่ ค่าไฟจริงของ... EP.34",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ค่าไฟ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

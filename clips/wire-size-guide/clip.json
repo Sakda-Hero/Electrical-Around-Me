@@ -1,0 +1,329 @@
+{
+  "id": "wire-size-guide",
+  "title": "สายไฟ 1.5 2.5 4 ตร.มม. ใช้ต่างกันยังไง ทำไมสายเล็กไป ไฟไหม้",
+  "style": "3. อธิบายด้วยภาพ",
+  "series": "ไฟฟ้าเข้าใจง่าย",
+  "episode": 5,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "สายเล็ก ใช้ได้ แค่ร้อนหน่อย",
+  "next": "ตู้แช่หน้าร้าน กินไฟเท่าไหร่?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "สายเล็กไป ไฟไหม้?",
+      "sub": "ขนาดสายไฟ",
+      "narration": "สายไฟ 1.5 กับ 2.5 <short pause> ต่างกันนิดเดียว <short pause> ทำไมช่างต้องเลือก",
+      "pose": "curious",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/wire-size-guide/bg-s1-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      },
+      "audio": "clips/wire-size-guide/audio/s1-1797004602529.fix.mp3",
+      "cues": [
+        {
+          "text": "สายไฟ 1.5",
+          "start": 0,
+          "end": 1.37
+        },
+        {
+          "text": "กับ 2.5",
+          "start": 1.37,
+          "end": 2.92
+        },
+        {
+          "text": "ต่างกันนิดเดียว",
+          "start": 2.92,
+          "end": 4.52
+        },
+        {
+          "text": "ทำไมช่างต้องเลือก",
+          "start": 4.52,
+          "end": 6.07
+        }
+      ],
+      "duration": 6.42
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "ขนาด = พื้นที่หน้าตัดทองแดง",
+      "photoQuery": "id:1080555",
+      "photoLabel": "สายไฟ",
+      "boardPhoto": true,
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ตัวเลข คือพื้นที่หน้าตัด ทองแดง <short pause> หน่วยตารางมิลลิเมตร",
+      "pose": "point",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/wire-size-guide/bg-s2-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      },
+      "src": "clips/wire-size-guide/ph-s2-1080555.jpg",
+      "credit": "jarmoluk / Pixabay https://pixabay.com/photos/wires-connection-to-combine-1080555/",
+      "aspect": 1.499,
+      "audio": "clips/wire-size-guide/audio/s2-1797004603441.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "ตัวเลข",
+          "start": 1.52,
+          "end": 2.24
+        },
+        {
+          "text": "คือพื้นที่หน้าตัด",
+          "start": 2.24,
+          "end": 3.39
+        },
+        {
+          "text": "ทองแดง",
+          "start": 3.39,
+          "end": 4.37
+        },
+        {
+          "text": "หน่วยตารางมิลลิเมตร",
+          "start": 4.37,
+          "end": 6.12
+        }
+      ],
+      "duration": 6.47
+    },
+    {
+      "type": "myth",
+      "myth": "สายเล็ก ใช้ได้ แค่ร้อนหน่อย",
+      "fact": "สายเล็กเกินกระแส ร้อนสะสม ฉนวนเสื่อม จนลัดวงจรได้",
+      "narration": "สายเล็กเกินกระแส <short pause> จะร้อนสะสม <short pause> ฉนวนเสื่อม จนลัดวงจรได้",
+      "pose": "think",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/wire-size-guide/bg-s3-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      },
+      "audio": "clips/wire-size-guide/audio/s3-1797004604455.fix.mp3",
+      "cues": [
+        {
+          "text": "สายเล็กเกินกระแส",
+          "start": 0,
+          "end": 1.59
+        },
+        {
+          "text": "จะร้อนสะสม",
+          "start": 1.59,
+          "end": 2.96
+        },
+        {
+          "text": "ฉนวนเสื่อม จน",
+          "start": 2.96,
+          "end": 4.22
+        },
+        {
+          "text": "ลัดวงจร",
+          "start": 4.22,
+          "end": 5.09
+        },
+        {
+          "text": "ได้",
+          "start": 5.09,
+          "end": 5.23
+        }
+      ],
+      "duration": 5.58
+    },
+    {
+      "type": "list",
+      "title": "ตัวอย่างที่พบบ่อยในบ้าน",
+      "items": [
+        "ไฟแสงสว่าง 1.5 ตร.มม.",
+        "เต้ารับทั่วไป 2.5 ตร.มม.",
+        "แอร์ เครื่องทำน้ำอุ่น 4 ตร.มม. ขึ้นไป"
+      ],
+      "narration": "ตัวอย่าง ที่เจอบ่อย <short pause> ไฟแสงสว่าง 1.5 <short pause> เต้ารับ 2.5 <short pause> เครื่องทำน้ำอุ่น 4 ขึ้นไป",
+      "pose": "idea",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/wire-size-guide/bg-s4-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      },
+      "audio": "clips/wire-size-guide/audio/s4-1797004605399.fix.mp3",
+      "cues": [
+        {
+          "text": "ตัวอย่าง ที่เจอบ่อย",
+          "start": 0,
+          "end": 1.3
+        },
+        {
+          "text": "ไฟแสงสว่าง",
+          "start": 1.3,
+          "end": 2.59
+        },
+        {
+          "text": "1.5",
+          "start": 2.59,
+          "end": 3.43
+        },
+        {
+          "text": "เต้ารับ 2.5",
+          "start": 3.43,
+          "end": 5.26
+        },
+        {
+          "text": "เครื่องทำน้ำอุ่น",
+          "start": 5.26,
+          "end": 6.61
+        },
+        {
+          "text": "4",
+          "start": 6.61,
+          "end": 6.91
+        },
+        {
+          "text": "ขึ้นไป",
+          "start": 6.91,
+          "end": 7.34
+        }
+      ],
+      "duration": 7.69
+    },
+    {
+      "type": "list",
+      "title": "ช่างต้องดูอะไร",
+      "items": [
+        "กระแสของเครื่อง",
+        "ขนาดเบรกเกอร์ที่คุมสาย",
+        "วิธีเดินสาย ระยะทาง"
+      ],
+      "narration": "แต่ค่าจริง <short pause> ช่างต้องคำนวณ ตามมาตรฐาน <short pause> ดูกระแส เบรกเกอร์ และวิธีเดินสาย",
+      "pose": "idea",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/wire-size-guide/bg-s5-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      },
+      "audio": "clips/wire-size-guide/audio/s5-1797004606307.fix.mp3",
+      "cues": [
+        {
+          "text": "แต่ค่าจริง",
+          "start": 0,
+          "end": 1.06
+        },
+        {
+          "text": "ช่างต้องคำนวณ",
+          "start": 1.06,
+          "end": 2.29
+        },
+        {
+          "text": "ตามมาตรฐาน",
+          "start": 2.29,
+          "end": 3.68
+        },
+        {
+          "text": "ดูกระแส เบรกเกอร์",
+          "start": 3.68,
+          "end": 4.79
+        },
+        {
+          "text": "และวิธีเดินสาย",
+          "start": 4.79,
+          "end": 6.46
+        }
+      ],
+      "duration": 6.81
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ เคยเปลี่ยนสายไฟมั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ เคยเปลี่ยนสายไฟมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:102270",
+      "bg": {
+        "src": "clips/wire-size-guide/bg-s6-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "audio": "clips/wire-size-guide/audio/s6-1797004607035.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ",
+          "start": 0,
+          "end": 0.38
+        },
+        {
+          "text": "เคยเปลี่ยนสายไฟมั้ย",
+          "start": 0.38,
+          "end": 2.39
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.39,
+          "end": 4.44
+        }
+      ],
+      "duration": 4.79
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: ตู้แช่หน้าร้าน กินไฟเท่าไหร่?",
+      "narration": "ตอนหน้า เรื่อง ตู้แช่หน้าร้าน <short pause> กินไฟเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/wire-size-guide/bg-s7-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      },
+      "audio": "clips/wire-size-guide/audio/s7-1797004607839.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.8
+        },
+        {
+          "text": "ตู้แช่หน้าร้าน",
+          "start": 0.8,
+          "end": 2.2
+        },
+        {
+          "text": "กินไฟเท่าไหร่",
+          "start": 2.2,
+          "end": 3.77
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.77,
+          "end": 5.71
+        }
+      ],
+      "duration": 6.06,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ขนาดสายไฟระบุเป็นพื้นที่หน้าตัดตัวนำ (mm²)",
+      "source": "มอก. 11-2553 สายไฟฟ้าหุ้มฉนวน PVC"
+    },
+    {
+      "claim": "การเลือกขนาดสายต้องสัมพันธ์กับพิกัดเครื่องป้องกันและวิธีติดตั้ง",
+      "source": "มาตรฐานการติดตั้งทางไฟฟ้าสำหรับประเทศไทย (วสท. 2001-56)"
+    },
+    {
+      "claim": "ขนาดในคลิปเป็นตัวอย่างที่พบบ่อย ไม่ใช่ค่าที่ใช้แทนการคำนวณของช่าง",
+      "source": "ระบุในคลิป"
+    },
+    {
+      "claim": "กระแสเกินพิกัดสายทำให้ความร้อนสะสมและฉนวนเสื่อม",
+      "source": "หลักการ I²R"
+    }
+  ],
+  "caption": "สายไฟ 1.5 2.5 4 ตร.มม. ใช้ต่างกันยังไง ทำไมสายเล็กไป ไฟไหม้ ไฟฟ้าเข้าใจง่าย EP.5",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

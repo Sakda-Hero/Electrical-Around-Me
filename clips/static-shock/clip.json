@@ -1,0 +1,285 @@
+{
+  "id": "static-shock",
+  "title": "จับลูกบิดแล้วโดนช็อต ไฟฟ้าสถิตคืออะไร อันตรายไหม",
+  "style": "3. อธิบายด้วยภาพ",
+  "series": "ไฟฟ้าเข้าใจง่าย",
+  "episode": 7,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "ไฟฟ้าสถิต อันตรายเท่าไฟบ้าน",
+  "next": "เปิดคอมทิ้งไว้ทั้งคืน เปลืองไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "จับประตู แล้วช็อต!",
+      "sub": "ไฟฟ้าสถิต",
+      "narration": "จับลูกบิดประตู แล้วโดนช็อต แปล๊บ <short pause> มันคืออะไร",
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/static-shock/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/static-shock/audio/s1-1797004719941.mp3",
+      "cues": [
+        {
+          "text": "จับลูกบิดประตู",
+          "start": 0,
+          "end": 1.43
+        },
+        {
+          "text": "แล้วโดนช็อต แปล๊บ",
+          "start": 1.43,
+          "end": 2.55
+        },
+        {
+          "text": "มันคืออะไร",
+          "start": 2.55,
+          "end": 3.72
+        }
+      ],
+      "duration": 4.07
+    },
+    {
+      "type": "list",
+      "title": "มันคือ",
+      "items": [
+        "ประจุสะสมบนตัว จากการเสียดสี",
+        "แตะโลหะ ประจุวิ่งออกทีเดียว"
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> มันคือ ไฟฟ้าสถิต <short pause> ประจุสะสมบนตัว จากการเสียดสี",
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/static-shock/bg-s2-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/static-shock/audio/s2-1797004721049.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.42
+        },
+        {
+          "text": "มันคือ ไฟฟ้าสถิต",
+          "start": 1.42,
+          "end": 3.18
+        },
+        {
+          "text": "ประจุสะสมบนตัว",
+          "start": 3.18,
+          "end": 4.85
+        },
+        {
+          "text": "จากการเสียดสี",
+          "start": 4.85,
+          "end": 5.88
+        }
+      ],
+      "duration": 6.23
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "แรงดัน vs พลังงาน",
+      "unit": "เทียบ",
+      "data": [
+        {
+          "label": "แรงดันไฟฟ้าสถิต (หลักพันโวลต์)",
+          "value": 100,
+          "highlight": true
+        },
+        {
+          "label": "พลังงานที่ปล่อย (น้อยมาก)",
+          "value": 3
+        }
+      ],
+      "narration": "แรงดันสูง หลายพันโวลต์ <short pause> แต่พลังงานน้อยมาก <short pause> เกิดแค่ เสี้ยววินาที",
+      "source": "ภาพเปรียบเทียบเชิงคุณภาพ (ไม่ใช่สเกลจริง)",
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/static-shock/bg-s3-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/static-shock/audio/s3-1797004721983.mp3",
+      "cues": [
+        {
+          "text": "แรงดันสูง หลายพันโวลต์",
+          "start": 0,
+          "end": 1.75
+        },
+        {
+          "text": "แต่พลังงานน้อยมาก",
+          "start": 1.75,
+          "end": 3.45
+        },
+        {
+          "text": "เกิดแค่ เสี้ยววินาที",
+          "start": 3.45,
+          "end": 5.14
+        }
+      ],
+      "duration": 5.49
+    },
+    {
+      "type": "myth",
+      "myth": "ไฟฟ้าสถิต อันตรายเท่าไฟบ้าน",
+      "fact": "ทั่วไปแค่สะดุ้ง แต่ใกล้ปั๊มน้ำมันอาจจุดไอน้ำมันได้",
+      "narration": "ตามปกติ แค่สะดุ้ง <short pause> แต่ที่ปั๊มน้ำมัน <short pause> ประกายไฟ อาจจุดไอน้ำมันได้",
+      "pose": "think",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/static-shock/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/static-shock/audio/s4-1797004722851.mp3",
+      "cues": [
+        {
+          "text": "ตามปกติ แค่สะดุ้ง",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "แต่ที่ปั๊มน้ำมัน",
+          "start": 1.52,
+          "end": 3.03
+        },
+        {
+          "text": "ประกายไฟ",
+          "start": 3.03,
+          "end": 4.05
+        },
+        {
+          "text": "อาจจุดไอน้ำมันได้",
+          "start": 4.05,
+          "end": 5.21
+        }
+      ],
+      "duration": 5.56
+    },
+    {
+      "type": "list",
+      "title": "ลดการช็อต",
+      "items": [
+        "แตะโลหะด้วยกุญแจก่อน",
+        "อากาศแห้ง เปิดเพิ่มความชื้น",
+        "ที่ปั๊ม แตะตัวรถก่อนจับหัวจ่าย"
+      ],
+      "narration": "ลดการช็อต <short pause> ใช้กุญแจแตะโลหะก่อน <short pause> ที่ปั๊ม แตะตัวรถ ก่อนจับหัวจ่าย",
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/static-shock/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/static-shock/audio/s5-1797004723741.fix.mp3",
+      "cues": [
+        {
+          "text": "ลดการช็อต",
+          "start": 0,
+          "end": 1.19
+        },
+        {
+          "text": "ใช้กุญแจแตะโลหะก่อน",
+          "start": 1.19,
+          "end": 3.45
+        },
+        {
+          "text": "ที่ปั๊ม แตะตัวรถ",
+          "start": 3.45,
+          "end": 4.95
+        },
+        {
+          "text": "ก่อนจับหัวจ่าย",
+          "start": 4.95,
+          "end": 6.14
+        }
+      ],
+      "duration": 6.49
+    },
+    {
+      "type": "hook",
+      "big": "คุณโดนช็อตบ่อยมั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "คุณโดนช็อต บ่อยมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/static-shock/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/static-shock/audio/s6-1797004724530.fix.mp3",
+      "cues": [
+        {
+          "text": "คุณโดนช็อต บ่อยมั้ย",
+          "start": 0,
+          "end": 1.77
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 1.77,
+          "end": 3.84
+        }
+      ],
+      "duration": 4.19
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: เปิดคอมทิ้งไว้ทั้งคืน เปลืองไหม?",
+      "narration": "ตอนหน้า เรื่อง เปิดคอมทิ้งไว้ทั้งคืน <short pause> เปลืองไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/static-shock/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/static-shock/audio/s7-1797004725423.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.09
+        },
+        {
+          "text": "เปิดคอมทิ้งไว้ทั้งคืน",
+          "start": 1.09,
+          "end": 2.78
+        },
+        {
+          "text": "เปลืองไหม",
+          "start": 2.78,
+          "end": 4.1
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.1,
+          "end": 6.02
+        }
+      ],
+      "duration": 6.37,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ไฟฟ้าสถิตจากร่างกายมีแรงดันหลายพันโวลต์ แต่พลังงานระดับมิลลิจูล",
+      "source": "ESD Association fundamentals"
+    },
+    {
+      "claim": "ไฟฟ้าสถิตอาจจุดไอน้ำมันที่ปั๊ม แนะนำแตะโลหะตัวรถก่อนจับหัวจ่าย และไม่กลับเข้ารถระหว่างเติม",
+      "source": "Petroleum Equipment Institute (PEI) refueling safety"
+    },
+    {
+      "claim": "อากาศแห้งทำให้ไฟฟ้าสถิตสะสมมากขึ้น",
+      "source": "หลักฟิสิกส์"
+    }
+  ],
+  "caption": "จับลูกบิดแล้วโดนช็อต ไฟฟ้าสถิตคืออะไร อันตรายไหม ไฟฟ้าเข้าใจง่าย EP.7",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

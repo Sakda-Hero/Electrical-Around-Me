@@ -6,6 +6,7 @@ import {ClipSpec, Scene} from '../schema';
 import {INK, Look, Pose, Scientist} from './Scientist';
 import {Art, ArtKey} from './Art';
 import {SpriteHost} from './SpriteHost';
+import {Chart, ChartSpec} from './Chart';
 
 // Cartoon template for the FaiLab (ไฟแลบ) channel: a cartoon scientist presents every clip in his lab.
 // Layout (1080x1920): the lab board holds the visual (top), the scientist stands bottom-left, and the
@@ -56,6 +57,7 @@ const DEFAULT_POSE: Record<Scene['type'], Pose> = {
   counter: 'shock',
   myth: 'think',
   list: 'idea',
+  chart: 'point',
   end: 'wave',
 };
 const poseOf = (s: Scene): Pose => ((s as {pose?: Pose}).pose ?? DEFAULT_POSE[s.type]);
@@ -482,6 +484,8 @@ const BoardContent: React.FC<{s: Scene; dur: number}> = ({s, dur}) => {
       return <List s={s} dur={dur} />;
     case 'myth':
       return <Myth s={s} dur={dur} />;
+    case 'chart':
+      return <Chart s={s as unknown as ChartSpec} dur={dur} />;
     case 'end':
       return <End s={s} dur={dur} />;
   }

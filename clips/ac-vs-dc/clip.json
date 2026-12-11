@@ -1,0 +1,336 @@
+{
+  "id": "ac-vs-dc",
+  "title": "ไฟ AC กับ DC ต่างกันยังไง ทำไมโซลาร์ต้องมีอินเวอร์เตอร์",
+  "style": "3. อธิบายด้วยภาพ",
+  "series": "ไฟฟ้าเข้าใจง่าย",
+  "episode": 2,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "แผงโซลาร์ ต่อเข้าบ้านได้เลย",
+  "next": "อ่านมิเตอร์ไฟเอง ทำยังไง?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "AC vs DC",
+      "sub": "ต่างกันยังไง",
+      "narration": "ไฟ เอซี กับ ดีซี <short pause> เห็นบนอุปกรณ์บ่อยๆ <short pause> ต่างกันยังไง",
+      "pose": "curious",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/ac-vs-dc/bg-s1-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      },
+      "audio": "clips/ac-vs-dc/audio/s1-1797004428555.mp3",
+      "cues": [
+        {
+          "text": "ไฟ เอซี กับ ดีซี",
+          "start": 0,
+          "end": 1.62
+        },
+        {
+          "text": "เห็นบนอุปกรณ์บ่อยๆ",
+          "start": 1.62,
+          "end": 3.55
+        },
+        {
+          "text": "ต่างกันยังไง",
+          "start": 3.55,
+          "end": 4.75
+        }
+      ],
+      "duration": 5.1
+    },
+    {
+      "type": "chart",
+      "kind": "line",
+      "title": "ไฟ AC บ้าน (50 Hz) 1 รอบ = 0.02 วินาที",
+      "unit": "โวลต์",
+      "x": [
+        "0",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0.02 วิ"
+      ],
+      "series": [
+        {
+          "name": "AC",
+          "values": [
+            325,
+            555,
+            650,
+            555,
+            325,
+            95,
+            0,
+            95,
+            325
+          ]
+        },
+        {
+          "name": "DC",
+          "values": [
+            337,
+            337,
+            337,
+            337,
+            337,
+            337,
+            337,
+            337,
+            337
+          ],
+          "dashed": true
+        }
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ไฟเอซี กลับทิศไปมา <short pause> วินาทีละ 50 รอบ <short pause> ส่วนดีซี ไหลทางเดียว",
+      "source": "ภาพประกอบหลักการ (เลื่อนแกนให้เห็นทั้งสองเส้น)",
+      "decimals": 0,
+      "pose": "point",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/ac-vs-dc/bg-s2-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      },
+      "audio": "clips/ac-vs-dc/audio/s2-1797004429577.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.3
+        },
+        {
+          "text": "ไฟเอซี กลับทิศไปมา",
+          "start": 1.3,
+          "end": 2.55
+        },
+        {
+          "text": "วินาทีละ",
+          "start": 2.55,
+          "end": 3.32
+        },
+        {
+          "text": "50",
+          "start": 3.32,
+          "end": 4.76
+        },
+        {
+          "text": "รอบ",
+          "start": 4.76,
+          "end": 5.44
+        },
+        {
+          "text": "ส่วนดีซี ไหลทางเดียว",
+          "start": 5.44,
+          "end": 7.15
+        }
+      ],
+      "duration": 7.5
+    },
+    {
+      "type": "list",
+      "title": "ใช้ที่ไหนบ้าง",
+      "items": [
+        "AC: ไฟบ้าน ปลั๊กผนัง",
+        "DC: แบต มือถือ แผงโซลาร์"
+      ],
+      "narration": "เอซี คือไฟบ้าน <short pause> ดีซี คือแบตเตอรี่ มือถือ <short pause> และแผงโซลาร์",
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-vs-dc/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/ac-vs-dc/audio/s3-1797004430498.mp3",
+      "cues": [
+        {
+          "text": "เอซี คือไฟบ้าน",
+          "start": 0,
+          "end": 1.44
+        },
+        {
+          "text": "ดีซี คือแบตเตอรี่",
+          "start": 1.44,
+          "end": 2.46
+        },
+        {
+          "text": "มือถือ",
+          "start": 2.46,
+          "end": 3.57
+        },
+        {
+          "text": "และแผงโซลาร์",
+          "start": 3.57,
+          "end": 4.9
+        }
+      ],
+      "duration": 5.25
+    },
+    {
+      "type": "myth",
+      "myth": "แผงโซลาร์ ต่อเข้าบ้านได้เลย",
+      "fact": "แผงให้ไฟ DC ต้องผ่านอินเวอร์เตอร์ แปลงเป็น AC ก่อน",
+      "narration": "แผงโซลาร์ ให้ไฟดีซี <short pause> เลยต้องมี อินเวอร์เตอร์ <short pause> แปลงเป็นเอซี ก่อนใช้",
+      "pose": "think",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-vs-dc/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/ac-vs-dc/audio/s4-1797004431381.mp3",
+      "cues": [
+        {
+          "text": "แผงโซลาร์ ให้ไฟดีซี",
+          "start": 0,
+          "end": 1.82
+        },
+        {
+          "text": "เลยต้องมี",
+          "start": 1.82,
+          "end": 2.31
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 2.31,
+          "end": 3.61
+        },
+        {
+          "text": "แปลงเป็นเอซี ก่อนใช้",
+          "start": 3.61,
+          "end": 5.57
+        }
+      ],
+      "duration": 5.92
+    },
+    {
+      "type": "list",
+      "title": "อะแดปเตอร์ ทำอะไร",
+      "items": [
+        "แปลง AC → DC",
+        "ลดแรงดัน ให้พอดีเครื่อง"
+      ],
+      "narration": "ส่วน อะแดปเตอร์ ที่ชาร์จ <short pause> ทำกลับกัน <short pause> แปลงเอซี เป็นดีซี",
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-vs-dc/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/ac-vs-dc/audio/s5-1797004432123.mp3",
+      "cues": [
+        {
+          "text": "ส่วน อะแดปเตอร์",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "ที่ชาร์จ",
+          "start": 1.52,
+          "end": 2.25
+        },
+        {
+          "text": "ทำกลับกัน",
+          "start": 2.25,
+          "end": 2.86
+        },
+        {
+          "text": "แปลงเอซี เป็นดีซี",
+          "start": 2.86,
+          "end": 4.63
+        }
+      ],
+      "duration": 4.98
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ มีอะแดปเตอร์ กี่ตัว?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ มีอะแดปเตอร์ กี่ตัว <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-vs-dc/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/ac-vs-dc/audio/s6-1797004432866.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ มีอะแดปเตอร์",
+          "start": 0,
+          "end": 1.68
+        },
+        {
+          "text": "กี่ตัว",
+          "start": 1.68,
+          "end": 2.35
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.35,
+          "end": 4.46
+        }
+      ],
+      "duration": 4.81
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: อ่านมิเตอร์ไฟเอง ทำยังไง?",
+      "narration": "ตอนหน้า เรื่อง อ่านมิเตอร์ไฟเอง <short pause> ทำยังไง <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/ac-vs-dc/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/ac-vs-dc/audio/s7-1797004433772.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.81
+        },
+        {
+          "text": "อ่านมิเตอร์ไฟเอง",
+          "start": 0.81,
+          "end": 2.29
+        },
+        {
+          "text": "ทำยังไง",
+          "start": 2.29,
+          "end": 3.75
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.75,
+          "end": 5.64
+        }
+      ],
+      "duration": 5.99,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ไฟบ้านไทย 230 V 50 Hz (ค่ายอด ≈ 325 V)",
+      "source": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/thailand/"
+    },
+    {
+      "claim": "แผงโซลาร์ผลิตไฟ DC ต้องใช้อินเวอร์เตอร์แปลงเป็น AC",
+      "source": "U.S. DOE Solar Energy Technologies Office"
+    },
+    {
+      "claim": "คาบ 50 Hz = 1/50 = 0.02 วินาที",
+      "source": "คำนวณ"
+    }
+  ],
+  "caption": "ไฟ AC กับ DC ต่างกันยังไง ทำไมโซลาร์ต้องมีอินเวอร์เตอร์ ไฟฟ้าเข้าใจง่าย EP.2",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

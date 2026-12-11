@@ -1,0 +1,331 @@
+{
+  "id": "pc-sleep-vs-shutdown",
+  "title": "เปิดคอมทิ้งไว้ทั้งคืน กับสั่ง Sleep ค่าไฟต่างกันไหม",
+  "style": "2. จริงหรือมั่ว",
+  "series": "จริงหรือมั่ว",
+  "episode": 4,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "เปิดปิดคอมบ่อย เครื่องพังเร็ว",
+  "next": "ติดแผงโซลาร์ บ้านเย็นลงจริงไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "เปิดคอมทิ้งไว้ทั้งคืน",
+      "sub": "เปลืองไหม?",
+      "narration": "เปิดคอมทิ้งไว้ ทั้งคืน <short pause> กับสั่ง สลีป <short pause> ต่างกันแค่ไหน",
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/pc-sleep-vs-shutdown/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/pc-sleep-vs-shutdown/audio/s1-1797004732778.mp3",
+      "cues": [
+        {
+          "text": "เปิดคอมทิ้งไว้ ทั้งคืน",
+          "start": 0,
+          "end": 1.68
+        },
+        {
+          "text": "กับสั่ง สลีป",
+          "start": 1.68,
+          "end": 2.97
+        },
+        {
+          "text": "ต่างกันแค่ไหน",
+          "start": 2.97,
+          "end": 4.32
+        }
+      ],
+      "duration": 4.67
+    },
+    {
+      "type": "list",
+      "title": "กำลังไฟ คอมตั้งโต๊ะ",
+      "items": [
+        "เปิดค้างไว้เฉยๆ ~60 วัตต์",
+        "สลีป ~2 วัตต์",
+        "ปิดเครื่อง < 1 วัตต์"
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> เปิดค้างไว้เฉยๆ ราว 60 วัตต์ <short pause> สลีป เหลือ ราว 2 วัตต์",
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/pc-sleep-vs-shutdown/bg-s2-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/pc-sleep-vs-shutdown/audio/s2-1797004733664.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "เปิดค้างไว้เฉยๆ ราว",
+          "start": 1.52,
+          "end": 3.8
+        },
+        {
+          "text": "60 วัตต์",
+          "start": 3.8,
+          "end": 4.37
+        },
+        {
+          "text": "สลีป เหลือ ราว",
+          "start": 4.37,
+          "end": 5.1
+        },
+        {
+          "text": "2 วัตต์",
+          "start": 5.1,
+          "end": 6.19
+        }
+      ],
+      "duration": 6.54
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "60 W × 10 ชม. × 30 = 18 หน่วย",
+        "≈ 74 บาท/เดือน"
+      ],
+      "narration": "เปิดทิ้งคืนละ 10 ชั่วโมง <short pause> เดือนนึง ราว 74 บาท",
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/pc-sleep-vs-shutdown/bg-s3-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/pc-sleep-vs-shutdown/audio/s3-1797004734500.mp3",
+      "cues": [
+        {
+          "text": "เปิดทิ้งคืนละ",
+          "start": 0,
+          "end": 1.04
+        },
+        {
+          "text": "10 ชั่วโมง",
+          "start": 1.04,
+          "end": 1.81
+        },
+        {
+          "text": "เดือนนึง ราว",
+          "start": 1.81,
+          "end": 2.8
+        },
+        {
+          "text": "74 บาท",
+          "start": 2.8,
+          "end": 3.67
+        }
+      ],
+      "duration": 4.02
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "2 W × 10 ชม. × 30 = 0.6 หน่วย",
+        "≈ 2.5 บาท/เดือน"
+      ],
+      "narration": "ถ้าสั่ง สลีป <short pause> แค่ 2 บาทครึ่ง",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/pc-sleep-vs-shutdown/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/pc-sleep-vs-shutdown/audio/s4-1797004735248.mp3",
+      "cues": [
+        {
+          "text": "ถ้าสั่ง สลีป",
+          "start": 0,
+          "end": 1.05
+        },
+        {
+          "text": "แค่ 2 บาทครึ่ง",
+          "start": 1.05,
+          "end": 2.47
+        }
+      ],
+      "duration": 2.82
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "ทิ้งไว้คืนละ 10 ชม. ทั้งเดือน",
+      "unit": "บาท/เดือน",
+      "data": [
+        {
+          "label": "เปิดค้าง",
+          "value": 74
+        },
+        {
+          "label": "สลีป",
+          "value": 2.5,
+          "highlight": true
+        },
+        {
+          "label": "ปิดเครื่อง",
+          "value": 1
+        }
+      ],
+      "narration": "ต่างกัน เกือบ 30 เท่าครับ",
+      "source": "คำนวณ 60/2/0.8 W × 300 ชม. × 4.13 บาท/หน่วย",
+      "decimals": 1,
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/pc-sleep-vs-shutdown/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/pc-sleep-vs-shutdown/audio/s5-1797004735880.fix.mp3",
+      "cues": [
+        {
+          "text": "ต่างกัน เกือบ",
+          "start": 0,
+          "end": 0.55
+        },
+        {
+          "text": "30 เท่าครับ",
+          "start": 0.55,
+          "end": 1.94
+        }
+      ],
+      "duration": 2.29
+    },
+    {
+      "type": "myth",
+      "myth": "เปิดปิดคอมบ่อย เครื่องพังเร็ว",
+      "fact": "คอมยุคนี้ โดยเฉพาะที่ใช้ SSD เปิดปิดวันละครั้ง ไม่ทำให้พังเร็ว",
+      "narration": "เปิดปิดวันละครั้ง <short pause> ไม่ได้ทำให้คอมพังเร็ว <short pause> โดยเฉพาะเครื่องที่ใช้ เอสเอสดี",
+      "pose": "think",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/pc-sleep-vs-shutdown/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/pc-sleep-vs-shutdown/audio/s6-1797004736705.fix.mp3",
+      "cues": [
+        {
+          "text": "เปิดปิดวันละครั้ง",
+          "start": 0,
+          "end": 1.65
+        },
+        {
+          "text": "ไม่ได้ทำให้คอมพังเร็ว",
+          "start": 1.65,
+          "end": 3.82
+        },
+        {
+          "text": "โดยเฉพาะเครื่องที่ใช้",
+          "start": 3.82,
+          "end": 5.91
+        },
+        {
+          "text": "เอสเอสดี",
+          "start": 5.91,
+          "end": 6.38
+        }
+      ],
+      "duration": 6.73
+    },
+    {
+      "type": "hook",
+      "big": "คุณปิดคอม หรือสั่งสลีป?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "คุณปิดคอม <short pause> หรือสั่งสลีป <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/pc-sleep-vs-shutdown/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/pc-sleep-vs-shutdown/audio/s7-1797004737514.fix.mp3",
+      "cues": [
+        {
+          "text": "คุณปิดคอม",
+          "start": 0,
+          "end": 1.23
+        },
+        {
+          "text": "หรือสั่งสลีป",
+          "start": 1.23,
+          "end": 2.67
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.67,
+          "end": 4.68
+        }
+      ],
+      "duration": 5.03
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: ติดแผงโซลาร์ บ้านเย็นลงจริงไหม?",
+      "narration": "ตอนหน้า เรื่อง ติดแผงโซลาร์ <short pause> บ้านเย็นลงจริงไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/pc-sleep-vs-shutdown/bg-s8-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/pc-sleep-vs-shutdown/audio/s8-1797004738346.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.96
+        },
+        {
+          "text": "ติดแผงโซลาร์",
+          "start": 0.96,
+          "end": 2.18
+        },
+        {
+          "text": "บ้านเย็นลงจริงไหม",
+          "start": 2.18,
+          "end": 4.21
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.21,
+          "end": 6.12
+        }
+      ],
+      "duration": 6.47,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "พีซีตั้งโต๊ะขณะ idle 30–80 W, sleep 1–5 W, off <1 W",
+      "source": "ENERGY STAR computer specification v8 (TEC: idle/sleep/off modes)"
+    },
+    {
+      "claim": "60×300/1000=18; ×4.13=74.3",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "2×300/1000=0.6; ×4.13=2.48; 0.8×300/1000=0.24; ×4.13=0.99",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "การเปิดปิดเครื่องตามปกติไม่ทำให้ SSD/คอมพิวเตอร์สมัยใหม่เสื่อมเร็วอย่างมีนัยสำคัญ",
+      "source": "https://www.energy.gov/energysaver/energy-efficient-computer-use"
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "เปิดคอมทิ้งไว้ทั้งคืน กับสั่ง Sleep ค่าไฟต่างกันไหม จริงหรือมั่ว EP.4",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ค่าไฟ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "id": "dishwasher-cost",
+  "title": "เครื่องล้างจาน ค่าไฟ ค่าน้ำ เทียบล้างมือ",
+  "style": "1. คำนวณให้ดู",
+  "series": "ค่าไฟจริงของ...",
+  "episode": 27,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "เครื่องล้างจาน เปลืองน้ำกว่า",
+  "next": "หม้อแปลงหน้าบ้าน ทำอะไร?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "ล้างจานเครื่อง กี่บาท?",
+      "sub": "เทียบล้างมือ",
+      "narration": "เครื่องล้างจาน <short pause> กินไฟ กินน้ำ <short pause> มากกว่าล้างมือ จริงมั้ย",
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/dishwasher-cost/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/dishwasher-cost/audio/s1-1797004535216.mp3",
+      "cues": [
+        {
+          "text": "เครื่องล้างจาน",
+          "start": 0,
+          "end": 1.16
+        },
+        {
+          "text": "กินไฟ กินน้ำ",
+          "start": 1.16,
+          "end": 2.68
+        },
+        {
+          "text": "มากกว่าล้างมือ",
+          "start": 2.68,
+          "end": 4.37
+        },
+        {
+          "text": "จริงมั้ย",
+          "start": 4.37,
+          "end": 4.47
+        }
+      ],
+      "duration": 4.79
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "รอบ Eco ~1 หน่วย",
+      "photoQuery": "dishwasher kitchen",
+      "photoLabel": "เครื่องล้างจาน",
+      "boardPhoto": true,
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ฉลากรุ่นทั่วไป <short pause> รอบ อีโค่ ราว 1 หน่วย ต่อรอบ",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/dishwasher-cost/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "src": "clips/dishwasher-cost/ph-s2-3689918.jpg",
+      "credit": "DokaRyan / Pixabay https://pixabay.com/photos/kitchen-bar-stools-decor-apartment-3689918/",
+      "aspect": 1.501,
+      "audio": "clips/dishwasher-cost/audio/s2-1797004536239.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.46
+        },
+        {
+          "text": "ฉลากรุ่นทั่วไป",
+          "start": 1.46,
+          "end": 2.67
+        },
+        {
+          "text": "รอบ อีโค่ ราว",
+          "start": 2.67,
+          "end": 3.34
+        },
+        {
+          "text": "1 หน่วย",
+          "start": 3.34,
+          "end": 5.17
+        },
+        {
+          "text": "ต่อรอบ",
+          "start": 5.17,
+          "end": 5.83
+        }
+      ],
+      "duration": 6.18
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "1 หน่วย × 4.13 ≈ 4 บาท/รอบ",
+        "วันละรอบ ≈ 124 บาท/เดือน"
+      ],
+      "narration": "หนึ่งรอบ ราว 4 บาท <short pause> วันละรอบ <short pause> เดือนละ ราว 124 บาท",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/dishwasher-cost/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/dishwasher-cost/audio/s3-1797004537254.mp3",
+      "cues": [
+        {
+          "text": "หนึ่งรอบ ราว",
+          "start": 0,
+          "end": 0.52
+        },
+        {
+          "text": "4 บาท",
+          "start": 0.52,
+          "end": 1.49
+        },
+        {
+          "text": "วันละรอบ",
+          "start": 1.49,
+          "end": 2.66
+        },
+        {
+          "text": "เดือนละ ราว",
+          "start": 2.66,
+          "end": 4.29
+        },
+        {
+          "text": "124 บาท",
+          "start": 4.29,
+          "end": 4.85
+        }
+      ],
+      "duration": 5.2
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "น้ำที่ใช้ ต่อจาน 1 ชุดใหญ่",
+      "unit": "ลิตร",
+      "data": [
+        {
+          "label": "เครื่องล้างจาน",
+          "value": 11,
+          "highlight": true
+        },
+        {
+          "label": "ล้างมือ เปิดน้ำไหล",
+          "value": 60
+        }
+      ],
+      "narration": "แต่เรื่องน้ำ <short pause> เครื่องใช้ราว 11 ลิตร <short pause> ล้างมือ เปิดน้ำไหล อาจถึง 60 ลิตร",
+      "source": "ฉลาก EU ของรุ่น 13–14 ชุด / ค่าประมาณการล้างมือ",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/dishwasher-cost/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/dishwasher-cost/audio/s4-1797004538088.fix.mp3",
+      "cues": [
+        {
+          "text": "แต่เรื่องน้ำ",
+          "start": 0,
+          "end": 1.07
+        },
+        {
+          "text": "เครื่องใช้ราว",
+          "start": 1.07,
+          "end": 2.35
+        },
+        {
+          "text": "11 ลิตร",
+          "start": 2.35,
+          "end": 3.14
+        },
+        {
+          "text": "ล้างมือ เปิดน้ำไหล",
+          "start": 3.14,
+          "end": 4.87
+        },
+        {
+          "text": "อาจถึง 60 ลิตร",
+          "start": 4.87,
+          "end": 6.12
+        }
+      ],
+      "duration": 6.47
+    },
+    {
+      "type": "myth",
+      "myth": "เครื่องล้างจาน เปลืองน้ำกว่า",
+      "fact": "ถ้าใส่เต็มเครื่อง มักใช้น้ำน้อยกว่าล้างมือ",
+      "narration": "สรุปคือ <short pause> ถ้าใส่เต็มเครื่อง <short pause> มักประหยัดน้ำกว่า ล้างมือ",
+      "pose": "think",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/dishwasher-cost/bg-s5-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/dishwasher-cost/audio/s5-1797004538973.fix.mp3",
+      "cues": [
+        {
+          "text": "สรุปคือ",
+          "start": 0,
+          "end": 1.11
+        },
+        {
+          "text": "ถ้าใส่เต็มเครื่อง",
+          "start": 1.11,
+          "end": 2.79
+        },
+        {
+          "text": "มักประหยัดน้ำกว่า",
+          "start": 2.79,
+          "end": 4.8
+        },
+        {
+          "text": "ล้างมือ",
+          "start": 4.8,
+          "end": 4.9
+        }
+      ],
+      "duration": 5.22
+    },
+    {
+      "type": "list",
+      "title": "ใช้ให้คุ้ม",
+      "items": [
+        "รอจานเต็มเครื่อง",
+        "เลือกรอบ Eco"
+      ],
+      "narration": "ใช้ให้คุ้ม <short pause> รอให้เต็มเครื่อง <short pause> และเลือกรอบ อีโค่",
+      "pose": "idea",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/dishwasher-cost/bg-s6-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/dishwasher-cost/audio/s6-1797004539890.mp3",
+      "cues": [
+        {
+          "text": "ใช้ให้คุ้ม",
+          "start": 0,
+          "end": 1.09
+        },
+        {
+          "text": "รอให้เต็มเครื่อง",
+          "start": 1.09,
+          "end": 2.64
+        },
+        {
+          "text": "และเลือกรอบ อีโค่",
+          "start": 2.64,
+          "end": 4.13
+        }
+      ],
+      "duration": 4.48
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ ล้างจานด้วยมือ หรือเครื่อง?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ ล้างจาน ด้วยมือ หรือเครื่อง <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/dishwasher-cost/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/dishwasher-cost/audio/s7-1797004540606.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ ล้างจาน",
+          "start": 0,
+          "end": 0.96
+        },
+        {
+          "text": "ด้วยมือ หรือเครื่อง",
+          "start": 0.96,
+          "end": 2.57
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.57,
+          "end": 4.66
+        }
+      ],
+      "duration": 5.01
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: หม้อแปลงหน้าบ้าน ทำอะไร?",
+      "narration": "ตอนหน้า เรื่อง หม้อแปลงหน้าบ้าน <short pause> ทำหน้าที่อะไร <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/dishwasher-cost/bg-s8-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/dishwasher-cost/audio/s8-1797004541429.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.02
+        },
+        {
+          "text": "หม้อแปลงหน้าบ้าน",
+          "start": 1.02,
+          "end": 2.26
+        },
+        {
+          "text": "ทำหน้าที่อะไร",
+          "start": 2.26,
+          "end": 4.1
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.1,
+          "end": 6.02
+        }
+      ],
+      "duration": 6.37,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "เครื่องล้างจาน 13–14 ชุด รอบ Eco ใช้ไฟราว 0.7–1.0 kWh และน้ำ 9–11 ลิตร ต่อรอบ",
+      "source": "ฉลากพลังงาน EU (EPREL) ของรุ่นทั่วไป"
+    },
+    {
+      "claim": "1 × 4.13 = 4.13; × 30 = 123.9",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "ล้างมือแบบเปิดน้ำไหลใช้น้ำได้ 40–100 ลิตรต่อมื้อใหญ่ (ขึ้นกับพฤติกรรม)",
+      "source": "งานศึกษา Univ. of Bonn (Stamminger) 2004/2020 ค่าประมาณ"
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "เครื่องล้างจาน ค่าไฟ ค่าน้ำ เทียบล้างมือ ค่าไฟจริงของ... EP.27",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ค่าไฟ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

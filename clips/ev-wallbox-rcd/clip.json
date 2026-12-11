@@ -1,0 +1,329 @@
+{
+  "id": "ev-wallbox-rcd",
+  "title": "ติดตั้งเครื่องชาร์จรถไฟฟ้าที่บ้าน ทำไมต้องมีกันดูดพิเศษ",
+  "style": "3. อธิบายด้วยภาพ",
+  "series": "รถไฟฟ้า แบตเตอรี่",
+  "episode": 1,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": true,
+  "teaser": "ทำไมกันดูดธรรมดา ไม่พอ",
+  "next": "พัดลมเพดาน กินไฟกว่าตั้งพื้นไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "เครื่องชาร์จ EV",
+      "sub": "กันดูดแบบไหน?",
+      "narration": "จะติดเครื่องชาร์จ รถไฟฟ้าที่บ้าน <short pause> ทำไมช่างบอก ต้องใช้ กันดูดพิเศษ",
+      "pose": "curious",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-wallbox-rcd/bg-s1-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/ev-wallbox-rcd/audio/s1-1797005070918.fix.mp3",
+      "cues": [
+        {
+          "text": "จะติดเครื่องชาร์จ",
+          "start": 0,
+          "end": 1.7
+        },
+        {
+          "text": "รถไฟฟ้าที่บ้าน",
+          "start": 1.7,
+          "end": 2.61
+        },
+        {
+          "text": "ทำไมช่างบอก ต้องใช้",
+          "start": 2.61,
+          "end": 4.7
+        },
+        {
+          "text": "กันดูดพิเศษ",
+          "start": 4.7,
+          "end": 5.26
+        }
+      ],
+      "duration": 5.61
+    },
+    {
+      "type": "list",
+      "title": "ทำไมกันดูดธรรมดา ไม่พอ",
+      "items": [
+        "ไฟรั่วจากรถ อาจเป็นไฟกระแสตรง",
+        "กันดูดบางแบบ ตาบอดต่อไฟรั่วกระแสตรง"
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ไฟรั่วจากระบบรถ <short pause> อาจเป็น ไฟกระแสตรง <short pause> กันดูดบางแบบ จับไม่ได้",
+      "pose": "idea",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-wallbox-rcd/bg-s2-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/ev-wallbox-rcd/audio/s2-1797005071862.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "ไฟรั่วจากระบบรถ",
+          "start": 1.52,
+          "end": 3.46
+        },
+        {
+          "text": "อาจเป็น ไฟกระแสตรง",
+          "start": 3.46,
+          "end": 5.62
+        },
+        {
+          "text": "กันดูดบางแบบ จับไม่ได้",
+          "start": 5.62,
+          "end": 7.87
+        }
+      ],
+      "duration": 8.22
+    },
+    {
+      "type": "list",
+      "title": "มาตรฐาน กฟภ.",
+      "items": [
+        "RCD Type B ไม่เกิน 30 mA",
+        "หรือ Type A/F + ตัวตรวจไฟรั่วกระแสตรง 6 mA"
+      ],
+      "narration": "มาตรฐาน การไฟฟ้าส่วนภูมิภาค กำหนด <short pause> กันดูด ไทป์บี 30 มิลลิแอมป์ <short pause> หรือ ไทป์เอ คู่กับตัวตรวจไฟรั่ว <short pause> กระแสตรง 6 มิลลิแอมป์",
+      "pose": "idea",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-wallbox-rcd/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "duration": 10.79,
+      "audio": "clips/ev-wallbox-rcd/audio/s3-1797005084523.fix.mp3",
+      "cues": [
+        {
+          "text": "มาตรฐาน",
+          "start": 0,
+          "end": 1.7
+        },
+        {
+          "text": "การไฟฟ้าส่วนภูมิภาค",
+          "start": 1.7,
+          "end": 2.27
+        },
+        {
+          "text": "กำหนด",
+          "start": 2.27,
+          "end": 2.98
+        },
+        {
+          "text": "กันดูด ไทป์บี",
+          "start": 2.98,
+          "end": 3.75
+        },
+        {
+          "text": "30 มิลลิแอมป์",
+          "start": 3.75,
+          "end": 5.64
+        },
+        {
+          "text": "หรือ ไทป์เอ",
+          "start": 5.64,
+          "end": 6.64
+        },
+        {
+          "text": "คู่กับตัวตรวจไฟรั่ว",
+          "start": 6.64,
+          "end": 8.44
+        },
+        {
+          "text": "กระแสตรง",
+          "start": 8.44,
+          "end": 9.7
+        },
+        {
+          "text": "6 มิลลิแอมป์",
+          "start": 9.7,
+          "end": 10.44
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "หลายรุ่น มีตัวตรวจไฟรั่วในเครื่อง",
+      "photoQuery": "ev charger wall home",
+      "photoLabel": "เครื่องชาร์จติดผนัง",
+      "boardPhoto": true,
+      "narration": "เครื่องชาร์จหลายรุ่น <short pause> มีตัวตรวจไฟรั่วกระแสตรง ในตัว <short pause> ดูในสเปก",
+      "pose": "point",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-wallbox-rcd/bg-s4-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "src": "clips/ev-wallbox-rcd/ph-s4-1458836.jpg",
+      "credit": "VariousPhotography / Pixabay https://pixabay.com/photos/electric-car-car-electric-vehicle-1458836/",
+      "aspect": 1.78,
+      "audio": "clips/ev-wallbox-rcd/audio/s4-1797005073795.fix.mp3",
+      "cues": [
+        {
+          "text": "เครื่องชาร์จหลายรุ่น",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "มีตัวตรวจไฟรั่วกระแสตรง",
+          "start": 1.52,
+          "end": 3.88
+        },
+        {
+          "text": "ในตัว",
+          "start": 3.88,
+          "end": 4.5
+        },
+        {
+          "text": "ดูในสเปก",
+          "start": 4.5,
+          "end": 5.71
+        }
+      ],
+      "duration": 6.06
+    },
+    {
+      "type": "list",
+      "title": "สิ่งที่ต้องมีด้วย",
+      "items": [
+        "วงจรแยกเฉพาะ จากตู้ไฟ",
+        "สายดิน",
+        "ขนาดสายเมน และมิเตอร์ ต้องพอ"
+      ],
+      "narration": "และต้องมี วงจรแยก <short pause> สายดิน <short pause> และให้ช่างเช็ค สายเมน กับมิเตอร์",
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-wallbox-rcd/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "audio": "clips/ev-wallbox-rcd/audio/s5-1797005074622.fix.mp3",
+      "cues": [
+        {
+          "text": "และต้องมี วงจรแยก",
+          "start": 0,
+          "end": 1.69
+        },
+        {
+          "text": "สายดิน",
+          "start": 1.69,
+          "end": 2.94
+        },
+        {
+          "text": "และให้ช่างเช็ค สายเมน",
+          "start": 2.94,
+          "end": 4.88
+        },
+        {
+          "text": "กับมิเตอร์",
+          "start": 4.88,
+          "end": 5.28
+        }
+      ],
+      "duration": 5.63
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ ติดเครื่องชาร์จแล้วหรือยัง?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ ติดเครื่องชาร์จ แล้วหรือยัง <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/ev-wallbox-rcd/bg-s6-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "audio": "clips/ev-wallbox-rcd/audio/s6-1797005075406.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ",
+          "start": 0,
+          "end": 0.61
+        },
+        {
+          "text": "ติดเครื่องชาร์จ",
+          "start": 0.61,
+          "end": 0.79
+        },
+        {
+          "text": "แล้วหรือยัง",
+          "start": 0.79,
+          "end": 2.65
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.65,
+          "end": 4.75
+        }
+      ],
+      "duration": 5.1
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: พัดลมเพดาน กินไฟกว่าตั้งพื้นไหม?",
+      "narration": "ตอนหน้า เรื่อง พัดลมเพดาน <short pause> กินไฟกว่าตั้งพื้นมั้ย <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/ev-wallbox-rcd/bg-s7-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "audio": "clips/ev-wallbox-rcd/audio/s7-1797005076211.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.93
+        },
+        {
+          "text": "พัดลมเพดาน",
+          "start": 0.93,
+          "end": 2
+        },
+        {
+          "text": "กินไฟกว่าตั้งพื้นมั้ย",
+          "start": 2,
+          "end": 4.24
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.24,
+          "end": 6.05
+        }
+      ],
+      "duration": 6.4,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "EV charger ต้องมี RCD Type B ≤30 mA หรือ RCD Type A/F ร่วมกับอุปกรณ์ตรวจจับกระแสรั่ว DC 6 mA (RDC-DD)",
+      "source": "PEA MPESTD-001-2563 มาตรฐานการติดตั้งอุปกรณ์อัดประจุยานยนต์ไฟฟ้า"
+    },
+    {
+      "claim": "กระแสรั่ว DC ที่เกิน ~6 mA อาจทำให้ RCD Type AC/A ทำงานผิดพลาด (blinding)",
+      "source": "IEC 62955 / IEC 60364-7-722"
+    },
+    {
+      "claim": "เครื่องชาร์จควรต่อจากวงจรแยกเฉพาะและมีสายดิน",
+      "source": "PEA MPESTD-001-2563 มาตรฐานการติดตั้งอุปกรณ์อัดประจุยานยนต์ไฟฟ้า"
+    }
+  ],
+  "caption": "ติดตั้งเครื่องชาร์จรถไฟฟ้าที่บ้าน ทำไมต้องมีกันดูดพิเศษ รถไฟฟ้า แบตเตอรี่ EP.1",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ไฟฟ้าปลอดภัย",
+    "#รถไฟฟ้า",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

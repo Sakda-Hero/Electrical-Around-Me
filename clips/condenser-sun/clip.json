@@ -1,0 +1,299 @@
+{
+  "id": "condenser-sun",
+  "title": "คอยล์ร้อนแอร์ ตากแดดทั้งวัน ทำให้เปลืองไฟไหม",
+  "style": "2. จริงหรือมั่ว",
+  "series": "แอร์ไม่ต้องจ่ายแพง",
+  "episode": 3,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "ต้องสร้างกล่อง ครอบคอยล์ร้อนให้มิด",
+  "next": "ตู้เย็นว่าง กินไฟกว่าตู้เย็นแน่นไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "คอยล์ร้อนตากแดด",
+      "sub": "เปลืองไฟไหม?",
+      "narration": "คอยล์ร้อนแอร์ ตากแดดทั้งวัน <short pause> ทำให้เปลืองไฟ <short pause> จริงหรือมั่ว",
+      "pose": "curious",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/condenser-sun/bg-s1-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      },
+      "audio": "clips/condenser-sun/audio/s1-1797005338637.fix.mp3",
+      "cues": [
+        {
+          "text": "คอยล์ร้อนแอร์",
+          "start": 0,
+          "end": 0.98
+        },
+        {
+          "text": "ตากแดดทั้งวัน",
+          "start": 0.98,
+          "end": 2.12
+        },
+        {
+          "text": "ทำให้เปลืองไฟ",
+          "start": 2.12,
+          "end": 3.88
+        },
+        {
+          "text": "จริงหรือมั่ว",
+          "start": 3.88,
+          "end": 5.06
+        }
+      ],
+      "duration": 5.41
+    },
+    {
+      "type": "list",
+      "title": "คอยล์ร้อน ทำหน้าที่อะไร",
+      "items": [
+        "ระบายความร้อนจากห้อง ออกสู่อากาศข้างนอก",
+        "อากาศรอบตัวยิ่งร้อน ระบายยิ่งยาก"
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> คอยล์ร้อน คือตัวโยนความร้อนทิ้ง <short pause> อากาศรอบตัวยิ่งร้อน <short pause> ยิ่งโยนยาก",
+      "pose": "idea",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/condenser-sun/bg-s2-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      },
+      "audio": "clips/condenser-sun/audio/s2-1797005339597.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.47
+        },
+        {
+          "text": "คอยล์ร้อน",
+          "start": 1.47,
+          "end": 2.56
+        },
+        {
+          "text": "คือตัวโยนความร้อนทิ้ง",
+          "start": 2.56,
+          "end": 4.25
+        },
+        {
+          "text": "อากาศรอบตัวยิ่งร้อน",
+          "start": 4.25,
+          "end": 6.4
+        },
+        {
+          "text": "ยิ่งโยนยาก",
+          "start": 6.4,
+          "end": 7.63
+        }
+      ],
+      "duration": 7.98
+    },
+    {
+      "type": "myth",
+      "myth": "ต้องสร้างกล่อง ครอบคอยล์ร้อนให้มิด",
+      "fact": "ครอบมิด ลมร้อนวนกลับ แย่กว่าเดิม สิ่งที่สำคัญที่สุดคือลมระบายได้คล่อง",
+      "narration": "ที่ผิดบ่อย คือ ครอบคอยล์ร้อนจนมิด <short pause> ลมร้อนวนกลับ <short pause> แย่กว่าตากแดดอีก",
+      "pose": "think",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/condenser-sun/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/condenser-sun/audio/s3-1797005340486.fix.mp3",
+      "cues": [
+        {
+          "text": "ที่ผิดบ่อย คือ",
+          "start": 0,
+          "end": 0.79
+        },
+        {
+          "text": "ครอบคอยล์ร้อนจนมิด",
+          "start": 0.79,
+          "end": 2.77
+        },
+        {
+          "text": "ลมร้อนวนกลับ",
+          "start": 2.77,
+          "end": 4.5
+        },
+        {
+          "text": "แย่กว่าตากแดดอีก",
+          "start": 4.5,
+          "end": 6.17
+        }
+      ],
+      "duration": 6.52
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "เว้นที่ว่าง หน้า–หลังเครื่อง",
+      "photoQuery": "air conditioner outdoor unit wall",
+      "photoLabel": "คอยล์ร้อนแอร์",
+      "boardPhoto": true,
+      "narration": "ตามคู่มือ <short pause> ต้องเว้นที่ว่าง ด้านหลังและด้านหน้าเครื่อง <short pause> ให้ลมไหลคล่อง",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/condenser-sun/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "src": "clips/condenser-sun/ph-s4-7687775.jpg",
+      "credit": "aszak / Pixabay https://pixabay.com/photos/heating-temp-control-hotel-building-7687775/",
+      "aspect": 1.513,
+      "audio": "clips/condenser-sun/audio/s4-1797005341399.fix.mp3",
+      "cues": [
+        {
+          "text": "ตามคู่มือ",
+          "start": 0,
+          "end": 1.2
+        },
+        {
+          "text": "ต้องเว้นที่ว่าง",
+          "start": 1.2,
+          "end": 2.3
+        },
+        {
+          "text": "ด้านหลังและด้านหน้าเครื่อง",
+          "start": 2.3,
+          "end": 4.24
+        },
+        {
+          "text": "ให้ลมไหลคล่อง",
+          "start": 4.24,
+          "end": 5.71
+        }
+      ],
+      "duration": 6.06
+    },
+    {
+      "type": "list",
+      "title": "ทำแบบนี้ดีกว่า",
+      "items": [
+        "บังแดดด้านบน แบบโปร่ง เว้นระยะ",
+        "ไม่วางของขวางทางลม",
+        "ล้างแผงคอยล์ร้อนตามรอบ"
+      ],
+      "narration": "ถ้าอยากกันแดด <short pause> ทำหลังคาโปร่ง ด้านบน <short pause> อย่าวางของขวางลม <short pause> และล้างแผงตามรอบ",
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/condenser-sun/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/condenser-sun/audio/s5-1797005342380.fix.mp3",
+      "cues": [
+        {
+          "text": "ถ้าอยากกันแดด",
+          "start": 0,
+          "end": 1.26
+        },
+        {
+          "text": "ทำหลังคาโปร่ง ด้านบน",
+          "start": 1.26,
+          "end": 3.6
+        },
+        {
+          "text": "อย่าวางของขวางลม",
+          "start": 3.6,
+          "end": 5.62
+        },
+        {
+          "text": "และล้างแผงตามรอบ",
+          "start": 5.62,
+          "end": 7.46
+        }
+      ],
+      "duration": 7.81
+    },
+    {
+      "type": "hook",
+      "big": "คอยล์ร้อนบ้านคุณ อยู่ตรงไหน?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "คอยล์ร้อนบ้านคุณ วางไว้ตรงไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/condenser-sun/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/condenser-sun/audio/s6-1797005343098.fix.mp3",
+      "cues": [
+        {
+          "text": "คอยล์ร้อนบ้านคุณ",
+          "start": 0,
+          "end": 0.89
+        },
+        {
+          "text": "วางไว้ตรงไหน",
+          "start": 0.89,
+          "end": 2.62
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.62,
+          "end": 4.73
+        }
+      ],
+      "duration": 5.08
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: ตู้เย็นว่าง กินไฟกว่าตู้เย็นแน่นไหม?",
+      "narration": "ตอนหน้า เรื่อง ตู้เย็นว่าง <short pause> กินไฟกว่าตู้เย็นแน่นไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/condenser-sun/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/condenser-sun/audio/s7-1797005343938.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.77
+        },
+        {
+          "text": "ตู้เย็นว่าง",
+          "start": 0.77,
+          "end": 1.9
+        },
+        {
+          "text": "กินไฟกว่าตู้เย็นแน่นไหม",
+          "start": 1.9,
+          "end": 4.43
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.43,
+          "end": 6.26
+        }
+      ],
+      "duration": 6.61,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ประสิทธิภาพเครื่องปรับอากาศลดลงเมื่ออุณหภูมิอากาศรอบคอยล์ร้อนสูงขึ้น",
+      "source": "https://www.energy.gov/energysaver/maintaining-your-air-conditioner"
+    },
+    {
+      "claim": "ต้องเว้นระยะรอบคอยล์ร้อนตามคู่มือผู้ผลิต และไม่กีดขวางการไหลของอากาศ ลมร้อนวนกลับทำให้ประสิทธิภาพลด",
+      "source": "Installation manual ผู้ผลิตแอร์ (Daikin/Mitsubishi)"
+    },
+    {
+      "claim": "แผงคอยล์ร้อนสกปรกลดการระบายความร้อน ควรทำความสะอาดตามรอบ",
+      "source": "https://www.energy.gov/energysaver/maintaining-your-air-conditioner"
+    }
+  ],
+  "caption": "คอยล์ร้อนแอร์ ตากแดดทั้งวัน ทำให้เปลืองไฟไหม แอร์ไม่ต้องจ่ายแพง EP.3",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

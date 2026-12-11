@@ -1,0 +1,336 @@
+{
+  "id": "lights-off-savings",
+  "title": "ปิดไฟทุกครั้งที่ออกจากห้อง ประหยัดได้จริงกี่บาท",
+  "style": "1. คำนวณให้ดู",
+  "series": "ประหยัดไฟ",
+  "episode": 3,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "เปิดปิดไฟบ่อย เปลืองกว่าเปิดทิ้ง",
+  "next": "UPS เลือกขนาดยังไง?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "ปิดไฟออกจากห้อง",
+      "sub": "ประหยัดกี่บาท?",
+      "narration": "แม่บอกให้ ปิดไฟ ทุกครั้งที่ออกจากห้อง <short pause> มันประหยัดได้กี่บาท",
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/lights-off-savings/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/lights-off-savings/audio/s1-1797005124002.fix.mp3",
+      "cues": [
+        {
+          "text": "แม่บอกให้ ปิดไฟ",
+          "start": 0,
+          "end": 1.34
+        },
+        {
+          "text": "ทุกครั้งที่ออกจากห้อง",
+          "start": 1.34,
+          "end": 2.99
+        },
+        {
+          "text": "มันประหยัดได้กี่บาท",
+          "start": 2.99,
+          "end": 4.73
+        }
+      ],
+      "duration": 5.08
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "หลอด LED 9 W × 8 ดวง = 72 W",
+        "ลืมเปิดทิ้ง วันละ 3 ชม."
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> สมมติบ้านมีหลอด แอลอีดี 9 วัตต์ 8 ดวง <short pause> ลืมเปิดทิ้ง วันละ 3 ชั่วโมง",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/lights-off-savings/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/lights-off-savings/audio/s2-1797005124908.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "สมมติบ้านมีหลอด",
+          "start": 1.52,
+          "end": 3
+        },
+        {
+          "text": "แอลอีดี 9 วัตต์",
+          "start": 3,
+          "end": 4.11
+        },
+        {
+          "text": "8 ดวง",
+          "start": 4.11,
+          "end": 5.12
+        },
+        {
+          "text": "ลืมเปิดทิ้ง วันละ",
+          "start": 5.12,
+          "end": 6.05
+        },
+        {
+          "text": "3 ชั่วโมง",
+          "start": 6.05,
+          "end": 7.7
+        }
+      ],
+      "duration": 8.05
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "72 W × 3 ชม. × 30 = 6.5 หน่วย",
+        "≈ 27 บาท/เดือน"
+      ],
+      "narration": "เดือนนึง 6.5 หน่วย <short pause> ราว 27 บาท",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/lights-off-savings/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/lights-off-savings/audio/s3-1797005125677.fix.mp3",
+      "cues": [
+        {
+          "text": "เดือนนึง",
+          "start": 0,
+          "end": 0.77
+        },
+        {
+          "text": "6.5 หน่วย",
+          "start": 0.77,
+          "end": 1.93
+        },
+        {
+          "text": "ราว 27 บาท",
+          "start": 1.93,
+          "end": 3.6
+        }
+      ],
+      "duration": 3.95
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "ลืมเปิดไฟทิ้ง 3 ชม./วัน",
+      "unit": "บาท/เดือน",
+      "data": [
+        {
+          "label": "LED 8 ดวง",
+          "value": 27,
+          "highlight": true
+        },
+        {
+          "label": "นีออน 36 W 8 ดวง",
+          "value": 107
+        },
+        {
+          "label": "หลอดไส้ 60 W 8 ดวง",
+          "value": 178
+        }
+      ],
+      "narration": "ถ้ายังเป็น หลอดไส้ <short pause> ตัวเลขเดียวกัน เดือนละ 178 บาท",
+      "source": "คำนวณ W × 8 ดวง × 90 ชม. × 4.13 บาท/หน่วย",
+      "pose": "point",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/lights-off-savings/bg-s4-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "duration": 6.25,
+      "audio": "clips/lights-off-savings/audio/s4-1797005138283.fix.mp3",
+      "cues": [
+        {
+          "text": "ถ้ายังเป็น หลอดไส้",
+          "start": 0,
+          "end": 1.91
+        },
+        {
+          "text": "ตัวเลขเดียวกัน เดือนละ",
+          "start": 1.91,
+          "end": 3.12
+        },
+        {
+          "text": "178 บาท",
+          "start": 3.12,
+          "end": 5.9
+        }
+      ]
+    },
+    {
+      "type": "myth",
+      "myth": "เปิดปิดไฟบ่อย เปลืองกว่าเปิดทิ้ง",
+      "fact": "ไฟที่พุ่งตอนเปิด นานเสี้ยววินาที ไม่ได้มากกว่าเปิดทิ้งไว้",
+      "narration": "เปิดปิดบ่อย ไม่ได้เปลืองกว่าครับ <short pause> ไฟกระชากตอนเปิด แค่เสี้ยววินาที",
+      "pose": "think",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/lights-off-savings/bg-s5-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "duration": 6.16,
+      "audio": "clips/lights-off-savings/audio/s5-1797005139222.fix.mp3",
+      "cues": [
+        {
+          "text": "เปิดปิดบ่อย",
+          "start": 0,
+          "end": 0.56
+        },
+        {
+          "text": "ไม่ได้เปลืองกว่าครับ",
+          "start": 0.56,
+          "end": 2.6
+        },
+        {
+          "text": "ไฟกระชากตอนเปิด",
+          "start": 2.6,
+          "end": 4.36
+        },
+        {
+          "text": "แค่เสี้ยววินาที",
+          "start": 4.36,
+          "end": 5.81
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "สรุป",
+      "items": [
+        "หลอด LED ประหยัดอยู่แล้ว ปิดก็ได้เพิ่มนิดหน่อย",
+        "บ้านที่ยังใช้หลอดไส้ เปลี่ยนก่อน คุ้มสุด"
+      ],
+      "narration": "สรุป <short pause> ปิดไฟ ช่วยได้จริง <short pause> แต่ถ้าเปลี่ยนหลอดเก่า เป็น แอลอีดี <short pause> คุ้มกว่าเยอะ",
+      "pose": "idea",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/lights-off-savings/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/lights-off-savings/audio/s6-1797005128283.fix.mp3",
+      "cues": [
+        {
+          "text": "สรุป",
+          "start": 0,
+          "end": 0.7
+        },
+        {
+          "text": "ปิดไฟ ช่วยได้จริง",
+          "start": 0.7,
+          "end": 2.68
+        },
+        {
+          "text": "แต่ถ้าเปลี่ยนหลอดเก่า",
+          "start": 2.68,
+          "end": 4.29
+        },
+        {
+          "text": "เป็น แอลอีดี",
+          "start": 4.29,
+          "end": 5.49
+        },
+        {
+          "text": "คุ้มกว่าเยอะ",
+          "start": 5.49,
+          "end": 6.82
+        }
+      ],
+      "duration": 7.17
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ ใครลืมปิดไฟบ่อยสุด?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ ใครลืมปิดไฟบ่อยสุด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/lights-off-savings/bg-s7-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/lights-off-savings/audio/s7-1797005129036.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ",
+          "start": 0,
+          "end": 1.21
+        },
+        {
+          "text": "ใครลืมปิดไฟบ่อยสุด",
+          "start": 1.21,
+          "end": 2.46
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.46,
+          "end": 4.46
+        }
+      ],
+      "duration": 4.81
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: UPS เลือกขนาดยังไง?",
+      "narration": "ตอนหน้า เรื่อง ยูพีเอส <short pause> เลือกขนาดยังไง <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/lights-off-savings/bg-s8-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/lights-off-savings/audio/s8-1797005129808.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง ยูพีเอส",
+          "start": 0,
+          "end": 1.84
+        },
+        {
+          "text": "เลือกขนาดยังไง",
+          "start": 1.84,
+          "end": 3.59
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.59,
+          "end": 5.47
+        }
+      ],
+      "duration": 5.82,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "72×90/1000=6.48; ×4.13=26.8; 288×90/1000=25.9×4.13=107; 480×90/1000=43.2×4.13=178.4",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "กระแสพุ่งตอนเปิดไฟมีช่วงสั้นมาก ไม่ทำให้เปิดปิดบ่อยเปลืองกว่าเปิดทิ้ง; LED ไม่เสื่อมจากการเปิดปิดบ่อย",
+      "source": "https://www.energy.gov/energysaver/when-turn-your-lights"
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "ปิดไฟทุกครั้งที่ออกจากห้อง ประหยัดได้จริงกี่บาท ประหยัดไฟ EP.3",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ประหยัดไฟ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

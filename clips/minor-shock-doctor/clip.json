@@ -1,0 +1,276 @@
+{
+  "id": "minor-shock-doctor",
+  "title": "โดนไฟดูดเบาๆ ไม่เจ็บ ต้องไปหาหมอไหม",
+  "style": "4. ความปลอดภัย",
+  "series": "ปลอดภัยไว้ก่อน",
+  "episode": 7,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": true,
+  "teaser": "ไม่เจ็บ แปลว่าไม่เป็นไร",
+  "next": "โหมด Sleep แอร์ ช่วยประหยัดไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "โดนดูดนิดเดียว ต้องหาหมอ?",
+      "sub": "ไฟบ้าน 230 V",
+      "narration": "โดนไฟบ้าน ดูดแป๊บเดียว <short pause> ตอนนี้รู้สึกปกติ <short pause> ต้องไปหาหมอมั้ย",
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/minor-shock-doctor/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/minor-shock-doctor/audio/s1-1797005365329.fix.mp3",
+      "cues": [
+        {
+          "text": "โดนไฟบ้าน ดูดแป๊บเดียว",
+          "start": 0,
+          "end": 1.87
+        },
+        {
+          "text": "ตอนนี้รู้สึกปกติ",
+          "start": 1.87,
+          "end": 3.74
+        },
+        {
+          "text": "ต้องไปหาหมอมั้ย",
+          "start": 3.74,
+          "end": 5.28
+        }
+      ],
+      "duration": 5.63
+    },
+    {
+      "type": "list",
+      "title": "ไปโรงพยาบาลทันที ถ้า",
+      "items": [
+        "หมดสติ แม้แป๊บเดียว",
+        "ใจสั่น เจ็บหน้าอก หายใจลำบาก",
+        "มีแผลไหม้ ชา อ่อนแรง"
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ไปโรงพยาบาลทันที <short pause> ถ้าเคยหมดสติ <short pause> ใจสั่น เจ็บหน้าอก หรือมีแผลไหม้",
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/minor-shock-doctor/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/minor-shock-doctor/audio/s2-1797005366287.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.46
+        },
+        {
+          "text": "ไปโรงพยาบาลทันที",
+          "start": 1.46,
+          "end": 3.65
+        },
+        {
+          "text": "ถ้าเคยหมดสติ",
+          "start": 3.65,
+          "end": 5.23
+        },
+        {
+          "text": "ใจสั่น เจ็บหน้าอก",
+          "start": 5.23,
+          "end": 6.68
+        },
+        {
+          "text": "หรือมีแผลไหม้",
+          "start": 6.68,
+          "end": 7.8
+        }
+      ],
+      "duration": 8.15
+    },
+    {
+      "type": "list",
+      "title": "ไปตรวจด้วย ถ้า",
+      "items": [
+        "กำลังตั้งครรภ์",
+        "เป็นโรคหัวใจ",
+        "ไฟเข้ามือ ออกเท้า ผ่านลำตัว"
+      ],
+      "narration": "และไปตรวจด้วย <short pause> ถ้าตั้งครรภ์ <short pause> เป็นโรคหัวใจ <short pause> หรือไฟผ่านลำตัว",
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/minor-shock-doctor/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/minor-shock-doctor/audio/s3-1797005367340.fix.mp3",
+      "cues": [
+        {
+          "text": "และไปตรวจด้วย",
+          "start": 0,
+          "end": 1.41
+        },
+        {
+          "text": "ถ้าตั้งครรภ์",
+          "start": 1.41,
+          "end": 2.99
+        },
+        {
+          "text": "เป็นโรคหัวใจ",
+          "start": 2.99,
+          "end": 4.67
+        },
+        {
+          "text": "หรือไฟผ่านลำตัว",
+          "start": 4.67,
+          "end": 6.41
+        }
+      ],
+      "duration": 6.76
+    },
+    {
+      "type": "myth",
+      "myth": "ไม่เจ็บ แปลว่าไม่เป็นไร",
+      "fact": "แผลไหม้ข้างในอาจมองไม่เห็น ถ้าไม่แน่ใจ ให้แพทย์ตรวจ",
+      "narration": "ไม่เจ็บ ไม่ได้แปลว่า ไม่เป็นไรเสมอ <short pause> ถ้าไม่แน่ใจ <short pause> ให้แพทย์ตรวจไว้ก่อน",
+      "pose": "think",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/minor-shock-doctor/bg-s4-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/minor-shock-doctor/audio/s4-1797005368260.mp3",
+      "cues": [
+        {
+          "text": "ไม่เจ็บ ไม่ได้แปลว่า",
+          "start": 0,
+          "end": 1.38
+        },
+        {
+          "text": "ไม่เป็นไรเสมอ",
+          "start": 1.38,
+          "end": 2.63
+        },
+        {
+          "text": "ถ้าไม่แน่ใจ",
+          "start": 2.63,
+          "end": 4.12
+        },
+        {
+          "text": "ให้แพทย์ตรวจไว้ก่อน",
+          "start": 4.12,
+          "end": 5.71
+        }
+      ],
+      "duration": 6.06
+    },
+    {
+      "type": "list",
+      "title": "เบอร์ฉุกเฉิน",
+      "items": [
+        "1669 สายด่วนการแพทย์ฉุกเฉิน"
+      ],
+      "narration": "เหตุฉุกเฉิน โทร 1669",
+      "pose": "idea",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/minor-shock-doctor/bg-s5-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/minor-shock-doctor/audio/s5-1797005368968.mp3",
+      "cues": [
+        {
+          "text": "เหตุฉุกเฉิน โทร",
+          "start": 0,
+          "end": 1.38
+        },
+        {
+          "text": "1669",
+          "start": 1.38,
+          "end": 2.23
+        }
+      ],
+      "duration": 2.58
+    },
+    {
+      "type": "hook",
+      "big": "คุณเคย โดนไฟดูดมั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "คุณเคย โดนไฟดูดมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/minor-shock-doctor/bg-s6-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/minor-shock-doctor/audio/s6-1797005369764.fix.mp3",
+      "cues": [
+        {
+          "text": "คุณเคย โดนไฟดูดมั้ย",
+          "start": 0,
+          "end": 1.89
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 1.89,
+          "end": 3.91
+        }
+      ],
+      "duration": 4.26
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: โหมด Sleep แอร์ ช่วยประหยัดไหม?",
+      "narration": "ตอนหน้า เรื่อง โหมดสลีป ของแอร์ <short pause> ช่วยประหยัดไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/minor-shock-doctor/bg-s7-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "duration": 6.83,
+      "audio": "clips/minor-shock-doctor/audio/s7-1797005377475.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.55
+        },
+        {
+          "text": "โหมดสลีป ของแอร์",
+          "start": 1.55,
+          "end": 2.53
+        },
+        {
+          "text": "ช่วยประหยัดไหม",
+          "start": 2.53,
+          "end": 4.38
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.38,
+          "end": 6.48
+        }
+      ],
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "หลังโดนไฟดูด ควรพบแพทย์หากหมดสติ ใจสั่น เจ็บหน้าอก มีแผลไหม้ ชา อ่อนแรง หรือตั้งครรภ์",
+      "source": "NHS: Electric shock / Mayo Clinic First aid: Electrical burns"
+    },
+    {
+      "claim": "แผลไหม้จากไฟฟ้าอาจเสียหายลึกกว่าที่เห็นภายนอก",
+      "source": "Mayo Clinic First aid"
+    },
+    {
+      "claim": "สายด่วนการแพทย์ฉุกเฉิน 1669",
+      "source": "สถาบันการแพทย์ฉุกเฉินแห่งชาติ (สพฉ.)"
+    }
+  ],
+  "caption": "โดนไฟดูดเบาๆ ไม่เจ็บ ต้องไปหาหมอไหม ปลอดภัยไว้ก่อน EP.7",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ไฟฟ้าปลอดภัย",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

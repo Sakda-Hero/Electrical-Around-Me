@@ -1062,3 +1062,809 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 8 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
 - scene 9 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
 - scene 10 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+
+## microwave-cost
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 photo: shadowfirearts / Pixabay https://pixabay.com/photos/kitchen-interior-design-room-home-1940174/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 8 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 9 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## volt-amp-watt
+- scene 1 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 2 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 3 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
+- scene 4 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
+- scene 5 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 6 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 7 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 8 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+
+## dorm-electric-rate
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 6 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## ac-remote-modes
+- scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## kettle-cost
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 photo: Engin_Akyurt / Pixabay https://pixabay.com/photos/electric-kettle-tea-boiling-water-6966011/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 8 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 9 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## ac-vs-dc
+- scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## smart-meter-read
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 photo: rgaudet17 / Pixabay https://pixabay.com/photos/meter-electrical-meter-power-3410068/
+- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 6 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 8 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 9 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## solar-shading
+- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 4 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 4 photo: andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/
+- scene 5 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 6 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 7 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+
+## robot-vacuum-cost
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 photo: NickyPe / Pixabay https://pixabay.com/photos/robot-vacuum-cleaner-robot-machine-3786243/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 8 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## house-voltage-230
+- scene 1 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 2 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 3 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
+- scene 4 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 5 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 6 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 7 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+
+## meter-tampering
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 6 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## solar-zero-export
+- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 4 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 5 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 6 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 7 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
+
+## dishwasher-cost
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 photo: DokaRyan / Pixabay https://pixabay.com/photos/kitchen-bar-stools-decor-apartment-3689918/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 8 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## transformer-pole
+- scene 1 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 2 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 2 photo: alcangel144 / Pixabay https://pixabay.com/photos/electrician-employee-job-3771316/
+- scene 3 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
+- scene 4 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
+- scene 5 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 6 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 7 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 8 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+
+## solar-panel-recycle
+- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 4 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 5 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 6 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 7 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+
+## chest-freezer-cost
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 photo: marinagentil / Pixabay https://pixabay.com/photos/ice-cream-summer-dessert-beach-4858818/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## shop-fridge-cost
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 photo: StockSnap / Pixabay https://pixabay.com/photos/store-glass-bottle-establishment-2585967/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 8 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## solar-pm25-winter
+- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 4 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 4 photo: jplenio / Pixabay https://pixabay.com/photos/smoke-pollution-sunset-smog-3178047/
+- scene 5 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 6 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 7 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+
+## evaporative-cooler-cost
+- scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 photo: Couleur / Pixabay https://pixabay.com/photos/champagne-party-alcohol-drink-3515140/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## bird-on-wire
+- scene 1 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 2 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 2 photo: TheOtherKev / Pixabay https://pixabay.com/photos/swallow-on-a-wire-swallow-5416860/
+- scene 3 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
+- scene 4 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 5 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 6 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 7 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+
+## laptop-vs-desktop
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 3 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## solar-townhouse
+- scene 1 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 2 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 3 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 4 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 5 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 5 photo: andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/
+- scene 6 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 7 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 8 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+
+## aquarium-cost
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 photo: joshuaclifford123 / Pixabay https://pixabay.com/photos/aquarium-fish-pet-betta-5650174/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 8 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## static-shock
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 3 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## pc-sleep-vs-shutdown
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 3 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## solar-roof-cooler
+- scene 1 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 2 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 3 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 4 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 5 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 6 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 7 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+
+## console-cost
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 photo: Sunriseforever / Pixabay https://pixabay.com/photos/game-console-sony-video-games-6603120/
+- scene 3 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## plug-standard-thai
+- scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 photo: InspiredImages / Pixabay https://pixabay.com/photos/electrical-plug-power-electric-1138056/
+- scene 3 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 5 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 6 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## bulb-burnout
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 4 photo: Daniel_Calabrese / Pixabay https://pixabay.com/photos/light-bulb-energy-electricity-lamp-7688818/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 8 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## solar-spec-sheet
+- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 3 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 4 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 5 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 6 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 7 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 8 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
+- scene 9 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
+
+## solar-used-panels
+- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 3 photo: Bru-nO / Pixabay https://pixabay.com/photos/solar-cell-solar-panel-photovoltaic-4045029/
+- scene 4 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 5 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 6 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 7 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
+- scene 8 bg: AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/
+
+## coffee-machine-cost
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 photo: Pexels / Pixabay https://pixabay.com/photos/cafe-barista-coffee-shop-counter-1869656/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## short-vs-leak
+- scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 3 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 5 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 6 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## led-strip-cost
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 photo: Setupx3D / Pixabay https://pixabay.com/photos/interior-design-home-office-8922413/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## solar-inverter-location
+- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 4 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 5 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 6 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 7 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+
+## electric-oven-cost
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 photo: Sunriseforever / Pixabay https://pixabay.com/photos/woman-mistress-housewife-oven-pie-5483293/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 8 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## electrical-fire-extinguisher
+- scene 1 bg: Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/
+- scene 2 bg: Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/
+- scene 3 bg: Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/
+- scene 3 photo: GulArt / Pixabay https://pixabay.com/photos/petrol-equipment-fire-extinguisher-3079094/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## solar-monitor-wifi
+- scene 1 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 2 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 4 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 5 bg: superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/
+- scene 6 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 7 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+
+## dehumidifier-cost
+- scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 photo: OleksandrPidvalnyi / Pixabay https://pixabay.com/photos/real-estate-homeownership-homebuying-6688945/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## induction-pan-check
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 4 photo: Sunriseforever / Pixabay https://pixabay.com/photos/housewife-cooking-stove-frying-5509155/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 8 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## roof-insulation
+- scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 photo: RachelW1 / Pixabay https://pixabay.com/photos/energy-efficient-insulation-5019261/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## ev-wallbox-rcd
+- scene 1 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 4 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 4 photo: VariousPhotography / Pixabay https://pixabay.com/photos/electric-car-car-electric-vehicle-1458836/
+- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## ceiling-fan-vs-stand-fan
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 photo: funeyes / Pixabay https://pixabay.com/photos/fan-wind-ceiling-414575/
+- scene 3 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## powerbank-safety
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 photo: viarami / Pixabay https://pixabay.com/photos/product-minimalist-object-article-5226459/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 8 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## lights-off-savings
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 8 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## ups-for-pc
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 3 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 4 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 5 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 8 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## mosquito-trap-cost
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 photo: WikiImages / Pixabay https://pixabay.com/photos/mosquito-insect-mosquito-bite-49141/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## fake-charger
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 4 photo: ReadyElements / Pixabay https://pixabay.com/photos/two-pin-two-pin-plug-accessories-3509490/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## smart-plug-worth
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 photo: uveX / Pixabay https://pixabay.com/photos/electric-car-parking-loading-674862/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 8 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## portable-power-station
+- scene 1 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 4 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## diy-electrical-limits
+- scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 3 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 5 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 6 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## ev-charge-granny
+- scene 1 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 4 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## rodent-wiring
+- scene 1 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 4 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## ac-pipe-length
+- scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## power-saver-scam
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 3 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 4 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 5 bg: 3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/
+- scene 6 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+- scene 7 bg: Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/
+
+## metal-gate-shock
+- scene 1 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 photo: MabelAmber / Pixabay https://pixabay.com/photos/gate-wrought-iron-iron-number-3267016/
+- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 4 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## condenser-sun
+- scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 photo: aszak / Pixabay https://pixabay.com/photos/heating-temp-control-hotel-building-7687775/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## fridge-empty-myth
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## minor-shock-doctor
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## ac-sleep-mode
+- scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## off-breaker-vacation
+- scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 3 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 photo: jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/
+- scene 5 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 6 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## rcd-circuits
+- scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 3 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 5 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 6 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## lumen-not-watt
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 photo: mfuente / Pixabay https://pixabay.com/photos/lamp-incandescent-ancient-retro-4958909/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 8 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## fan-death-myth
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 3 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## outdoor-outlet
+- scene 1 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 photo: Deniz_Turgut / Pixabay https://pixabay.com/photos/power-outlet-garden-young-ls990-5111611/
+- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 4 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## light-color-temp
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 4 photo: StockSnap / Pixabay https://pixabay.com/photos/architecture-building-infrastructure-2560300/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## led-ghost-glow
+- scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 3 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 photo: anaterate / Pixabay https://pixabay.com/photos/switch-idea-turn-on-index-finger-4653056/
+- scene 5 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 6 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## consumer-unit-basics
+- scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 photo: jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/
+- scene 3 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 5 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 6 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 8 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## motion-sensor-light
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 8 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## usb-outlet-safety
+- scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 3 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 5 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 6 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 8 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## emergency-light
+- scene 1 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 photo: TheOtherKev / Pixabay https://pixabay.com/photos/exit-sign-light-exit-light-8443453/
+- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 4 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## washing-cold-water
+- scene 1 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 2 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 5 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+- scene 6 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+
+## hair-straightener-cost
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 photo: PublicDomainPictures / Pixabay https://pixabay.com/photos/beauty-brunette-cute-equipment-15932/
+- scene 3 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 4 bg: 23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/
+- scene 5 bg: 23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/
+- scene 6 bg: 23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/
+- scene 7 bg: 23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/
+- scene 8 bg: 23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/
+
+## water-purifier-cost
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 photo: ImagesBG / Pixabay https://pixabay.com/photos/h2o-water-pure-clean-filtered-1610746/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 8 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## wire-size-guide
+- scene 1 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 2 bg: EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/
+- scene 2 photo: jarmoluk / Pixabay https://pixabay.com/photos/wires-connection-to-combine-1080555/
+- scene 3 bg: artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/
+- scene 4 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 5 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 6 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 7 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+
+## voltage-tester-pen
+- scene 1 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 bg: anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/
+- scene 2 photo: Silberfuchs / Pixabay https://pixabay.com/photos/tester-screwdriver-check-over-280806/
+- scene 3 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 4 bg: holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/
+- scene 5 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 6 bg: HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+
+## hotpot-cost
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 photo: viarami / Pixabay https://pixabay.com/photos/hot-pot-soup-food-dish-shabu-shabu-7464495/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 5 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 8 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## curtains-ac
+- scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 3 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 4 photo: Pexels / Pixabay https://pixabay.com/photos/bed-bedroom-carpet-curtains-1839183/
+- scene 5 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 6 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 7 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## fridge-temp-setting
+- scene 1 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 2 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 3 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 bg: lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/
+- scene 4 photo: difisher / Pixabay https://pixabay.com/photos/fridge-fridge-door-refrigerator-3475996/
+- scene 5 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 6 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+- scene 7 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
+
+## ev-scooter-charge
+- scene 1 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 2 photo: wal_172619 / Pixabay https://pixabay.com/photos/wall-moped-scooter-motorcycle-6958508/
+- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 4 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 6 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/
+- scene 7 bg: hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/

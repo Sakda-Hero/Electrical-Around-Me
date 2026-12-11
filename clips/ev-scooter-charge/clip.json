@@ -1,0 +1,320 @@
+{
+  "id": "ev-scooter-charge",
+  "title": "มอเตอร์ไซค์ไฟฟ้า ชาร์จที่บ้าน เดือนละเท่าไหร่ เทียบน้ำมัน",
+  "style": "2. เปรียบเทียบ",
+  "series": "ค่าไฟจริงของ...",
+  "episode": 35,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "ขับวันละ 30 กม.",
+  "next": "ไขควงวัดไฟไม่ติด ปลอดภัยจริงไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "มอไซค์ไฟฟ้า กี่บาท?",
+      "sub": "ขับวันละ 30 กม.",
+      "narration": "มอเตอร์ไซค์ไฟฟ้า <short pause> ขับวันละ 30 กิโล <short pause> ชาร์จบ้าน เดือนละเท่าไหร่",
+      "pose": "curious",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-scooter-charge/bg-s1-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/ev-scooter-charge/audio/s1-1797004833213.fix.mp3",
+      "cues": [
+        {
+          "text": "มอเตอร์ไซค์ไฟฟ้า",
+          "start": 0,
+          "end": 1.57
+        },
+        {
+          "text": "ขับวันละ",
+          "start": 1.57,
+          "end": 3.02
+        },
+        {
+          "text": "30 กิโล",
+          "start": 3.02,
+          "end": 3.8
+        },
+        {
+          "text": "ชาร์จบ้าน",
+          "start": 3.8,
+          "end": 4.41
+        },
+        {
+          "text": "เดือนละเท่าไหร่",
+          "start": 4.41,
+          "end": 5.76
+        }
+      ],
+      "duration": 6.11
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "แบต ~2 กิโลวัตต์ชั่วโมง",
+      "photoQuery": "id:6958508",
+      "photoLabel": "มอเตอร์ไซค์ไฟฟ้า",
+      "boardPhoto": true,
+      "narration": "ไฟแลบมาแล้วครับ <short pause> สมมติแบต 2 กิโลวัตต์ชั่วโมง <short pause> วิ่งได้ ราว 70 กิโล",
+      "pose": "point",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-scooter-charge/bg-s2-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "src": "clips/ev-scooter-charge/ph-s2-6958508.jpg",
+      "credit": "wal_172619 / Pixabay https://pixabay.com/photos/wall-moped-scooter-motorcycle-6958508/",
+      "aspect": 1.678,
+      "audio": "clips/ev-scooter-charge/audio/s2-1797004834190.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.31
+        },
+        {
+          "text": "สมมติแบต",
+          "start": 1.31,
+          "end": 2.98
+        },
+        {
+          "text": "2 กิโลวัตต์ชั่วโมง",
+          "start": 2.98,
+          "end": 3.77
+        },
+        {
+          "text": "วิ่งได้ ราว",
+          "start": 3.77,
+          "end": 5.02
+        },
+        {
+          "text": "70 กิโล",
+          "start": 5.02,
+          "end": 5.52
+        }
+      ],
+      "duration": 5.87
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "30 กม. ≈ 0.9 หน่วย (รวมที่เสียตอนชาร์จ)",
+        "0.9 × 30 = 27 หน่วย",
+        "27 × 4.13 ≈ 112 บาท"
+      ],
+      "narration": "วันละ 30 กิโล <short pause> ราว 0.9 หน่วย <short pause> เดือนละ ราว 112 บาท",
+      "pose": "point",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-scooter-charge/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "audio": "clips/ev-scooter-charge/audio/s3-1797004835123.mp3",
+      "cues": [
+        {
+          "text": "วันละ 30 กิโล",
+          "start": 0,
+          "end": 1.55
+        },
+        {
+          "text": "ราว 0.9 หน่วย",
+          "start": 1.55,
+          "end": 2.64
+        },
+        {
+          "text": "เดือนละ ราว",
+          "start": 2.64,
+          "end": 3.46
+        },
+        {
+          "text": "112 บาท",
+          "start": 3.46,
+          "end": 5.62
+        }
+      ],
+      "duration": 5.97
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "ค่าพลังงาน ขับ 900 กม./เดือน",
+      "unit": "บาท/เดือน",
+      "data": [
+        {
+          "label": "ไฟฟ้า ชาร์จบ้าน",
+          "value": 112,
+          "highlight": true
+        },
+        {
+          "label": "น้ำมัน 45 กม./ลิตร",
+          "value": 700
+        }
+      ],
+      "narration": "เทียบรถน้ำมัน <short pause> 45 กิโลต่อลิตร <short pause> ลิตรละ 35 บาท <short pause> ราว 700 บาท",
+      "source": "ค่าสมมติ: น้ำมัน 35 บาท/ลิตร; ไฟ 4.13 บาท/หน่วย",
+      "pose": "point",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-scooter-charge/bg-s4-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "audio": "clips/ev-scooter-charge/audio/s4-1797004836030.mp3",
+      "cues": [
+        {
+          "text": "เทียบรถน้ำมัน",
+          "start": 0,
+          "end": 1.22
+        },
+        {
+          "text": "45 กิโลต่อลิตร",
+          "start": 1.22,
+          "end": 3.12
+        },
+        {
+          "text": "ลิตรละ 35 บาท",
+          "start": 3.12,
+          "end": 4.97
+        },
+        {
+          "text": "ราว 700 บาท",
+          "start": 4.97,
+          "end": 6.36
+        }
+      ],
+      "duration": 6.71
+    },
+    {
+      "type": "list",
+      "title": "ชาร์จให้ปลอดภัย",
+      "items": [
+        "ชาร์จในที่โล่ง ไม่ชาร์จในห้องนอน",
+        "ใช้ที่ชาร์จ ของรุ่นนั้น"
+      ],
+      "narration": "ชาร์จให้ปลอดภัย <short pause> ชาร์จในที่โล่ง <short pause> ไม่ชาร์จ ในห้องนอน",
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-scooter-charge/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "audio": "clips/ev-scooter-charge/audio/s5-1797004836839.fix.mp3",
+      "cues": [
+        {
+          "text": "ชาร์จให้ปลอดภัย",
+          "start": 0,
+          "end": 1.51
+        },
+        {
+          "text": "ชาร์จในที่โล่ง",
+          "start": 1.51,
+          "end": 3.17
+        },
+        {
+          "text": "ไม่ชาร์จ ในห้องนอน",
+          "start": 3.17,
+          "end": 4.85
+        }
+      ],
+      "duration": 5.2
+    },
+    {
+      "type": "hook",
+      "big": "คุณ อยากเปลี่ยน เป็นมอไซค์ไฟฟ้ามั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "คุณ อยากเปลี่ยน เป็นมอไซค์ไฟฟ้ามั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/ev-scooter-charge/bg-s6-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "audio": "clips/ev-scooter-charge/audio/s6-1797004837559.fix.mp3",
+      "cues": [
+        {
+          "text": "คุณ อยากเปลี่ยน",
+          "start": 0,
+          "end": 0.87
+        },
+        {
+          "text": "เป็นมอไซค์ไฟฟ้ามั้ย",
+          "start": 0.87,
+          "end": 2.62
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.62,
+          "end": 4.73
+        }
+      ],
+      "duration": 5.08
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: ไขควงวัดไฟไม่ติด ปลอดภัยจริงไหม?",
+      "narration": "ตอนหน้า เรื่อง ไขควงวัดไฟไม่ติด <short pause> ปลอดภัยจริงมั้ย <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/ev-scooter-charge/bg-s7-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "audio": "clips/ev-scooter-charge/audio/s7-1797004838450.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.99
+        },
+        {
+          "text": "ไขควงวัดไฟไม่ติด",
+          "start": 0.99,
+          "end": 2.37
+        },
+        {
+          "text": "ปลอดภัยจริงมั้ย",
+          "start": 2.37,
+          "end": 4.21
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.21,
+          "end": 6.12
+        }
+      ],
+      "duration": 6.47,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "มอเตอร์ไซค์ไฟฟ้าทั่วไป แบต 1.5–3 kWh วิ่ง 60–100 กม.",
+      "source": "สเปกผู้ผลิต (ค่าสมมติ 2 kWh/70 กม.)"
+    },
+    {
+      "claim": "2/70 × 30 = 0.857; /0.95 ≈ 0.9 หน่วย; × 30 = 27; × 4.13 = 111.5",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "900/45 = 20 ลิตร × 35 = 700",
+      "source": "คำนวณ (ราคาน้ำมันสมมติ)"
+    },
+    {
+      "claim": "แนะนำชาร์จแบตลิเธียมในที่โล่ง ห่างทางหนีไฟ",
+      "source": "คำแนะนำความปลอดภัย London Fire Brigade: e-bikes & e-scooters"
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "มอเตอร์ไซค์ไฟฟ้า ชาร์จที่บ้าน เดือนละเท่าไหร่ เทียบน้ำมัน ค่าไฟจริงของ... EP.35",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#รถไฟฟ้า",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

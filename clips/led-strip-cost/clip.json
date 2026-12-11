@@ -1,0 +1,320 @@
+{
+  "id": "led-strip-cost",
+  "title": "ไฟเส้น LED แต่งห้อง เปิดทุกคืน ค่าไฟเท่าไหร่",
+  "style": "1. คำนวณให้ดู",
+  "series": "ค่าไฟจริงของ...",
+  "episode": 38,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "แต่งห้อง เปลืองไหม?",
+  "next": "อินเวอร์เตอร์ ติดตรงไหนดี?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "ไฟเส้น LED",
+      "sub": "แต่งห้อง เปลืองไหม?",
+      "narration": "ไฟเส้น แอลอีดี แต่งห้อง <short pause> เปิดทุกคืน <short pause> ค่าไฟเท่าไหร่",
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/led-strip-cost/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/led-strip-cost/audio/s1-1797004920885.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟเส้น แอลอีดี",
+          "start": 0,
+          "end": 1.01
+        },
+        {
+          "text": "แต่งห้อง",
+          "start": 1.01,
+          "end": 1.91
+        },
+        {
+          "text": "เปิดทุกคืน",
+          "start": 1.91,
+          "end": 3.28
+        },
+        {
+          "text": "ค่าไฟเท่าไหร่",
+          "start": 3.28,
+          "end": 4.49
+        }
+      ],
+      "duration": 4.84
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "ดูวัตต์ ต่อเมตร บนสเปก",
+      "photoQuery": "led strip light room",
+      "photoLabel": "ไฟเส้น LED",
+      "boardPhoto": true,
+      "narration": "ไฟแลบมาแล้วครับ <short pause> สเปกจะบอก วัตต์ต่อเมตร <short pause> สมมติ 5 เมตร รวม 24 วัตต์",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/led-strip-cost/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "src": "clips/led-strip-cost/ph-s2-8922413.jpg",
+      "credit": "Setupx3D / Pixabay https://pixabay.com/photos/interior-design-home-office-8922413/",
+      "aspect": 1.501,
+      "audio": "clips/led-strip-cost/audio/s2-1797004921790.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "สเปกจะบอก วัตต์ต่อเมตร",
+          "start": 1.52,
+          "end": 3.8
+        },
+        {
+          "text": "สมมติ 5",
+          "start": 3.8,
+          "end": 5.29
+        },
+        {
+          "text": "เมตร รวม",
+          "start": 5.29,
+          "end": 6.6
+        },
+        {
+          "text": "24 วัตต์",
+          "start": 6.6,
+          "end": 6.7
+        }
+      ],
+      "duration": 7.02
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "24 W × 6 ชม. × 30 = 4.32 หน่วย",
+        "4.32 × 4.13 ≈ 18 บาท"
+      ],
+      "narration": "เปิดวันละ 6 ชั่วโมง <short pause> เดือนนึง ราว 18 บาท",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/led-strip-cost/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/led-strip-cost/audio/s3-1797004922690.fix.mp3",
+      "cues": [
+        {
+          "text": "เปิดวันละ",
+          "start": 0,
+          "end": 0.92
+        },
+        {
+          "text": "6 ชั่วโมง",
+          "start": 0.92,
+          "end": 1.82
+        },
+        {
+          "text": "เดือนนึง ราว",
+          "start": 1.82,
+          "end": 3.07
+        },
+        {
+          "text": "18 บาท",
+          "start": 3.07,
+          "end": 3.77
+        }
+      ],
+      "duration": 4.12
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "ค่าไฟต่อเดือน เปิดวันละ 6 ชม.",
+      "unit": "บาท/เดือน",
+      "data": [
+        {
+          "label": "ไฟเส้น 5 ม. 24 W",
+          "value": 18,
+          "highlight": true
+        },
+        {
+          "label": "ไฟเส้นสว่างมาก 5 ม. 72 W",
+          "value": 54
+        },
+        {
+          "label": "ไฟประดับหลอดไส้ 100 ดวง 40 W",
+          "value": 30
+        }
+      ],
+      "narration": "รุ่นสว่างมาก วัตต์ต่อเมตรสูง <short pause> ค่าไฟก็ขึ้นตาม",
+      "source": "คำนวณ W × 180 ชม. × 4.13 บาท/หน่วย",
+      "pose": "point",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/led-strip-cost/bg-s4-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/led-strip-cost/audio/s4-1797004923575.mp3",
+      "cues": [
+        {
+          "text": "รุ่นสว่างมาก",
+          "start": 0,
+          "end": 0.92
+        },
+        {
+          "text": "วัตต์ต่อเมตรสูง",
+          "start": 0.92,
+          "end": 2.33
+        },
+        {
+          "text": "ค่าไฟก็ขึ้นตาม",
+          "start": 2.33,
+          "end": 3.79
+        }
+      ],
+      "duration": 4.14
+    },
+    {
+      "type": "list",
+      "title": "ติดให้ปลอดภัย",
+      "items": [
+        "ใช้อะแดปเตอร์ที่มากับชุด และมี มอก.",
+        "อย่าม้วนไฟเส้นกองไว้ตอนเปิด",
+        "ไม่แปะบนผ้า หรือของติดไฟง่าย"
+      ],
+      "narration": "ที่ต้องระวัง <short pause> อะแดปเตอร์ ใช้ของที่มากับชุด <short pause> อย่าเปิดทั้งม้วน <short pause> ความร้อนจะสะสม",
+      "pose": "idea",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/led-strip-cost/bg-s5-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/led-strip-cost/audio/s5-1797004924603.fix.mp3",
+      "cues": [
+        {
+          "text": "ที่ต้องระวัง",
+          "start": 0,
+          "end": 1.24
+        },
+        {
+          "text": "อะแดปเตอร์",
+          "start": 1.24,
+          "end": 2.38
+        },
+        {
+          "text": "ใช้ของที่มากับชุด",
+          "start": 2.38,
+          "end": 3.81
+        },
+        {
+          "text": "อย่าเปิดทั้งม้วน",
+          "start": 3.81,
+          "end": 5.46
+        },
+        {
+          "text": "ความร้อนจะสะสม",
+          "start": 5.46,
+          "end": 7.25
+        }
+      ],
+      "duration": 7.6
+    },
+    {
+      "type": "hook",
+      "big": "ห้องคุณ มีไฟเส้นมั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "ห้องคุณ ติดไฟเส้นมั้ยครับ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/led-strip-cost/bg-s6-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/led-strip-cost/audio/s6-1797004925373.fix.mp3",
+      "cues": [
+        {
+          "text": "ห้องคุณ",
+          "start": 0,
+          "end": 0.54
+        },
+        {
+          "text": "ติดไฟเส้นมั้ยครับ",
+          "start": 0.54,
+          "end": 2.09
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.09,
+          "end": 4.2
+        }
+      ],
+      "duration": 4.55
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: อินเวอร์เตอร์ ติดตรงไหนดี?",
+      "narration": "ตอนหน้า เรื่อง อินเวอร์เตอร์ <short pause> ติดตรงไหนดี <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/led-strip-cost/bg-s7-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "duration": 6.25,
+      "audio": "clips/led-strip-cost/audio/s7-1797004933744.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.28
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 1.28,
+          "end": 2.58
+        },
+        {
+          "text": "ติดตรงไหนดี",
+          "start": 2.58,
+          "end": 3.86
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.86,
+          "end": 5.9
+        }
+      ],
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ไฟเส้น LED 12/24 V ทั่วไป 4.8–14.4 W/เมตร ตามความหนาแน่น LED",
+      "source": "สเปกผู้ผลิต LED strip (เช่น SMD2835/5050)"
+    },
+    {
+      "claim": "24×6×30/1000=4.32; ×4.13=17.8; 72×180/1000=12.96×4.13=53.5; 40×180/1000=7.2×4.13=29.7",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "ผู้ผลิตแนะนำไม่จ่ายไฟขณะไฟเส้นยังม้วนอยู่บนรีล เพราะระบายความร้อนไม่ได้",
+      "source": "คู่มือติดตั้ง LED strip ของผู้ผลิต"
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "ไฟเส้น LED แต่งห้อง เปิดทุกคืน ค่าไฟเท่าไหร่ ค่าไฟจริงของ... EP.38",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ค่าไฟ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

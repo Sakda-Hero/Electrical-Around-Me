@@ -100,6 +100,20 @@ export const sceneSchema = z.discriminatedUnion('type', [
   z.object({type: z.literal('myth'), myth: z.string(), fact: z.string(), ...base}),
   // Numbered list, items appear one by one.
   z.object({type: z.literal('list'), title: z.string(), items: z.array(z.string()).min(1).max(5), ...base}),
+  // Data chart on the board: bars to compare items, or lines over time (src/cartoon/Chart.tsx).
+  z.object({
+    type: z.literal('chart'),
+    kind: z.enum(['bar', 'line']),
+    title: z.string(),
+    unit: z.string(),
+    data: z.array(z.object({label: z.string(), value: z.number(), highlight: z.boolean().optional(), note: z.string().optional()})).optional(),
+    x: z.array(z.string()).optional(),
+    series: z.array(z.object({name: z.string(), values: z.array(z.number()), dashed: z.boolean().optional()})).optional(),
+    decimals: z.number().optional(),
+    source: z.string().optional(),
+    peak: z.boolean().optional(),
+    ...base,
+  }),
   // Closing question that invites comments.
   z.object({type: z.literal('end'), question: z.string(), ...base}),
 ]);

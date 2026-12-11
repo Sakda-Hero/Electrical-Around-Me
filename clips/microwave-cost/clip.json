@@ -1,0 +1,380 @@
+{
+  "id": "microwave-cost",
+  "title": "ค่าไฟจริงของไมโครเวฟ อุ่นอาหารทุกวัน เดือนละกี่บาท",
+  "style": "1. คำนวณให้ดู",
+  "series": "ค่าไฟจริงของ...",
+  "episode": 24,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "ไมโครเวฟ ทำให้อาหารมีรังสี",
+  "next": "โวลต์ แอมป์ วัตต์ ต่างกันยังไง?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "ไมโครเวฟ กี่บาท?",
+      "sub": "อุ่นข้าวทุกวัน",
+      "narration": "ไมโครเวฟ อุ่นข้าวทุกวัน <short pause> เดือนนึง กินไฟกี่บาท",
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/microwave-cost/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/microwave-cost/audio/s1-1797004336673.mp3",
+      "cues": [
+        {
+          "text": "ไมโครเวฟ",
+          "start": 0,
+          "end": 1.23
+        },
+        {
+          "text": "อุ่นข้าวทุกวัน",
+          "start": 1.23,
+          "end": 1.83
+        },
+        {
+          "text": "เดือนนึง กินไฟกี่บาท",
+          "start": 1.83,
+          "end": 3.5
+        }
+      ],
+      "duration": 3.85
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "ป้ายหลังเครื่อง ~1,200 วัตต์",
+      "photoQuery": "microwave oven kitchen",
+      "photoLabel": "ไมโครเวฟ",
+      "boardPhoto": true,
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ป้ายหลังเครื่อง <short pause> บอกกำลังไฟ ราว 1,200 วัตต์",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/microwave-cost/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "src": "clips/microwave-cost/ph-s2-1940174.jpg",
+      "credit": "shadowfirearts / Pixabay https://pixabay.com/photos/kitchen-interior-design-room-home-1940174/",
+      "aspect": 1.501,
+      "audio": "clips/microwave-cost/audio/s2-1797004337699.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "ป้ายหลังเครื่อง",
+          "start": 1.52,
+          "end": 3.06
+        },
+        {
+          "text": "บอกกำลังไฟ ราว",
+          "start": 3.06,
+          "end": 4.79
+        },
+        {
+          "text": "1,200 วัตต์",
+          "start": 4.79,
+          "end": 6
+        }
+      ],
+      "duration": 6.35
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "1.2 kW × 5 นาที = 0.1 หน่วย/วัน"
+      ],
+      "narration": "สมมติ ใช้วันละ 5 นาที <short pause> ได้ 0.1 หน่วย ต่อวัน",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/microwave-cost/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/microwave-cost/audio/s3-1797004338587.fix.mp3",
+      "cues": [
+        {
+          "text": "สมมติ ใช้วันละ",
+          "start": 0,
+          "end": 1.41
+        },
+        {
+          "text": "5 นาที",
+          "start": 1.41,
+          "end": 2
+        },
+        {
+          "text": "ได้ 0.1 หน่วย",
+          "start": 2,
+          "end": 3.42
+        },
+        {
+          "text": "ต่อวัน",
+          "start": 3.42,
+          "end": 4.08
+        }
+      ],
+      "duration": 4.43
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "0.1 × 30 = 3 หน่วย/เดือน",
+        "3 × 4.13 ≈ 12 บาท"
+      ],
+      "narration": "เดือนนึง 3 หน่วย <short pause> ราว 12 บาท เท่านั้น",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/microwave-cost/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/microwave-cost/audio/s4-1797004339315.fix.mp3",
+      "cues": [
+        {
+          "text": "เดือนนึง",
+          "start": 0,
+          "end": 0.57
+        },
+        {
+          "text": "3 หน่วย",
+          "start": 0.57,
+          "end": 1.43
+        },
+        {
+          "text": "ราว 12 บาท",
+          "start": 1.43,
+          "end": 2.83
+        },
+        {
+          "text": "เท่านั้น",
+          "start": 2.83,
+          "end": 3.6
+        }
+      ],
+      "duration": 3.95
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "ค่าไฟต่อเดือน ถ้าใช้ทุกวัน",
+      "unit": "บาท/เดือน",
+      "data": [
+        {
+          "label": "ไมโครเวฟ 5 นาที",
+          "value": 12,
+          "highlight": true
+        },
+        {
+          "label": "กาต้มน้ำ 10 นาที",
+          "value": 41
+        },
+        {
+          "label": "เตาอบ 30 นาที",
+          "value": 124
+        }
+      ],
+      "narration": "เทียบกับ เตาอบไฟฟ้า <short pause> ไมโครเวฟ ถูกกว่าเยอะ <short pause> เพราะใช้แป๊บเดียว",
+      "source": "ค่าสมมติจากป้ายสเปก × 4.13 บาท/หน่วย",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/microwave-cost/bg-s5-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "duration": 6.47,
+      "audio": "clips/microwave-cost/audio/s5-1797004352274.fix.mp3",
+      "cues": [
+        {
+          "text": "เทียบกับ เตาอบไฟฟ้า",
+          "start": 0,
+          "end": 2.05
+        },
+        {
+          "text": "ไมโครเวฟ ถูกกว่าเยอะ",
+          "start": 2.05,
+          "end": 4.49
+        },
+        {
+          "text": "เพราะใช้แป๊บเดียว",
+          "start": 4.49,
+          "end": 6.12
+        }
+      ]
+    },
+    {
+      "type": "myth",
+      "myth": "ไมโครเวฟ ทำให้อาหารมีรังสี",
+      "fact": "คลื่นทำให้น้ำในอาหารร้อน ปิดเครื่องแล้วไม่มีคลื่นค้าง",
+      "narration": "อาหารจากไมโครเวฟ <short pause> ไม่มีรังสีค้างครับ <short pause> ปิดเครื่อง คลื่นก็หยุด",
+      "pose": "think",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/microwave-cost/bg-s6-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/microwave-cost/audio/s6-1797004341050.fix.mp3",
+      "cues": [
+        {
+          "text": "อาหารจากไมโครเวฟ",
+          "start": 0,
+          "end": 1.83
+        },
+        {
+          "text": "ไม่มีรังสีค้างครับ",
+          "start": 1.83,
+          "end": 3.78
+        },
+        {
+          "text": "ปิดเครื่อง คลื่นก็หยุด",
+          "start": 3.78,
+          "end": 5.45
+        }
+      ],
+      "duration": 5.8
+    },
+    {
+      "type": "list",
+      "title": "ใช้ให้ปลอดภัย",
+      "items": [
+        "ห้ามใส่ฟอยล์ ช้อนโลหะ",
+        "ใช้ภาชนะที่เขียนว่าเข้าไมโครเวฟได้"
+      ],
+      "narration": "ข้อควรระวัง <short pause> ห้ามใส่ฟอยล์ หรือช้อนโลหะ <short pause> อาจเกิดประกายไฟ",
+      "pose": "idea",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/microwave-cost/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/microwave-cost/audio/s7-1797004341971.mp3",
+      "cues": [
+        {
+          "text": "ข้อควรระวัง",
+          "start": 0,
+          "end": 1.17
+        },
+        {
+          "text": "ห้ามใส่ฟอยล์",
+          "start": 1.17,
+          "end": 2.18
+        },
+        {
+          "text": "หรือช้อนโลหะ",
+          "start": 2.18,
+          "end": 3.9
+        },
+        {
+          "text": "อาจเกิดประกายไฟ",
+          "start": 3.9,
+          "end": 4.94
+        }
+      ],
+      "duration": 5.29
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ ใช้ไมโครเวฟ ทุกวันมั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ ใช้ไมโครเวฟ ทุกวันมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/microwave-cost/bg-s8-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/microwave-cost/audio/s8-1797004342677.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ ใช้ไมโครเวฟ",
+          "start": 0,
+          "end": 1.66
+        },
+        {
+          "text": "ทุกวันมั้ย",
+          "start": 1.66,
+          "end": 2.65
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.65,
+          "end": 4.68
+        }
+      ],
+      "duration": 5.03
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: โวลต์ แอมป์ วัตต์ ต่างกันยังไง?",
+      "narration": "ตอนหน้า เรื่อง โวลต์ แอมป์ วัตต์ <short pause> ต่างกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/microwave-cost/bg-s9-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "duration": 6.11,
+      "audio": "clips/microwave-cost/audio/s9-1797004353298.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง โวลต์",
+          "start": 0,
+          "end": 1.98
+        },
+        {
+          "text": "แอมป์ วัตต์",
+          "start": 1.98,
+          "end": 2.53
+        },
+        {
+          "text": "ต่างกันยังไง",
+          "start": 2.53,
+          "end": 4.62
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.62,
+          "end": 5.76
+        }
+      ],
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ไมโครเวฟบ้านทั่วไปใช้ไฟ 1,000–1,500 W (กำลังเข้า) ดูจากป้ายหลังเครื่อง",
+      "source": "ป้ายสเปกผู้ผลิต"
+    },
+    {
+      "claim": "1.2 × 5/60 = 0.1; × 30 = 3; × 4.13 = 12.39",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "เตาอบ 2 kW × 0.5 ชม. × 30 × 4.13 = 123.9; กาต้มน้ำ 2 kW × 10 นาที × 30 × 4.13 = 41.3",
+      "source": "คำนวณ (ค่าสมมติ)"
+    },
+    {
+      "claim": "ไมโครเวฟไม่ทำให้อาหารมีกัมมันตรังสี คลื่นหยุดเมื่อปิดเครื่อง",
+      "source": "WHO: Electromagnetic fields & public health: microwave ovens"
+    },
+    {
+      "claim": "โลหะในไมโครเวฟอาจเกิดประกายไฟ",
+      "source": "คู่มือผู้ใช้ไมโครเวฟทั่วไป"
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "ค่าไฟจริงของไมโครเวฟ อุ่นอาหารทุกวัน เดือนละกี่บาท ค่าไฟจริงของ... EP.24",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ค่าไฟ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

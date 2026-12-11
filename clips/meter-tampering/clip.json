@@ -1,0 +1,303 @@
+{
+  "id": "meter-tampering",
+  "title": "จูนมิเตอร์ให้หมุนช้า คุ้มไหม เจออะไรบ้าง",
+  "style": "2. จริงหรือมั่ว",
+  "series": "จริงหรือมั่ว",
+  "episode": 3,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": true,
+  "teaser": "แค่ปรับมิเตอร์ ไม่ผิดอะไร",
+  "next": "โซลาร์กันย้อน ต้องแจ้งการไฟฟ้าไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "จูนมิเตอร์ ประหยัด?",
+      "sub": "จริงหรือมั่ว",
+      "narration": "มีคนรับ จูนมิเตอร์ <short pause> ให้ค่าไฟลดครึ่งนึง <short pause> คุ้มจริงไหม",
+      "pose": "curious",
+      "bgQuery": "id:5229752",
+      "bg": {
+        "src": "clips/meter-tampering/bg-s1-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      },
+      "audio": "clips/meter-tampering/audio/s1-1797004508285.mp3",
+      "cues": [
+        {
+          "text": "มีคนรับ จูนมิเตอร์",
+          "start": 0,
+          "end": 1.65
+        },
+        {
+          "text": "ให้ค่าไฟลดครึ่งนึง",
+          "start": 1.65,
+          "end": 3.53
+        },
+        {
+          "text": "คุ้มจริงไหม",
+          "start": 3.53,
+          "end": 4.63
+        }
+      ],
+      "duration": 4.98
+    },
+    {
+      "type": "myth",
+      "myth": "แค่ปรับมิเตอร์ ไม่ผิดอะไร",
+      "fact": "การทำให้มิเตอร์วัดไฟน้อยกว่าจริง เข้าข่ายลักกระแสไฟฟ้า ศาลฎีกาวินิจฉัยว่าไฟฟ้าเป็นทรัพย์",
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ศาลฎีกา ตัดสินว่า ไฟฟ้า เป็นทรัพย์ <short pause> แอบใช้ไม่จ่าย ก็คือลักทรัพย์",
+      "pose": "think",
+      "bgQuery": "id:5229752",
+      "bg": {
+        "src": "clips/meter-tampering/bg-s2-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      },
+      "audio": "clips/meter-tampering/audio/s2-1797004509250.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "ศาลฎีกา ตัดสินว่า",
+          "start": 1.52,
+          "end": 2.57
+        },
+        {
+          "text": "ไฟฟ้า เป็นทรัพย์",
+          "start": 2.57,
+          "end": 4.55
+        },
+        {
+          "text": "แอบใช้ไม่จ่าย",
+          "start": 4.55,
+          "end": 5.9
+        },
+        {
+          "text": "ก็คือลักทรัพย์",
+          "start": 5.9,
+          "end": 6.84
+        }
+      ],
+      "duration": 7.19
+    },
+    {
+      "type": "list",
+      "title": "ถ้าถูกตรวจพบ",
+      "items": [
+        "เสียค่าไฟย้อนหลัง + ค่าปรับ",
+        "ถูกดำเนินคดีอาญา",
+        "ถูกงดจ่ายไฟ"
+      ],
+      "narration": "ถ้าถูกตรวจพบ <short pause> ต้องจ่ายย้อนหลัง <short pause> ถูกดำเนินคดี <short pause> และถูกงดจ่ายไฟ",
+      "pose": "idea",
+      "bgQuery": "id:5229752",
+      "bg": {
+        "src": "clips/meter-tampering/bg-s3-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      },
+      "audio": "clips/meter-tampering/audio/s3-1797004510139.fix.mp3",
+      "cues": [
+        {
+          "text": "ถ้าถูกตรวจพบ",
+          "start": 0,
+          "end": 1.3
+        },
+        {
+          "text": "ต้องจ่ายย้อนหลัง",
+          "start": 1.3,
+          "end": 2.89
+        },
+        {
+          "text": "ถูกดำเนินคดี",
+          "start": 2.89,
+          "end": 4.55
+        },
+        {
+          "text": "และถูกงดจ่ายไฟ",
+          "start": 4.55,
+          "end": 6.19
+        }
+      ],
+      "duration": 6.54
+    },
+    {
+      "type": "list",
+      "title": "อันตรายที่มองไม่เห็น",
+      "items": [
+        "ช่างเถื่อน ไปยุ่งกับสายก่อนมิเตอร์",
+        "ไม่มีเบรกเกอร์ป้องกันช่วงนั้น"
+      ],
+      "narration": "ที่น่ากลัวกว่าคือ <short pause> สายช่วงก่อนมิเตอร์ ไม่มีอะไรตัดไฟ <short pause> ถ้าต่อหลวม ไฟไหม้ได้",
+      "pose": "idea",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/meter-tampering/bg-s4-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      },
+      "audio": "clips/meter-tampering/audio/s4-1797004511005.fix.mp3",
+      "cues": [
+        {
+          "text": "ที่น่ากลัวกว่าคือ",
+          "start": 0,
+          "end": 1.59
+        },
+        {
+          "text": "สายช่วงก่อนมิเตอร์",
+          "start": 1.59,
+          "end": 2.84
+        },
+        {
+          "text": "ไม่มีอะไรตัดไฟ",
+          "start": 2.84,
+          "end": 4.6
+        },
+        {
+          "text": "ถ้าต่อหลวม ไฟไหม้ได้",
+          "start": 4.6,
+          "end": 6.48
+        }
+      ],
+      "duration": 6.83
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "ทางที่ถูกกฎหมาย ลดค่าไฟได้จริง",
+      "unit": "บาท/เดือน (ตัวอย่าง)",
+      "data": [
+        {
+          "label": "ตั้งแอร์ 26°C + พัดลม",
+          "value": 150
+        },
+        {
+          "label": "เปลี่ยนหลอด LED",
+          "value": 80
+        },
+        {
+          "label": "ล้างฟิลเตอร์แอร์",
+          "value": 60
+        }
+      ],
+      "narration": "อยากลดค่าไฟ <short pause> ทำแบบถูกกฎหมาย ก็ลดได้ <short pause> แถมไม่มีความเสี่ยง",
+      "source": "ตัวเลขประมาณการตัวอย่าง ขึ้นกับการใช้งานจริง",
+      "pose": "point",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/meter-tampering/bg-s5-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      },
+      "audio": "clips/meter-tampering/audio/s5-1797004511884.mp3",
+      "cues": [
+        {
+          "text": "อยากลดค่าไฟ",
+          "start": 0,
+          "end": 1.28
+        },
+        {
+          "text": "ทำแบบถูกกฎหมาย ก็ลดได้",
+          "start": 1.28,
+          "end": 3.63
+        },
+        {
+          "text": "แถมไม่มีความเสี่ยง",
+          "start": 3.63,
+          "end": 5.09
+        }
+      ],
+      "duration": 5.44
+    },
+    {
+      "type": "hook",
+      "big": "เคยเจอคนมาเสนอจูนมั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "เคยเจอคนมาเสนอ จูนมิเตอร์มั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/meter-tampering/bg-s6-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      },
+      "audio": "clips/meter-tampering/audio/s6-1797004512644.fix.mp3",
+      "cues": [
+        {
+          "text": "เคยเจอคนมาเสนอ",
+          "start": 0,
+          "end": 1.36
+        },
+        {
+          "text": "จูนมิเตอร์มั้ย",
+          "start": 1.36,
+          "end": 2.63
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.63,
+          "end": 4.73
+        }
+      ],
+      "duration": 5.08
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: โซลาร์กันย้อน ต้องแจ้งการไฟฟ้าไหม?",
+      "narration": "ตอนหน้า เรื่อง โซลาร์กันย้อน <short pause> ต้องแจ้งการไฟฟ้าไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/meter-tampering/bg-s7-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      },
+      "audio": "clips/meter-tampering/audio/s7-1797004513505.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.21
+        },
+        {
+          "text": "โซลาร์กันย้อน",
+          "start": 1.21,
+          "end": 2.13
+        },
+        {
+          "text": "ต้องแจ้งการไฟฟ้าไหม",
+          "start": 2.13,
+          "end": 4.43
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.43,
+          "end": 6.31
+        }
+      ],
+      "duration": 6.66,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "คำพิพากษาศาลฎีกา 877/2501: กระแสไฟฟ้าเป็นทรัพย์ การลักใช้ไฟฟ้าเป็นความผิดฐานลักทรัพย์",
+      "source": "https://www.thailawonline.com/supreme-court-decisions/877-2501-theft-electricity-property-definition/"
+    },
+    {
+      "claim": "การจูนมิเตอร์เข้าข่ายลักทรัพย์ (ป.อาญา ม.334/335) ต้องชดใช้ค่าไฟและอาจถูกงดจ่ายไฟ",
+      "source": "https://legardy.com/free-qna/1115"
+    },
+    {
+      "claim": "สายก่อนมิเตอร์ (สายเมนจากหม้อแปลง) ไม่มีอุปกรณ์ป้องกันในบ้าน",
+      "source": "หลักการติดตั้งไฟฟ้า"
+    },
+    {
+      "claim": "ตัวเลขในกราฟเป็นค่าประมาณการตัวอย่าง (อิงคลิป fan-vs-ac, led-vs-fluorescent, ac-filter-dirty)",
+      "source": "คลิปในช่อง"
+    }
+  ],
+  "caption": "จูนมิเตอร์ให้หมุนช้า คุ้มไหม เจออะไรบ้าง จริงหรือมั่ว EP.3",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ไฟฟ้าปลอดภัย",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "id": "hotpot-cost",
+  "title": "หม้อชาบูไฟฟ้า กินกันมื้อนึง ค่าไฟกี่บาท",
+  "style": "1. คำนวณให้ดู",
+  "series": "ค่าไฟจริงของ...",
+  "episode": 36,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": true,
+  "teaser": "มื้อนึงกี่บาท?",
+  "next": "แผงโซลาร์มือสอง คุ้มไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "หม้อชาบูไฟฟ้า",
+      "sub": "มื้อนึงกี่บาท?",
+      "narration": "ตั้งหม้อชาบู กินกันที่บ้าน <short pause> มื้อนึง ค่าไฟกี่บาท",
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/hotpot-cost/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/hotpot-cost/audio/s1-1797004858860.mp3",
+      "cues": [
+        {
+          "text": "ตั้งหม้อชาบู",
+          "start": 0,
+          "end": 0.76
+        },
+        {
+          "text": "กินกันที่บ้าน",
+          "start": 0.76,
+          "end": 1.94
+        },
+        {
+          "text": "มื้อนึง ค่าไฟกี่บาท",
+          "start": 1.94,
+          "end": 3.53
+        }
+      ],
+      "duration": 3.88
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "หม้อสุกี้ ~1,500 วัตต์",
+      "photoQuery": "id:7464495",
+      "photoLabel": "หม้อชาบูไฟฟ้า",
+      "boardPhoto": true,
+      "narration": "ไฟแลบมาแล้วครับ <short pause> หม้อสุกี้ไฟฟ้า ส่วนใหญ่ <short pause> ราว 1,500 วัตต์",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/hotpot-cost/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "src": "clips/hotpot-cost/ph-s2-7464495.jpg",
+      "credit": "viarami / Pixabay https://pixabay.com/photos/hot-pot-soup-food-dish-shabu-shabu-7464495/",
+      "aspect": 1.499,
+      "audio": "clips/hotpot-cost/audio/s2-1797004859781.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.44
+        },
+        {
+          "text": "หม้อสุกี้ไฟฟ้า",
+          "start": 1.44,
+          "end": 3.62
+        },
+        {
+          "text": "ส่วนใหญ่",
+          "start": 3.62,
+          "end": 4.52
+        },
+        {
+          "text": "ราว 1,500 วัตต์",
+          "start": 4.52,
+          "end": 5.52
+        }
+      ],
+      "duration": 5.87
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "ต้มเดือด 15 นาที เต็มกำลัง ≈ 0.38 หน่วย",
+        "กินต่อ 45 นาที ตัดต่อ ~50% ≈ 0.56 หน่วย"
+      ],
+      "narration": "ช่วงต้มให้เดือด กินไฟเต็มที่ <short pause> พอเดือดแล้ว ตัวตัดความร้อน ตัดต่อเป็นช่วงๆ",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/hotpot-cost/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/hotpot-cost/audio/s3-1797004860768.fix.mp3",
+      "cues": [
+        {
+          "text": "ช่วงต้มให้เดือด",
+          "start": 0,
+          "end": 1.5
+        },
+        {
+          "text": "กินไฟเต็มที่",
+          "start": 1.5,
+          "end": 2.47
+        },
+        {
+          "text": "พอเดือดแล้ว",
+          "start": 2.47,
+          "end": 3.53
+        },
+        {
+          "text": "ตัวตัดความร้อน",
+          "start": 3.53,
+          "end": 4.72
+        },
+        {
+          "text": "ตัดต่อเป็นช่วงๆ",
+          "start": 4.72,
+          "end": 5.9
+        }
+      ],
+      "duration": 6.25
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "รวม ≈ 0.94 หน่วย",
+        "0.94 × 4.13 ≈ 4 บาท/มื้อ"
+      ],
+      "narration": "รวมทั้งมื้อ ไม่ถึง 1 หน่วย <short pause> ราว 4 บาทเท่านั้น",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/hotpot-cost/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/hotpot-cost/audio/s4-1797004861540.fix.mp3",
+      "cues": [
+        {
+          "text": "รวมทั้งมื้อ ไม่ถึง",
+          "start": 0,
+          "end": 0.88
+        },
+        {
+          "text": "1 หน่วย",
+          "start": 0.88,
+          "end": 1.87
+        },
+        {
+          "text": "ราว 4 บาทเท่านั้น",
+          "start": 1.87,
+          "end": 3.58
+        }
+      ],
+      "duration": 3.93
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "ค่าไฟต่อมื้อ 1 ชั่วโมง (ตัวอย่าง)",
+      "unit": "บาท/มื้อ",
+      "data": [
+        {
+          "label": "หม้อชาบู 1,500 W",
+          "value": 3.9,
+          "highlight": true
+        },
+        {
+          "label": "กระทะปิ้งย่าง 1,800 W",
+          "value": 5.6
+        },
+        {
+          "label": "เตาแม่เหล็ก 2,000 W",
+          "value": 6
+        }
+      ],
+      "narration": "เทียบกับ กระทะปิ้งย่าง <short pause> ก็ใกล้ๆ กัน <short pause> ค่าไฟไม่ใช่ปัญหาครับ",
+      "source": "ค่าสมมติ: ปิ้งย่าง 1.8 kW เฉลี่ยทำงาน 75%; เตาแม่เหล็ก 2 kW เฉลี่ย 73%",
+      "decimals": 1,
+      "pose": "point",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/hotpot-cost/bg-s5-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/hotpot-cost/audio/s5-1797004862452.fix.mp3",
+      "cues": [
+        {
+          "text": "เทียบกับ กระทะปิ้งย่าง",
+          "start": 0,
+          "end": 2.24
+        },
+        {
+          "text": "ก็ใกล้ๆ กัน",
+          "start": 2.24,
+          "end": 3.44
+        },
+        {
+          "text": "ค่าไฟไม่ใช่ปัญหาครับ",
+          "start": 3.44,
+          "end": 5.3
+        }
+      ],
+      "duration": 5.65
+    },
+    {
+      "type": "list",
+      "title": "สำคัญกว่าค่าไฟ",
+      "items": [
+        "เสียบตรงเต้ารับผนัง",
+        "ไม่ใช้ปลั๊กพ่วงร่วมกับหม้ออีกใบ",
+        "เก็บสายให้พ้นน้ำซุป และทางเดิน"
+      ],
+      "narration": "ที่สำคัญกว่า <short pause> เสียบตรงผนัง <short pause> อย่าพ่วงหม้อสองใบ <short pause> และเก็บสาย ให้พ้นทางเดิน",
+      "pose": "idea",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/hotpot-cost/bg-s6-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/hotpot-cost/audio/s6-1797004863597.mp3",
+      "cues": [
+        {
+          "text": "ที่สำคัญกว่า",
+          "start": 0,
+          "end": 1.22
+        },
+        {
+          "text": "เสียบตรงผนัง",
+          "start": 1.22,
+          "end": 2.78
+        },
+        {
+          "text": "อย่าพ่วงหม้อสองใบ",
+          "start": 2.78,
+          "end": 4.56
+        },
+        {
+          "text": "และเก็บสาย",
+          "start": 4.56,
+          "end": 5.03
+        },
+        {
+          "text": "ให้พ้นทางเดิน",
+          "start": 5.03,
+          "end": 6.58
+        }
+      ],
+      "duration": 6.93
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ ชอบชาบู หรือหมูกระทะ?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ ชอบชาบู <short pause> หรือหมูกระทะ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/hotpot-cost/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/hotpot-cost/audio/s7-1797004864537.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ ชอบชาบู",
+          "start": 0,
+          "end": 1.53
+        },
+        {
+          "text": "หรือหมูกระทะ",
+          "start": 1.53,
+          "end": 2.82
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.82,
+          "end": 4.61
+        }
+      ],
+      "duration": 4.96
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: แผงโซลาร์มือสอง คุ้มไหม?",
+      "narration": "ตอนหน้า เรื่อง แผงโซลาร์มือสอง <short pause> คุ้มไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/hotpot-cost/bg-s8-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/hotpot-cost/audio/s8-1797004865393.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.78
+        },
+        {
+          "text": "แผงโซลาร์มือสอง",
+          "start": 0.78,
+          "end": 2.4
+        },
+        {
+          "text": "คุ้มไหม",
+          "start": 2.4,
+          "end": 3.66
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.66,
+          "end": 5.45
+        }
+      ],
+      "duration": 5.8,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "หม้อสุกี้/ชาบูไฟฟ้าทั่วไป 1,300–1,800 W",
+      "source": "สเปกผู้ผลิต"
+    },
+    {
+      "claim": "1.5×0.25=0.375; 1.5×0.75×0.5=0.5625; รวม 0.9375; ×4.13=3.87",
+      "source": "คำนวณ (สมมติ duty 50%)"
+    },
+    {
+      "claim": "ปิ้งย่าง 1.8×1×0.75=1.35×4.13=5.58; เตาแม่เหล็ก 2×0.73=1.46×4.13=6.03",
+      "source": "คำนวณ (ค่าสมมติ)"
+    },
+    {
+      "claim": "เครื่องใช้ไฟฟ้าให้ความร้อนกำลังสูงควรเสียบเต้ารับผนังโดยตรง ไม่ใช้ปลั๊กพ่วงรวมกันจนเกินพิกัด",
+      "source": "คำแนะนำความปลอดภัย กฟภ./กฟน."
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "หม้อชาบูไฟฟ้า กินกันมื้อนึง ค่าไฟกี่บาท ค่าไฟจริงของ... EP.36",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ค่าไฟ",
+    "#ไฟฟ้าปลอดภัย",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

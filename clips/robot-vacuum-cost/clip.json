@@ -1,0 +1,341 @@
+{
+  "id": "robot-vacuum-cost",
+  "title": "หุ่นยนต์ดูดฝุ่น ชาร์จทุกวัน ค่าไฟเดือนละเท่าไหร่",
+  "style": "1. คำนวณให้ดู",
+  "series": "ค่าไฟจริงของ...",
+  "episode": 26,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "ชาร์จทุกวัน",
+  "next": "ไฟบ้าน 220 หรือ 230 โวลต์?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "หุ่นดูดฝุ่น กี่บาท?",
+      "sub": "ชาร์จทุกวัน",
+      "narration": "หุ่นยนต์ดูดฝุ่น <short pause> วิ่งทุกวัน <short pause> ค่าไฟเดือนละเท่าไหร่",
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/robot-vacuum-cost/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/robot-vacuum-cost/audio/s1-1797004476292.mp3",
+      "cues": [
+        {
+          "text": "หุ่นยนต์ดูดฝุ่น",
+          "start": 0,
+          "end": 1.14
+        },
+        {
+          "text": "วิ่งทุกวัน",
+          "start": 1.14,
+          "end": 2.41
+        },
+        {
+          "text": "ค่าไฟเดือนละเท่าไหร่",
+          "start": 2.41,
+          "end": 3.86
+        }
+      ],
+      "duration": 4.21
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "แบต ~70 วัตต์ชั่วโมง",
+      "photoQuery": "robot vacuum cleaner",
+      "photoLabel": "หุ่นยนต์ดูดฝุ่น",
+      "boardPhoto": true,
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ดูที่แบตเตอรี่ <short pause> รุ่นทั่วไป ราว 70 วัตต์ชั่วโมง",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/robot-vacuum-cost/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "src": "clips/robot-vacuum-cost/ph-s2-3786243.jpg",
+      "credit": "NickyPe / Pixabay https://pixabay.com/photos/robot-vacuum-cleaner-robot-machine-3786243/",
+      "aspect": 1.501,
+      "audio": "clips/robot-vacuum-cost/audio/s2-1797004477232.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.49
+        },
+        {
+          "text": "ดูที่แบตเตอรี่",
+          "start": 1.49,
+          "end": 3.12
+        },
+        {
+          "text": "รุ่นทั่วไป ราว",
+          "start": 3.12,
+          "end": 4.51
+        },
+        {
+          "text": "70 วัตต์ชั่วโมง",
+          "start": 4.51,
+          "end": 5.78
+        }
+      ],
+      "duration": 6.13
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "ชาร์จเต็ม ≈ 0.08 หน่วย",
+        "รวมที่เสียตอนชาร์จ"
+      ],
+      "narration": "ชาร์จเต็มหนึ่งครั้ง <short pause> รวมที่เสียไป <short pause> ราว 0.08 หน่วย",
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/robot-vacuum-cost/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/robot-vacuum-cost/audio/s3-1797004478161.mp3",
+      "cues": [
+        {
+          "text": "ชาร์จเต็มหนึ่งครั้ง",
+          "start": 0,
+          "end": 1.4
+        },
+        {
+          "text": "รวมที่เสียไป",
+          "start": 1.4,
+          "end": 2.91
+        },
+        {
+          "text": "ราว 0.08 หน่วย",
+          "start": 2.91,
+          "end": 5.02
+        }
+      ],
+      "duration": 5.37
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "0.08 × 30 = 2.4 หน่วย",
+        "2.4 × 4.13 ≈ 10 บาท"
+      ],
+      "narration": "ชาร์จทุกวัน เดือนนึง 2.4 หน่วย <short pause> ราว 10 บาท",
+      "pose": "point",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/robot-vacuum-cost/bg-s4-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/robot-vacuum-cost/audio/s4-1797004478915.fix.mp3",
+      "cues": [
+        {
+          "text": "ชาร์จทุกวัน เดือนนึง",
+          "start": 0,
+          "end": 1.66
+        },
+        {
+          "text": "2.4 หน่วย",
+          "start": 1.66,
+          "end": 2.71
+        },
+        {
+          "text": "ราว 10 บาท",
+          "start": 2.71,
+          "end": 3.96
+        }
+      ],
+      "duration": 4.31
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "ค่าไฟดูดฝุ่นทั้งเดือน (ทุกวัน)",
+      "unit": "บาท/เดือน",
+      "data": [
+        {
+          "label": "หุ่นยนต์ดูดฝุ่น",
+          "value": 10,
+          "highlight": true
+        },
+        {
+          "label": "เครื่องดูดฝุ่น 1,400 W 15 นาที",
+          "value": 43
+        }
+      ],
+      "narration": "เทียบกับ เครื่องดูดฝุ่นแบบลาก <short pause> วันละ 15 นาที <short pause> ราว 43 บาท",
+      "source": "ค่าสมมติจากสเปก × 4.13 บาท/หน่วย",
+      "pose": "point",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/robot-vacuum-cost/bg-s5-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/robot-vacuum-cost/audio/s5-1797004479852.mp3",
+      "cues": [
+        {
+          "text": "เทียบกับ",
+          "start": 0,
+          "end": 0.4
+        },
+        {
+          "text": "เครื่องดูดฝุ่นแบบลาก",
+          "start": 0.4,
+          "end": 1.88
+        },
+        {
+          "text": "วันละ 15 นาที",
+          "start": 1.88,
+          "end": 3.64
+        },
+        {
+          "text": "ราว 43 บาท",
+          "start": 3.64,
+          "end": 5.18
+        }
+      ],
+      "duration": 5.53
+    },
+    {
+      "type": "list",
+      "title": "ยืดอายุแบต",
+      "items": [
+        "ทำความสะอาดแปรง ไส้กรอง",
+        "ตั้งแท่นชาร์จ ในที่ไม่ร้อน"
+      ],
+      "narration": "ช่วยยืดอายุแบต <short pause> ล้างแปรง กับไส้กรอง <short pause> และอย่าตั้งแท่นชาร์จ ในที่ร้อน",
+      "pose": "idea",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/robot-vacuum-cost/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/robot-vacuum-cost/audio/s6-1797004480706.fix.mp3",
+      "cues": [
+        {
+          "text": "ช่วยยืดอายุแบต",
+          "start": 0,
+          "end": 1.45
+        },
+        {
+          "text": "ล้างแปรง กับไส้กรอง",
+          "start": 1.45,
+          "end": 3.52
+        },
+        {
+          "text": "และอย่าตั้งแท่นชาร์จ",
+          "start": 3.52,
+          "end": 5.36
+        },
+        {
+          "text": "ในที่ร้อน",
+          "start": 5.36,
+          "end": 6.05
+        }
+      ],
+      "duration": 6.4
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ มีหุ่นดูดฝุ่นมั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "บ้านคุณ มีหุ่นดูดฝุ่นมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/robot-vacuum-cost/bg-s7-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/robot-vacuum-cost/audio/s7-1797004481422.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ",
+          "start": 0,
+          "end": 1.17
+        },
+        {
+          "text": "มีหุ่นดูดฝุ่นมั้ย",
+          "start": 1.17,
+          "end": 2.05
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.05,
+          "end": 3.84
+        }
+      ],
+      "duration": 4.19
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: ไฟบ้าน 220 หรือ 230 โวลต์?",
+      "narration": "ตอนหน้า เรื่อง ไฟบ้าน 220 หรือ 230 โวลต์ <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/robot-vacuum-cost/bg-s8-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/robot-vacuum-cost/audio/s8-1797004482253.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง ไฟบ้าน",
+          "start": 0,
+          "end": 1.48
+        },
+        {
+          "text": "220",
+          "start": 1.48,
+          "end": 2.43
+        },
+        {
+          "text": "หรือ 230 โวลต์",
+          "start": 2.43,
+          "end": 4.57
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.57,
+          "end": 6.48
+        }
+      ],
+      "duration": 6.83,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "แบตหุ่นยนต์ดูดฝุ่นทั่วไป 14.4 V × 2.6–5.2 Ah ≈ 37–75 Wh",
+      "source": "สเปกผู้ผลิต"
+    },
+    {
+      "claim": "70 Wh / ประสิทธิภาพชาร์จ ~0.85 ≈ 0.082 kWh",
+      "source": "ค่าประมาณ"
+    },
+    {
+      "claim": "0.08 × 30 = 2.4; × 4.13 = 9.9",
+      "source": "คำนวณ"
+    },
+    {
+      "claim": "เครื่องดูดฝุ่น 1.4 kW × 0.25 ชม. × 30 × 4.13 = 43.4",
+      "source": "คำนวณ (ค่าสมมติ)"
+    },
+    {
+      "claim": "ความร้อนทำให้แบตลิเธียมเสื่อมเร็ว",
+      "source": "Battery University BU-808"
+    },
+    {
+      "claim": "ค่าไฟเฉลี่ยงวด ม.ค.–เม.ย. 2570 ราว 4.13 บาท/หน่วย รวม VAT (ครัวเรือน 3.86 บาท + VAT 7%)",
+      "source": "https://www.sanook.com/money/962203/"
+    }
+  ],
+  "caption": "หุ่นยนต์ดูดฝุ่น ชาร์จทุกวัน ค่าไฟเดือนละเท่าไหร่ ค่าไฟจริงของ... EP.26",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ค่าไฟ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "id": "fridge-temp-setting",
+  "title": "ตู้เย็นควรตั้งกี่องศา เย็นพอ ไม่เปลืองไฟ",
+  "style": "3. อธิบายด้วยภาพ",
+  "series": "ประหยัดไฟ",
+  "episode": 5,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "ยิ่งเย็นจัด อาหารยิ่งปลอดภัย",
+  "next": "ชาร์จรถไฟฟ้า เสียบปลั๊กบ้าน ปลอดภัยไหม?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "ตู้เย็นตั้งกี่องศา?",
+      "sub": "เย็นพอ ไม่เปลือง",
+      "narration": "ตู้เย็นบ้านคุณ <short pause> ตั้งไว้ระดับไหน <short pause> เย็นสุดเลยรึเปล่า",
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/fridge-temp-setting/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/fridge-temp-setting/audio/s1-1797005240491.mp3",
+      "cues": [
+        {
+          "text": "ตู้เย็นบ้านคุณ",
+          "start": 0,
+          "end": 1.27
+        },
+        {
+          "text": "ตั้งไว้ระดับไหน",
+          "start": 1.27,
+          "end": 2.92
+        },
+        {
+          "text": "เย็นสุดเลยรึเปล่า",
+          "start": 2.92,
+          "end": 4.46
+        }
+      ],
+      "duration": 4.81
+    },
+    {
+      "type": "list",
+      "title": "ตัวเลขที่แนะนำ",
+      "items": [
+        "ช่องธรรมดา ไม่เกิน 4°C",
+        "ช่องแช่แข็ง −18°C"
+      ],
+      "narration": "ไฟแลบมาแล้วครับ <short pause> องค์การอาหารและยาสหรัฐ แนะนำ <short pause> ช่องธรรมดา ไม่เกิน 4 องศา <short pause> ช่องฟรีซ ลบ 18",
+      "pose": "idea",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/fridge-temp-setting/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/fridge-temp-setting/audio/s2-1797005241585.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.41
+        },
+        {
+          "text": "องค์การอาหารและยาสหรัฐ",
+          "start": 1.41,
+          "end": 3.31
+        },
+        {
+          "text": "แนะนำ",
+          "start": 3.31,
+          "end": 4.14
+        },
+        {
+          "text": "ช่องธรรมดา ไม่เกิน",
+          "start": 4.14,
+          "end": 6.79
+        },
+        {
+          "text": "4 องศา",
+          "start": 6.79,
+          "end": 7.78
+        },
+        {
+          "text": "ช่องฟรีซ ลบ",
+          "start": 7.78,
+          "end": 8.43
+        },
+        {
+          "text": "18",
+          "start": 8.43,
+          "end": 8.81
+        }
+      ],
+      "duration": 9.16
+    },
+    {
+      "type": "myth",
+      "myth": "ยิ่งเย็นจัด อาหารยิ่งปลอดภัย",
+      "fact": "เย็นกว่าที่แนะนำมาก ไม่ได้ช่วยเพิ่ม แต่คอมเพรสเซอร์ทำงานนานขึ้น ผักอาจแข็ง",
+      "narration": "ตั้งเย็นจัด เกินที่แนะนำ <short pause> ไม่ได้ช่วยมาก <short pause> แต่เครื่อง ทำงานนานขึ้น",
+      "pose": "think",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/fridge-temp-setting/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "audio": "clips/fridge-temp-setting/audio/s3-1797005242452.mp3",
+      "cues": [
+        {
+          "text": "ตั้งเย็นจัด",
+          "start": 0,
+          "end": 0.67
+        },
+        {
+          "text": "เกินที่แนะนำ",
+          "start": 0.67,
+          "end": 1.83
+        },
+        {
+          "text": "ไม่ได้ช่วยมาก",
+          "start": 1.83,
+          "end": 3.19
+        },
+        {
+          "text": "แต่เครื่อง",
+          "start": 3.19,
+          "end": 4.86
+        },
+        {
+          "text": "ทำงานนานขึ้น",
+          "start": 4.86,
+          "end": 4.96
+        }
+      ],
+      "duration": 5.27
+    },
+    {
+      "type": "media",
+      "need": "ภาพตัวอย่างประกอบ (Pixabay) ถ้ามีภาพจริงของคุณให้ใช้แทน",
+      "real": false,
+      "caption": "ช่องธรรมดา ไม่เกิน 4°C",
+      "photoQuery": "id:3475996",
+      "photoLabel": "เทอร์โมมิเตอร์ในตู้เย็น",
+      "boardPhoto": true,
+      "narration": "ปุ่มหมุนเลข 1 ถึง 7 <short pause> ไม่ได้บอกองศา <short pause> วางเทอร์โมมิเตอร์ วัดดูดีกว่า",
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/fridge-temp-setting/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "src": "clips/fridge-temp-setting/ph-s4-3475996.jpg",
+      "credit": "difisher / Pixabay https://pixabay.com/photos/fridge-fridge-door-refrigerator-3475996/",
+      "aspect": 1.499,
+      "audio": "clips/fridge-temp-setting/audio/s4-1797005243367.fix.mp3",
+      "cues": [
+        {
+          "text": "ปุ่มหมุนเลข",
+          "start": 0,
+          "end": 1.31
+        },
+        {
+          "text": "1 ถึง 7",
+          "start": 1.31,
+          "end": 1.82
+        },
+        {
+          "text": "ไม่ได้บอกองศา",
+          "start": 1.82,
+          "end": 3.72
+        },
+        {
+          "text": "วางเทอร์โมมิเตอร์",
+          "start": 3.72,
+          "end": 5.2
+        },
+        {
+          "text": "วัดดูดีกว่า",
+          "start": 5.2,
+          "end": 6
+        }
+      ],
+      "duration": 6.35
+    },
+    {
+      "type": "list",
+      "title": "ปรับยังไง",
+      "items": [
+        "วางเทอร์โมมิเตอร์ ชั้นกลาง ทิ้งไว้ข้ามคืน",
+        "สูงกว่า 4°C ค่อยหมุนเย็นขึ้นทีละขั้น"
+      ],
+      "narration": "วางไว้ชั้นกลาง ข้ามคืน <short pause> ถ้าเกิน 4 องศา <short pause> ค่อยหมุนเย็นขึ้น ทีละขั้น",
+      "pose": "idea",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/fridge-temp-setting/bg-s5-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/fridge-temp-setting/audio/s5-1797005244324.mp3",
+      "cues": [
+        {
+          "text": "วางไว้ชั้นกลาง ข้ามคืน",
+          "start": 0,
+          "end": 1.9
+        },
+        {
+          "text": "ถ้าเกิน 4 องศา",
+          "start": 1.9,
+          "end": 3.68
+        },
+        {
+          "text": "ค่อยหมุนเย็นขึ้น",
+          "start": 3.68,
+          "end": 5.1
+        },
+        {
+          "text": "ทีละขั้น",
+          "start": 5.1,
+          "end": 5.57
+        }
+      ],
+      "duration": 5.92
+    },
+    {
+      "type": "hook",
+      "big": "ตู้เย็นบ้านคุณ ตั้งเบอร์อะไร?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "ตู้เย็นบ้านคุณ ตั้งไว้เบอร์อะไร <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/fridge-temp-setting/bg-s6-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "audio": "clips/fridge-temp-setting/audio/s6-1797005245093.fix.mp3",
+      "cues": [
+        {
+          "text": "ตู้เย็นบ้านคุณ",
+          "start": 0,
+          "end": 1.09
+        },
+        {
+          "text": "ตั้งไว้เบอร์อะไร",
+          "start": 1.09,
+          "end": 2.53
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.53,
+          "end": 4.63
+        }
+      ],
+      "duration": 4.98
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: ชาร์จรถไฟฟ้า เสียบปลั๊กบ้าน ปลอดภัยไหม?",
+      "narration": "ตอนหน้า เรื่อง ชาร์จรถไฟฟ้า เสียบปลั๊กบ้าน <short pause> ปลอดภัยไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/fridge-temp-setting/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "duration": 7.38,
+      "audio": "clips/fridge-temp-setting/audio/s7-1797005252058.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.21
+        },
+        {
+          "text": "ชาร์จรถไฟฟ้า",
+          "start": 1.21,
+          "end": 2.2
+        },
+        {
+          "text": "เสียบปลั๊กบ้าน",
+          "start": 2.2,
+          "end": 3.85
+        },
+        {
+          "text": "ปลอดภัยไหม",
+          "start": 3.85,
+          "end": 4.97
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.97,
+          "end": 7.03
+        }
+      ],
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ตู้เย็นควรอยู่ที่ ≤40°F (4°C) และช่องแช่แข็ง 0°F (−18°C)",
+      "source": "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+    },
+    {
+      "claim": "ปุ่มปรับแบบตัวเลขเป็นระดับ ไม่ใช่องศา ควรวัดด้วยเทอร์โมมิเตอร์",
+      "source": "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+    },
+    {
+      "claim": "ตั้งอุณหภูมิต่ำกว่าที่จำเป็นทำให้คอมเพรสเซอร์ทำงานนานขึ้นและใช้ไฟมากขึ้น",
+      "source": "https://www.energy.gov/energysaver/refrigerators"
+    }
+  ],
+  "caption": "ตู้เย็นควรตั้งกี่องศา เย็นพอ ไม่เปลืองไฟ ประหยัดไฟ EP.5",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ประหยัดไฟ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}

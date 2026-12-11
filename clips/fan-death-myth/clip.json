@@ -1,0 +1,311 @@
+{
+  "id": "fan-death-myth",
+  "title": "เปิดพัดลมนอน ปิดห้องสนิท ตายได้ จริงไหม",
+  "style": "2. จริงหรือมั่ว",
+  "series": "จริงหรือมั่ว",
+  "episode": 7,
+  "template": "cartoon",
+  "host": "changfai",
+  "safetyNote": false,
+  "teaser": "พัดลมดูดอากาศหมด ห้องขาดออกซิเจน",
+  "next": "เต้ารับนอกบ้าน IP คืออะไร?",
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "พัดลม + ห้องปิด",
+      "sub": "ตายได้จริง?",
+      "narration": "มีคนเชื่อว่า เปิดพัดลมนอน ในห้องปิดสนิท <short pause> ตายได้ <short pause> จริงหรือมั่ว",
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/fan-death-myth/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/fan-death-myth/audio/s1-1797005451652.mp3",
+      "cues": [
+        {
+          "text": "มีคนเชื่อว่า",
+          "start": 0,
+          "end": 0.89
+        },
+        {
+          "text": "เปิดพัดลมนอน",
+          "start": 0.89,
+          "end": 2.14
+        },
+        {
+          "text": "ในห้องปิดสนิท",
+          "start": 2.14,
+          "end": 2.82
+        },
+        {
+          "text": "ตายได้",
+          "start": 2.82,
+          "end": 3.92
+        },
+        {
+          "text": "จริงหรือมั่ว",
+          "start": 3.92,
+          "end": 4.94
+        }
+      ],
+      "duration": 5.29
+    },
+    {
+      "type": "myth",
+      "myth": "พัดลมดูดอากาศหมด ห้องขาดออกซิเจน",
+      "fact": "พัดลมแค่ทำให้อากาศเคลื่อนที่ ไม่ได้ทำลายออกซิเจน ไม่มีหลักฐานว่าทำให้เสียชีวิต",
+      "narration": "ไฟแลบมาแล้วครับ <short pause> มั่วครับ <short pause> พัดลม แค่ทำให้ลมเคลื่อนที่ <short pause> ไม่ได้ ดูดออกซิเจนหายไปไหน",
+      "pose": "think",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/fan-death-myth/bg-s2-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/fan-death-myth/audio/s2-1797005452662.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.3
+        },
+        {
+          "text": "มั่วครับ",
+          "start": 1.3,
+          "end": 2.31
+        },
+        {
+          "text": "พัดลม",
+          "start": 2.31,
+          "end": 2.75
+        },
+        {
+          "text": "แค่ทำให้ลมเคลื่อนที่",
+          "start": 2.75,
+          "end": 4.66
+        },
+        {
+          "text": "ไม่ได้",
+          "start": 4.66,
+          "end": 5.45
+        },
+        {
+          "text": "ดูดออกซิเจนหายไปไหน",
+          "start": 5.45,
+          "end": 6.89
+        }
+      ],
+      "duration": 7.24
+    },
+    {
+      "type": "list",
+      "title": "แต่ระวังเรื่องนี้",
+      "items": [
+        "อากาศร้อนจัดมาก พัดลมเป่าลมร้อน ช่วยได้น้อย",
+        "ผู้สูงอายุ เด็ก เสี่ยงโรคลมร้อน"
+      ],
+      "narration": "แต่มีเรื่องจริง ที่ต้องระวัง <short pause> วันที่ร้อนจัดมาก <short pause> พัดลม เป่าแต่ลมร้อน <short pause> ช่วยได้น้อย",
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/fan-death-myth/bg-s3-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "audio": "clips/fan-death-myth/audio/s3-1797005453626.mp3",
+      "cues": [
+        {
+          "text": "แต่มีเรื่องจริง",
+          "start": 0,
+          "end": 0.94
+        },
+        {
+          "text": "ที่ต้องระวัง",
+          "start": 0.94,
+          "end": 1.77
+        },
+        {
+          "text": "วันที่ร้อนจัดมาก",
+          "start": 1.77,
+          "end": 3.44
+        },
+        {
+          "text": "พัดลม เป่าแต่ลมร้อน",
+          "start": 3.44,
+          "end": 5.44
+        },
+        {
+          "text": "ช่วยได้น้อย",
+          "start": 5.44,
+          "end": 6.55
+        }
+      ],
+      "duration": 6.9
+    },
+    {
+      "type": "list",
+      "title": "วันร้อนจัด ทำแบบนี้",
+      "items": [
+        "เปิดหน้าต่าง ให้อากาศถ่ายเท",
+        "ดื่มน้ำ เช็ดตัว",
+        "อยู่ห้องแอร์ บางช่วง"
+      ],
+      "narration": "วันร้อนจัด <short pause> ดื่มน้ำ เช็ดตัว <short pause> เปิดให้อากาศถ่ายเท <short pause> หรือเข้าห้องแอร์ บางช่วง",
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/fan-death-myth/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/fan-death-myth/audio/s4-1797005454465.mp3",
+      "cues": [
+        {
+          "text": "วันร้อนจัด",
+          "start": 0,
+          "end": 1.05
+        },
+        {
+          "text": "ดื่มน้ำ เช็ดตัว",
+          "start": 1.05,
+          "end": 1.99
+        },
+        {
+          "text": "เปิดให้อากาศถ่ายเท",
+          "start": 1.99,
+          "end": 4.49
+        },
+        {
+          "text": "หรือเข้าห้องแอร์",
+          "start": 4.49,
+          "end": 6.18
+        },
+        {
+          "text": "บางช่วง",
+          "start": 6.18,
+          "end": 6.28
+        }
+      ],
+      "duration": 6.59
+    },
+    {
+      "type": "list",
+      "title": "ใช้พัดลมให้ปลอดภัย",
+      "items": [
+        "ไม่เป่าใส่หน้าเด็กเล็กตรงๆ ทั้งคืน",
+        "ตั้งเวลาปิด",
+        "ทำความสะอาดฝุ่น"
+      ],
+      "narration": "และใช้พัดลม <short pause> ตั้งเวลาปิด <short pause> ทำความสะอาดฝุ่น ตามรอบ",
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/fan-death-myth/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "audio": "clips/fan-death-myth/audio/s5-1797005455171.fix.mp3",
+      "cues": [
+        {
+          "text": "และใช้พัดลม",
+          "start": 0,
+          "end": 1.31
+        },
+        {
+          "text": "ตั้งเวลาปิด",
+          "start": 1.31,
+          "end": 2.71
+        },
+        {
+          "text": "ทำความสะอาดฝุ่น ตามรอบ",
+          "start": 2.71,
+          "end": 4.82
+        }
+      ],
+      "duration": 5.17
+    },
+    {
+      "type": "hook",
+      "big": "ที่บ้านคุณ เคยได้ยินความเชื่อนี้มั้ย?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "narration": "ที่บ้านคุณ เคยได้ยินความเชื่อนี้มั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/fan-death-myth/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/fan-death-myth/audio/s6-1797005455943.mp3",
+      "cues": [
+        {
+          "text": "ที่บ้านคุณ",
+          "start": 0,
+          "end": 0.48
+        },
+        {
+          "text": "เคยได้ยินความเชื่อนี้มั้ย",
+          "start": 0.48,
+          "end": 2.5
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.5,
+          "end": 4.3
+        }
+      ],
+      "duration": 4.65
+    },
+    {
+      "type": "end",
+      "question": "ตอนหน้า: เต้ารับนอกบ้าน IP คืออะไร?",
+      "narration": "ตอนหน้า เรื่อง เต้ารับนอกบ้าน <short pause> ไอพี คืออะไร <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/fan-death-myth/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "audio": "clips/fan-death-myth/audio/s7-1797005456812.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.24
+        },
+        {
+          "text": "เต้ารับนอกบ้าน",
+          "start": 1.24,
+          "end": 2.32
+        },
+        {
+          "text": "ไอพี คืออะไร",
+          "start": 2.32,
+          "end": 4.02
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.02,
+          "end": 5.95
+        }
+      ],
+      "duration": 6.3,
+      "tail": true
+    }
+  ],
+  "factChecks": [
+    {
+      "claim": "ความเชื่อ \"fan death\" ไม่มีหลักฐานทางวิทยาศาสตร์ว่าพัดลมในห้องปิดทำให้เสียชีวิต",
+      "source": "Korea Consumer Agency ภายหลังถอนคำเตือน; บทความวิชาการ/ข่าว (Wikipedia: Fan death สรุปแหล่ง)"
+    },
+    {
+      "claim": "เมื่ออากาศร้อนมาก พัดลมไม่ป้องกันโรคจากความร้อน",
+      "source": "https://www.cdc.gov/heat-health/"
+    },
+    {
+      "claim": "คำแนะนำป้องกันโรคลมร้อน: ดื่มน้ำ อยู่ในที่เย็น เฝ้าระวังเด็กและผู้สูงอายุ",
+      "source": "กรมควบคุมโรค กระทรวงสาธารณสุข"
+    }
+  ],
+  "caption": "เปิดพัดลมนอน ปิดห้องสนิท ตายได้ จริงไหม จริงหรือมั่ว EP.7",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ความรู้ไฟฟ้า"
+  ]
+}
