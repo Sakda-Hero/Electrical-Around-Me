@@ -56,7 +56,11 @@ Every script is written in his voice, whatever the engine. The engine direction 
 - Botnoi phrase-by-phrase: very clear numbers but the voice resets every few words, which is what sounds "read".
 - SEER is spoken ซีเออร์ (ซีร์ came out as "ซี").
 
-## Azure Speech (th-TH-NiwatNeural), set up 11 Dec 2026
+## Standard voice (owner's choice, 11 Dec 2026)
+Botnoi "Alan" (`--engine botnoi --narrator 7`), phrase by phrase with the pacing gaps, then `voicecheck`. The owner
+listened to Azure Niwat and Gemini comparisons and found them less natural; keep those only as fallbacks.
+
+## Azure Speech (th-TH-NiwatNeural, fallback), set up 11 Dec 2026
 - Key: network secret on the cloud environment (header Ocp-Apim-Subscription-Key for southeastasia.tts.speech.microsoft.com),
   so run `NODE_USE_ENV_PROXY=1 npx tsx scripts/tts.ts <id> --engine azure` (Node's fetch only uses the proxy with that flag).
 - One request per scene. Measured on Niwat: `<break>` and inner `<prosody>` add ~1 s pauses of their own, so pauses are
