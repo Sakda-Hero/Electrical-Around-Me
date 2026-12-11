@@ -20,7 +20,41 @@
       "bg": {
         "src": "clips/solar-quote-checklist/bg-s1-3196481.jpg",
         "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
-      }
+      },
+      "audio": "clips/solar-quote-checklist/audio/s1-1796994212468.fix.mp3",
+      "cues": [
+        {
+          "text": "ใบเสนอราคาโซลาร์",
+          "start": 0,
+          "end": 0.65
+        },
+        {
+          "text": "2",
+          "start": 0.65,
+          "end": 2.04
+        },
+        {
+          "text": "ใบ",
+          "start": 2.04,
+          "end": 2.88
+        },
+        {
+          "text": "ราคาต่างกันเป็นหมื่น",
+          "start": 2.88,
+          "end": 4.13
+        },
+        {
+          "text": "ดู 5 อย่างนี้",
+          "start": 4.13,
+          "end": 5.25
+        },
+        {
+          "text": "ก่อนเซ็น",
+          "start": 5.25,
+          "end": 6
+        }
+      ],
+      "duration": 6.35
     },
     {
       "type": "media",
@@ -41,7 +75,26 @@
       "photo": {
         "src": "clips/solar-quote-checklist/ph-s2-1594962.jpg",
         "credit": "andibreit / Pixabay https://pixabay.com/photos/opinion-poll-opinion-polling-survey-1594962/"
-      }
+      },
+      "audio": "clips/solar-quote-checklist/audio/s2-1796994213356.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "ข้อหนึ่ง ขนาดแผงรวม",
+          "start": 1.52,
+          "end": 3.37
+        },
+        {
+          "text": "กี่กิโลวัตต์",
+          "start": 3.37,
+          "end": 4.15
+        }
+      ],
+      "duration": 4.5
     },
     {
       "type": "media",
@@ -62,7 +115,26 @@
       "photo": {
         "src": "clips/solar-quote-checklist/ph-s3-427512.jpg",
         "credit": "jarmoluk / Pixabay https://pixabay.com/photos/control-writing-work-clerk-form-427512/"
-      }
+      },
+      "audio": "clips/solar-quote-checklist/audio/s3-1796994214251.mp3",
+      "cues": [
+        {
+          "text": "ข้อสอง ยี่ห้อ รุ่น",
+          "start": 0,
+          "end": 0.98
+        },
+        {
+          "text": "และจำนวนแผง",
+          "start": 0.98,
+          "end": 2.26
+        },
+        {
+          "text": "ต้องเขียนชัด",
+          "start": 2.26,
+          "end": 3.26
+        }
+      ],
+      "duration": 3.61
     },
     {
       "type": "list",
@@ -70,13 +142,37 @@
       "items": [
         "ประกันแผง / กำลังไฟ / อินเวอร์เตอร์"
       ],
-      "narration": "ข้อสาม ประกันแผง ประกันกำลังไฟ และประกัน อินเวอร์เตอร์",
+      "narration": "ข้อสาม ประกันแผง ประกันกำลังไฟ <short pause> และประกัน อินเวอร์เตอร์",
       "pose": "pointUp",
       "bgQuery": "id:3196481",
       "bg": {
         "src": "clips/solar-quote-checklist/bg-s4-3196481.jpg",
         "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
-      }
+      },
+      "duration": 5.29,
+      "audio": "clips/solar-quote-checklist/audio/s4-1796994229305.fix.mp3",
+      "cues": [
+        {
+          "text": "ข้อสาม ประกันแผง",
+          "start": 0,
+          "end": 1.32
+        },
+        {
+          "text": "ประกันกำลังไฟ",
+          "start": 1.32,
+          "end": 3.02
+        },
+        {
+          "text": "และประกัน",
+          "start": 3.02,
+          "end": 3.74
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 3.74,
+          "end": 4.94
+        }
+      ]
     },
     {
       "type": "list",
@@ -90,7 +186,26 @@
       "bg": {
         "src": "clips/solar-quote-checklist/bg-s5-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "audio": "clips/solar-quote-checklist/audio/s5-1796994215974.mp3",
+      "cues": [
+        {
+          "text": "ข้อสี่",
+          "start": 0,
+          "end": 0.41
+        },
+        {
+          "text": "ประกันงานติดตั้ง",
+          "start": 0.41,
+          "end": 1.18
+        },
+        {
+          "text": "และรั่วซึม",
+          "start": 1.18,
+          "end": 2.16
+        }
+      ],
+      "duration": 2.51
     },
     {
       "type": "list",
@@ -98,13 +213,32 @@
       "items": [
         "รวมงานขออนุญาต/ขายไฟ"
       ],
-      "narration": "ข้อห้า รวมงานเอกสาร ขออนุญาต และขายไฟ หรือยัง",
+      "narration": "ข้อห้า รวมงานเอกสาร <short pause> ขออนุญาต และขายไฟ หรือยัง",
       "pose": "warn",
       "bgQuery": "id:5392384",
       "bg": {
         "src": "clips/solar-quote-checklist/bg-s6-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "duration": 4.77,
+      "audio": "clips/solar-quote-checklist/audio/s6-1796994230496.mp3",
+      "cues": [
+        {
+          "text": "ข้อห้า รวมงานเอกสาร",
+          "start": 0,
+          "end": 2.07
+        },
+        {
+          "text": "ขออนุญาต และขายไฟ",
+          "start": 2.07,
+          "end": 4.34
+        },
+        {
+          "text": "หรือยัง",
+          "start": 4.34,
+          "end": 4.44
+        }
+      ]
     },
     {
       "type": "list",
@@ -118,7 +252,36 @@
       "bg": {
         "src": "clips/solar-quote-checklist/bg-s7-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "audio": "clips/solar-quote-checklist/audio/s7-1796994217801.fix.mp3",
+      "cues": [
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 0,
+          "end": 0.54
+        },
+        {
+          "text": "อยู่ในรายชื่อ",
+          "start": 0.54,
+          "end": 1.66
+        },
+        {
+          "text": "ที่การไฟฟ้ารับรองมั้ย",
+          "start": 1.66,
+          "end": 3.32
+        },
+        {
+          "text": "ถ้าไม่อยู่",
+          "start": 3.32,
+          "end": 4.34
+        },
+        {
+          "text": "อาจขายไฟคืนไม่ได้",
+          "start": 4.34,
+          "end": 5.62
+        }
+      ],
+      "duration": 5.97
     },
     {
       "type": "myth",
@@ -130,7 +293,36 @@
       "bg": {
         "src": "clips/solar-quote-checklist/bg-s8-2672839.jpg",
         "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
-      }
+      },
+      "audio": "clips/solar-quote-checklist/audio/s8-1796994218779.mp3",
+      "cues": [
+        {
+          "text": "ใบไหนถูกกว่ามาก",
+          "start": 0,
+          "end": 1.44
+        },
+        {
+          "text": "ลองไล่ดูว่า ขาดข้อไหน",
+          "start": 1.44,
+          "end": 3.73
+        },
+        {
+          "text": "ถูกกว่า",
+          "start": 3.73,
+          "end": 4.19
+        },
+        {
+          "text": "ไม่ได้แปลว่าคุ้มกว่า",
+          "start": 4.19,
+          "end": 6.09
+        },
+        {
+          "text": "เสมอไป",
+          "start": 6.09,
+          "end": 6.48
+        }
+      ],
+      "duration": 6.83
     },
     {
       "type": "hook",
@@ -142,7 +334,21 @@
       "bg": {
         "src": "clips/solar-quote-checklist/bg-s9-2672839.jpg",
         "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
-      }
+      },
+      "audio": "clips/solar-quote-checklist/audio/s9-1796994219538.fix.mp3",
+      "cues": [
+        {
+          "text": "ใครกำลังเทียบใบเสนอราคาอยู่",
+          "start": 0,
+          "end": 2.5
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ได้ครับ",
+          "start": 2.5,
+          "end": 4.75
+        }
+      ],
+      "duration": 5.1
     },
     {
       "type": "end",
@@ -153,7 +359,32 @@
       "bg": {
         "src": "clips/solar-quote-checklist/bg-s10-2672839.jpg",
         "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
-      }
+      },
+      "duration": 5.53,
+      "audio": "clips/solar-quote-checklist/audio/s10-1796994231427.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.01
+        },
+        {
+          "text": "มิเตอร์หมุนกลับได้",
+          "start": 1.01,
+          "end": 3.08
+        },
+        {
+          "text": "จริงไหม",
+          "start": 3.08,
+          "end": 3.78
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.78,
+          "end": 5.18
+        }
+      ],
+      "tail": true
     }
   ],
   "factChecks": [

@@ -18,7 +18,36 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s1-6900977.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s1-1796994554531.fix.mp3",
+      "cues": [
+        {
+          "text": "เครื่องทำน้ำอุ่น",
+          "start": 0,
+          "end": 1.34
+        },
+        {
+          "text": "3,500 วัตต์",
+          "start": 1.34,
+          "end": 2.59
+        },
+        {
+          "text": "สมมติ อาบวันละ",
+          "start": 2.59,
+          "end": 4.23
+        },
+        {
+          "text": "4 ครั้ง",
+          "start": 4.23,
+          "end": 4.95
+        },
+        {
+          "text": "เดือนนึงจ่ายเท่าไหร่",
+          "start": 4.95,
+          "end": 6.5
+        }
+      ],
+      "duration": 6.85
     },
     {
       "type": "media",
@@ -39,7 +68,26 @@
       "photo": {
         "src": "clips/water-heater-cost/ph-s2-1502736.jpg",
         "credit": "955169 / Pixabay https://pixabay.com/photos/shower-shower-head-water-waterdrop-1502736/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s2-1796994555387.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.5
+        },
+        {
+          "text": "ตัวเลขนี้อยู่บน",
+          "start": 1.5,
+          "end": 2.93
+        },
+        {
+          "text": "ป้ายข้างเครื่อง",
+          "start": 2.93,
+          "end": 4.01
+        }
+      ],
+      "duration": 4.36
     },
     {
       "type": "media",
@@ -60,7 +108,21 @@
       "photo": {
         "src": "clips/water-heater-cost/ph-s3-1502736.jpg",
         "credit": "955169 / Pixabay https://pixabay.com/photos/shower-shower-head-water-waterdrop-1502736/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s3-1796994556113.mp3",
+      "cues": [
+        {
+          "text": "ยิ่งหมุนไปทางร้อนสุด",
+          "start": 0,
+          "end": 2.03
+        },
+        {
+          "text": "ยิ่งกินไฟเต็มกำลัง",
+          "start": 2.03,
+          "end": 2.74
+        }
+      ],
+      "duration": 3.09
     },
     {
       "type": "calc",
@@ -74,7 +136,31 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s4-6900977.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s4-1796994557081.fix.mp3",
+      "cues": [
+        {
+          "text": "3.5 กิโลวัตต์",
+          "start": 0,
+          "end": 1.36
+        },
+        {
+          "text": "อาบครั้งละ",
+          "start": 1.36,
+          "end": 2.25
+        },
+        {
+          "text": "10 นาที",
+          "start": 2.25,
+          "end": 3.03
+        },
+        {
+          "text": "ได้ 0.58 หน่วยต่อครั้ง",
+          "start": 3.03,
+          "end": 5.38
+        }
+      ],
+      "duration": 5.73
     },
     {
       "type": "calc",
@@ -87,7 +173,31 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s5-6900977.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s5-1796994557948.fix.mp3",
+      "cues": [
+        {
+          "text": "วันละ 4 ครั้ง",
+          "start": 0,
+          "end": 0.67
+        },
+        {
+          "text": "ราว 2.3 หน่วย",
+          "start": 0.67,
+          "end": 2.96
+        },
+        {
+          "text": "30 วัน",
+          "start": 2.96,
+          "end": 3.9
+        },
+        {
+          "text": "ประมาณ 70 หน่วย",
+          "start": 3.9,
+          "end": 5.5
+        }
+      ],
+      "duration": 5.85
     },
     {
       "type": "counter",
@@ -101,7 +211,26 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s6-6900977.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s6-1796994558843.fix.mp3",
+      "cues": [
+        {
+          "text": "คูณ 4.13 บาท",
+          "start": 0,
+          "end": 1.92
+        },
+        {
+          "text": "ตกเดือนละ ราว",
+          "start": 1.92,
+          "end": 3.81
+        },
+        {
+          "text": "289 บาท",
+          "start": 3.81,
+          "end": 4.87
+        }
+      ],
+      "duration": 5.22
     },
     {
       "type": "list",
@@ -116,7 +245,31 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s7-6900977.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s7-1796994559676.mp3",
+      "cues": [
+        {
+          "text": "อยากจ่ายน้อยลง",
+          "start": 0,
+          "end": 1.26
+        },
+        {
+          "text": "หมุนแค่พออุ่น",
+          "start": 1.26,
+          "end": 2.69
+        },
+        {
+          "text": "อาบให้สั้นลง",
+          "start": 2.69,
+          "end": 4.7
+        },
+        {
+          "text": "2 ถึง 3 นาที",
+          "start": 4.7,
+          "end": 5.11
+        }
+      ],
+      "duration": 5.46
     },
     {
       "type": "media",
@@ -136,7 +289,31 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s8-6900982.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s8-1796994560542.mp3",
+      "cues": [
+        {
+          "text": "และใช้",
+          "start": 0,
+          "end": 0.65
+        },
+        {
+          "text": "ฝักบัวประหยัดน้ำ",
+          "start": 0.65,
+          "end": 1.84
+        },
+        {
+          "text": "น้ำร้อนที่ต้องทำ",
+          "start": 1.84,
+          "end": 2.74
+        },
+        {
+          "text": "ก็น้อยลง",
+          "start": 2.74,
+          "end": 3.91
+        }
+      ],
+      "duration": 4.26
     },
     {
       "type": "media",
@@ -150,7 +327,21 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s9-6900982.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s9-1796994561320.fix.mp3",
+      "cues": [
+        {
+          "text": "ตัวที่ผมใช้",
+          "start": 0,
+          "end": 0.38
+        },
+        {
+          "text": "อยู่ในตะกร้าครับ",
+          "start": 0.38,
+          "end": 2.06
+        }
+      ],
+      "duration": 2.41
     },
     {
       "narration": "เรื่องที่สำคัญกว่าค่าไฟ <short pause> ต้องมีทั้ง สายดิน และ เครื่องตัดไฟรั่ว",
@@ -162,7 +353,26 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s10-6900982.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s10-1796994562248.mp3",
+      "cues": [
+        {
+          "text": "เรื่องที่สำคัญกว่าค่าไฟ",
+          "start": 0,
+          "end": 1.91
+        },
+        {
+          "text": "ต้องมีทั้ง สายดิน และ",
+          "start": 1.91,
+          "end": 3.68
+        },
+        {
+          "text": "เครื่องตัดไฟรั่ว",
+          "start": 3.68,
+          "end": 4.42
+        }
+      ],
+      "duration": 4.77
     },
     {
       "type": "myth",
@@ -174,7 +384,16 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s11-6900982.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s11-1796994563027.mp3",
+      "cues": [
+        {
+          "text": "ให้ช่างไฟติดตั้งเท่านั้น",
+          "start": 0,
+          "end": 1.63
+        }
+      ],
+      "duration": 1.98
     },
     {
       "type": "hook",
@@ -186,18 +405,62 @@
       "bg": {
         "src": "clips/water-heater-cost/bg-s12-6900982.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
-      }
+      },
+      "audio": "clips/water-heater-cost/audio/s12-1796994563936.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ เปิดร้อนสุด",
+          "start": 0,
+          "end": 1.56
+        },
+        {
+          "text": "หรือแค่อุ่น",
+          "start": 1.56,
+          "end": 2.65
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.65,
+          "end": 4.7
+        }
+      ],
+      "duration": 5.05
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ชาร์จรถไฟฟ้าที่บ้าน ถูกกว่าน้ำมันจริงไหม?",
-      "narration": "ตอนหน้า เรื่อง ชาร์จรถไฟฟ้าที่บ้าน ถูกกว่าน้ำมันจริงไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "narration": "ตอนหน้า เรื่อง ชาร์จรถไฟฟ้าที่บ้าน <short pause> ถูกกว่าน้ำมันจริงไหม <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "id:6900982",
       "bg": {
         "src": "clips/water-heater-cost/bg-s13-6900982.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
-      }
+      },
+      "duration": 7.05,
+      "audio": "clips/water-heater-cost/audio/s13-1796994577405.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.07
+        },
+        {
+          "text": "ชาร์จรถไฟฟ้าที่บ้าน",
+          "start": 1.07,
+          "end": 2.61
+        },
+        {
+          "text": "ถูกกว่าน้ำมันจริงไหม",
+          "start": 2.61,
+          "end": 4.81
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.81,
+          "end": 6.7
+        }
+      ],
+      "tail": true
     }
   ],
   "factChecks": [

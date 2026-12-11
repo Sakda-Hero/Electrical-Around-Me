@@ -20,7 +20,36 @@
       "bg": {
         "src": "clips/solar-inverter-replace/bg-s1-21669.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
-      }
+      },
+      "audio": "clips/solar-inverter-replace/audio/s1-1796994115542.fix.mp3",
+      "cues": [
+        {
+          "text": "แผงอยู่ได้",
+          "start": 0,
+          "end": 1.14
+        },
+        {
+          "text": "25 ปี",
+          "start": 1.14,
+          "end": 1.47
+        },
+        {
+          "text": "แต่ อินเวอร์เตอร์",
+          "start": 1.47,
+          "end": 3.79
+        },
+        {
+          "text": "อาจต้องเปลี่ยน",
+          "start": 3.79,
+          "end": 5.44
+        },
+        {
+          "text": "ก่อนนั้น",
+          "start": 5.44,
+          "end": 5.54
+        }
+      ],
+      "duration": 5.87
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> อินเวอร์เตอร์ มีชิ้นส่วน อิเล็กทรอนิกส์เยอะ",
@@ -32,7 +61,31 @@
       "bg": {
         "src": "clips/solar-inverter-replace/bg-s2-21669.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
-      }
+      },
+      "duration": 5.29,
+      "audio": "clips/solar-inverter-replace/audio/s2-1796994134699.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.68
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 1.68,
+          "end": 2.55
+        },
+        {
+          "text": "มีชิ้นส่วน",
+          "start": 2.55,
+          "end": 4.06
+        },
+        {
+          "text": "อิเล็กทรอนิกส์เยอะ",
+          "start": 4.06,
+          "end": 4.94
+        }
+      ]
     },
     {
       "type": "myth",
@@ -44,7 +97,26 @@
       "bg": {
         "src": "clips/solar-inverter-replace/bg-s3-21669.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
-      }
+      },
+      "audio": "clips/solar-inverter-replace/audio/s3-1796994117472.mp3",
+      "cues": [
+        {
+          "text": "อายุใช้งานทั่วไป ราว",
+          "start": 0,
+          "end": 1.79
+        },
+        {
+          "text": "10 ถึง 15 ปี",
+          "start": 1.79,
+          "end": 2.96
+        },
+        {
+          "text": "สั้นกว่าแผง",
+          "start": 2.96,
+          "end": 4.27
+        }
+      ],
+      "duration": 4.62
     },
     {
       "type": "media",
@@ -65,7 +137,21 @@
       "photo": {
         "src": "clips/solar-inverter-replace/ph-s4-1035177.jpg",
         "credit": "tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/"
-      }
+      },
+      "audio": "clips/solar-inverter-replace/audio/s4-1796994118160.mp3",
+      "cues": [
+        {
+          "text": "สิ่งที่ทำให้อายุสั้น",
+          "start": 0,
+          "end": 1.35
+        },
+        {
+          "text": "คือความร้อน",
+          "start": 1.35,
+          "end": 2.28
+        }
+      ],
+      "duration": 2.63
     },
     {
       "type": "media",
@@ -86,7 +172,31 @@
       "photo": {
         "src": "clips/solar-inverter-replace/ph-s5-2138992.jpg",
         "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
-      }
+      },
+      "audio": "clips/solar-inverter-replace/audio/s5-1796994119088.fix.mp3",
+      "cues": [
+        {
+          "text": "อย่าติดกลางแดด",
+          "start": 0,
+          "end": 1.38
+        },
+        {
+          "text": "หรือในห้องอับ",
+          "start": 1.38,
+          "end": 2.75
+        },
+        {
+          "text": "ให้มีที่ว่างรอบเครื่อง",
+          "start": 2.75,
+          "end": 4.19
+        },
+        {
+          "text": "ระบายลม",
+          "start": 4.19,
+          "end": 5.3
+        }
+      ],
+      "duration": 5.65
     },
     {
       "type": "list",
@@ -100,7 +210,21 @@
       "bg": {
         "src": "clips/solar-inverter-replace/bg-s6-7857576.jpg",
         "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
-      }
+      },
+      "audio": "clips/solar-inverter-replace/audio/s6-1796994119768.fix.mp3",
+      "cues": [
+        {
+          "text": "สัญญาณเตือน",
+          "start": 0,
+          "end": 1.28
+        },
+        {
+          "text": "ขึ้นรหัสเตือนบ่อย",
+          "start": 1.28,
+          "end": 2.76
+        }
+      ],
+      "duration": 3.11
     },
     {
       "type": "list",
@@ -115,7 +239,31 @@
       "bg": {
         "src": "clips/solar-inverter-replace/bg-s7-7857576.jpg",
         "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
-      }
+      },
+      "audio": "clips/solar-inverter-replace/audio/s7-1796994120618.fix.mp3",
+      "cues": [
+        {
+          "text": "ดับเองตอนเที่ยง",
+          "start": 0,
+          "end": 0.65
+        },
+        {
+          "text": "ที่ร้อนจัด",
+          "start": 0.65,
+          "end": 2.18
+        },
+        {
+          "text": "หรือยอดผลิตตก",
+          "start": 2.18,
+          "end": 3.47
+        },
+        {
+          "text": "ทั้งที่แดดดี",
+          "start": 3.47,
+          "end": 4.54
+        }
+      ],
+      "duration": 4.89
     },
     {
       "type": "list",
@@ -129,7 +277,26 @@
       "bg": {
         "src": "clips/solar-inverter-replace/bg-s8-7857576.jpg",
         "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
-      }
+      },
+      "duration": 4.33,
+      "audio": "clips/solar-inverter-replace/audio/s8-1796994135745.fix.mp3",
+      "cues": [
+        {
+          "text": "เตรียมเงินไว้ส่วนนึง",
+          "start": 0,
+          "end": 1.87
+        },
+        {
+          "text": "สำหรับเปลี่ยน",
+          "start": 1.87,
+          "end": 2.74
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 2.74,
+          "end": 3.98
+        }
+      ]
     },
     {
       "type": "list",
@@ -143,7 +310,21 @@
       "bg": {
         "src": "clips/solar-inverter-replace/bg-s9-6816102.jpg",
         "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
-      }
+      },
+      "duration": 4.09,
+      "audio": "clips/solar-inverter-replace/audio/s9-1796994136616.fix.mp3",
+      "cues": [
+        {
+          "text": "และให้ช่างที่ติดตั้งตรวจ",
+          "start": 0,
+          "end": 2.11
+        },
+        {
+          "text": "ไม่เปิดเครื่องเอง",
+          "start": 2.11,
+          "end": 3.74
+        }
+      ]
     },
     {
       "type": "hook",
@@ -155,7 +336,26 @@
       "bg": {
         "src": "clips/solar-inverter-replace/bg-s10-6816102.jpg",
         "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
-      }
+      },
+      "audio": "clips/solar-inverter-replace/audio/s10-1796994122951.fix.mp3",
+      "cues": [
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 0,
+          "end": 1.18
+        },
+        {
+          "text": "บ้านคุณ ติดตรงไหน",
+          "start": 1.18,
+          "end": 2.77
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.77,
+          "end": 4.9
+        }
+      ],
+      "duration": 5.25
     },
     {
       "type": "end",
@@ -166,7 +366,32 @@
       "bg": {
         "src": "clips/solar-inverter-replace/bg-s11-6816102.jpg",
         "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
-      }
+      },
+      "audio": "clips/solar-inverter-replace/audio/s11-1796994123785.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.79
+        },
+        {
+          "text": "แผงโซลาร์",
+          "start": 0.79,
+          "end": 1.57
+        },
+        {
+          "text": "ทนลูกเห็บมั้ย",
+          "start": 1.57,
+          "end": 2.9
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 2.9,
+          "end": 4.82
+        }
+      ],
+      "duration": 5.17,
+      "tail": true
     }
   ],
   "factChecks": [

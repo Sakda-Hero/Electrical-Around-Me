@@ -20,7 +20,26 @@
       "bg": {
         "src": "clips/lightning-storm/bg-s1-455124.jpg",
         "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
-      }
+      },
+      "audio": "clips/lightning-storm/audio/s1-1796993766152.mp3",
+      "cues": [
+        {
+          "text": "ฟ้าร้องครืนๆ",
+          "start": 0,
+          "end": 1.41
+        },
+        {
+          "text": "ต้องถอดปลั๊กทีวีมั้ย",
+          "start": 1.41,
+          "end": 3.23
+        },
+        {
+          "text": "แล้วอะไร ห้ามทำ",
+          "start": 3.23,
+          "end": 4.63
+        }
+      ],
+      "duration": 4.98
     },
     {
       "type": "list",
@@ -34,7 +53,31 @@
       "bg": {
         "src": "clips/lightning-storm/bg-s2-455124.jpg",
         "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
-      }
+      },
+      "audio": "clips/lightning-storm/audio/s2-1796993767075.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "ถอดได้ ดีกว่า",
+          "start": 1.52,
+          "end": 3.24
+        },
+        {
+          "text": "ทีวี คอมพิวเตอร์",
+          "start": 3.24,
+          "end": 4.37
+        },
+        {
+          "text": "เราเตอร์",
+          "start": 4.37,
+          "end": 5.28
+        }
+      ],
+      "duration": 5.63
     },
     {
       "type": "list",
@@ -42,13 +85,32 @@
       "items": [
         "ถอดสายเสาอากาศ / สายแลน"
       ],
-      "narration": "ถอดทั้งปลั๊กไฟ และสายเสาอากาศ หรือสายแลน ถ้าทำได้",
+      "narration": "ถอดทั้งปลั๊กไฟ และสายเสาอากาศ <short pause> หรือสายแลน ถ้าทำได้",
       "pose": "pointUp",
       "bgQuery": "id:455124",
       "bg": {
         "src": "clips/lightning-storm/bg-s3-455124.jpg",
         "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
-      }
+      },
+      "duration": 4.6,
+      "audio": "clips/lightning-storm/audio/s3-1796993784994.mp3",
+      "cues": [
+        {
+          "text": "ถอดทั้งปลั๊กไฟ",
+          "start": 0,
+          "end": 0.69
+        },
+        {
+          "text": "และสายเสาอากาศ",
+          "start": 0.69,
+          "end": 2.35
+        },
+        {
+          "text": "หรือสายแลน ถ้าทำได้",
+          "start": 2.35,
+          "end": 4.25
+        }
+      ]
     },
     {
       "narration": "แต่ถ้าฟ้าผ่าแรงแล้ว <short pause> ไม่ต้องรีบวิ่งไปถอด",
@@ -60,19 +122,52 @@
       "bg": {
         "src": "clips/lightning-storm/bg-s4-455124.jpg",
         "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
-      }
+      },
+      "audio": "clips/lightning-storm/audio/s4-1796993768873.mp3",
+      "cues": [
+        {
+          "text": "แต่ถ้าฟ้าผ่าแรงแล้ว",
+          "start": 0,
+          "end": 1.63
+        },
+        {
+          "text": "ไม่ต้องรีบวิ่งไปถอด",
+          "start": 1.63,
+          "end": 3.17
+        }
+      ],
+      "duration": 3.52
     },
     {
       "type": "myth",
       "myth": "ฟ้าผ่าแรง รีบวิ่งไปถอดปลั๊ก",
       "fact": "พายุแรงแล้ว อยู่ห่างปลั๊กจนพายุผ่าน",
-      "narration": "อยู่ห่างจากปลั๊ก และเครื่องใช้ไฟฟ้า จนกว่าพายุจะผ่าน",
+      "narration": "อยู่ห่างจากปลั๊ก และเครื่องใช้ไฟฟ้า <short pause> จนกว่าพายุจะผ่าน",
       "pose": "warn",
       "bgQuery": "id:5680429",
       "bg": {
         "src": "clips/lightning-storm/bg-s5-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "duration": 4.84,
+      "audio": "clips/lightning-storm/audio/s5-1796993785896.mp3",
+      "cues": [
+        {
+          "text": "อยู่ห่างจากปลั๊ก",
+          "start": 0,
+          "end": 1.23
+        },
+        {
+          "text": "และเครื่องใช้ไฟฟ้า",
+          "start": 1.23,
+          "end": 2.6
+        },
+        {
+          "text": "จนกว่าพายุจะผ่าน",
+          "start": 2.6,
+          "end": 4.49
+        }
+      ]
     },
     {
       "type": "list",
@@ -80,13 +175,37 @@
       "items": [
         "อาบน้ำ / ล้างจาน"
       ],
-      "narration": "ข้อสาม ที่คนชอบทำ <short pause> อาบน้ำ หรือคุยโทรศัพท์บ้านแบบมีสาย ตอนฟ้าผ่า",
+      "narration": "ข้อสาม ที่คนชอบทำ <short pause> อาบน้ำ หรือคุยโทรศัพท์บ้านแบบมีสาย <short pause> ตอนฟ้าผ่า",
       "pose": "warn",
       "bgQuery": "id:5680429",
       "bg": {
         "src": "clips/lightning-storm/bg-s6-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "duration": 6.73,
+      "audio": "clips/lightning-storm/audio/s6-1796993786868.mp3",
+      "cues": [
+        {
+          "text": "ข้อสาม ที่คนชอบทำ",
+          "start": 0,
+          "end": 1.85
+        },
+        {
+          "text": "อาบน้ำ",
+          "start": 1.85,
+          "end": 2.94
+        },
+        {
+          "text": "หรือคุยโทรศัพท์บ้านแบบมีสาย",
+          "start": 2.94,
+          "end": 5.23
+        },
+        {
+          "text": "ตอนฟ้าผ่า",
+          "start": 5.23,
+          "end": 6.38
+        }
+      ]
     },
     {
       "type": "list",
@@ -100,7 +219,16 @@
       "bg": {
         "src": "clips/lightning-storm/bg-s7-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "duration": 1.6,
+      "audio": "clips/lightning-storm/audio/s7-1796993787627.fix.mp3",
+      "cues": [
+        {
+          "text": "เลี่ยงไว้ก่อนครับ",
+          "start": 0,
+          "end": 1.25
+        }
+      ]
     },
     {
       "type": "media",
@@ -121,7 +249,21 @@
       "photo": {
         "src": "clips/lightning-storm/ph-s8-1625550.jpg",
         "credit": "RonBerg / Pixabay https://pixabay.com/photos/lightning-lightning-bolt-night-1625550/"
-      }
+      },
+      "audio": "clips/lightning-storm/audio/s8-1796993772140.fix.mp3",
+      "cues": [
+        {
+          "text": "ถ้าอยู่นอกบ้าน",
+          "start": 0,
+          "end": 1.36
+        },
+        {
+          "text": "อย่าหลบใต้ต้นไม้ใหญ่",
+          "start": 1.36,
+          "end": 3.17
+        }
+      ],
+      "duration": 3.52
     },
     {
       "type": "media",
@@ -142,7 +284,26 @@
       "photo": {
         "src": "clips/lightning-storm/ph-s9-953118.jpg",
         "credit": "ronomore / Pixabay https://pixabay.com/photos/thunder-thunderstorm-purple-storm-953118/"
-      }
+      },
+      "audio": "clips/lightning-storm/audio/s9-1796993773087.fix.mp3",
+      "cues": [
+        {
+          "text": "หรือใกล้เสาไฟ",
+          "start": 0,
+          "end": 1.57
+        },
+        {
+          "text": "เข้าอาคาร หรือรถยนต์",
+          "start": 1.57,
+          "end": 3.42
+        },
+        {
+          "text": "ที่ปิดมิดชิด",
+          "start": 3.42,
+          "end": 4.22
+        }
+      ],
+      "duration": 4.57
     },
     {
       "type": "hook",
@@ -154,18 +315,57 @@
       "bg": {
         "src": "clips/lightning-storm/bg-s10-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      }
+      },
+      "audio": "clips/lightning-storm/audio/s10-1796993773801.fix.mp3",
+      "cues": [
+        {
+          "text": "แชร์ให้คนที่บ้านดู",
+          "start": 0,
+          "end": 1.38
+        },
+        {
+          "text": "ก่อนหน้าฝนนะครับ",
+          "start": 1.38,
+          "end": 2.52
+        }
+      ],
+      "duration": 2.87
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เด็กเล็กกับเต้ารับ ป้องกันยังไง?",
-      "narration": "ตอนหน้า เรื่อง เด็กเล็กกับเต้ารับ ป้องกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
+      "narration": "ตอนหน้า เรื่อง <short pause> เด็กเล็กกับเต้ารับ ป้องกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "id:10505991",
       "bg": {
         "src": "clips/lightning-storm/bg-s11-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      }
+      },
+      "duration": 6.37,
+      "audio": "clips/lightning-storm/audio/s11-1796993797242.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.3
+        },
+        {
+          "text": "เด็กเล็กกับเต้ารับ",
+          "start": 1.3,
+          "end": 2.74
+        },
+        {
+          "text": "ป้องกันยังไง",
+          "start": 2.74,
+          "end": 4.11
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.11,
+          "end": 6.02
+        }
+      ],
+      "tail": true
     }
   ],
   "factChecks": [

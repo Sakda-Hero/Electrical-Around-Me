@@ -20,7 +20,26 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s1-21669.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
-      }
+      },
+      "audio": "clips/solar-battery-types/audio/s1-1796993940743.fix.mp3",
+      "cues": [
+        {
+          "text": "แบตเตอรี่โซลาร์",
+          "start": 0,
+          "end": 1.39
+        },
+        {
+          "text": "ตะกั่วกรด ถูกกว่าเยอะ",
+          "start": 1.39,
+          "end": 3.45
+        },
+        {
+          "text": "แต่คุ้มกว่าจริงมั้ย",
+          "start": 3.45,
+          "end": 5.26
+        }
+      ],
+      "duration": 5.61
     },
     {
       "type": "calc",
@@ -33,7 +52,21 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s2-21669.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
-      }
+      },
+      "audio": "clips/solar-battery-types/audio/s2-1796993941595.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.53
+        },
+        {
+          "text": "แบตลิเธียมฟอสเฟต",
+          "start": 1.53,
+          "end": 3.17
+        }
+      ],
+      "duration": 3.52
     },
     {
       "type": "calc",
@@ -46,7 +79,31 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s3-7857576.jpg",
         "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
-      }
+      },
+      "audio": "clips/solar-battery-types/audio/s3-1796993942534.fix.mp3",
+      "cues": [
+        {
+          "text": "ชาร์จ-จ่ายได้",
+          "start": 0,
+          "end": 1.13
+        },
+        {
+          "text": "หลายพันรอบ",
+          "start": 1.13,
+          "end": 2.09
+        },
+        {
+          "text": "แบตตะกั่วกรด",
+          "start": 2.09,
+          "end": 3.27
+        },
+        {
+          "text": "ได้หลักร้อย ถึงพันรอบ",
+          "start": 3.27,
+          "end": 4.92
+        }
+      ],
+      "duration": 5.27
     },
     {
       "type": "calc",
@@ -59,7 +116,36 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s4-7857576.jpg",
         "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
-      }
+      },
+      "audio": "clips/solar-battery-types/audio/s4-1796993943330.fix.mp3",
+      "cues": [
+        {
+          "text": "สมมติ ใช้วันละ",
+          "start": 0,
+          "end": 0.44
+        },
+        {
+          "text": "1",
+          "start": 0.44,
+          "end": 1.76
+        },
+        {
+          "text": "รอบ",
+          "start": 1.76,
+          "end": 2.3
+        },
+        {
+          "text": "ตะกั่วกรด อาจอยู่ได้",
+          "start": 2.3,
+          "end": 4.19
+        },
+        {
+          "text": "2 ถึง 3 ปี",
+          "start": 4.19,
+          "end": 4.58
+        }
+      ],
+      "duration": 4.93
     },
     {
       "type": "calc",
@@ -73,7 +159,31 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s5-6816102.jpg",
         "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
-      }
+      },
+      "audio": "clips/solar-battery-types/audio/s5-1796993944178.fix.mp3",
+      "cues": [
+        {
+          "text": "ลิเธียม อยู่ได้นานกว่า",
+          "start": 0,
+          "end": 1.66
+        },
+        {
+          "text": "หลายเท่า",
+          "start": 1.66,
+          "end": 2.36
+        },
+        {
+          "text": "คิดต่อปีแล้ว",
+          "start": 2.36,
+          "end": 3.83
+        },
+        {
+          "text": "ลิเธียมมักถูกกว่า",
+          "start": 3.83,
+          "end": 5.04
+        }
+      ],
+      "duration": 5.39
     },
     {
       "narration": "อีกเรื่อง <short pause> ตะกั่วกรด ไม่ควรใช้ไฟจนหมด",
@@ -85,7 +195,26 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s6-6816102.jpg",
         "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
-      }
+      },
+      "audio": "clips/solar-battery-types/audio/s6-1796993944822.fix.mp3",
+      "cues": [
+        {
+          "text": "อีกเรื่อง",
+          "start": 0,
+          "end": 0.93
+        },
+        {
+          "text": "ตะกั่วกรด",
+          "start": 0.93,
+          "end": 1.88
+        },
+        {
+          "text": "ไม่ควรใช้ไฟจนหมด",
+          "start": 1.88,
+          "end": 3.36
+        }
+      ],
+      "duration": 3.71
     },
     {
       "type": "myth",
@@ -97,7 +226,36 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s7-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "duration": 5.22,
+      "audio": "clips/solar-battery-types/audio/s7-1796993960388.fix.mp3",
+      "cues": [
+        {
+          "text": "ใช้ได้จริง",
+          "start": 0,
+          "end": 1.08
+        },
+        {
+          "text": "ราวครึ่งเดียว",
+          "start": 1.08,
+          "end": 2.22
+        },
+        {
+          "text": "ของความจุ",
+          "start": 2.22,
+          "end": 2.76
+        },
+        {
+          "text": "ลิเธียม",
+          "start": 2.76,
+          "end": 4.07
+        },
+        {
+          "text": "ใช้ได้เกือบเต็ม",
+          "start": 4.07,
+          "end": 4.87
+        }
+      ]
     },
     {
       "type": "media",
@@ -112,7 +270,31 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s8-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "audio": "clips/solar-battery-types/audio/s8-1796993946672.fix.mp3",
+      "cues": [
+        {
+          "text": "ดูบนฉลาก",
+          "start": 0,
+          "end": 1.16
+        },
+        {
+          "text": "ต้องเป็น ลิเธียมฟอสเฟต",
+          "start": 1.16,
+          "end": 3.23
+        },
+        {
+          "text": "และให้ช่างติดตั้ง",
+          "start": 3.23,
+          "end": 4.39
+        },
+        {
+          "text": "ในที่อากาศถ่ายเท",
+          "start": 4.39,
+          "end": 6.26
+        }
+      ],
+      "duration": 6.61
     },
     {
       "type": "hook",
@@ -124,7 +306,26 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s9-2672839.jpg",
         "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
-      }
+      },
+      "audio": "clips/solar-battery-types/audio/s9-1796993947590.fix.mp3",
+      "cues": [
+        {
+          "text": "ถ้าจะซื้อแบต บ้านคุณ",
+          "start": 0,
+          "end": 1.29
+        },
+        {
+          "text": "จะเลือกแบบไหน",
+          "start": 1.29,
+          "end": 2.94
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.94,
+          "end": 5.04
+        }
+      ],
+      "duration": 5.39
     },
     {
       "type": "end",
@@ -135,7 +336,37 @@
       "bg": {
         "src": "clips/solar-battery-types/bg-s10-2672839.jpg",
         "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
-      }
+      },
+      "audio": "clips/solar-battery-types/audio/s10-1796993948515.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.23
+        },
+        {
+          "text": "ประกันแผง",
+          "start": 1.23,
+          "end": 1.91
+        },
+        {
+          "text": "25 ปี",
+          "start": 1.91,
+          "end": 2.55
+        },
+        {
+          "text": "จริงมั้ย",
+          "start": 2.55,
+          "end": 3.58
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.58,
+          "end": 5.47
+        }
+      ],
+      "duration": 5.82,
+      "tail": true
     }
   ],
   "factChecks": [

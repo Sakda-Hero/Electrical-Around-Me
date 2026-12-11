@@ -20,7 +20,26 @@
       "bg": {
         "src": "clips/air-fryer-cost/bg-s1-9288111.jpg",
         "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
-      }
+      },
+      "audio": "clips/air-fryer-cost/audio/s1-1796993413702.mp3",
+      "cues": [
+        {
+          "text": "หม้อทอดไร้น้ำมัน",
+          "start": 0,
+          "end": 1.43
+        },
+        {
+          "text": "ใช้ทุกวัน",
+          "start": 1.43,
+          "end": 2.7
+        },
+        {
+          "text": "ค่าไฟเดือนละกี่บาท",
+          "start": 2.7,
+          "end": 4.25
+        }
+      ],
+      "duration": 4.6
     },
     {
       "type": "media",
@@ -41,7 +60,31 @@
       "photo": {
         "src": "clips/air-fryer-cost/ph-s2-10491699.jpg",
         "credit": "vaxey44972 / Pixabay https://pixabay.com/photos/air-fryer-kitchen-appliance-10491699/"
-      }
+      },
+      "duration": 7.55,
+      "audio": "clips/air-fryer-cost/audio/s2-1796993425228.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.66
+        },
+        {
+          "text": "ป้ายใต้เครื่อง บอกว่า",
+          "start": 1.66,
+          "end": 3.72
+        },
+        {
+          "text": "1,500 วัตต์",
+          "start": 3.72,
+          "end": 5.12
+        },
+        {
+          "text": "เท่าเตารีด บวกอีกครึ่ง",
+          "start": 5.12,
+          "end": 7.2
+        }
+      ]
     },
     {
       "type": "calc",
@@ -56,7 +99,41 @@
       "bg": {
         "src": "clips/air-fryer-cost/bg-s3-9288111.jpg",
         "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
-      }
+      },
+      "audio": "clips/air-fryer-cost/audio/s3-1796993415654.mp3",
+      "cues": [
+        {
+          "text": "สมมติ ใช้วันละ",
+          "start": 0,
+          "end": 1.4
+        },
+        {
+          "text": "20 นาที",
+          "start": 1.4,
+          "end": 2.18
+        },
+        {
+          "text": "ได้ 0.5 หน่วยต่อวัน",
+          "start": 2.18,
+          "end": 3.57
+        },
+        {
+          "text": "เดือนนึง",
+          "start": 3.57,
+          "end": 4.34
+        },
+        {
+          "text": "15 หน่วย",
+          "start": 4.34,
+          "end": 5.99
+        },
+        {
+          "text": "ราว 62 บาท",
+          "start": 5.99,
+          "end": 7.51
+        }
+      ],
+      "duration": 7.86
     },
     {
       "type": "list",
@@ -70,7 +147,21 @@
       "bg": {
         "src": "clips/air-fryer-cost/bg-s4-9288111.jpg",
         "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
-      }
+      },
+      "audio": "clips/air-fryer-cost/audio/s4-1796993416417.fix.mp3",
+      "cues": [
+        {
+          "text": "ทำของชิ้นเล็ก",
+          "start": 0,
+          "end": 1.36
+        },
+        {
+          "text": "หม้อทอดใช้ไฟน้อยกว่าเตาอบใบใหญ่",
+          "start": 1.36,
+          "end": 4.22
+        }
+      ],
+      "duration": 4.57
     },
     {
       "type": "list",
@@ -85,7 +176,31 @@
       "bg": {
         "src": "clips/air-fryer-cost/bg-s5-7697238.jpg",
         "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
-      }
+      },
+      "audio": "clips/air-fryer-cost/audio/s5-1796993417296.fix.mp3",
+      "cues": [
+        {
+          "text": "เพราะพื้นที่ที่ต้องทำให้ร้อน",
+          "start": 0,
+          "end": 2.01
+        },
+        {
+          "text": "เล็กกว่า",
+          "start": 2.01,
+          "end": 2.71
+        },
+        {
+          "text": "และทำหลายเมนู",
+          "start": 2.71,
+          "end": 4.2
+        },
+        {
+          "text": "ต่อกันทีเดียว",
+          "start": 4.2,
+          "end": 5.21
+        }
+      ],
+      "duration": 5.56
     },
     {
       "type": "hook",
@@ -97,7 +212,26 @@
       "bg": {
         "src": "clips/air-fryer-cost/bg-s6-7697238.jpg",
         "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
-      }
+      },
+      "audio": "clips/air-fryer-cost/audio/s6-1796993418192.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ",
+          "start": 0,
+          "end": 0.4
+        },
+        {
+          "text": "ใช้หม้อทอดทุกวันมั้ย",
+          "start": 0.4,
+          "end": 2.43
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.43,
+          "end": 4.46
+        }
+      ],
+      "duration": 4.81
     },
     {
       "type": "end",
@@ -108,7 +242,32 @@
       "bg": {
         "src": "clips/air-fryer-cost/bg-s7-7697238.jpg",
         "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
-      }
+      },
+      "duration": 6.66,
+      "audio": "clips/air-fryer-cost/audio/s7-1796993426384.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 0.87
+        },
+        {
+          "text": "เตาแม่เหล็กไฟฟ้า",
+          "start": 0.87,
+          "end": 2.42
+        },
+        {
+          "text": "กับเตาแก๊ส อันไหนถูก",
+          "start": 2.42,
+          "end": 4.22
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.22,
+          "end": 6.31
+        }
+      ],
+      "tail": true
     }
   ],
   "factChecks": [

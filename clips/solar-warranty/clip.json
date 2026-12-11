@@ -20,7 +20,36 @@
       "bg": {
         "src": "clips/solar-warranty/bg-s1-3196481.jpg",
         "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
-      }
+      },
+      "audio": "clips/solar-warranty/audio/s1-1796994398344.mp3",
+      "cues": [
+        {
+          "text": "แผงโซลาร์ ประกัน",
+          "start": 0,
+          "end": 1.69
+        },
+        {
+          "text": "25 ปี",
+          "start": 1.69,
+          "end": 2.27
+        },
+        {
+          "text": "พังปีที่",
+          "start": 2.27,
+          "end": 3.23
+        },
+        {
+          "text": "15",
+          "start": 3.23,
+          "end": 3.91
+        },
+        {
+          "text": "เคลมได้มั้ย",
+          "start": 3.91,
+          "end": 5.02
+        }
+      ],
+      "duration": 5.37
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ประกันแผง มีสองแบบ",
@@ -32,7 +61,21 @@
       "bg": {
         "src": "clips/solar-warranty/bg-s2-3196481.jpg",
         "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
-      }
+      },
+      "audio": "clips/solar-warranty/audio/s2-1796994399286.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.53
+        },
+        {
+          "text": "ประกันแผง มีสองแบบ",
+          "start": 1.53,
+          "end": 3.46
+        }
+      ],
+      "duration": 3.81
     },
     {
       "type": "myth",
@@ -44,7 +87,36 @@
       "bg": {
         "src": "clips/solar-warranty/bg-s3-3196481.jpg",
         "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
-      }
+      },
+      "audio": "clips/solar-warranty/audio/s3-1796994400235.mp3",
+      "cues": [
+        {
+          "text": "ประกันตัวสินค้า",
+          "start": 0,
+          "end": 0.41
+        },
+        {
+          "text": "ส่วนใหญ่",
+          "start": 0.41,
+          "end": 2.63
+        },
+        {
+          "text": "12 ถึง 15 ปี",
+          "start": 2.63,
+          "end": 3.2
+        },
+        {
+          "text": "ประกันกำลังผลิต",
+          "start": 3.2,
+          "end": 4.46
+        },
+        {
+          "text": "25 ถึง 30 ปี",
+          "start": 4.46,
+          "end": 6.02
+        }
+      ],
+      "duration": 6.37
     },
     {
       "type": "calc",
@@ -57,7 +129,26 @@
       "bg": {
         "src": "clips/solar-warranty/bg-s4-21669.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
-      }
+      },
+      "audio": "clips/solar-warranty/audio/s4-1796994401295.fix.mp3",
+      "cues": [
+        {
+          "text": "ประกันกำลังผลิต แปลว่า",
+          "start": 0,
+          "end": 1.84
+        },
+        {
+          "text": "ปีที่ 25",
+          "start": 1.84,
+          "end": 3.08
+        },
+        {
+          "text": "แผงต้องยังผลิตได้",
+          "start": 3.08,
+          "end": 4.56
+        }
+      ],
+      "duration": 4.91
     },
     {
       "type": "calc",
@@ -70,7 +161,26 @@
       "bg": {
         "src": "clips/solar-warranty/bg-s5-21669.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
-      }
+      },
+      "duration": 4.91,
+      "audio": "clips/solar-warranty/audio/s5-1796994419295.fix.mp3",
+      "cues": [
+        {
+          "text": "ไม่ต่ำกว่า ราว",
+          "start": 0,
+          "end": 1.35
+        },
+        {
+          "text": "80 ถึง 87 เปอร์เซ็นต์",
+          "start": 1.35,
+          "end": 3.87
+        },
+        {
+          "text": "ของตอนใหม่",
+          "start": 3.87,
+          "end": 4.56
+        }
+      ]
     },
     {
       "type": "list",
@@ -84,7 +194,31 @@
       "bg": {
         "src": "clips/solar-warranty/bg-s6-7857576.jpg",
         "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
-      }
+      },
+      "audio": "clips/solar-warranty/audio/s6-1796994403332.fix.mp3",
+      "cues": [
+        {
+          "text": "อย่าลืม",
+          "start": 0,
+          "end": 0.93
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 0.93,
+          "end": 1.95
+        },
+        {
+          "text": "ประกันสั้นกว่า มักแค่",
+          "start": 1.95,
+          "end": 4.21
+        },
+        {
+          "text": "5 ถึง 10 ปี",
+          "start": 4.21,
+          "end": 4.66
+        }
+      ],
+      "duration": 5.01
     },
     {
       "type": "list",
@@ -99,7 +233,26 @@
       "bg": {
         "src": "clips/solar-warranty/bg-s7-7857576.jpg",
         "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
-      }
+      },
+      "audio": "clips/solar-warranty/audio/s7-1796994404285.fix.mp3",
+      "cues": [
+        {
+          "text": "และงานติดตั้ง",
+          "start": 0,
+          "end": 1.18
+        },
+        {
+          "text": "ประกันกับบริษัทที่ติด",
+          "start": 1.18,
+          "end": 3.01
+        },
+        {
+          "text": "ขอเป็นลายลักษณ์อักษร",
+          "start": 3.01,
+          "end": 4.9
+        }
+      ],
+      "duration": 5.25
     },
     {
       "type": "media",
@@ -120,7 +273,31 @@
       "photo": {
         "src": "clips/solar-warranty/ph-s8-1614223.jpg",
         "credit": "myrfa / Pixabay https://pixabay.com/photos/files-paper-office-paperwork-stack-1614223/"
-      }
+      },
+      "audio": "clips/solar-warranty/audio/s8-1796994405251.fix.mp3",
+      "cues": [
+        {
+          "text": "เก็บใบรับประกัน",
+          "start": 0,
+          "end": 1.35
+        },
+        {
+          "text": "กับใบเสร็จ ไว้ด้วยกัน",
+          "start": 1.35,
+          "end": 2.97
+        },
+        {
+          "text": "ถ่ายรูปเลขซีเรียล",
+          "start": 2.97,
+          "end": 4.8
+        },
+        {
+          "text": "เก็บไว้ในมือถือ",
+          "start": 4.8,
+          "end": 6.02
+        }
+      ],
+      "duration": 6.37
     },
     {
       "type": "hook",
@@ -132,7 +309,26 @@
       "bg": {
         "src": "clips/solar-warranty/bg-s9-6816102.jpg",
         "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
-      }
+      },
+      "audio": "clips/solar-warranty/audio/s9-1796994406260.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ",
+          "start": 0,
+          "end": 0.38
+        },
+        {
+          "text": "ได้ประกันแผงกี่ปี",
+          "start": 0.38,
+          "end": 2.43
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.43,
+          "end": 4.46
+        }
+      ],
+      "duration": 4.81
     },
     {
       "type": "end",
@@ -143,7 +339,32 @@
       "bg": {
         "src": "clips/solar-warranty/bg-s10-6816102.jpg",
         "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
-      }
+      },
+      "duration": 6.47,
+      "audio": "clips/solar-warranty/audio/s10-1796994420249.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.41
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 1.41,
+          "end": 1.96
+        },
+        {
+          "text": "ต้องเปลี่ยนตอนไหน",
+          "start": 1.96,
+          "end": 3.81
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 3.81,
+          "end": 6.12
+        }
+      ],
+      "tail": true
     }
   ],
   "factChecks": [

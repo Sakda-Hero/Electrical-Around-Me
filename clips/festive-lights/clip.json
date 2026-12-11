@@ -20,7 +20,31 @@
       "bg": {
         "src": "clips/festive-lights/bg-s1-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/festive-lights/audio/s1-1796993590149.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟประดับปีใหม่",
+          "start": 0,
+          "end": 1.46
+        },
+        {
+          "text": "เปิดทั้งคืนทั้งเดือน",
+          "start": 1.46,
+          "end": 3.34
+        },
+        {
+          "text": "ค่าไฟเท่าไหร่",
+          "start": 3.34,
+          "end": 4.84
+        },
+        {
+          "text": "แล้วปลอดภัยแค่ไหน",
+          "start": 4.84,
+          "end": 6.1
+        }
+      ],
+      "duration": 6.45
     },
     {
       "type": "calc",
@@ -33,7 +57,26 @@
       "bg": {
         "src": "clips/festive-lights/bg-s2-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/festive-lights/audio/s2-1796993591347.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.49
+        },
+        {
+          "text": "ไฟเส้น LED ยาว ราว",
+          "start": 1.49,
+          "end": 3.72
+        },
+        {
+          "text": "10 วัตต์",
+          "start": 3.72,
+          "end": 4.03
+        }
+      ],
+      "duration": 4.38
     },
     {
       "type": "calc",
@@ -47,7 +90,36 @@
       "bg": {
         "src": "clips/festive-lights/bg-s3-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/festive-lights/audio/s3-1796993592218.fix.mp3",
+      "cues": [
+        {
+          "text": "สมมติเปิด",
+          "start": 0,
+          "end": 0.57
+        },
+        {
+          "text": "6 ชั่วโมง",
+          "start": 0.57,
+          "end": 1.14
+        },
+        {
+          "text": "ทั้งเดือน",
+          "start": 1.14,
+          "end": 2.59
+        },
+        {
+          "text": "แค่ 1.8 หน่วย",
+          "start": 2.59,
+          "end": 4.65
+        },
+        {
+          "text": "ไม่ถึง 8 บาท",
+          "start": 4.65,
+          "end": 6.14
+        }
+      ],
+      "duration": 6.49
     },
     {
       "type": "list",
@@ -61,7 +133,26 @@
       "bg": {
         "src": "clips/festive-lights/bg-s4-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/festive-lights/audio/s4-1796993593085.mp3",
+      "cues": [
+        {
+          "text": "ที่ต้องระวังคือ",
+          "start": 0,
+          "end": 1.18
+        },
+        {
+          "text": "ความปลอดภัย",
+          "start": 1.18,
+          "end": 2.05
+        },
+        {
+          "text": "หนึ่ง เลือกที่มี มอก.",
+          "start": 2.05,
+          "end": 3.77
+        }
+      ],
+      "duration": 4.12
     },
     {
       "type": "list",
@@ -76,7 +167,26 @@
       "bg": {
         "src": "clips/festive-lights/bg-s5-5680429.jpg",
         "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
-      }
+      },
+      "audio": "clips/festive-lights/audio/s5-1796993593994.fix.mp3",
+      "cues": [
+        {
+          "text": "สอง ติดนอกบ้าน",
+          "start": 0,
+          "end": 1.29
+        },
+        {
+          "text": "ต้องเป็นแบบกันน้ำ",
+          "start": 1.29,
+          "end": 2.9
+        },
+        {
+          "text": "และปลั๊กห้ามตากฝน",
+          "start": 2.9,
+          "end": 4.85
+        }
+      ],
+      "duration": 5.2
     },
     {
       "type": "media",
@@ -103,7 +213,21 @@
       "photo": {
         "src": "clips/festive-lights/ph-s6-6743572.jpg",
         "credit": "jrydertr / Pixabay https://pixabay.com/photos/christmas-christmas-decor-6743572/"
-      }
+      },
+      "audio": "clips/festive-lights/audio/s6-1796993594706.mp3",
+      "cues": [
+        {
+          "text": "สาม ใช้ ปลั๊กตั้งเวลา",
+          "start": 0,
+          "end": 1.81
+        },
+        {
+          "text": "ให้ปิดเองตอนดึก",
+          "start": 1.81,
+          "end": 3.22
+        }
+      ],
+      "duration": 3.57
     },
     {
       "type": "media",
@@ -124,10 +248,34 @@
       "photo": {
         "src": "clips/festive-lights/ph-s7-3012862.jpg",
         "credit": "monicore / Pixabay https://pixabay.com/photos/christmas-decoration-bauble-ball-3012862/"
-      }
+      },
+      "duration": 5.89,
+      "audio": "clips/festive-lights/audio/s7-1796993609214.fix.mp3",
+      "cues": [
+        {
+          "text": "ไม่ต้องเปิดทิ้งตอนหลับ",
+          "start": 0,
+          "end": 1.6
+        },
+        {
+          "text": "ประหยัดด้วย",
+          "start": 1.6,
+          "end": 2.85
+        },
+        {
+          "text": "ตัวที่ผมใช้",
+          "start": 2.85,
+          "end": 3.61
+        },
+        {
+          "text": "อยู่ในตะกร้าครับ",
+          "start": 3.61,
+          "end": 5.54
+        }
+      ]
     },
     {
-      "narration": "และอย่าต่อสายไฟประดับ ต่อกันยาวเป็นทอดๆ",
+      "narration": "และอย่าต่อสายไฟประดับ <short pause> ต่อกันยาวเป็นทอดๆ",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
@@ -136,7 +284,21 @@
       "bg": {
         "src": "clips/festive-lights/bg-s8-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      }
+      },
+      "duration": 4.07,
+      "audio": "clips/festive-lights/audio/s8-1796993610165.mp3",
+      "cues": [
+        {
+          "text": "และอย่าต่อสายไฟประดับ",
+          "start": 0,
+          "end": 1.84
+        },
+        {
+          "text": "ต่อกันยาวเป็นทอดๆ",
+          "start": 1.84,
+          "end": 3.72
+        }
+      ]
     },
     {
       "type": "myth",
@@ -148,7 +310,21 @@
       "bg": {
         "src": "clips/festive-lights/bg-s9-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      }
+      },
+      "audio": "clips/festive-lights/audio/s9-1796993597107.fix.mp3",
+      "cues": [
+        {
+          "text": "เกินจำนวนที่ผู้ผลิตบอก",
+          "start": 0,
+          "end": 1.93
+        },
+        {
+          "text": "ดูได้ที่กล่อง",
+          "start": 1.93,
+          "end": 3.17
+        }
+      ],
+      "duration": 3.52
     },
     {
       "type": "hook",
@@ -160,18 +336,62 @@
       "bg": {
         "src": "clips/festive-lights/bg-s10-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      }
+      },
+      "audio": "clips/festive-lights/audio/s10-1796993598103.mp3",
+      "cues": [
+        {
+          "text": "ปีนี้บ้านคุณ",
+          "start": 0,
+          "end": 0.67
+        },
+        {
+          "text": "ประดับไฟมั้ย",
+          "start": 0.67,
+          "end": 2.03
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.03,
+          "end": 3.82
+        }
+      ],
+      "duration": 4.17
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ตอบคอมเมนต์: คำถามไฟฟ้าจากคุณ",
-      "narration": "ตอนหน้า เรื่อง ไฟแลบจะตอบคำถาม จากคอมเมนต์ของคุณ <short pause> ฝากติดตามด้วยนะครับ",
+      "narration": "ตอนหน้า เรื่อง ไฟแลบจะตอบคำถาม <short pause> จากคอมเมนต์ของคุณ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "id:10505991",
       "bg": {
         "src": "clips/festive-lights/bg-s11-10505991.jpg",
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
-      }
+      },
+      "duration": 7.49,
+      "audio": "clips/festive-lights/audio/s11-1796993611127.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.68
+        },
+        {
+          "text": "ไฟแลบจะตอบคำถาม",
+          "start": 1.68,
+          "end": 2.68
+        },
+        {
+          "text": "จากคอมเมนต์ของคุณ",
+          "start": 2.68,
+          "end": 4.56
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.56,
+          "end": 6.34
+        }
+      ],
+      "tail": true
     }
   ],
   "factChecks": [

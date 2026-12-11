@@ -20,7 +20,26 @@
       "bg": {
         "src": "clips/solar-pv-vs-water-heater/bg-s1-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "audio": "clips/solar-pv-vs-water-heater/audio/s1-1796994194396.mp3",
+      "cues": [
+        {
+          "text": "แผงบนหลังคาสองบ้านนี้",
+          "start": 0,
+          "end": 1.94
+        },
+        {
+          "text": "หน้าตาคล้ายกัน",
+          "start": 1.94,
+          "end": 3.47
+        },
+        {
+          "text": "แต่ทำงานคนละแบบ",
+          "start": 3.47,
+          "end": 4.97
+        }
+      ],
+      "duration": 5.32
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> โซลาร์เซลล์ เปลี่ยนแสงเป็นไฟฟ้า",
@@ -32,7 +51,26 @@
       "bg": {
         "src": "clips/solar-pv-vs-water-heater/bg-s2-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "audio": "clips/solar-pv-vs-water-heater/audio/s2-1796994195452.fix.mp3",
+      "cues": [
+        {
+          "text": "ไฟแลบมาแล้วครับ",
+          "start": 0,
+          "end": 1.52
+        },
+        {
+          "text": "โซลาร์เซลล์",
+          "start": 1.52,
+          "end": 2.57
+        },
+        {
+          "text": "เปลี่ยนแสงเป็นไฟฟ้า",
+          "start": 2.57,
+          "end": 4.18
+        }
+      ],
+      "duration": 4.53
     },
     {
       "type": "myth",
@@ -44,7 +82,31 @@
       "bg": {
         "src": "clips/solar-pv-vs-water-heater/bg-s3-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "audio": "clips/solar-pv-vs-water-heater/audio/s3-1796994196546.mp3",
+      "cues": [
+        {
+          "text": "ส่วนแผงทำน้ำร้อน",
+          "start": 0,
+          "end": 1.57
+        },
+        {
+          "text": "ใช้ความร้อนจากแดด",
+          "start": 1.57,
+          "end": 3
+        },
+        {
+          "text": "ต้มน้ำโดยตรง",
+          "start": 3,
+          "end": 4.56
+        },
+        {
+          "text": "ไม่ผลิตไฟเลย",
+          "start": 4.56,
+          "end": 5.18
+        }
+      ],
+      "duration": 5.53
     },
     {
       "type": "calc",
@@ -57,7 +119,31 @@
       "bg": {
         "src": "clips/solar-pv-vs-water-heater/bg-s4-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "audio": "clips/solar-pv-vs-water-heater/audio/s4-1796994197485.fix.mp3",
+      "cues": [
+        {
+          "text": "เทียบพื้นที่เท่ากัน",
+          "start": 0,
+          "end": 1.75
+        },
+        {
+          "text": "แผงทำน้ำร้อน",
+          "start": 1.75,
+          "end": 3.23
+        },
+        {
+          "text": "เก็บพลังงานแดด",
+          "start": 3.23,
+          "end": 4.06
+        },
+        {
+          "text": "ได้มากกว่า",
+          "start": 4.06,
+          "end": 4.94
+        }
+      ],
+      "duration": 5.29
     },
     {
       "type": "calc",
@@ -70,7 +156,26 @@
       "bg": {
         "src": "clips/solar-pv-vs-water-heater/bg-s5-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
-      }
+      },
+      "audio": "clips/solar-pv-vs-water-heater/audio/s5-1796994198268.fix.mp3",
+      "cues": [
+        {
+          "text": "แต่ได้แค่น้ำร้อน",
+          "start": 0,
+          "end": 1.42
+        },
+        {
+          "text": "โซลาร์เซลล์ ได้ไฟ",
+          "start": 1.42,
+          "end": 3.34
+        },
+        {
+          "text": "ใช้ได้ทุกเครื่อง",
+          "start": 3.34,
+          "end": 3.84
+        }
+      ],
+      "duration": 4.19
     },
     {
       "type": "media",
@@ -91,7 +196,21 @@
       "photo": {
         "src": "clips/solar-pv-vs-water-heater/ph-s6-331316.jpg",
         "credit": "Vijayanarasimha / Pixabay https://pixabay.com/photos/solar-water-heater-solar-water-331316/"
-      }
+      },
+      "audio": "clips/solar-pv-vs-water-heater/audio/s6-1796994199013.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านที่ใช้น้ำร้อนเยอะ",
+          "start": 0,
+          "end": 2.08
+        },
+        {
+          "text": "เช่น ครอบครัวใหญ่",
+          "start": 2.08,
+          "end": 2.69
+        }
+      ],
+      "duration": 3.04
     },
     {
       "type": "media",
@@ -112,7 +231,26 @@
       "photo": {
         "src": "clips/solar-pv-vs-water-heater/ph-s7-331314.jpg",
         "credit": "Vijayanarasimha / Pixabay https://pixabay.com/photos/solar-water-heater-shimoga-india-331314/"
-      }
+      },
+      "audio": "clips/solar-pv-vs-water-heater/audio/s7-1796994199975.mp3",
+      "cues": [
+        {
+          "text": "หรือร้านอาหาร",
+          "start": 0,
+          "end": 1.33
+        },
+        {
+          "text": "แผงทำน้ำร้อน",
+          "start": 1.33,
+          "end": 2.72
+        },
+        {
+          "text": "อาจคุ้มกว่า",
+          "start": 2.72,
+          "end": 3.36
+        }
+      ],
+      "duration": 3.71
     },
     {
       "type": "hook",
@@ -124,7 +262,26 @@
       "bg": {
         "src": "clips/solar-pv-vs-water-heater/bg-s8-2672839.jpg",
         "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
-      }
+      },
+      "audio": "clips/solar-pv-vs-water-heater/audio/s8-1796994200907.fix.mp3",
+      "cues": [
+        {
+          "text": "บ้านคุณ",
+          "start": 0,
+          "end": 0.39
+        },
+        {
+          "text": "ใช้น้ำร้อนเยอะมั้ย",
+          "start": 0.39,
+          "end": 2.24
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.24,
+          "end": 4.22
+        }
+      ],
+      "duration": 4.57
     },
     {
       "type": "end",
@@ -135,7 +292,32 @@
       "bg": {
         "src": "clips/solar-pv-vs-water-heater/bg-s9-2672839.jpg",
         "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
-      }
+      },
+      "audio": "clips/solar-pv-vs-water-heater/audio/s9-1796994201809.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.73
+        },
+        {
+          "text": "ชาร์จรถไฟฟ้าที่บ้าน",
+          "start": 1.73,
+          "end": 2.64
+        },
+        {
+          "text": "เดือนละเท่าไหร่",
+          "start": 2.64,
+          "end": 4.21
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.21,
+          "end": 6.14
+        }
+      ],
+      "duration": 6.49,
+      "tail": true
     }
   ],
   "factChecks": [
