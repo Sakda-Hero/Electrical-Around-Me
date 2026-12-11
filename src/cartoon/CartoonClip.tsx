@@ -567,26 +567,27 @@ const Bubble: React.FC<{text: string; dur: number; cues?: {text: string; start: 
   );
 };
 
-const TalkingHost: React.FC<{s: Scene; prev?: Scene; audio: string}> = ({s, prev, audio}) => {
+type Walk = {dur: number; first: boolean; last: boolean};
+const TalkingHost: React.FC<{s: Scene; prev?: Scene; audio: string; walk: Walk}> = ({s, prev, audio, walk}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  return <HostAt s={s} prev={prev} mouth={useMouth(audio, f, fps)} />;
+  return <HostAt s={s} prev={prev} mouth={useMouth(audio, f, fps)} walk={walk} />;
 };
 
 // the host's mouth moves only for his own lines, not the asker's
 const hostSpeaks = (s: Scene) => !!s.audio && (s as {voice?: string}).voice !== 'asker';
-const Host: React.FC<{s: Scene; prev?: Scene}> = ({s, prev}) =>
-  s.audio && hostSpeaks(s) ? <TalkingHost s={s} prev={prev} audio={s.audio} /> : <HostAt s={s} prev={prev} mouth={0} />;
+const Host: React.FC<{s: Scene; prev?: Scene; walk: Walk}> = ({s, prev, walk}) =>
+  s.audio && hostSpeaks(s) ? <TalkingHost s={s} prev={prev} audio={s.audio} walk={walk} /> : <HostAt s={s} prev={prev} mouth={0} walk={walk} />;
 
 const HostLook = React.createContext<Look>('lab');
 
-const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number}> = ({s, prev, mouth}) => {
+const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number; walk: Walk}> = ({s, prev, mouth, walk}) => {
   const host = React.useContext(HostLook);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const H = host === 'chibi' || host === 'young' || host === 'failab' || host === 'changfai' ? HOST_CHIBI : HOST;
   if (host === 'changfai')
-    return <SpriteHost pose={poseOf(s)} from={prev ? poseOf(prev) : undefined} frame={f} mouth={mouth} speaking={hostSpeaks(s)} left={H.x + 20} bottom={H.y + (H.w * 900) / 600 - 14} />;
+    return <SpriteHost pose={poseOf(s)} from={prev ? poseOf(prev) : undefined} frame={f} mouth={mouth} speaking={hostSpeaks(s)} dur={walk.dur} walkIn={walk.first} walkOut={walk.last} left={H.x + 20} bottom={H.y + (H.w * 900) / 600 - 14} />;
   return (
     <div style={{position: 'absolute', left: H.x, top: H.y, width: H.w, height: (H.w * 900) / 600}}>
       <Scientist look={host} pose={poseOf(s)} from={prev ? poseOf(prev) : 'idle'} frame={f} fps={fps} mouth={mouth} />
@@ -699,7 +700,7 @@ const PhotoCard: React.FC<{src: string; label?: string; still?: boolean}> = ({sr
   );
 };
 
-const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean}> = ({s, prev, dur, first}) => {
+const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean; last?: boolean}> = ({s, prev, dur, first, last = false}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const shake = s.type === 'counter' ? Math.max(0, 1 - Math.abs(f - 40) / 10) * Math.sin(f * 2.3) * 6 : 0;
@@ -749,7 +750,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean}>
         <span style={{fontSize: 40, fontWeight: 700, color: C.yellow}}>ไฟแลบ</span>
       </div>
       {s.photo && <PhotoCard src={s.photo.src} label={s.photoLabel} still={prev?.photo?.src === s.photo.src} />}
-      <Host s={s} prev={prev} />
+      <Host s={s} prev={prev} walk={{dur, first, last}} />
       <Bubble text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} cues={s.cues} />
       {s.product && <ProductCard p={s.product} />}
     </AbsoluteFill>
@@ -803,7 +804,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         const dur = sceneFrames(s);
         const seq = (
           <Sequence key={i} from={from} durationInFrames={dur}>
-            <SceneView s={s} prev={clip.scenes[i - 1]} dur={dur} first={i === 0} />
+            <SceneView s={s} prev={clip.scenes[i - 1]} dur={dur} first={i === 0} last={i === clip.scenes.length - 1} />
             {s.audio && <Audio src={staticFile(s.audio)} />}
           </Sequence>
         );

@@ -5,7 +5,8 @@ import type {Pose} from './Scientist';
 // "ช่างไฟแลบ" (look 'changfai'): the channel owner's own electrician character, drawn as a set of poses
 // (character sheets the owner made, cut out to transparent images in public/characters/changfai).
 // Each clip pose maps to the closest picture. His body stays still; while the voice plays only his mouth
-// moves (closed / small / open / wide, from the voice level). A new pose pops in with a small bounce.
+// moves (closed / small / open / wide, from the voice level). He walks in at the start, takes a couple
+// of steps when a new slide comes in, and walks out at the end.
 
 type Sprite = {file: string; w: number; h: number; fig: number; flip?: boolean};
 // fig = his height in the picture if he stood upright (keeps his size the same across pictures)
@@ -158,28 +159,64 @@ const Mouth: React.FC<{box: [number, number, number, number, 'smile' | 'frown'];
   );
 };
 
-export const SpriteHost: React.FC<{pose: Pose; from?: Pose; frame: number; mouth: number; speaking?: boolean; bottom: number; left: number}> = ({
-  pose,
-  from,
-  frame,
-  mouth,
-  speaking = false,
-  bottom,
-  left,
-}) => {
+export const SpriteHost: React.FC<{
+  pose: Pose;
+  from?: Pose;
+  frame: number;
+  mouth: number;
+  speaking?: boolean;
+  bottom: number;
+  left: number;
+  dur?: number; // scene length in frames
+  walkIn?: boolean; // first scene: walk in from the left edge
+  walkOut?: boolean; // last scene: walk out to the right at the end
+}> = ({pose, from, frame, mouth, speaking = false, bottom, left, dur = 0, walkIn = false, walkOut = false}) => {
   const sp = SPRITES[POSE_SPRITE[pose] ?? 'present'];
   const k = Math.min(TARGET / sp.fig, MAX_W / sp.w);
   const w = sp.w * k;
   const h = sp.h * k;
   const box = MOUTHS[sp.file];
-  const lips = speaking && box;
-  // pop in when the pose changes; otherwise he stands still
+  // Walking: in from the left at the start of the clip, a couple of steps toward the board when a new
+  // slide comes in, out to the right at the very end. A step = a small hop with a tilt; between walks he
+  // stands still and only his mouth moves.
   const changed = from !== undefined && POSE_SPRITE[from] !== POSE_SPRITE[pose];
-  const t = Math.min(1, frame / 8);
-  const pop = changed ? 0.94 + 0.06 * (1 - Math.pow(1 - t, 3)) + Math.sin(t * Math.PI) * 0.03 : 1;
+  let dx = 0;
+  let walking = 0; // 0..1 how far through a walk; -1 = not walking
+  let steps = 0;
+  let span = 0;
+  const IN = 22;
+  const OUT = 24;
+  if (walkIn && frame < IN) {
+    walking = frame / IN;
+    steps = 4;
+    span = -(left + w + 40);
+    dx = span * Math.pow(1 - walking, 1.6);
+  } else if (walkOut && dur > OUT * 3 && frame > dur - OUT) {
+    walking = (frame - (dur - OUT)) / OUT;
+    steps = 4;
+    dx = (1080 - left + 40) * Math.pow(walking, 1.6);
+  } else if (changed && frame < 12) {
+    walking = frame / 12;
+    steps = 2;
+    dx = -60 * (1 - (1 - Math.pow(1 - walking, 2)));
+  } else walking = -1;
+  const ph = walking >= 0 ? walking * steps * Math.PI : 0;
+  const hop = walking >= 0 ? -Math.abs(Math.sin(ph)) * 18 : 0;
+  const tilt = walking >= 0 ? Math.sin(ph) * 3.5 : 0;
+  const lips = speaking && box && walking < 0;
   const flip = sp.flip ? 'scaleX(-1)' : undefined;
   return (
-    <div style={{position: 'absolute', left, top: bottom - h, width: w, height: h, transformOrigin: '50% 100%', transform: `scale(${pop})`}}>
+    <div
+      style={{
+        position: 'absolute',
+        left: left + dx,
+        top: bottom - h + hop,
+        width: w,
+        height: h,
+        transformOrigin: '50% 100%',
+        transform: `rotate(${tilt}deg)`,
+      }}
+    >
       <Img src={staticFile(`characters/changfai/${sp.file}${lips ? '-nm' : ''}.webp`)} style={{position: 'absolute', width: '100%', height: '100%', transform: flip}} />
       {lips && (
         <svg viewBox={`0 0 ${sp.w} ${sp.h}`} style={{position: 'absolute', width: '100%', height: '100%', transform: flip}}>
