@@ -31,9 +31,9 @@ h1{font-weight:800;font-size:46px;margin:0 0 4px}h2{font-size:26px;font-weight:8
 .sub{font-size:20px;margin:0;opacity:.75}.row{display:flex;flex-wrap:wrap;gap:14px 10px;align-items:flex-end}
 .c p{margin:2px 0 0;text-align:center;font-size:19px}.sw{display:flex;gap:14px;margin-top:10px}.sw span{display:flex;align-items:center;gap:6px;font-size:17px}.sw i{width:26px;height:26px;border-radius:6px;border:3px solid #0E1726;display:inline-block}
 </style></head><body>
-<h1>ช่างไฟแลบ · ตัวละครใหม่ (ร่างที่ 1)</h1>
-<p class="sub">หมวกนิรภัยสีส้มมีโลโก้สายฟ้า FaiLab · เสื้อส้ม · เอี๊ยมยีนส์สีน้ำเงิน · ถุงมือส้ม · เข็มขัดเครื่องมือ · รองเท้าบูท</p>
-<div class="sw">${[['#FF8A1F', 'ส้มหมวก/เสื้อ'], ['#2F64B5', 'น้ำเงินเอี๊ยม'], ['#0F1B2D', 'กรมท่า FaiLab'], ['#FFC72C', 'เหลืองสายฟ้า'], ['#6B4226', 'น้ำตาลเข็มขัด']].map(([c, n]) => `<span><i style="background:${c}"></i>${n}</span>`).join('')}</div>
+<h1>ช่างไฟแลบ · ตัวละครใหม่ (ร่างที่ 2)</h1>
+<p class="sub">หมวกนิรภัยสีส้มมีสายฟ้า · ชุดหมีช่างสีน้ำเงิน · อาร์มสายฟ้าสีส้ม · ถุงมือส้ม · เข็มขัดเครื่องมือกับกระเป๋าส้ม · รองเท้าบูท</p>
+<div class="sw">${[['#FF8A1F', 'ส้มหมวก/ถุงมือ'], ['#2F64B5', 'น้ำเงินชุดหมี'], ['#0F1B2D', 'กรมท่า FaiLab'], ['#FFC72C', 'เหลืองสายฟ้า'], ['#6B4226', 'น้ำตาลเข็มขัด']].map(([c, n]) => `<span><i style="background:${c}"></i>${n}</span>`).join('')}</div>
 <h2>มุมมองรอบตัว</h2><div class="row">${turn}</div>
 <h2>ท่าทางทั้งหมดที่คลิปใช้ (${POSES.length} ท่า)</h2><div class="row">${poses}</div>
 <h2>รูปปากตอนพูด (ลิปซิงก์)</h2><div class="row">${mouths}</div>

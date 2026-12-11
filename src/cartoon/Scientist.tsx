@@ -169,14 +169,15 @@ export type YoungStyle = {
   hat?: string; // hard hat colour (default white)
   hatShade?: string;
   gloves?: string; // work gloves instead of bare hands
+  eyeSize?: number;
 };
 
 export const VISEMES = ['closed', 'A', 'E', 'O', 'U', 'MB'] as const;
 export type Viseme = (typeof VISEMES)[number];
 export const FAILAB_STYLE: YoungStyle = {skin: '#EDBB8F', shade: '#D9A070', hairColor: '#2A1E1E', eyes: 'anime', iris: '#5A3A22', face: 'jaw'};
-// "ช่างไฟแลบ": the cheerful electrician mascot. Orange hard hat with the FaiLab bolt, orange work shirt,
-// royal-blue bib overalls, orange gloves, a tool belt and boots. Round face, big smile.
-export const CHANGFAI_STYLE: YoungStyle = {skin: '#F2C29A', shade: '#DFA57A', hairColor: '#2B1D18', eyes: 'anime', iris: '#6B3E1E', face: 'round', hat: '#FF8A1F', hatShade: '#E06A0A', gloves: '#FF9A2E'};
+// "ช่างไฟแลบ": the cheerful electrician mascot. Orange hard hat with a bolt, blue work coverall with an
+// orange bolt patch, orange gloves, a tool belt with an orange pouch, and boots. Round face, big eyes, big smile.
+export const CHANGFAI_STYLE: YoungStyle = {skin: '#F2C29A', shade: '#DFA57A', hairColor: '#2B1D18', eyes: 'anime', iris: '#6B3E1E', face: 'round', eyeSize: 1.3, hat: '#FF8A1F', hatShade: '#E06A0A', gloves: '#FF9A2E'};
 
 export const Scientist: React.FC<{
   look?: Look;
@@ -852,17 +853,16 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       {young ? (
         <>
           <path d="M404,92 Q440,130 442,192" fill="none" stroke={HAT_SH} strokeWidth={16} strokeLinecap="round" />
-          {ov && <path d={`M${232 + shift / 2},66 Q${236 + shift / 2},120 ${240 + shift / 3},186 M${368 + shift / 2},66 Q${364 + shift / 2},120 ${360 + shift / 3},186`} fill="none" stroke={HAT_SH} strokeWidth={10} strokeLinecap="round" />}
+          {ov && <path d={`M${300 + shift / 2},58 Q${304 + shift / 2},120 ${300 + shift / 3},186`} fill="none" stroke={HAT_SH} strokeWidth={22} strokeLinecap="round" />}
           <path d="M192,132 Q210,92 250,76" fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={ov ? 0.55 : 1} />
           <circle cx={186} cy={156} r={7} fill="#fff" opacity={ov ? 0.6 : 1} />
         </>
       ) : (
         <path d="M190,128 Q214,84 262,70" fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6} />
       )}
-      {ov && <circle cx={306 + shift} cy={128} r={50} fill={C_NAVY} stroke={INK} strokeWidth={6} />}
       <path
         d={`M${318 + shift},72 L${276 + shift},136 L${300 + shift},136 L${284 + shift},186 L${336 + shift},116 L${310 + shift},116 L${330 + shift},72 Z`}
-        transform={ov ? `translate(${306 + shift} 128) scale(0.78) translate(${-306 - shift} -128)` : undefined}
+        transform={ov ? `translate(${270 + shift} 118) scale(0.62) translate(${-306 - shift} -128)` : undefined}
         fill={young ? C_YEL : C_NAVY}
         stroke={young ? INK : 'none'}
         strokeWidth={5}
@@ -998,7 +998,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   const backHair = young ? HAIR_BACK[hair] ?? null : null;
   const features = young ? (
     <>
-      {face({brow: ys.hairColor && ys.hairColor !== '#231A22' ? ys.hairColor : '#2E2230', browH: 16, eyes: ys.eyes === 'round' || !ys.eyes ? 1.22 : 1.1, cheeks: false, eyeStyle: ys.eyes, iris: ys.iris})}
+      {face({brow: ys.hairColor && ys.hairColor !== '#231A22' ? ys.hairColor : '#2E2230', browH: 16, eyes: ys.eyeSize ?? (ys.eyes === 'round' || !ys.eyes ? 1.22 : 1.1), cheeks: false, eyeStyle: ys.eyes, iris: ys.iris})}
       <ellipse cx={196} cy={366} rx={26} ry={14} fill={C_CHEEK} opacity={0.45} />
       <ellipse cx={404} cy={366} rx={26} ry={14} fill={C_CHEEK} opacity={0.45} />
       <path d="M302,318 Q316,340 296,346" fill="none" stroke={SH} strokeWidth={8} strokeLinecap="round" />
@@ -1290,7 +1290,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
     </>
   );
 
-  // ช่างไฟแลบ: orange work shirt under royal-blue bib overalls, a tool belt with a pouch of tools.
+  // ช่างไฟแลบ colours
   const OSH = '#FF8A1F';
   const OSH_D = '#E06A0A';
   const DEN = '#2F64B5';
@@ -1312,22 +1312,26 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
       <path d={`M${x - 6},718 L${x + 70},718 L${x + 68},740 L${x - 4},740 Z`} fill={OSH_D} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
     </g>
   );
+  // blue work coverall (one piece, long sleeves) with an orange bolt patch, over a hint of orange tee
+  const bolt = (x: number, y: number, k = 1, fill = OSH) => (
+    <path d={`M${x + 6 * k},${y - 22 * k} L${x - 12 * k},${y + 4 * k} L${x},${y + 4 * k} L${x - 8 * k},${y + 24 * k} L${x + 14 * k},${y - 4 * k} L${x + 2 * k},${y - 4 * k} L${x + 12 * k},${y - 22 * k} Z`} fill={fill} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+  );
   const frontOveralls = (dx: number) => (
     <>
       <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
-      <path d={torso} fill={OSH} {...s8} />
+      <path d={torso} fill={DEN} {...s8} />
       <g transform={`translate(${dx} 0)`}>
-        <path d="M256,462 L290,506 L300,474 Z M344,462 L310,506 L300,474 Z" fill={OSH_D} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
-        <path d="M300,478 L300,560" stroke={OSH_D} strokeWidth={5} />
-        <path d="M212,556 L388,556 L432,768 Q300,794 168,768 Z" fill={DEN} {...s8} />
-        <path d="M196,640 Q190,700 184,760" fill="none" stroke={DEN_D} strokeWidth={14} strokeLinecap="round" />
-        <rect x={258} y={584} width={84} height={66} rx={10} fill={DEN_D} stroke={INK} strokeWidth={5} />
-        {boltBadge(300, 616, 22)}
+        <path d="M276,466 L300,500 L324,466 Z" fill={OSH} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        <path d="M246,460 L292,520 L300,488 L276,462 Z M354,460 L308,520 L300,488 L324,462 Z" fill={DEN_D} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        <path d="M300,500 L300,690" stroke={DEN_D} strokeWidth={6} />
+        <rect x={214} y={560} width={64} height={56} rx={8} fill={DEN_D} stroke={INK} strokeWidth={5} />
+        <path d="M214,578 L278,578" stroke={INK} strokeWidth={4} />
+        <rect x={336} y={556} width={58} height={58} rx={12} fill={OSH} stroke={INK} strokeWidth={5} />
+        {bolt(365, 585, 0.9, C_YEL)}
+        <path d="M184,560 Q178,640 172,740" fill="none" stroke={DEN_D} strokeWidth={12} strokeLinecap="round" />
       </g>
-      {strap(232 + dx / 2, 228 + dx)}
-      {strap(368 + dx / 2, 372 + dx)}
       <rect x={162} y={690} width={276} height={34} rx={8} fill={BELT} stroke={INK} strokeWidth={6} />
-      <rect x={282 + dx} y={686} width={36} height={42} rx={6} fill={C_YEL} stroke={INK} strokeWidth={5} />
+      <rect x={282 + dx} y={686} width={36} height={42} rx={6} fill="#C9D4E5" stroke={INK} strokeWidth={5} />
       <rect x={292 + dx} y={698} width={16} height={18} rx={3} fill={BELT} />
       {toolPouch(178)}
       <rect x={370} y={712} width={44} height={56} rx={8} fill={BELT} stroke={INK} strokeWidth={5} />
@@ -1336,11 +1340,8 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   const sideOveralls = (
     <>
       <rect x={278} y={420} width={48} height={60} fill={SH} stroke={INK} strokeWidth={7} />
-      <path d="M244,472 Q300,456 356,472 L384,768 Q300,792 214,768 Z" fill={OSH} {...s8} />
-      <path d="M232,600 L366,556 L384,768 Q300,792 214,768 Z" fill={DEN} {...s8} />
-      <path d="M300,466 L352,574" stroke={INK} strokeWidth={40} strokeLinecap="round" />
-      <path d="M300,466 L352,574" stroke={DEN} strokeWidth={26} strokeLinecap="round" />
-      <circle cx={352} cy={574} r={10} fill={C_YEL} stroke={INK} strokeWidth={4} />
+      <path d="M244,472 Q300,456 356,472 L384,768 Q300,792 214,768 Z" fill={DEN} {...s8} />
+      <path d="M320,464 L358,474 L346,520 Z" fill={DEN_D} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
       <rect x={210} y={690} width={180} height={34} rx={8} fill={BELT} stroke={INK} strokeWidth={6} />
       {toolPouch(218)}
     </>
@@ -1348,12 +1349,11 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   const backOveralls = (
     <>
       <rect x={274} y={420} width={52} height={60} fill={SH} stroke={INK} strokeWidth={7} />
-      <path d={torso} fill={OSH} {...s8} />
-      <path d="M190,640 L410,640 L446,768 Q300,796 154,768 Z" fill={DEN} {...s8} />
-      <path d="M232,468 L380,640 M368,468 L220,640" stroke={INK} strokeWidth={40} strokeLinecap="round" />
-      <path d="M232,468 L380,640 M368,468 L220,640" stroke={DEN} strokeWidth={26} strokeLinecap="round" />
+      <path d={torso} fill={DEN} {...s8} />
+      <path d="M232,462 Q300,446 368,462 L362,492 Q300,478 238,492 Z" fill={DEN_D} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <rect x={230} y={540} width={140} height={90} rx={14} fill={OSH} stroke={INK} strokeWidth={5} />
+      {bolt(300, 585, 1.4, C_YEL)}
       <rect x={162} y={690} width={276} height={34} rx={8} fill={BELT} stroke={INK} strokeWidth={6} />
-      <path d="M240,612 L262,640 L284,612 Z" fill={DEN_D} stroke={INK} strokeWidth={4} />
     </>
   );
   const sideCoat = (
@@ -1537,7 +1537,7 @@ const ChibiFigure: React.FC<ChibiProps> = (p) => {
   );
 
   const sideArm: ArmPose = {elbow: [316, 615], hand: [332, 712], type: 'fist'};
-  const SLEEVE = ov ? '#FF8A1F' : nv ? LB : young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT;
+  const SLEEVE = ov ? '#2F64B5' : nv ? LB : young ? (outfit === 'vest' ? SHIRT : outfit === 'coverall' ? '#24375C' : '#1F3156') : COAT;
   const HANDC = ys.gloves ?? SK;
   const figure = (
     <g transform={`translate(${shake} ${bob})`}>
