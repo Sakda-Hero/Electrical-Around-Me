@@ -15,7 +15,12 @@
       "big": "ติดแล้ว ไม่ลด?!",
       "sub": "ปัญหาที่เจอบ่อยที่สุด",
       "narration": "ติดโซลาร์ไปเป็นแสน <short pause> แต่บิลค่าไฟ แทบไม่ลด <short pause> เกิดจากอะไร",
-      "pose": "confused"
+      "pose": "confused",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "ใช้ไฟกลางคืนเป็นหลัก"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ข้อแรก ใช้ไฟกลางคืนเป็นหลัก",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -33,7 +43,12 @@
         "ใช้ไฟกลางคืนเป็นหลัก"
       ],
       "narration": "โซลาร์ผลิตตอนกลางวัน <short pause> ไฟตอนกลางคืน ยังต้องซื้อเหมือนเดิม",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s3-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -42,7 +57,12 @@
         "ระบบเล็กเกินบิล"
       ],
       "narration": "ข้อสอง ระบบเล็กเกินบิล <short pause> ข้อสาม มีเงาบังแผง",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s4-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -51,7 +71,12 @@
         "เงาบังแผงบางส่วน"
       ],
       "narration": "เงาต้นไม้ หรือเสาอากาศ แค่บางส่วน <short pause> ก็ดึงไฟทั้งแถวลงได้",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s5-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "media",
@@ -61,7 +86,18 @@
       "artText": "0 หน่วย?",
       "caption": "ยอดผลิต 0 = ต้องเช็ค",
       "narration": "ข้อสี่ ที่หลายบ้านไม่รู้ตัว <short pause> อินเวอร์เตอร์ ดับ หรือขึ้น error มาหลายวัน",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:2103627",
+      "photoQuery": "solar inverter",
+      "photoLabel": "อินเวอร์เตอร์",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s6-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      },
+      "photo": {
+        "src": "clips/solar-bill-not-drop/ph-s6-1035177.jpg",
+        "credit": "tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/"
+      }
     },
     {
       "type": "media",
@@ -71,34 +107,65 @@
       "artText": "0 หน่วย?",
       "caption": "ยอดผลิต 0 = ต้องเช็ค",
       "narration": "เช็คง่ายๆ ในแอป ว่ายอดผลิตวันนี้ ไม่ใช่ศูนย์",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:2103627",
+      "photoQuery": "smartphone chart graph",
+      "photoLabel": "แอปมอนิเตอร์",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s7-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      },
+      "photo": {
+        "src": "clips/solar-bill-not-drop/ph-s7-1725340.jpg",
+        "credit": "AS_Photography / Pixabay https://pixabay.com/photos/digital-marketing-seo-google-1725340/"
+      }
     },
     {
       "narration": "ถ้าเจอแบบนี้ <short pause> อย่าเปิดตู้ หรือรีเซ็ตเอง",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "อินเวอร์เตอร์ error รีเซ็ตเองได้"
+      "sub": "อินเวอร์เตอร์ error รีเซ็ตเองได้",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s8-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     },
     {
       "type": "myth",
       "myth": "อินเวอร์เตอร์ error รีเซ็ตเองได้",
       "fact": "ถ่ายรูปรหัส error ส่งช่างที่ติดตั้ง",
       "narration": "ถ่ายรูปหน้าจอ แล้วส่งให้ช่างที่ติดตั้ง",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s9-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ เปิดแอปโซลาร์ดู บ่อยแค่ไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณเช็คแอปโซลาร์บ่อยแค่ไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s10-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ไฟดับ ทำไมโซลาร์ก็ดับด้วย?",
       "narration": "ตอนหน้า เรื่อง ไฟดับ ทำไมโซลาร์ ก็ดับด้วย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-bill-not-drop/bg-s11-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

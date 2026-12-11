@@ -15,7 +15,12 @@
       "big": "1 เฟส vs 3 เฟส",
       "sub": "ไฟบ้านแบบไหน",
       "narration": "ไฟบ้าน 1 เฟส กับ 3 เฟส <short pause> ต่างกันยังไง <short pause> บ้านคุณ ต้องเปลี่ยนมั้ย",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/single-vs-three-phase/bg-s1-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "1 เฟส 230V",
       "caption": "บ้านส่วนใหญ่ 1 เฟส",
       "narration": "ไฟแลบมาแล้วครับ <short pause> บ้านส่วนใหญ่ ใช้ 1 เฟส <short pause> สายเข้าบ้าน 2 เส้น <short pause> ไฟ 230 โวลต์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:4892237",
+      "photoQuery": "electric pole wires",
+      "photoLabel": "สายไฟเข้าบ้าน",
+      "bg": {
+        "src": "clips/single-vs-three-phase/bg-s2-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      },
+      "photo": {
+        "src": "clips/single-vs-three-phase/ph-s2-6761414.jpg",
+        "credit": "manfredrichter / Pixabay https://pixabay.com/photos/power-pole-power-line-electricity-6761414/"
+      }
     },
     {
       "type": "list",
@@ -35,21 +51,36 @@
         "แบ่งโหลด 3 ทาง"
       ],
       "narration": "3 เฟส มีสายไฟ 3 เส้น กับสายนิวทรัล <short pause> แบ่งโหลดไปได้ 3 ทาง <short pause> รับเครื่องใช้ไฟ ได้มากกว่า",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/single-vs-three-phase/bg-s3-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     },
     {
       "narration": "3 เฟส ไม่ได้ทำให้ ค่าไฟถูกลง <short pause> แต่เหมาะกับบ้าน ที่ใช้ไฟเยอะพร้อมกัน",
       "pose": "think",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "เปลี่ยนเป็น 3 เฟส ค่าไฟถูกลง"
+      "sub": "เปลี่ยนเป็น 3 เฟส ค่าไฟถูกลง",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/single-vs-three-phase/bg-s4-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     },
     {
       "type": "myth",
       "myth": "เปลี่ยนเป็น 3 เฟส ค่าไฟถูกลง",
       "fact": "ไม่ถูกลง แต่รับโหลดได้มากขึ้น",
       "narration": "เช่น แอร์หลายเครื่อง และที่ชาร์จรถไฟฟ้า",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:5229752",
+      "bg": {
+        "src": "clips/single-vs-three-phase/bg-s5-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      }
     },
     {
       "type": "list",
@@ -59,7 +90,12 @@
         "จะติดที่ชาร์จรถ"
       ],
       "narration": "ถ้าเบรกเกอร์เมน ตัดบ่อย <short pause> หรือจะติดที่ชาร์จรถ",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5229752",
+      "bg": {
+        "src": "clips/single-vs-three-phase/bg-s6-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      }
     },
     {
       "type": "list",
@@ -68,20 +104,35 @@
         "ให้ช่างคำนวณโหลด"
       ],
       "narration": "ให้ช่างคำนวณโหลด แล้วยื่นเรื่องกับการไฟฟ้า",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/single-vs-three-phase/bg-s7-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ใช้ไฟกี่เฟส <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ใช้ไฟกี่เฟส?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/single-vs-three-phase/bg-s8-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ไฟตก ไฟกระพริบ เกิดจากอะไร?",
       "narration": "ตอนหน้า เรื่อง ไฟตก ไฟกระพริบ เกิดจากอะไร <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/single-vs-three-phase/bg-s9-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

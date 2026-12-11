@@ -13,7 +13,12 @@
       "big": "แป๊ก! ไฟดับ",
       "sub": "เบรกเกอร์ตัดบ่อย เพราะอะไร",
       "narration": "กำลังหุงข้าว เปิดแอร์อยู่ดีๆ <short pause> แป๊ก ไฟดับทั้งบ้าน <short pause> เบรกเกอร์ตัด เพราะอะไร",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s1-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "list",
@@ -23,7 +28,12 @@
         "ไฟลัดวงจร"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> สาเหตุหลักมี 3 อย่าง <short pause> หนึ่ง ใช้ไฟ เกินพิกัด",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s2-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "list",
@@ -32,7 +42,12 @@
         "ไฟรั่ว (กันดูดตัด)"
       ],
       "narration": "สอง ไฟ ลัดวงจร <short pause> สาม มีไฟรั่ว ทำให้ เครื่องตัดไฟรั่ว ทำงาน",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:102270",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s3-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      }
     },
     {
       "type": "list",
@@ -41,7 +56,12 @@
         "เปิดหลายเครื่องพร้อมกัน → เกินพิกัด"
       ],
       "narration": "สังเกตง่ายๆ <short pause> เปิดหลายเครื่อง พร้อมกันแล้วตัด มักเป็น เกินพิกัด",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:102270",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s4-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      }
     },
     {
       "type": "list",
@@ -51,7 +71,12 @@
         "ตัดตอนฝนตก → ไฟรั่ว"
       ],
       "narration": "เสียบเครื่องไหน แล้วตัดทันที เครื่องนั้นอาจเสีย <short pause> ตัดตอนฝนตก อาจมีไฟรั่ว",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s5-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      }
     },
     {
       "type": "media",
@@ -60,34 +85,65 @@
       "caption": "ตู้ไฟต้องปิดฝาเสมอ",
       "narration": "ที่ทำเองได้ คือ ถอดปลั๊กเครื่องที่สงสัยออก <short pause> แล้วค่อยยกเบรกเกอร์ ขึ้นใหม่",
       "pose": "point",
-      "art": "breaker"
+      "art": "breaker",
+      "bgQuery": "id:1843125",
+      "photoQuery": "circuit breaker",
+      "photoLabel": "เบรกเกอร์",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s6-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      },
+      "photo": {
+        "src": "clips/breaker-trip/ph-s6-1080585.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
+      }
     },
     {
       "narration": "ส่วนสิ่งที่ห้ามทำเด็ดขาด <short pause> คือ เปลี่ยนเบรกเกอร์ ให้ใหญ่ขึ้นเอง",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ตัดบ่อย เปลี่ยนเบรกเกอร์ตัวใหญ่ขึ้น"
+      "sub": "ตัดบ่อย เปลี่ยนเบรกเกอร์ตัวใหญ่ขึ้น",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s7-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "myth",
       "myth": "ตัดบ่อย เปลี่ยนเบรกเกอร์ตัวใหญ่ขึ้น",
       "fact": "อันตราย สายอาจร้อนจนไฟไหม้ ให้ช่างตรวจ",
       "narration": "สายไฟเส้นเดิม อาจร้อนจนไฟไหม้ <short pause> ถ้ายกแล้วตัดซ้ำ ให้เรียกช่างไฟครับ",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s8-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "hook",
       "narration": "เบรกเกอร์บ้านคุณ เคยตัดตอนไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "เบรกเกอร์บ้านคุณเคยตัดตอนไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s9-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ปุ่มเล็กๆ บนตู้ไฟ ที่ควรกดทุกเดือน",
       "narration": "ตอนหน้า เรื่อง ปุ่มเล็กๆ บนตู้ไฟ ที่ควรกดทุกเดือน <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/breaker-trip/bg-s10-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

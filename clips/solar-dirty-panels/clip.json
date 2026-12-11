@@ -15,7 +15,12 @@
       "big": "ไม่ล้าง = เสียเท่าไหร่?",
       "sub": "แผงโซลาร์ฝุ่นจับ",
       "narration": "แผงโซลาร์ที่ไม่เคยล้างเลย <short pause> ไฟหายไปเท่าไหร่ <short pause> ผมมีกราฟจริงให้ดู",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "ก่อน vs หลังล้าง",
       "caption": "กราฟจริงจากระบบที่ผมดูแล",
       "narration": "ไฟแลบมาแล้วครับ <short pause> นี่คือระบบที่ผมดูแล",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:21669",
+      "photoQuery": "solar panel cleaning",
+      "photoLabel": "ล้างแผง",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "photo": {
+        "src": "clips/solar-dirty-panels/ph-s2-2138992.jpg",
+        "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "ก่อน vs หลังล้าง",
       "caption": "กราฟจริงจากระบบที่ผมดูแล",
       "narration": "เส้นนี้ก่อนล้าง เส้นนี้หลังล้าง <short pause> แดดพอๆ กัน",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:21669",
+      "photoQuery": "dirty solar panel",
+      "photoLabel": "แผงสกปรก",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s3-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "photo": {
+        "src": "clips/solar-dirty-panels/ph-s3-2742302.jpg",
+        "credit": "mrganso / Pixabay https://pixabay.com/photos/photovoltaic-system-solar-2742302/"
+      }
     },
     {
       "type": "calc",
@@ -44,7 +71,12 @@
         "หาย 5% = 27 หน่วย/เดือน"
       ],
       "narration": "ระบบ 5 กิโลวัตต์ ผลิตวันละ 18 หน่วย <short pause> ถ้าฝุ่นทำให้หายไป 5 เปอร์เซ็นต์",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s4-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "calc",
@@ -52,21 +84,36 @@
         "27 × 4.6 ≈ 124 บาท"
       ],
       "narration": "เดือนนึงหายไป 27 หน่วย <short pause> ราว 120 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s5-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "narration": "แต่ไม่ต้องล้างทุกอาทิตย์นะครับ <short pause> ฝนช่วยล้างให้แล้วส่วนนึง",
       "pose": "think",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ต้องล้างแผงทุกสัปดาห์"
+      "sub": "ต้องล้างแผงทุกสัปดาห์",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "myth",
       "myth": "ต้องล้างแผงทุกสัปดาห์",
       "fact": "ดูกราฟ ผลิตลดลงในวันแดดดี ค่อยล้าง",
       "narration": "ดูจากกราฟดีกว่า <short pause> ถ้าวันแดดดี แต่ผลิตได้ลดลงเรื่อยๆ ค่อยล้าง",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s7-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -76,7 +123,12 @@
         "ล้างตอนเช้า/เย็น แผงไม่ร้อน"
       ],
       "narration": "เวลาล้าง <short pause> ใช้น้ำเปล่า กับแปรงขนนุ่ม <short pause> ล้างตอนเช้า หรือเย็น ตอนแผงไม่ร้อน",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s8-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -85,20 +137,35 @@
         "หลังคาสูง จ้างช่าง"
       ],
       "narration": "และถ้าต้องขึ้นหลังคา <short pause> จ้างช่างที่มีอุปกรณ์กันตก",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s9-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ล้างแผงครั้งล่าสุดเมื่อไหร่ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ล้างแผงครั้งล่าสุดเมื่อไหร่?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s10-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ติดโซลาร์แล้ว ทำไมค่าไฟไม่ลด?",
       "narration": "ตอนหน้า เรื่อง ติดโซลาร์แล้ว ทำไมค่าไฟไม่ลด <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-dirty-panels/bg-s11-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

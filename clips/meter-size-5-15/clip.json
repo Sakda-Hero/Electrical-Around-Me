@@ -15,7 +15,12 @@
       "big": "5(15) A ไหวไหม?",
       "sub": "แอร์ 2 ตัว + เครื่องทำน้ำอุ่น",
       "narration": "มิเตอร์บ้านเขียนว่า 5 วงเล็บ 15 แอมป์ <short pause> ติดแอร์ 2 ตัว กับเครื่องทำน้ำอุ่น <short pause> ไหวมั้ย",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:5229752",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s1-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "5(15)A",
       "caption": "ดูตัวเลขในวงเล็บ",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ดูที่หน้ามิเตอร์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:5229752",
+      "photoQuery": "electricity meter",
+      "photoLabel": "มิเตอร์ไฟ",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s2-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      },
+      "photo": {
+        "src": "clips/meter-size-5-15/ph-s2-96863.jpg",
+        "credit": "geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "5(15)A",
       "caption": "ดูตัวเลขในวงเล็บ",
       "narration": "ตัวเลข ในวงเล็บ <short pause> คือ กระแสสูงสุด ที่มิเตอร์รับได้",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7405403",
+      "photoQuery": "water heater shower",
+      "photoLabel": "เครื่องทำน้ำอุ่น",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "photo": {
+        "src": "clips/meter-size-5-15/ph-s3-1867380.jpg",
+        "credit": "Pexels / Pixabay https://pixabay.com/photos/adult-woman-showering-shower-fresh-1867380/"
+      }
     },
     {
       "type": "calc",
@@ -43,7 +70,12 @@
         "15 A × 230 V ≈ 3,450 W"
       ],
       "narration": "15 แอมป์ คูณ 230 โวลต์ <short pause> รับได้ราว 3,450 วัตต์",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s4-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "calc",
@@ -52,7 +84,12 @@
         "+ เครื่องทำน้ำอุ่น 3,500 W"
       ],
       "narration": "แอร์ 2 ตัว ตอนเริ่มเย็น ราว 2,400 <short pause> เครื่องทำน้ำอุ่น 3,500",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "counter",
@@ -60,7 +97,12 @@
       "suffix": " W",
       "label": "เกินพิกัด 3,450 W",
       "narration": "รวมเกือบ 6,000 วัตต์ <short pause> เกินไปเยอะ",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s6-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -69,7 +111,12 @@
         "ขอเปลี่ยนมิเตอร์ 15(45)A"
       ],
       "narration": "ทางแก้ <short pause> ติดต่อการไฟฟ้า ขอเปลี่ยนเป็นมิเตอร์ 15 วงเล็บ 45 แอมป์",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s7-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "list",
@@ -78,20 +125,35 @@
         "ช่างตรวจสายเมนและตู้ไฟ"
       ],
       "narration": "และให้ช่างไฟ ตรวจสายเมน กับตู้ไฟ ให้รับไหวด้วย",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s8-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "hook",
       "narration": "มิเตอร์บ้านคุณ เขียนว่ากี่แอมป์ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "มิเตอร์บ้านคุณกี่แอมป์?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s9-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ค่า Ft ในบิลคืออะไร?",
       "narration": "ตอนหน้า เรื่อง ค่าเอฟที ในบิล คืออะไร <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/meter-size-5-15/bg-s10-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     }
   ],
   "factChecks": [

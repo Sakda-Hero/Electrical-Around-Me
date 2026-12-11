@@ -15,7 +15,12 @@
       "big": "ฟ้าครึ้ม = 0?",
       "sub": "โซลาร์ในหน้าฝน",
       "narration": "วันแดดดี กับวันฟ้าครึ้ม <short pause> โซลาร์ผลิตไฟต่างกันแค่ไหน <short pause> ผมเอากราฟจริงมาเทียบ",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s1-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "แดด vs ครึ้ม",
       "caption": "กราฟจริง 2 วันเทียบกัน",
       "narration": "ไฟแลบมาแล้วครับ <short pause> เส้นนี้วันแดดดี",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:455124",
+      "photoQuery": "solar panels clouds",
+      "photoLabel": "แผงวันฟ้าครึ้ม",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s2-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      },
+      "photo": {
+        "src": "clips/solar-cloudy-day/ph-s2-2138992.jpg",
+        "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "แดด vs ครึ้ม",
       "caption": "กราฟจริง 2 วันเทียบกัน",
       "narration": "ส่วนเส้นนี้ วันที่ครึ้มทั้งวัน <short pause> ยังผลิตได้ แต่น้อยลงมาก",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:455124",
+      "photoQuery": "rain window",
+      "photoLabel": "วันฝนตก",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s3-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      },
+      "photo": {
+        "src": "clips/solar-cloudy-day/ph-s3-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "type": "calc",
@@ -45,21 +72,36 @@
         "(ตัวเลขจากกราฟระบบจริง)"
       ],
       "narration": "ระบบ 5 กิโลวัตต์ <short pause> วันแดดดี ราว 20 หน่วย <short pause> วันครึ้มทั้งวัน อาจเหลือ 4 ถึง 6 หน่วย",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s4-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "narration": "แต่ไม่ต้องตกใจ <short pause> คิดคืนทุน ต้องดูทั้งปี ไม่ใช่วันเดียว",
       "pose": "think",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "หน้าฝน โซลาร์ไม่คุ้ม"
+      "sub": "หน้าฝน โซลาร์ไม่คุ้ม",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s5-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "myth",
       "myth": "หน้าฝน โซลาร์ไม่คุ้ม",
       "fact": "คิดความคุ้มจากยอดทั้งปี ไม่ใช่วันเดียว",
       "narration": "เมืองไทยแดดดี เกือบทั้งปี <short pause> หน้าฝน แค่ลดลงบ้าง",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -68,7 +110,12 @@
         "ดูยอดรายเดือน ไม่ใช่รายวัน"
       ],
       "narration": "หน้าฝน ลองทำแบบนี้ <short pause> ดูยอดผลิตรายเดือน แทนรายวัน",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s7-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -77,20 +124,35 @@
         "วันแดดออก ทำงานใช้ไฟหนัก"
       ],
       "narration": "และวันไหนแดดออก <short pause> ย้ายงานใช้ไฟหนักๆ มาทำวันนั้น",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s8-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "hook",
       "narration": "เดือนไหน โซลาร์บ้านคุณผลิตน้อยสุด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "เดือนไหนโซลาร์บ้านคุณผลิตน้อยสุด?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s9-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: จะติดโซลาร์กี่ kW ให้พอดีบิล?",
       "narration": "ตอนหน้า เรื่อง จะติดกี่กิโลวัตต์ ให้พอดีบิล <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-cloudy-day/bg-s10-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

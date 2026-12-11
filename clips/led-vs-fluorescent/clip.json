@@ -15,7 +15,12 @@
       "big": "นีออน → LED",
       "sub": "ประหยัดได้เท่าไหร่?",
       "narration": "หลอดนีออนยาว 6 หลอดในบ้าน <short pause> เปลี่ยนเป็น LED <short pause> ประหยัดเดือนละกี่บาท",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,12 @@
         "นีออน T8 36 W"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> หลอดนีออน 36 วัตต์",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -32,7 +42,12 @@
         "ลด 18 W ต่อหลอด"
       ],
       "narration": "หลอด LED ความสว่างใกล้กัน 18 วัตต์ <short pause> ลดไปครึ่งนึง",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s3-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "calc",
@@ -41,7 +56,12 @@
         "× 30 วัน ≈ 19.4 หน่วย"
       ],
       "narration": "18 วัตต์ คูณ 6 หลอด <short pause> สมมติ เปิดวันละ 6 ชั่วโมง <short pause> 30 วัน <short pause> ได้ราว 19 หน่วย",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s4-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "counter",
@@ -50,7 +70,12 @@
       "suffix": "/เดือน",
       "label": "6 หลอด × 6 ชม./วัน",
       "narration": "ประหยัดเดือนละ ราว 80 บาท <short pause> ปีละเกือบพัน",
-      "pose": "happy"
+      "pose": "happy",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s5-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "media",
@@ -66,34 +91,65 @@
         "at": 1
       },
       "narration": "หลอด LED ที่ผมใช้ <short pause> มี มอก. และเป็นแบบ ไม่ต้องใช้บัลลาสต์ <short pause> แปะลิงก์ไว้ในตะกร้าครับ",
-      "pose": "present"
+      "pose": "present",
+      "bgQuery": "id:7697238",
+      "photoQuery": "led tube light",
+      "photoLabel": "หลอด LED",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s6-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "photo": {
+        "src": "clips/led-vs-fluorescent/ph-s6-2953664.jpg",
+        "credit": "AbigailGina / Pixabay https://pixabay.com/photos/led-led-strip-lights-festive-2953664/"
+      }
     },
     {
       "narration": "แต่ระวัง <short pause> รางเก่าบางแบบ ต้องถอดบัลลาสต์ หรือ สตาร์ทเตอร์ออกก่อน",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "เปลี่ยนหลอด LED ใส่รางเดิมได้ทุกแบบ"
+      "sub": "เปลี่ยนหลอด LED ใส่รางเดิมได้ทุกแบบ",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "myth",
       "myth": "เปลี่ยนหลอด LED ใส่รางเดิมได้ทุกแบบ",
       "fact": "บางรางต้องแก้วงจร ให้ช่างไฟทำ",
       "narration": "ถ้าไม่แน่ใจ ให้ช่างไฟเปลี่ยนให้",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s8-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ยังเหลือหลอดนีออน กี่หลอด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ยังเหลือหลอดนีออนกี่หลอด?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s9-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: แอร์อินเวอร์เตอร์ vs ธรรมดา ต่างกันเท่าไหร่?",
       "narration": "ตอนหน้า เรื่อง แอร์ อินเวอร์เตอร์ กับแอร์ธรรมดา ต่างกันเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/led-vs-fluorescent/bg-s10-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     }
   ],
   "factChecks": [

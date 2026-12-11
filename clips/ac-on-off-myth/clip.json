@@ -15,14 +15,24 @@
       "big": "จริงหรือมั่ว?",
       "sub": "เปิดแอร์ทิ้งไว้ ประหยัดกว่าปิด",
       "narration": "ออกจากห้องไปหลายชั่วโมง <short pause> เปิดแอร์ทิ้งไว้ จะประหยัดกว่าปิด <short pause> จริงหรือมั่ว",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s1-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "myth",
       "myth": "เปิดแอร์ทิ้งไว้ ประหยัดกว่าปิดแล้วเปิดใหม่",
       "fact": "ไม่อยู่นาน ปิดแอร์ประหยัดกว่า",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ถ้าออกไปนานหลายชั่วโมง <short pause> มั่วครับ <short pause> ปิดประหยัดกว่าเสมอ",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s2-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "calc",
@@ -30,7 +40,12 @@
         "เปิดทิ้ง = สู้ความร้อนตลอดเวลา"
       ],
       "narration": "เหตุผลคือ <short pause> ตอนเปิดทิ้ง แอร์ต้องสู้ความร้อน ที่เข้าห้องตลอดเวลา",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -38,7 +53,12 @@
         "ปิดแล้วเปิดใหม่ = ทำเย็นรอบเดียว"
       ],
       "narration": "แต่ตอนกลับมาเปิดใหม่ <short pause> แค่ทำให้ห้องเย็น รอบเดียว",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -48,7 +68,12 @@
         "ออกแป๊บเดียว → เปิดไว้ได้"
       ],
       "narration": "แต่ถ้าออกไปแป๊บเดียว เช่นลงไปซื้อของ <short pause> เปิดไว้ก็ได้ ต่างกันไม่มาก",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s5-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "list",
@@ -57,34 +82,59 @@
         "ปิดม่านกันแดดก่อนออก"
       ],
       "narration": "และถ้าห้องโดนแดดบ่าย <short pause> ปิดม่านก่อนออก ช่วยได้เยอะ",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s6-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "narration": "อีกเรื่อง <short pause> อย่าเปิดปิด ซ้ำๆ ติดกัน ในไม่กี่นาที",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "กดเปิดปิดรัวๆ ไม่เป็นไร"
+      "sub": "กดเปิดปิดรัวๆ ไม่เป็นไร",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s7-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "myth",
       "myth": "กดเปิดปิดรัวๆ ไม่เป็นไร",
       "fact": "ปิดแล้ว รอสักพักค่อยเปิด",
       "narration": "แอร์ธรรมดา คอมเพรสเซอร์ อาจทำงานหนัก <short pause> ปิดแล้ว รอสักพัก ค่อยเปิดใหม่",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s8-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "hook",
       "narration": "ออกจากห้อง คุณปิดแอร์มั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "ออกจากห้อง คุณปิดแอร์ไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s9-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ชาร์จมือถือข้ามคืน อันตรายจริงไหม?",
       "narration": "ตอนหน้า เรื่อง ชาร์จมือถือข้ามคืน <short pause> อันตรายจริงไหม <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/ac-on-off-myth/bg-s10-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

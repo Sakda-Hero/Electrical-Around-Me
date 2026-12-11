@@ -15,7 +15,12 @@
       "big": "ค่าไฟแพงผิดปกติ?",
       "sub": "เช็คจากมิเตอร์",
       "narration": "ค่าไฟเดือนนี้ แพงผิดปกติ <short pause> ทั้งที่ใช้เหมือนเดิม <short pause> เช็คจากมิเตอร์ได้ ใน 1 นาที",
-      "pose": "confused"
+      "pose": "confused",
+      "bgQuery": "id:5229752",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s1-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "ปิดทุกเครื่อง",
       "caption": "ปิดทุกเครื่องชั่วคราว",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ขั้นแรก ถอดปลั๊ก ปิดเครื่องใช้ไฟฟ้า ทุกเครื่องในบ้าน",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:5229752",
+      "photoQuery": "unplug appliance",
+      "photoLabel": "ถอดปลั๊ก",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s2-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      },
+      "photo": {
+        "src": "clips/meter-leak-check/ph-s2-7493668.jpg",
+        "credit": "analogicus / Pixabay https://pixabay.com/photos/energy-crisis-energy-saving-blackout-7493668/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "ปิดทุกเครื่อง",
       "caption": "ปิดทุกเครื่องชั่วคราว",
       "narration": "รวมตู้เย็นด้วย แค่ชั่วคราว",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7405403",
+      "photoQuery": "light switch off",
+      "photoLabel": "ปิดสวิตช์",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "photo": {
+        "src": "clips/meter-leak-check/ph-s3-5111525.jpg",
+        "credit": "Deniz_Turgut / Pixabay https://pixabay.com/photos/light-switch-young-red-electrics-5111525/"
+      }
     },
     {
       "type": "media",
@@ -45,21 +72,42 @@
       "artText": "รอ 10 นาที",
       "caption": "ดูมิเตอร์ ตอนปิดทุกเครื่อง",
       "narration": "ขั้นสอง ไปดูมิเตอร์หน้าบ้าน <short pause> จดตัวเลข หรือดูจานหมุน <short pause> รอสัก 10 นาที",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:7405403",
+      "photoQuery": "electricity meter",
+      "photoLabel": "มิเตอร์ไฟ",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s4-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "photo": {
+        "src": "clips/meter-leak-check/ph-s4-96863.jpg",
+        "credit": "geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/"
+      }
     },
     {
       "narration": "ถ้าตัวเลขยังวิ่ง ทั้งที่ปิดหมดแล้ว <short pause> อาจมีไฟรั่ว หรือมีเครื่องที่ลืมปิด",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ปิดหมดแล้ว มิเตอร์ยังวิ่ง ไม่เป็นไร"
+      "sub": "ปิดหมดแล้ว มิเตอร์ยังวิ่ง ไม่เป็นไร",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "myth",
       "myth": "ปิดหมดแล้ว มิเตอร์ยังวิ่ง ไม่เป็นไร",
       "fact": "อาจมีไฟรั่ว ให้ช่างไฟตรวจ",
       "narration": "อย่าหาจุดรั่วเอง <short pause> ให้ช่างไฟ มาตรวจ",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s6-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -68,7 +116,12 @@
         "เปิดตู้เย็นกลับทันที"
       ],
       "narration": "อย่าลืม <short pause> เปิดตู้เย็นกลับ ทันทีที่เช็คเสร็จ",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s7-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -77,20 +130,35 @@
         "กดปุ่ม T เครื่องตัดไฟรั่ว"
       ],
       "narration": "และถ้าบ้านมี เครื่องตัดไฟรั่ว <short pause> กดปุ่ม T เช็คด้วย",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s8-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "hook",
       "narration": "เคยเจอค่าไฟแพงผิดปกติมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "เคยเจอค่าไฟแพงผิดปกติไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s9-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: มิเตอร์ 5(15) ติดแอร์ได้กี่ตัว?",
       "narration": "ตอนหน้า เรื่อง มิเตอร์ 5 15 แอมป์ ติดแอร์ได้กี่ตัว <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/meter-leak-check/bg-s10-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

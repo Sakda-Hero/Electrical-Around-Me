@@ -15,7 +15,12 @@
       "big": "ขออนุญาต 3 ที่",
       "sub": "ก่อนติดโซลาร์บ้าน",
       "narration": "ติดโซลาร์บนหลังคาบ้าน <short pause> ต้องขออนุญาตใครบ้าง <short pause> มี 3 ที่",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "แจ้งเทศบาล / อบต."
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ที่แรก เทศบาล หรือ อบต.",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "list",
@@ -33,7 +43,12 @@
         "แนบใบรับรองวิศวกรโยธา"
       ],
       "narration": "แจ้งว่าติดตั้งบนหลังคา <short pause> พร้อมใบรับรอง จากวิศวกรโยธา",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s3-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -42,7 +57,12 @@
         "แจ้ง กกพ. ขอยกเว้นใบอนุญาต"
       ],
       "narration": "ที่สอง สำนักงาน กกพ. <short pause> บ้านส่วนใหญ่ ไม่ต้องขอใบอนุญาตผลิตไฟ",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s4-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -51,7 +71,12 @@
         "แจ้ง กกพ. ขอยกเว้นใบอนุญาต"
       ],
       "narration": "แต่ต้องแจ้ง ขอยกเว้น ในระบบออนไลน์",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s5-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "media",
@@ -61,7 +86,18 @@
       "artText": "ขอเชื่อมต่อ",
       "caption": "ขั้นที่ข้ามไม่ได้",
       "narration": "ที่สาม การไฟฟ้า <short pause> ขอเชื่อมต่อ กับ กฟน. หรือ กฟภ.",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:21669",
+      "photoQuery": "documents signing",
+      "photoLabel": "เอกสารขออนุญาต",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s6-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "photo": {
+        "src": "clips/solar-permit-steps/ph-s6-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "media",
@@ -71,27 +107,53 @@
       "artText": "ขอเชื่อมต่อ",
       "caption": "ขั้นที่ข้ามไม่ได้",
       "narration": "ถ้าข้ามขั้นนี้ <short pause> ขายไฟคืนไม่ได้ และอาจผิดระเบียบ",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:21669",
+      "photoQuery": "solar installer",
+      "photoLabel": "ระบบที่ติดตั้งเสร็จ",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s7-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "photo": {
+        "src": "clips/solar-permit-steps/ph-s7-8244680.jpg",
+        "credit": "Michael_Pointner / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-8244680/"
+      }
     },
     {
       "type": "myth",
       "myth": "เจ้าของบ้านต้องเดินเรื่องเองทั้งหมด",
       "fact": "ผู้ติดตั้งที่ดีทำเอกสารให้ ถามก่อนเซ็นสัญญา",
       "narration": "ข่าวดีคือ <short pause> บริษัทติดตั้งที่ดี มักทำเอกสารให้ <short pause> ถามให้ชัด ตั้งแต่ก่อนเซ็นสัญญา",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s8-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ติดแล้ว ขออนุญาตครบมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ติดโซลาร์ ขออนุญาตครบไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s9-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: หลังคาหันทิศไหน ผลิตไฟได้มากสุด?",
       "narration": "ตอนหน้า เรื่อง หลังคาหันทิศไหน ผลิตไฟได้มากสุด <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s10-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

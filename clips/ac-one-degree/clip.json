@@ -15,7 +15,12 @@
       "big": "+1 องศา = ?",
       "sub": "ปรับแอร์ขึ้นองศาเดียว",
       "narration": "ปรับแอร์ จาก 25 เป็น 26 องศา <short pause> ประหยัดได้กี่บาท",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s1-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,12 @@
         "+1 °C ≈ ประหยัด 10%"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> การไฟฟ้า บอกว่า",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s2-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "calc",
@@ -31,7 +41,12 @@
         "+1 °C ≈ ประหยัด 10%"
       ],
       "narration": "ปรับขึ้นทุก 1 องศา <short pause> ประหยัดไฟแอร์ ราว 10 เปอร์เซ็นต์",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s3-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "calc",
@@ -39,7 +54,12 @@
         "132 หน่วย × 10% ≈ 13 หน่วย"
       ],
       "narration": "แอร์ห้องนอน 9,500 บีทียู จากตอนก่อน <short pause> เดือนละราว 132 หน่วย",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s4-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "calc",
@@ -47,7 +67,12 @@
         "13 × 4.13 ≈ 55 บาท/เดือน"
       ],
       "narration": "ประหยัด 10 เปอร์เซ็นต์ <short pause> ราว 13 หน่วย หรือ 55 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -57,34 +82,59 @@
         "เปิดพัดลมช่วย"
       ],
       "narration": "ไม่ต้องทนร้อน <short pause> ตั้ง 26 องศา แล้วเปิดพัดลมช่วย <short pause> ลมพัดผ่านตัว ทำให้รู้สึกเย็นขึ้น",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "narration": "ตัวเลข 10 เปอร์เซ็นต์ เป็นค่าประมาณ",
       "pose": "think",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ปรับ 1 องศา ประหยัด 10% ทุกบ้านเท่ากัน"
+      "sub": "ปรับ 1 องศา ประหยัด 10% ทุกบ้านเท่ากัน",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s7-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "myth",
       "myth": "ปรับ 1 องศา ประหยัด 10% ทุกบ้านเท่ากัน",
       "fact": "เป็นค่าประมาณ ขึ้นกับห้องและอากาศ",
       "narration": "ขึ้นกับห้อง และอากาศข้างนอก <short pause> ลองจดมิเตอร์ ดูเอง ก็ได้",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s8-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ตั้งแอร์กี่องศา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ตั้งแอร์กี่องศา?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s9-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ฉลากเบอร์ 5 มีดาว อ่านยังไง?",
       "narration": "ตอนหน้า เรื่อง ฉลากเบอร์ 5 มีดาว อ่านยังไง <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/ac-one-degree/bg-s10-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     }
   ],
   "factChecks": [

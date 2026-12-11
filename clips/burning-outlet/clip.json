@@ -15,7 +15,12 @@
       "big": "กลิ่นไหม้!",
       "sub": "สัญญาณเตือนจากเต้ารับ",
       "narration": "ปลั๊กร้อนจนจับไม่ได้ <short pause> หรือมีกลิ่นไหม้จางๆ <short pause> นี่คือสัญญาณเตือน ก่อนไฟไหม้",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s1-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "ร้อนผิดปกติ"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> สัญญาณแรก ปลั๊กหรือเต้ารับ ร้อนผิดปกติ",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s2-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "type": "list",
@@ -34,7 +44,12 @@
         "เสียงแปะๆ / ไฟกระพริบ"
       ],
       "narration": "สอง มีรอยไหม้ สีดำคล้ำ <short pause> สาม เสียง แปะๆ หรือไฟกระพริบ ตอนเสียบ",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:359970",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s3-359970.jpg",
+        "credit": "Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/"
+      }
     },
     {
       "type": "calc",
@@ -42,7 +57,12 @@
         "หน้าสัมผัสหลวม → ร้อนสะสม"
       ],
       "narration": "สาเหตุส่วนใหญ่ <short pause> หน้าสัมผัสหลวม",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:359970",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s4-359970.jpg",
+        "credit": "Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/"
+      }
     },
     {
       "type": "calc",
@@ -50,7 +70,12 @@
         "เครื่องกินไฟสูง → เกินพิกัด"
       ],
       "narration": "ไฟเลยกระโดดข้าม เกิดความร้อนสะสม <short pause> หรือเสียบเครื่องกินไฟสูง เกินพิกัด",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s5-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "media",
@@ -60,7 +85,18 @@
       "artText": "หยุดใช้!",
       "caption": "เต้ารับไหม้ ให้ช่างเปลี่ยน",
       "narration": "เจอแบบนี้ <short pause> หยุดใช้เต้ารับนั้นทันที",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:2652780",
+      "photoQuery": "burnt electrical outlet",
+      "photoLabel": "ให้ช่างตรวจ",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s6-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      },
+      "photo": {
+        "src": "clips/burning-outlet/ph-s6-1080554.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electrician-repair-electricity-1080554/"
+      }
     },
     {
       "type": "media",
@@ -70,27 +106,53 @@
       "artText": "หยุดใช้!",
       "caption": "เต้ารับไหม้ ให้ช่างเปลี่ยน",
       "narration": "ถอดปลั๊กออก ถ้าทำได้อย่างปลอดภัย <short pause> แล้วให้ช่างไฟ เปลี่ยนเต้ารับ",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:102270",
+      "photoQuery": "id:359970",
+      "photoLabel": "ความร้อนสะสม",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s7-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "photo": {
+        "src": "clips/burning-outlet/ph-s7-359970.jpg",
+        "credit": "Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/"
+      }
     },
     {
       "type": "myth",
       "myth": "พันเทปแล้วใช้ต่อได้",
       "fact": "ความร้อนยังอยู่ ต้องเปลี่ยนเต้ารับ",
       "narration": "อย่าเอาเทปพันแล้วใช้ต่อ <short pause> เพราะความร้อน ยังอยู่ข้างใน",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:102270",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s8-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ เคยเจอปลั๊กร้อน หรือกลิ่นไหม้มั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณเคยเจอปลั๊กร้อนไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s9-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เห็นคนโดนไฟดูด ต้องทำอะไร?",
       "narration": "ตอนหน้า เรื่อง เห็นคนโดนไฟดูด ต้องทำอะไร <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/burning-outlet/bg-s10-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      }
     }
   ],
   "factChecks": [

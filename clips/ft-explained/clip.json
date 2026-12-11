@@ -15,7 +15,12 @@
       "big": "ค่า Ft คืออะไร?",
       "sub": "บรรทัดลึกลับในบิล",
       "narration": "ในบิลค่าไฟ มีบรรทัดที่เขียนว่า ค่าเอฟที <short pause> มันคืออะไร <short pause> แล้วทำไมเปลี่ยนบ่อย",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/ft-explained/bg-s1-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "ค่า Ft",
       "caption": "บรรทัดค่า Ft ในบิล",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ค่าเอฟที คือ ค่าปรับตามต้นทุนเชื้อเพลิง",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:2103627",
+      "photoQuery": "id:2103627",
+      "photoLabel": "ค่าไฟต่อหน่วย",
+      "bg": {
+        "src": "clips/ft-explained/bg-s2-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      },
+      "photo": {
+        "src": "clips/ft-explained/ph-s2-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "ค่า Ft",
       "caption": "บรรทัดค่า Ft ในบิล",
       "narration": "ค่าก๊าซที่ใช้ผลิตไฟ ขึ้นลงตลอด <short pause> เลยปรับทุก 4 เดือน",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:279374",
+      "photoQuery": "gas stove flame",
+      "photoLabel": "ก๊าซธรรมชาติ",
+      "bg": {
+        "src": "clips/ft-explained/bg-s3-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      },
+      "photo": {
+        "src": "clips/ft-explained/ph-s3-580342.jpg",
+        "credit": "Magnascan / Pixabay https://pixabay.com/photos/flame-gas-gas-flame-blue-hot-ring-580342/"
+      }
     },
     {
       "type": "calc",
@@ -44,14 +71,24 @@
         "300 × 0.1623 ≈ 49 บาท"
       ],
       "narration": "งวดนี้ ค่าเอฟที 16.23 สตางค์ ต่อหน่วย <short pause> สมมติบ้าน ใช้ 300 หน่วย <short pause> ค่าเอฟที ราว 49 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/ft-explained/bg-s4-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     },
     {
       "type": "myth",
       "myth": "ค่า Ft มีแต่บวก",
       "fact": "บางงวดติดลบ กลายเป็นส่วนลด",
       "narration": "ค่าเอฟที ไม่ได้บวกเสมอ <short pause> บางงวด ติดลบ <short pause> กลายเป็นส่วนลดก็มี",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/ft-explained/bg-s5-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "type": "list",
@@ -62,20 +99,35 @@
         "ก.ย.–ธ.ค."
       ],
       "narration": "จำง่ายๆ <short pause> ปรับรอบ มกรา พฤษภา และกันยา <short pause> กกพ. ประกาศ ก่อนเริ่มงวด",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/ft-explained/bg-s6-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "type": "hook",
       "narration": "รู้จัก ค่าเอฟที มาก่อนมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "รู้จักค่า Ft มาก่อนไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/ft-explained/bg-s7-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ไดร์เป่าผมวันละ 10 นาที ค่าไฟเท่าไหร่?",
       "narration": "ตอนหน้า เรื่อง ไดร์เป่าผม วันละ 10 นาที ค่าไฟเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/ft-explained/bg-s8-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     }
   ],
   "factChecks": [

@@ -15,7 +15,12 @@
       "big": "อุ่น > หุง?",
       "sub": "หม้อหุงข้าวกดอุ่นทั้งวัน",
       "narration": "หุงข้าวเช้า กดอุ่นไว้ถึงค่ำ <short pause> ทุกวัน <short pause> ไฟที่ใช้ไป มากกว่าตอนหุงซะอีก",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "media",
@@ -31,7 +36,18 @@
         "at": 1
       },
       "narration": "ไฟแลบมาแล้วครับ <short pause> ผมเสียบ ปลั๊กวัดไฟ ไว้",
-      "pose": "holdMeter"
+      "pose": "holdMeter",
+      "bgQuery": "id:9288111",
+      "photoQuery": "rice cooker",
+      "photoLabel": "หม้อหุงข้าว",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "photo": {
+        "src": "clips/rice-cooker-warm/ph-s2-6796435.jpg",
+        "credit": "MYCCF / Pixabay https://pixabay.com/photos/food-brown-rice-healthy-asian-6796435/"
+      }
     },
     {
       "type": "media",
@@ -41,7 +57,18 @@
       "artText": "50 W",
       "caption": "วัดจริงด้วยปลั๊กวัดไฟ",
       "narration": "ตอนอุ่น หม้อนี้กินไฟ ราว 50 วัตต์ <short pause> ตัวที่ผมใช้ อยู่ในตะกร้าครับ",
-      "pose": "holdMeter"
+      "pose": "holdMeter",
+      "bgQuery": "id:9288111",
+      "photoQuery": "energy meter plug",
+      "photoLabel": "ปลั๊กวัดไฟ",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "photo": {
+        "src": "clips/rice-cooker-warm/ph-s3-167969.jpg",
+        "credit": "AlexanderStein / Pixabay https://pixabay.com/photos/current-meter-euro-coin-energy-167969/"
+      }
     },
     {
       "type": "calc",
@@ -49,7 +76,12 @@
         "อุ่น: 50 W × 12 ชม. = 0.6 หน่วย"
       ],
       "narration": "สมมติ อุ่นวันละ 12 ชั่วโมง <short pause> ได้ 0.6 หน่วยต่อวัน",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "calc",
@@ -57,7 +89,12 @@
         "หุง: 700 W × 0.5 ชม. = 0.35 หน่วย"
       ],
       "narration": "ส่วนตอนหุงจริง ราว 700 วัตต์ ครึ่งชั่วโมง <short pause> แค่ 0.35 หน่วย",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s5-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "counter",
@@ -66,7 +103,12 @@
       "suffix": "/เดือน",
       "label": "อุ่นวันละ 12 ชม.",
       "narration": "ค่าอุ่นอย่างเดียว เดือนละ ราว 74 บาท",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s6-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "list",
@@ -75,7 +117,12 @@
         "หุงพอดีมื้อ"
       ],
       "narration": "ลดได้ง่ายๆ <short pause> หุงพอดีมื้อ",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "list",
@@ -85,20 +132,35 @@
         "ออกจากบ้าน ถอดปลั๊ก"
       ],
       "narration": "เหลือ เก็บตู้เย็น แล้วอุ่นไมโครเวฟ <short pause> หรือถอดปลั๊ก ตอนออกจากบ้าน",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s8-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ กดอุ่นข้าวทั้งวันมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณกดอุ่นข้าวทั้งวันไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s9-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เปิดปิดแอร์บ่อย เปลืองกว่าจริงไหม?",
       "narration": "ตอนหน้า เรื่อง เปิดปิดแอร์บ่อยๆ เปลืองกว่า จริงหรือมั่ว <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/rice-cooker-warm/bg-s10-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     }
   ],
   "factChecks": [

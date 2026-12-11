@@ -15,7 +15,12 @@
       "big": "เบอร์ 5 ★★★",
       "sub": "อ่านฉลากประหยัดไฟ",
       "narration": "ฉลากเบอร์ 5 <short pause> ตอนนี้มีดาวด้วย <short pause> อ่านยังไง",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "เบอร์ 5 ★★★",
       "caption": "ยิ่งดาวมาก ยิ่งประหยัด",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ฉลากเบอร์ 5 รุ่นใหม่",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "photoQuery": "refrigerator",
+      "photoLabel": "ตู้เย็น",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "photo": {
+        "src": "clips/energy-label-stars/ph-s2-1940174.jpg",
+        "credit": "shadowfirearts / Pixabay https://pixabay.com/photos/kitchen-interior-design-room-home-1940174/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "เบอร์ 5 ★★★",
       "caption": "ยิ่งดาวมาก ยิ่งประหยัด",
       "narration": "มีดาว 1 ถึง 3 ดวง <short pause> ยิ่งดาวเยอะ ยิ่งประหยัดกว่าเบอร์ 5 ปกติ",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7697238",
+      "photoQuery": "id:6605973",
+      "photoLabel": "แอร์",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s3-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "photo": {
+        "src": "clips/energy-label-stars/ph-s3-6605973.jpg",
+        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+      }
     },
     {
       "type": "calc",
@@ -43,7 +70,12 @@
         "250 หน่วย/ปี ÷ 12 ≈ 21 หน่วย/เดือน"
       ],
       "narration": "บนฉลาก มีตัวเลข หน่วยต่อปี <short pause> สมมติ ตู้เย็นเขียนว่า 250 หน่วยต่อปี",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s4-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "calc",
@@ -51,7 +83,12 @@
         "250 หน่วย/ปี ÷ 12 ≈ 21 หน่วย/เดือน"
       ],
       "narration": "หาร 12 <short pause> เดือนละราว 21 หน่วย",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6572403",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s5-6572403.jpg",
+        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+      }
     },
     {
       "type": "calc",
@@ -59,7 +96,12 @@
         "21 × 4.13 ≈ 86 บาท/เดือน"
       ],
       "narration": "21 หน่วย คูณ 4.13 บาท <short pause> ราว 86 บาทต่อเดือน <short pause> เทียบรุ่น ที่หน้าร้านได้เลย",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -69,7 +111,12 @@
         "ส่วนต่างค่าไฟ × ปีที่ใช้"
       ],
       "narration": "เวลาเทียบ <short pause> เทียบขนาดเดียวกัน <short pause> ส่วนต่างค่าไฟต่อปี",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s7-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -78,20 +125,35 @@
         "เทียบกับส่วนต่างราคา"
       ],
       "narration": "คูณจำนวนปีที่ใช้ แล้วเทียบกับ ส่วนต่างราคา",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s8-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "hook",
       "narration": "ตู้เย็นบ้านคุณ เขียนกี่ หน่วยต่อปี <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "เครื่องใช้ไฟฟ้าที่บ้าน มีกี่ดาว?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s9-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ตู้เย็นตั้งชิดผนัง กินไฟเพิ่มไหม?",
       "narration": "ตอนหน้า เรื่อง ตู้เย็นตั้งชิดผนัง กินไฟเพิ่มมั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/energy-label-stars/bg-s10-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

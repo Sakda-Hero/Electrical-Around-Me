@@ -13,14 +13,24 @@
       "big": "฿?? /เดือน",
       "sub": "ตู้เย็นเปิด 24 ชั่วโมง",
       "narration": "ตู้เย็น เปิดทั้งวันทั้งคืน <short pause> เดือนนึง กินเงินเท่าไหร่",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "hook",
       "big": "฿?? /เดือน",
       "sub": "ตู้เย็นเปิด 24 ชั่วโมง",
       "narration": "แล้วจุดไหน ทำให้มันกินไฟเกินฉลาก",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "media",
@@ -30,7 +40,18 @@
       "narration": "คำตอบแรก อยู่บน ฉลากเบอร์ 5 <short pause> หาช่องที่เขียนว่า หน่วยต่อปี",
       "pose": "point",
       "art": "energy-label",
-      "artText": "250 หน่วย/ปี"
+      "artText": "250 หน่วย/ปี",
+      "bgQuery": "id:9288111",
+      "photoQuery": "refrigerator",
+      "photoLabel": "ตู้เย็น",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "photo": {
+        "src": "clips/fridge-cost/ph-s3-1940174.jpg",
+        "credit": "shadowfirearts / Pixabay https://pixabay.com/photos/kitchen-interior-design-room-home-1940174/"
+      }
     },
     {
       "type": "calc",
@@ -39,7 +60,12 @@
         "250 ÷ 12 ≈ 21 หน่วย/เดือน"
       ],
       "narration": "มาลองคิดไปพร้อมกันนะครับ <short pause> ฉลากบอก 250 หน่วยต่อปี",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "calc",
@@ -47,7 +73,12 @@
         "21 × 4.13 บาท ≈ 86 บาท"
       ],
       "narration": "หาร 12 เดือน ราว 21 หน่วย <short pause> คูณ 4.13 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s5-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "counter",
@@ -56,21 +87,36 @@
       "suffix": "/เดือน",
       "label": "ตู้เย็นเบอร์ 5 หนึ่งตู้",
       "narration": "เดือนละ ราว 86 บาท <short pause> เห็นไหมครับ ไม่ยากเลย",
-      "pose": "happy"
+      "pose": "happy",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s6-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "narration": "จุดที่ว่าคือ ขอบยางประตู <short pause> ถ้ายางเสื่อม ความเย็นรั่วออกตลอด",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ตู้ยังเย็นอยู่ แปลว่ายังปกติ"
+      "sub": "ตู้ยังเย็นอยู่ แปลว่ายังปกติ",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "myth",
       "myth": "ตู้ยังเย็นอยู่ แปลว่ายังปกติ",
       "fact": "ขอบยางรั่ว ตู้ยังเย็น แต่กินไฟเพิ่ม",
       "narration": "ตู้ยังเย็น แต่คอมเพรสเซอร์ ทำงานหนักขึ้น",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s8-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "media",
@@ -79,7 +125,18 @@
       "caption": "ทดสอบขอบยางด้วยกระดาษ 1 แผ่น",
       "narration": "เช็คง่ายๆ <short pause> หนีบกระดาษที่ขอบประตู แล้วปิด <short pause> ถ้าดึงออกง่าย แปลว่ายางไม่แนบแล้ว",
       "pose": "holdMeter",
-      "art": "fridge"
+      "art": "fridge",
+      "bgQuery": "id:7697238",
+      "photoQuery": "refrigerator door open",
+      "photoLabel": "ขอบยางประตูตู้เย็น",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s9-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "photo": {
+        "src": "clips/fridge-cost/ph-s9-2565105.jpg",
+        "credit": "StockSnap / Pixabay https://pixabay.com/photos/kitchen-interior-design-indoors-2565105/"
+      }
     },
     {
       "type": "list",
@@ -89,20 +146,35 @@
         "ของร้อน รอให้เย็นก่อน"
       ],
       "narration": "และตั้งตู้ห่างผนังหลัง สักฝ่ามือ <short pause> ของร้อน รอเย็นก่อนค่อยใส่",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s10-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "hook",
       "narration": "ตู้เย็นบ้านคุณ ใช้มากี่ปีแล้ว <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "ตู้เย็นบ้านคุณใช้มากี่ปีแล้ว?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s11-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เครื่องทำน้ำอุ่น แพงกว่าที่คิด?",
       "narration": "ตอนหน้า เรื่อง เครื่องทำน้ำอุ่น แพงกว่าที่คิด <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/fridge-cost/bg-s12-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     }
   ],
   "factChecks": [

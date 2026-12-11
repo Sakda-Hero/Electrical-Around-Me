@@ -15,7 +15,12 @@
       "big": "ชาร์จข้ามคืน?",
       "sub": "ค่าไฟพุ่ง แบตบวม จริงไหม",
       "narration": "ชาร์จมือถือทิ้งไว้ทั้งคืน <short pause> ค่าไฟพุ่ง แบตบวม <short pause> จริงหรือมั่ว",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,12 @@
         "5,000 mAh × 3.85 V ≈ 19 Wh"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> เรื่องค่าไฟ มั่วครับ",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s2-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "calc",
@@ -31,7 +41,12 @@
         "รวมสูญเสีย ≈ 24 Wh/วัน"
       ],
       "narration": "แบต 5,000 มิลลิแอมป์ เก็บไฟราว 19 วัตต์ชั่วโมง",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s3-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "calc",
@@ -39,21 +54,36 @@
         "× 30 ≈ 0.7 หน่วย ≈ 3 บาท"
       ],
       "narration": "ชาร์จทุกวัน ทั้งเดือน <short pause> ไม่ถึง 1 หน่วย",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s4-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "narration": "เรื่องแบตเสื่อม <short pause> มือถือรุ่นใหม่ หยุดชาร์จเอง เมื่อเต็ม",
       "pose": "think",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ชาร์จข้ามคืน แบตบวมแน่"
+      "sub": "ชาร์จข้ามคืน แบตบวมแน่",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s5-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "myth",
       "myth": "ชาร์จข้ามคืน แบตบวมแน่",
       "fact": "มือถือหยุดชาร์จเองเมื่อเต็ม",
       "narration": "หลายรุ่น มีโหมดถนอมแบต ให้เปิดไว้",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s6-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "media",
@@ -63,7 +93,18 @@
       "artText": "ไม่ใต้หมอน",
       "caption": "วางบนพื้นแข็ง ระบายความร้อน",
       "narration": "เรื่องที่ควรห่วงจริงๆ คือ ความร้อน",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:4715347",
+      "photoQuery": "phone charging bedside",
+      "photoLabel": "ชาร์จบนโต๊ะข้างเตียง",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s7-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "photo": {
+        "src": "clips/phone-charging-overnight/ph-s7-8594571.jpg",
+        "credit": "rmartinr / Pixabay https://pixabay.com/photos/phone-iphone-mobile-green-8594571/"
+      }
     },
     {
       "type": "media",
@@ -73,7 +114,18 @@
       "artText": "ไม่ใต้หมอน",
       "caption": "วางบนพื้นแข็ง ระบายความร้อน",
       "narration": "อย่าชาร์จ ใต้หมอน หรือบนที่นอน <short pause> และใช้หัวชาร์จ ที่มีมาตรฐาน",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:4715347",
+      "photoQuery": "smartphone battery",
+      "photoLabel": "แบตมือถือ",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s8-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "photo": {
+        "src": "clips/phone-charging-overnight/ph-s8-2568602.jpg",
+        "credit": "StockSnap / Pixabay https://pixabay.com/photos/smartphone-mobile-phone-gadget-2568602/"
+      }
     },
     {
       "type": "list",
@@ -83,20 +135,35 @@
         "หัวชาร์จร้อนจัด มีกลิ่น"
       ],
       "narration": "สัญญาณให้หยุดใช้ทันที <short pause> แบตบวม ฝาหลังนูน <short pause> หรือหัวชาร์จ ร้อนจัด มีกลิ่น",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s9-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "type": "hook",
       "narration": "คุณชาร์จมือถือตอนไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "คุณชาร์จมือถือตอนไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s10-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ไฟประดับปีใหม่ ใช้ยังไงไม่ให้ไหม้?",
       "narration": "ตอนหน้า เรื่อง ไฟประดับปีใหม่ ใช้ยังไง ไม่ให้ไหม้ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/phone-charging-overnight/bg-s11-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     }
   ],
   "factChecks": [

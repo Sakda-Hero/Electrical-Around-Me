@@ -15,28 +15,48 @@
       "big": "หักขากลม = อันตราย",
       "sub": "ปลั๊ก 3 ขา",
       "narration": "ปลั๊กสามขา เสียบเต้ารับสองรูไม่ได้",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s1-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "type": "hook",
       "big": "หักขากลม = อันตราย",
       "sub": "ปลั๊ก 3 ขา",
       "narration": "เลยหักขากลมทิ้ง <short pause> คุณกำลังถอดระบบกันไฟดูดออก",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s2-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ขากลมนี้คือ สายดิน",
       "pose": "point",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ขากลมไม่มีไฟ หักทิ้งได้"
+      "sub": "ขากลมไม่มีไฟ หักทิ้งได้",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "myth",
       "myth": "ขากลมไม่มีไฟ หักทิ้งได้",
       "fact": "ขากลมคือสายดิน พาไฟรั่วลงดิน",
       "narration": "ถ้าไฟรั่วมาที่ตัวเครื่อง <short pause> ไฟจะไหลลงดิน แทนที่จะไหลผ่านตัวเรา",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "media",
@@ -46,7 +66,18 @@
       "artText": "3 ขา",
       "caption": "เครื่องตัวถังโลหะ ต้องมีสายดิน",
       "narration": "เครื่องที่ตัวถังเป็นโลหะ และอยู่ใกล้น้ำ",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:7697238",
+      "photoQuery": "three pin plug",
+      "photoLabel": "ปลั๊ก 3 ขา",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s5-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "photo": {
+        "src": "clips/grounding-3-pin/ph-s5-1138056.jpg",
+        "credit": "InspiredImages / Pixabay https://pixabay.com/photos/electrical-plug-power-electric-1138056/"
+      }
     },
     {
       "type": "media",
@@ -56,7 +87,18 @@
       "artText": "3 ขา",
       "caption": "เครื่องตัวถังโลหะ ต้องมีสายดิน",
       "narration": "ตู้เย็น เครื่องซักผ้า เครื่องทำน้ำอุ่น <short pause> ต้องต่อสายดินเสมอ",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:2652780",
+      "photoQuery": "washing machine",
+      "photoLabel": "เครื่องซักผ้า",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s6-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      },
+      "photo": {
+        "src": "clips/grounding-3-pin/ph-s6-413688.jpg",
+        "credit": "RyanMcGuire / Pixabay https://pixabay.com/photos/laundry-washing-machines-413688/"
+      }
     },
     {
       "type": "list",
@@ -65,7 +107,12 @@
         "ไม่หักขา ไม่ใช้หัวแปลง"
       ],
       "narration": "ถ้าที่บ้านมีแต่เต้ารับสองรู <short pause> อย่าใช้หัวแปลง หรือหักขา",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s7-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "list",
@@ -75,20 +122,35 @@
         "คู่กับเครื่องตัดไฟรั่ว"
       ],
       "narration": "ให้ช่างไฟ เดินสายดิน และเปลี่ยนเต้ารับ <short pause> คู่กับ เครื่องตัดไฟรั่ว",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:102270",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s8-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      }
     },
     {
       "type": "hook",
       "narration": "เต้ารับบ้านคุณ เป็นแบบ 3 รูครบมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "เต้ารับบ้านคุณ 3 รูครบไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:102270",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s9-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: น้ำท่วมบ้าน ทำอะไรกับไฟก่อน?",
       "narration": "ตอนหน้า เรื่อง น้ำท่วมบ้าน <short pause> ต้องทำอะไรกับไฟก่อน <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/grounding-3-pin/bg-s10-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      }
     }
   ],
   "factChecks": [

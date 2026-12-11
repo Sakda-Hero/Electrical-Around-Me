@@ -73,10 +73,26 @@ for (const [i, s] of clip.scenes.entries()) {
     }
     used.add(h.id);
     const name = `${kind}-s${i + 1}-${h.id}.jpg`;
-    const img = await fetch(h.largeImageURL);
-    if (!img.ok) throw new Error(`download ${h.largeImageURL}: ${img.status}`);
+    // reuse a copy already downloaded for any clip (same Pixabay id), else download with backoff on 429
+    const cached = fs
+      .readdirSync(path.join(root, 'public', 'clips'))
+      .flatMap((c) => {
+        const d = path.join(root, 'public', 'clips', c);
+        return fs.statSync(d).isDirectory() ? fs.readdirSync(d).filter((f) => f.endsWith(`-${h.id}.jpg`)).map((f) => path.join(d, f)) : [];
+      })[0];
+    let bytes: Buffer;
+    if (cached) bytes = fs.readFileSync(cached);
+    else {
+      let img = await fetch(h.largeImageURL);
+      for (let t = 1; img.status === 429 && t <= 5; t++) {
+        await new Promise((r) => setTimeout(r, 15000 * t));
+        img = await fetch(h.largeImageURL);
+      }
+      if (!img.ok) throw new Error(`download ${h.largeImageURL}: ${img.status}`);
+      bytes = Buffer.from(await img.arrayBuffer());
+    }
     for (const old of fs.readdirSync(dir).filter((f) => f.startsWith(`${kind}-s${i + 1}-`))) fs.unlinkSync(path.join(dir, old));
-    fs.writeFileSync(path.join(dir, name), Buffer.from(await img.arrayBuffer()));
+    fs.writeFileSync(path.join(dir, name), bytes);
     s[field] = {src: `clips/${id}/${name}`, credit: `${h.user} / Pixabay ${h.pageURL}`};
     credits.push(`- scene ${i + 1} ${field}: ${s[field].credit}`);
     console.log(`  ${tag}: "${q}" -> ${h.pageURL}`);
