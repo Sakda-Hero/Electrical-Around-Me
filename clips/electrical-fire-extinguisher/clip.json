@@ -119,32 +119,8 @@
       "duration": 4.67
     },
     {
-      "type": "chart",
-      "kind": "bar",
-      "title": "ใช้กับไฟประเภท C (ไฟฟ้า) ได้ไหม",
-      "unit": "1 = ใช้ได้",
-      "data": [
-        {
-          "label": "ผงเคมีแห้ง",
-          "value": 1,
-          "highlight": true
-        },
-        {
-          "label": "CO2",
-          "value": 1,
-          "highlight": true
-        },
-        {
-          "label": "โฟม",
-          "value": 0
-        },
-        {
-          "label": "น้ำ",
-          "value": 0
-        }
-      ],
+      "type": "list",
       "narration": "ผงเคมีแห้ง กับ ซีโอทู ใช้ได้ <short pause> โฟม กับน้ำ ห้ามใช้ <short pause> เพราะนำไฟ",
-      "source": "PPTV / ฉลากถังดับเพลิง มอก.",
       "pose": "point",
       "bgQuery": "id:9288111",
       "bg": {
@@ -174,7 +150,14 @@
           "end": 5.28
         }
       ],
-      "duration": 5.63
+      "duration": 5.63,
+      "title": "ดับไฟจากไฟฟ้า (ประเภท C)",
+      "items": [
+        "ผงเคมีแห้ง: ใช้ได้",
+        "CO2: ใช้ได้",
+        "โฟม: ห้ามใช้ (นำไฟ)",
+        "น้ำ: ห้ามใช้ (นำไฟ)"
+      ]
     },
     {
       "type": "list",
