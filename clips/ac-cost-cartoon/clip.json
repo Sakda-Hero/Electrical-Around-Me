@@ -48,20 +48,20 @@
       "pose": "presentSide",
       "narration": "มาลองคิดไปพร้อมกับผมนะครับ ไม่ยากเลย",
       "artText": "9,500 BTU",
-      "audio": "clips/ac-cost-cartoon/audio/s2-1796921444732.mp3",
+      "audio": "clips/ac-cost-cartoon/audio/s2-1796921444732.fix.mp3",
       "cues": [
         {
           "text": "มาลองคิดไปพร้อมกับผมนะครับ",
           "start": 0,
-          "end": 1.64
+          "end": 1.98
         },
         {
           "text": "ไม่ยากเลย",
-          "start": 1.76,
-          "end": 2.48
+          "start": 1.98,
+          "end": 2.95
         }
       ],
-      "duration": 2.87
+      "duration": 3.3
     },
     {
       "type": "media",
@@ -159,35 +159,35 @@
         "≈ 0.55 kW (กำลังไฟเฉลี่ย)"
       ],
       "narration": "เอา 9,500 บีทียู หารด้วย ค่า SEER 17.2 <short pause> จะได้ กำลังไฟเฉลี่ย ประมาณ 0.55 กิโลวัตต์",
-      "audio": "clips/ac-cost-cartoon/audio/s4-1796921532134.mp3",
+      "audio": "clips/ac-cost-cartoon/audio/s4-1796921532134.fix.mp3",
       "cues": [
         {
           "text": "เอา 9,500 บีทียู",
           "start": 0,
-          "end": 1.47
+          "end": 1.73
         },
         {
           "text": "หารด้วย ค่า SEER",
-          "start": 1.75,
-          "end": 2.96
+          "start": 1.73,
+          "end": 3.36
         },
         {
           "text": "17.2",
-          "start": 3.24,
-          "end": 4.43
+          "start": 3.36,
+          "end": 5.02
         },
         {
           "text": "จะได้ กำลังไฟเฉลี่ย",
-          "start": 4.83,
-          "end": 5.97
+          "start": 5.02,
+          "end": 6.64
         },
         {
           "text": "ประมาณ 0.55 กิโลวัตต์",
-          "start": 6.25,
-          "end": 7.99
+          "start": 6.64,
+          "end": 8.74
         }
       ],
-      "duration": 8.39
+      "duration": 9.09
     },
     {
       "type": "calc",
@@ -251,30 +251,30 @@
       "label": "ค่าไฟแอร์อย่างเดียว",
       "pose": "shock",
       "narration": "ผลออกมาแล้วครับ <short pause> แอร์ตัวเดียว กินเงินเดือนละ ราว 554 บาท",
-      "audio": "clips/ac-cost-cartoon/audio/s6-1796921479091.mp3",
+      "audio": "clips/ac-cost-cartoon/audio/s6-1796921479091.fix.mp3",
       "cues": [
         {
           "text": "ผลออกมาแล้วครับ",
           "start": 0,
-          "end": 0.97
+          "end": 1.26
         },
         {
           "text": "แอร์ตัวเดียว",
-          "start": 1.37,
-          "end": 2.16
+          "start": 1.26,
+          "end": 2.42
         },
         {
           "text": "กินเงินเดือนละ ราว",
-          "start": 2.28,
-          "end": 3.56
+          "start": 2.42,
+          "end": 3.96
         },
         {
           "text": "554 บาท",
-          "start": 3.68,
-          "end": 4.95
+          "start": 3.96,
+          "end": 5.47
         }
       ],
-      "duration": 5.34
+      "duration": 5.82
     },
     {
       "type": "list",
@@ -332,30 +332,30 @@
       "pose": "wave",
       "question": "บ้านคุณแอร์กี่ตัว ค่าไฟเดือนละเท่าไหร่?",
       "narration": "แล้วบ้านคุณล่ะครับ <short pause> มีแอร์กี่ตัว ค่าไฟเดือนละเท่าไหร่ <long pause> คอมเมนต์มาเล่าให้ฟังหน่อยนะ",
-      "audio": "clips/ac-cost-cartoon/audio/s8-1796921494101.mp3",
+      "audio": "clips/ac-cost-cartoon/audio/s8-1796921494101.fix.mp3",
       "cues": [
         {
           "text": "แล้วบ้านคุณล่ะครับ",
           "start": 0,
-          "end": 0.99
+          "end": 1.39
         },
         {
           "text": "มีแอร์กี่ตัว",
           "start": 1.39,
-          "end": 2.45
+          "end": 2.92
         },
         {
           "text": "ค่าไฟเดือนละเท่าไหร่",
-          "start": 2.57,
-          "end": 3.8
+          "start": 2.92,
+          "end": 4.86
         },
         {
           "text": "คอมเมนต์มาเล่าให้ฟังหน่อยนะ",
-          "start": 4.5,
-          "end": 5.9
+          "start": 4.86,
+          "end": 6.96
         }
       ],
-      "duration": 6.3
+      "duration": 7.31
     }
   ],
   "factChecks": [

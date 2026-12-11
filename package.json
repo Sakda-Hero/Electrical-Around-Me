@@ -10,6 +10,7 @@
     "stock": "tsx scripts/stock.ts",
     "tts": "tsx scripts/tts.ts",
     "render": "node scripts/render.mjs",
+    "voicecheck": "tsx scripts/voicecheck.ts",
     "typecheck": "tsc -p ."
   },
   "keywords": [],

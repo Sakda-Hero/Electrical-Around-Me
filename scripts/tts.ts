@@ -25,6 +25,8 @@ import {execFileSync, spawnSync} from 'node:child_process';
 import {parseArgs} from 'node:util';
 import {pronounce} from './pronounce';
 import {phrases, GAP, SLOW} from './pacing';
+import {align, type Seg} from './align';
+import {sceneCues, checkClip, report, silences} from './voicecheck';
 
 const root = path.resolve(import.meta.dirname, '..');
 const {values: opt, positionals} = parseArgs({
@@ -35,6 +37,8 @@ const {values: opt, positionals} = parseArgs({
     asker: {type: 'string'},
     // Gemini only: voice each scene phrase by phrase like the other engines (old behaviour, ~10x more requests).
     phrases: {type: 'boolean', default: false},
+    // re-voice only these scenes (1-based, comma separated), e.g. the ones voicecheck says to re-voice
+    redo: {type: 'string'},
   },
 });
 const id = positionals[0];
@@ -211,43 +215,12 @@ opt.engine ??= process.env.GEMINI_API_KEY ? 'gemini' : process.env.AZURE_SPEECH_
 const engine = {gemini, botnoi, edge, azure, chirp}[opt.engine as 'gemini' | 'botnoi' | 'edge' | 'azure' | 'chirp'];
 if (!engine) throw new Error(`unknown engine ${opt.engine}`);
 console.log(`engine: ${opt.engine}`);
+for (const n of (opt.redo ?? '').split(',').filter(Boolean)) {
+  const sc = clip.scenes[Number(n) - 1];
+  if (sc) delete sc.audio, delete sc.cues;
+}
 
-// silence intervals [start, end] in a file, from ffmpeg silencedetect
-function silences(f: string, min: number): [number, number][] {
-  // silencedetect reports on stderr
-  const {stderr} = spawnSync('ffmpeg', ['-i', f, '-af', `silencedetect=n=-40dB:d=${min}`, '-f', 'null', '-'], {encoding: 'utf8'});
-  return parseSil(stderr);
-}
-function parseSil(log: string): [number, number][] {
-  const out: [number, number][] = [];
-  for (const m of log.matchAll(/silence_end: ([\d.]+) \| silence_duration: ([\d.]+)/g)) out.push([Number(m[1]) - Number(m[2]), Number(m[1])]);
-  return out;
-}
-// the middle of the best silence near `at` (longer and closer is better), never before `after`
-function snap(sil: [number, number][], at: number, window: number, after: number) {
-  let best = at, score = -Infinity;
-  for (const [a, b] of sil) {
-    const mid = (a + b) / 2;
-    if (mid <= after + 0.3 || Math.abs(mid - at) > window) continue;
-    const sc = (b - a) * 2 - Math.abs(mid - at) / window;
-    if (sc > score) [best, score] = [mid, sc];
-  }
-  return best;
-}
-// phrase cues inside a scene: same idea at phrase level
-function cueTimes(texts: string[], sil: [number, number][], d: number) {
-  const w = texts.map((t) => pronounce(t).replace(/\s/g, '').length);
-  const W = w.reduce((a, b) => a + b, 0);
-  const edges = [0];
-  let acc = 0;
-  for (let k = 0; k < texts.length - 1; k++) {
-    acc += w[k];
-    edges.push(snap(sil, (acc / W) * d, d * 0.12, edges[edges.length - 1] - 0.2));
-  }
-  edges.push(d);
-  const r = (x: number) => Math.round(x * 100) / 100;
-  return texts.map((text, k) => ({text, start: r(edges[k]), end: r(edges[k + 1])}));
-}
+
 
 // Each scene is voiced phrase by phrase (see scripts/pacing.ts): every phrase's edge silence is trimmed and
 // the phrases are joined with fixed pauses, so numbers and terms never run together. The phrase timings are
@@ -263,7 +236,7 @@ let chars = 0;
 // joined by <long pause>. One voice take keeps the same energy and intonation from hook to outro (per-phrase
 // calls reset the voice every few words, which is what makes TTS sound read), and it costs one request per
 // clip instead of ~40, which matters on the free tier (10 TTS requests a day). The take is then cut back into
-// scenes, and each scene into phrase cues, by snapping estimated boundaries (by spoken length) to real silences.
+// scenes, and each scene into phrase cues, by matching the script's pauses to the real silences in order (scripts/align.ts).
 if (opt.engine === 'gemini' && !opt.phrases) {
   const todo = clip.scenes.map((s: {audio?: string}, i: number) => ({s, i})).filter(({s}: {s: {audio?: string}}) => !s.audio);
   if (todo.length) {
@@ -285,16 +258,26 @@ if (opt.engine === 'gemini' && !opt.phrases) {
     const wav = path.join(tmp, 'take.wav');
     ff(['-i', take, '-ar', '48000', '-ac', '1', wav]);
     const total = dur(wav);
-    const sil = silences(wav, 0.18);
-    // scene boundaries: expected position by spoken length, snapped to the longest nearby silence
-    const weight = spoken.map((t: string) => t.replace(/<[^>]+>|\s/g, '').length);
-    const W = weight.reduce((a: number, b: number) => a + b, 0);
-    let acc = 0;
+    // every phrase of every scene, with the pause the take was told to make after it (scene ends = long pause);
+    // align() pairs these with the real silences in order, which gives the scene cuts and the phrase cues
+    const segs: Seg[] = [];
+    const owner: {scene: number; text: string}[] = [];
+    todo.forEach(({s}: {s: {narration: string}}, k: number) => {
+      const list = phrases(s.narration);
+      list.forEach((p, n) => {
+        const g = n === list.length - 1 ? (k < todo.length - 1 ? GAP.long : 0) : p.gapAfter;
+        const [pause, min] = g >= GAP.long ? [0.85, 0.45] : g >= GAP.term ? [0.45, 0.2] : [0, 0];
+        segs.push({text: p.text, pause, min});
+        owner.push({scene: k, text: p.text});
+      });
+    });
+    const sil = silences(wav, 0.08);
+    const lead = sil[0] && sil[0][0] < 0.02 ? sil[0][1] : 0;
+    const lastSil = sil[sil.length - 1];
+    const speechEnd = lastSil && lastSil[1] > total - 0.02 ? lastSil[0] : total;
+    const {edges} = align(segs, sil, lead, speechEnd);
     const cuts = [0];
-    for (let k = 0; k < todo.length - 1; k++) {
-      acc += weight[k];
-      cuts.push(snap(sil, (acc / W) * total, total * 0.08, cuts[cuts.length - 1]));
-    }
+    owner.forEach((o, n) => { if (n < owner.length - 1 && owner[n + 1].scene !== o.scene) cuts.push(edges[n]); });
     cuts.push(total);
     console.log(`  take ${total.toFixed(1)}s, scene cuts at ${cuts.slice(1, -1).map((c) => c.toFixed(2)).join(', ')}`);
     for (const [k, {s: scene, i}] of todo.entries()) {
@@ -304,7 +287,7 @@ if (opt.engine === 'gemini' && !opt.phrases) {
       const abs = path.join(root, 'public', rel);
       ff(['-i', part, '-ar', '48000', '-b:a', '160k', abs]);
       const d = dur(abs);
-      scene.cues = cueTimes(phrases(scene.narration).map((p) => p.text), silences(part, 0.15), d);
+      scene.cues = sceneCues(scene.narration, abs);
       scene.audio = rel;
       scene.duration = Math.round((d + GAP.scene) * 100) / 100;
       console.log(`scene ${i + 1}: ${scene.duration}s`);
@@ -352,3 +335,9 @@ fs.rmSync(tmp, {recursive: true, force: true});
 fs.writeFileSync(file, JSON.stringify(clip, null, 2));
 const total = clip.scenes.reduce((a: number, s: {duration?: number}) => a + (s.duration ?? 0), 0);
 console.log(`voiced ${chars} characters with ${opt.engine}; clip length ${total.toFixed(1)}s`);
+
+// Pacing standard (scripts/voicecheck.ts): every voiced scene is measured, small misses are repaired in place
+// (gaps widened, fast scenes slowed), and anything still failing is listed; render.mjs refuses a failing clip.
+const check = checkClip(id, true);
+console.log(report(check));
+if (!check.pass) process.exitCode = 1;
