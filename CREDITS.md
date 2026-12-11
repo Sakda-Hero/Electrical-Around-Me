@@ -288,20 +288,6 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 9 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
 - scene 10 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
 
-## meter-size-5-15
-- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
-- scene 2 photo: geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/
-- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
-- scene 3 photo: Pexels / Pixabay https://pixabay.com/photos/adult-woman-showering-shower-fresh-1867380/
-- scene 4 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
-- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
-- scene 6 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
-- scene 7 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
-- scene 8 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
-- scene 9 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
-- scene 10 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
-
 ## ac-one-degree
 - scene 1 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
 - scene 2 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
@@ -407,3 +393,17 @@ Scene photos are from Pixabay under the Pixabay Content License (free for commer
 - scene 8 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
 - scene 9 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
 - scene 10 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
+
+## meter-size-5-15
+- scene 1 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 bg: jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/
+- scene 2 photo: geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/
+- scene 3 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 3 photo: 955169 / Pixabay https://pixabay.com/photos/shower-shower-head-water-waterdrop-1502736/
+- scene 4 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 5 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 6 bg: sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/
+- scene 7 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 8 bg: kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/
+- scene 9 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/
+- scene 10 bg: Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/

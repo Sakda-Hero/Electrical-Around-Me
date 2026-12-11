@@ -186,7 +186,7 @@ const Media: React.FC<{s: Extract<Scene, {type: 'media'}>}> = ({s}) => {
     <div style={{width: 880, transform: `scale(${0.85 + 0.15 * p})`, opacity: p}}>
       {s.caption && (
         <div style={{textAlign: 'center', marginBottom: 18}}>
-          <span style={{fontSize: 58, fontWeight: 700, color: C.ink, background: C.yellow, padding: '4px 26px', borderRadius: 16, border: `5px solid ${C.ink}`}}>{s.caption}</span>
+          <span style={{fontSize: Math.max(34, Math.min(58, Math.floor(780 / (baseLen(s.caption) * 0.72)))), whiteSpace: 'nowrap', fontWeight: 700, color: C.ink, background: C.yellow, padding: '4px 26px', borderRadius: 16, border: `5px solid ${C.ink}`}}>{s.caption}</span>
         </div>
       )}
       <div style={{height: s.caption ? 500 : 560, borderRadius: 24, overflow: 'hidden', border: `8px solid ${C.ink}`}}>

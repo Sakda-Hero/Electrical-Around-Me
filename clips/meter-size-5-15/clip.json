@@ -101,15 +101,15 @@
       "narration": "ตัวเลข ในวงเล็บ <short pause> คือ กระแสสูงสุด ที่มิเตอร์รับได้",
       "pose": "point",
       "bgQuery": "id:7405403",
-      "photoQuery": "water heater shower",
+      "photoQuery": "id:1502736",
       "photoLabel": "เครื่องทำน้ำอุ่น",
       "bg": {
         "src": "clips/meter-size-5-15/bg-s3-7405403.jpg",
         "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
       },
       "photo": {
-        "src": "clips/meter-size-5-15/ph-s3-1867380.jpg",
-        "credit": "Pexels / Pixabay https://pixabay.com/photos/adult-woman-showering-shower-fresh-1867380/"
+        "src": "clips/meter-size-5-15/ph-s3-1502736.jpg",
+        "credit": "955169 / Pixabay https://pixabay.com/photos/shower-shower-head-water-waterdrop-1502736/"
       },
       "audio": "clips/meter-size-5-15/audio/s3-1796985566891.fix.mp3",
       "cues": [

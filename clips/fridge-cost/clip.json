@@ -285,14 +285,15 @@
       "art": "fridge",
       "bgQuery": "id:7697238",
       "photoQuery": "refrigerator door open",
-      "photoLabel": "ขอบยางประตูตู้เย็น",
+      "photoLabel": "ตู้เย็นในครัว",
       "bg": {
         "src": "clips/fridge-cost/bg-s9-7697238.jpg",
         "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
       },
       "photo": {
         "src": "clips/fridge-cost/ph-s9-2565105.jpg",
-        "credit": "StockSnap / Pixabay https://pixabay.com/photos/kitchen-interior-design-indoors-2565105/"
+        "credit": "StockSnap / Pixabay https://pixabay.com/photos/kitchen-interior-design-indoors-2565105/",
+        "label": "ตู้เย็นในครัว"
       },
       "audio": "clips/fridge-cost/audio/s9-1796985426828.fix.mp3",
       "cues": [
