@@ -88,8 +88,12 @@ const Lines: React.FC<{s: Extract<ChartSpec, {kind: 'line'}>; dur: number}> = ({
   const max = Math.max(...all);
   const lo = Math.min(0, ...all);
   // negative values (e.g. an AC wave) get an axis symmetric around zero
-  const {step, top} = niceAxis(Math.max(max, -lo) * 1.18);
-  const bot = lo < 0 ? -top : 0;
+  const minv = Math.min(...all);
+  // values that sit in a narrow band far from zero (temperature, voltage) get a zoomed axis so the change is visible
+  const zoom = lo >= 0 && max > minv && minv > max * 0.5;
+  const z = niceAxis((max - minv) * 1.6);
+  const {step, top} = zoom ? {step: z.step, top: Math.ceil((max + (max - minv) * 0.35) / z.step) * z.step} : niceAxis(Math.max(max, -lo) * 1.18);
+  const bot = zoom ? Math.max(0, Math.floor((minv - (max - minv) * 0.3) / z.step) * z.step) : lo < 0 ? -top : 0;
   const L = 80;
   const B = 44;
   const pw = W - L - 20;
@@ -129,7 +133,7 @@ const Lines: React.FC<{s: Extract<ChartSpec, {kind: 'line'}>; dur: number}> = ({
             const main = k === 0;
             return (
               <g key={k}>
-                {main && <path d={`${d} L${px(n - 1)},${py(0)} L${px(0)},${py(0)} Z`} fill={C.area} />}
+                {main && <path d={`${d} L${px(n - 1)},${py(Math.max(bot, 0))} L${px(0)},${py(Math.max(bot, 0))} Z`} fill={C.area} />}
                 <path d={d} fill="none" stroke={main ? C.hi : C.line2} strokeWidth={main ? 7 : 5} strokeDasharray={se.dashed ? '14 10' : undefined} strokeLinejoin="round" strokeLinecap="round" />
               </g>
             );
