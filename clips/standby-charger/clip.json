@@ -14,25 +14,6 @@
       "sub": "เสียบหัวชาร์จทิ้งไว้ ค่าไฟพุ่ง",
       "narration": "หัวชาร์จมือถือ เสียบคาปลั๊กไว้ทั้งวัน <short pause> ค่าไฟพุ่ง จริงหรือมั่ว",
       "pose": "curious",
-      "audio": "clips/standby-charger/audio/s1-1796923104340.mp3",
-      "cues": [
-        {
-          "text": "หัวชาร์จมือถือ",
-          "start": 0,
-          "end": 1.09
-        },
-        {
-          "text": "เสียบคาปลั๊กไว้ทั้งวัน",
-          "start": 1.21,
-          "end": 2.63
-        },
-        {
-          "text": "ค่าไฟพุ่ง จริงหรือมั่ว",
-          "start": 3.03,
-          "end": 4.4
-        }
-      ],
-      "duration": 4.79,
       "bgQuery": "wall socket plug",
       "bg": {
         "src": "clips/standby-charger/bg-s1-4715347.jpg",
@@ -45,35 +26,6 @@
       "fact": "ไม่ได้ต่อมือถือ กินไฟไม่ถึง 0.5 W",
       "narration": "ไฟแลบมาแล้วครับ <short pause> คำตอบคือ มั่ว <short pause> ตอนไม่ได้ต่อมือถือ <short pause> หัวชาร์จดีๆ กินไฟ ไม่ถึงครึ่งวัตต์",
       "pose": "think",
-      "audio": "clips/standby-charger/audio/s2-1796923111687.mp3",
-      "cues": [
-        {
-          "text": "ไฟแลบมาแล้วครับ",
-          "start": 0,
-          "end": 0.87
-        },
-        {
-          "text": "คำตอบคือ มั่ว",
-          "start": 1.27,
-          "end": 2.59
-        },
-        {
-          "text": "ตอนไม่ได้ต่อมือถือ",
-          "start": 2.99,
-          "end": 4.32
-        },
-        {
-          "text": "หัวชาร์จดีๆ กินไฟ",
-          "start": 4.72,
-          "end": 6.04
-        },
-        {
-          "text": "ไม่ถึงครึ่งวัตต์",
-          "start": 6.16,
-          "end": 7.06
-        }
-      ],
-      "duration": 7.45,
       "bgQuery": "smartphone charging",
       "photoQuery": "phone charger plug",
       "photoLabel": "หัวชาร์จมือถือ",
@@ -95,35 +47,6 @@
       ],
       "narration": "คิดแบบเผื่อสุดๆ <short pause> 0.5 วัตต์ เสียบทั้งเดือน <short pause> ได้ 0.36 หน่วย <short pause> ค่าไฟแค่ บาทครึ่ง",
       "pose": "idea",
-      "audio": "clips/standby-charger/audio/s3-1796923119613.mp3",
-      "cues": [
-        {
-          "text": "คิดแบบเผื่อสุดๆ",
-          "start": 0,
-          "end": 1.18
-        },
-        {
-          "text": "0.5 วัตต์",
-          "start": 1.58,
-          "end": 2.49
-        },
-        {
-          "text": "เสียบทั้งเดือน",
-          "start": 2.77,
-          "end": 3.58
-        },
-        {
-          "text": "ได้ 0.36 หน่วย",
-          "start": 3.98,
-          "end": 5.39
-        },
-        {
-          "text": "ค่าไฟแค่ บาทครึ่ง",
-          "start": 5.79,
-          "end": 7.03
-        }
-      ],
-      "duration": 7.41,
       "bgQuery": "bedside table night",
       "bg": {
         "src": "clips/standby-charger/bg-s3-5084284.jpg",
@@ -145,45 +68,6 @@
       },
       "art": "meter",
       "artText": "0.3 W",
-      "audio": "clips/standby-charger/audio/s4-1796923129642.mp3",
-      "cues": [
-        {
-          "text": "อยากรู้ค่าจริงที่บ้าน",
-          "start": 0,
-          "end": 1.37
-        },
-        {
-          "text": "ใช้ ปลั๊กวัดไฟ",
-          "start": 1.77,
-          "end": 2.78
-        },
-        {
-          "text": "แบบนี้",
-          "start": 3.06,
-          "end": 3.77
-        },
-        {
-          "text": "เสียบแล้วเห็นเลย",
-          "start": 4.17,
-          "end": 5.17
-        },
-        {
-          "text": "เครื่องไหนกินกี่วัตต์",
-          "start": 5.29,
-          "end": 6.44
-        },
-        {
-          "text": "ตัวที่ผมใช้",
-          "start": 6.84,
-          "end": 7.76
-        },
-        {
-          "text": "อยู่ในตะกร้าครับ",
-          "start": 7.88,
-          "end": 8.98
-        }
-      ],
-      "duration": 9.37,
       "bgQuery": "electrical outlet wall",
       "photoQuery": "energy meter plug",
       "photoLabel": "ปลั๊กวัดไฟ",
@@ -205,35 +89,6 @@
       ],
       "narration": "ตัวกินไฟเงียบๆ ตัวจริง คือของที่ทำงานตลอด <short pause> เราเตอร์ กล่องทีวี <short pause> และ หม้อหุงข้าว ที่กดอุ่นไว้ทั้งวัน",
       "pose": "pointUp",
-      "audio": "clips/standby-charger/audio/s5-1796923136824.mp3",
-      "cues": [
-        {
-          "text": "ตัวกินไฟเงียบๆ ตัวจริง",
-          "start": 0,
-          "end": 1.46
-        },
-        {
-          "text": "คือของที่ทำงานตลอด",
-          "start": 1.58,
-          "end": 2.89
-        },
-        {
-          "text": "เราเตอร์ กล่องทีวี",
-          "start": 3.29,
-          "end": 4.6
-        },
-        {
-          "text": "และ หม้อหุงข้าว",
-          "start": 5,
-          "end": 6.07
-        },
-        {
-          "text": "ที่กดอุ่นไว้ทั้งวัน",
-          "start": 6.19,
-          "end": 7.26
-        }
-      ],
-      "duration": 7.65,
       "bgQuery": "living room tv",
       "photoQuery": "internet router",
       "photoLabel": "เราเตอร์",
@@ -255,40 +110,6 @@
       ],
       "narration": "แต่หัวชาร์จ ควรถอด <short pause> ถ้าร้อนผิดปกติ <short pause> หรือเป็นของถูก ไม่มี มอก. <short pause> อันนี้ เรื่องความปลอดภัย",
       "pose": "warn",
-      "audio": "clips/standby-charger/audio/s6-1796923145001.mp3",
-      "cues": [
-        {
-          "text": "แต่หัวชาร์จ ควรถอด",
-          "start": 0,
-          "end": 1.4
-        },
-        {
-          "text": "ถ้าร้อนผิดปกติ",
-          "start": 1.8,
-          "end": 2.94
-        },
-        {
-          "text": "หรือเป็นของถูก ไม่มี",
-          "start": 3.34,
-          "end": 4.56
-        },
-        {
-          "text": "มอก.",
-          "start": 4.68,
-          "end": 5.28
-        },
-        {
-          "text": "อันนี้",
-          "start": 5.68,
-          "end": 6.3
-        },
-        {
-          "text": "เรื่องความปลอดภัย",
-          "start": 6.42,
-          "end": 7.67
-        }
-      ],
-      "duration": 8.05,
       "bgQuery": "electrical outlet",
       "photoQuery": "charger plug socket",
       "photoLabel": "หัวชาร์จ",
@@ -306,45 +127,6 @@
       "question": "บ้านคุณเสียบอะไรทิ้งไว้ 24 ชม.?",
       "narration": "บ้านคุณ เสียบอะไรทิ้งไว้บ้าง <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า เปิดปิดแอร์บ่อยๆ เปลืองกว่า จริงหรือมั่ว",
       "pose": "wave",
-      "audio": "clips/standby-charger/audio/s7-1796923154512.mp3",
-      "cues": [
-        {
-          "text": "บ้านคุณ",
-          "start": 0,
-          "end": 0.72
-        },
-        {
-          "text": "เสียบอะไรทิ้งไว้บ้าง",
-          "start": 0.84,
-          "end": 1.85
-        },
-        {
-          "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 2.25,
-          "end": 3.78
-        },
-        {
-          "text": "ตอนหน้า",
-          "start": 4.48,
-          "end": 5.12
-        },
-        {
-          "text": "เปิดปิดแอร์บ่อยๆ",
-          "start": 5.24,
-          "end": 6.41
-        },
-        {
-          "text": "เปลืองกว่า",
-          "start": 6.53,
-          "end": 7.29
-        },
-        {
-          "text": "จริงหรือมั่ว",
-          "start": 7.41,
-          "end": 8.25
-        }
-      ],
-      "duration": 8.63,
       "bgQuery": "living room interior",
       "bg": {
         "src": "clips/standby-charger/bg-s7-10505991.jpg",

@@ -14,30 +14,6 @@
       "sub": "ค่าไฟหน้าร้อน",
       "narration": "เดือนเมษา ใช้ไฟเพิ่มแค่ครึ่งเดียว <short pause> แต่ทำไมบิล พุ่งมากกว่านั้น",
       "pose": "confused",
-      "audio": "clips/bill-tiers-summer/audio/s1-1796923838607.mp3",
-      "cues": [
-        {
-          "text": "เดือนเมษา",
-          "start": 0,
-          "end": 0.9
-        },
-        {
-          "text": "ใช้ไฟเพิ่มแค่ครึ่งเดียว",
-          "start": 1.02,
-          "end": 2.52
-        },
-        {
-          "text": "แต่ทำไมบิล",
-          "start": 2.92,
-          "end": 3.84
-        },
-        {
-          "text": "พุ่งมากกว่านั้น",
-          "start": 3.96,
-          "end": 4.82
-        }
-      ],
-      "duration": 5.2,
       "bgQuery": "sun sky heat",
       "bg": {
         "src": "clips/bill-tiers-summer/bg-s1-410193.jpg",
@@ -53,35 +29,6 @@
       "pose": "point",
       "art": "bill",
       "artText": "฿ 1,800",
-      "audio": "clips/bill-tiers-summer/audio/s2-1796923845378.mp3",
-      "cues": [
-        {
-          "text": "ไฟแลบมาแล้วครับ",
-          "start": 0,
-          "end": 0.96
-        },
-        {
-          "text": "ค่าไฟบ้าน คิดแบบ",
-          "start": 1.36,
-          "end": 2.51
-        },
-        {
-          "text": "ขั้นบันได",
-          "start": 2.63,
-          "end": 3.45
-        },
-        {
-          "text": "ยิ่งใช้มาก หน่วยหลังๆ",
-          "start": 3.85,
-          "end": 5.21
-        },
-        {
-          "text": "ยิ่งแพง",
-          "start": 5.33,
-          "end": 6.04
-        }
-      ],
-      "duration": 6.42,
       "bgQuery": "thai baht",
       "bg": {
         "src": "clips/bill-tiers-summer/bg-s2-279374.jpg",
@@ -97,45 +44,6 @@
       ],
       "narration": "200 หน่วยแรก ไม่เกิน 3 บาท <short pause> หน่วยที่ 201 ถึง 400 ราว 4.6 บาท <short pause> เกิน 400 ราว 4.8 บาท",
       "pose": "pointUp",
-      "audio": "clips/bill-tiers-summer/audio/s3-1796923856398.mp3",
-      "cues": [
-        {
-          "text": "200 หน่วยแรก",
-          "start": 0,
-          "end": 1.28
-        },
-        {
-          "text": "ไม่เกิน 3 บาท",
-          "start": 1.56,
-          "end": 2.64
-        },
-        {
-          "text": "หน่วยที่",
-          "start": 3.04,
-          "end": 3.77
-        },
-        {
-          "text": "201 ถึง 400",
-          "start": 3.89,
-          "end": 5.36
-        },
-        {
-          "text": "ราว 4.6 บาท",
-          "start": 5.64,
-          "end": 6.91
-        },
-        {
-          "text": "เกิน 400",
-          "start": 7.31,
-          "end": 8.31
-        },
-        {
-          "text": "ราว 4.8 บาท",
-          "start": 8.59,
-          "end": 9.92
-        }
-      ],
-      "duration": 10.31,
       "bgQuery": "calculator",
       "bg": {
         "src": "clips/bill-tiers-summer/bg-s3-2505345.jpg",
@@ -150,40 +58,6 @@
       ],
       "narration": "เดือนปกติ ใช้ 300 หน่วย <short pause> จ่ายราว 1,100 บาท <short pause> เดือนเมษา ใช้ 450 หน่วย <short pause> ทายสิครับ จ่ายเท่าไหร่",
       "pose": "think",
-      "audio": "clips/bill-tiers-summer/audio/s4-1796923867185.mp3",
-      "cues": [
-        {
-          "text": "เดือนปกติ ใช้",
-          "start": 0,
-          "end": 1.14
-        },
-        {
-          "text": "300 หน่วย",
-          "start": 1.26,
-          "end": 2.26
-        },
-        {
-          "text": "จ่ายราว 1,100 บาท",
-          "start": 2.66,
-          "end": 4.2
-        },
-        {
-          "text": "เดือนเมษา ใช้",
-          "start": 4.6,
-          "end": 5.73
-        },
-        {
-          "text": "450 หน่วย",
-          "start": 5.85,
-          "end": 7.11
-        },
-        {
-          "text": "ทายสิครับ จ่ายเท่าไหร่",
-          "start": 7.51,
-          "end": 9.28
-        }
-      ],
-      "duration": 9.66,
       "bgQuery": "id:5680429",
       "photoQuery": "split air conditioner",
       "photoLabel": "แอร์ทำงานหนัก",
@@ -203,30 +77,6 @@
       "label": "ใช้ 450 หน่วย",
       "narration": "ราว 1,800 บาท <short pause> เพิ่มมา 700 <short pause> เพราะหน่วยที่เพิ่ม เป็นหน่วยที่แพงที่สุด",
       "pose": "shock",
-      "audio": "clips/bill-tiers-summer/audio/s5-1796923872138.mp3",
-      "cues": [
-        {
-          "text": "ราว 1,800 บาท",
-          "start": 0,
-          "end": 1.46
-        },
-        {
-          "text": "เพิ่มมา 700",
-          "start": 1.86,
-          "end": 3.21
-        },
-        {
-          "text": "เพราะหน่วยที่เพิ่ม",
-          "start": 3.61,
-          "end": 4.59
-        },
-        {
-          "text": "เป็นหน่วยที่แพงที่สุด",
-          "start": 4.71,
-          "end": 5.97
-        }
-      ],
-      "duration": 6.35,
       "bgQuery": "thai baht coins",
       "bg": {
         "src": "clips/bill-tiers-summer/bg-s5-2103627.jpg",
@@ -243,55 +93,6 @@
       ],
       "narration": "หน้าร้อนนี้ ลองทำ 3 อย่าง <short pause> ตั้งแอร์ 26 องศา คู่กับพัดลม <short pause> ปิดม่าน กันแดดตอนบ่าย <short pause> และล้างแอร์ ก่อนเข้าหน้าร้อน",
       "pose": "proud",
-      "audio": "clips/bill-tiers-summer/audio/s6-1796923883428.mp3",
-      "cues": [
-        {
-          "text": "หน้าร้อนนี้ ลองทำ",
-          "start": 0,
-          "end": 1.16
-        },
-        {
-          "text": "3",
-          "start": 1.28,
-          "end": 1.82
-        },
-        {
-          "text": "อย่าง",
-          "start": 2.1,
-          "end": 2.48
-        },
-        {
-          "text": "ตั้งแอร์",
-          "start": 2.88,
-          "end": 3.49
-        },
-        {
-          "text": "26 องศา",
-          "start": 3.61,
-          "end": 4.78
-        },
-        {
-          "text": "คู่กับพัดลม",
-          "start": 5.06,
-          "end": 6.24
-        },
-        {
-          "text": "ปิดม่าน กันแดดตอนบ่าย",
-          "start": 6.64,
-          "end": 8.09
-        },
-        {
-          "text": "และล้างแอร์",
-          "start": 8.49,
-          "end": 9.46
-        },
-        {
-          "text": "ก่อนเข้าหน้าร้อน",
-          "start": 9.58,
-          "end": 10.62
-        }
-      ],
-      "duration": 11.01,
       "bgQuery": "air conditioner",
       "photoQuery": "air conditioner cleaning",
       "photoLabel": "ล้างแอร์",
@@ -309,45 +110,6 @@
       "question": "เดือนไหนค่าไฟบ้านคุณแพงสุด?",
       "narration": "เดือนไหน ค่าไฟบ้านคุณแพงสุด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> อยากรู้ว่าโซลาร์ ตัดหน่วยแพงได้แค่ไหน <short pause> ดูซีรีส์ โซลาร์ไม่โม้ ต่อเลย",
       "pose": "wave",
-      "audio": "clips/bill-tiers-summer/audio/s7-1796923892201.mp3",
-      "cues": [
-        {
-          "text": "เดือนไหน",
-          "start": 0,
-          "end": 0.64
-        },
-        {
-          "text": "ค่าไฟบ้านคุณแพงสุด",
-          "start": 0.76,
-          "end": 2.11
-        },
-        {
-          "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 2.51,
-          "end": 3.83
-        },
-        {
-          "text": "อยากรู้ว่าโซลาร์",
-          "start": 4.53,
-          "end": 5.69
-        },
-        {
-          "text": "ตัดหน่วยแพงได้แค่ไหน",
-          "start": 5.81,
-          "end": 7.25
-        },
-        {
-          "text": "ดูซีรีส์ โซลาร์ไม่โม้",
-          "start": 7.65,
-          "end": 9
-        },
-        {
-          "text": "ต่อเลย",
-          "start": 9.12,
-          "end": 9.77
-        }
-      ],
-      "duration": 10.14,
       "bgQuery": "living room interior",
       "bg": {
         "src": "clips/bill-tiers-summer/bg-s7-10505991.jpg",

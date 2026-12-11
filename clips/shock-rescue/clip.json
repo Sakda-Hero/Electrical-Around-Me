@@ -16,25 +16,6 @@
       "sub": "เห็นคนโดนไฟดูด",
       "narration": "เห็นคนโดนไฟดูด ตรงหน้า <short pause> ห้ามรีบเข้าไปดึง <short pause> ไม่งั้นคุณจะโดนด้วย",
       "pose": "shock",
-      "audio": "clips/shock-rescue/audio/s1-1796924614308.mp3",
-      "cues": [
-        {
-          "text": "เห็นคนโดนไฟดูด ตรงหน้า",
-          "start": 0,
-          "end": 1.52
-        },
-        {
-          "text": "ห้ามรีบเข้าไปดึง",
-          "start": 1.92,
-          "end": 3.06
-        },
-        {
-          "text": "ไม่งั้นคุณจะโดนด้วย",
-          "start": 3.46,
-          "end": 4.75
-        }
-      ],
-      "duration": 5.15,
       "bgQuery": "electric cable danger",
       "bg": {
         "src": "clips/shock-rescue/bg-s1-2654084.jpg",
@@ -49,35 +30,6 @@
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ขั้นแรก ตัดไฟก่อน <short pause> ปิดเบรกเกอร์ หรือถอดปลั๊ก <short pause> ถ้าทำได้โดยไม่แตะตัวคนนั้น",
       "pose": "pointUp",
-      "audio": "clips/shock-rescue/audio/s2-1796924620984.mp3",
-      "cues": [
-        {
-          "text": "ไฟแลบมาแล้วครับ",
-          "start": 0,
-          "end": 1
-        },
-        {
-          "text": "ขั้นแรก ตัดไฟก่อน",
-          "start": 1.4,
-          "end": 2.55
-        },
-        {
-          "text": "ปิดเบรกเกอร์",
-          "start": 2.95,
-          "end": 3.77
-        },
-        {
-          "text": "หรือถอดปลั๊ก",
-          "start": 3.89,
-          "end": 4.84
-        },
-        {
-          "text": "ถ้าทำได้โดยไม่แตะตัวคนนั้น",
-          "start": 5.24,
-          "end": 6.87
-        }
-      ],
-      "duration": 7.26,
       "bgQuery": "fuse box",
       "photoQuery": "circuit breaker",
       "photoLabel": "ตัดไฟที่เบรกเกอร์",
@@ -100,45 +52,6 @@
       ],
       "narration": "ขั้นสอง ถ้าตัดไฟไม่ได้ <short pause> ยืนบนของแห้ง <short pause> ใช้ไม้แห้ง หรือพลาสติกแห้ง เขี่ยสายไฟออก <short pause> ห้ามใช้มือเปล่า หรือของเปียก",
       "pose": "warn",
-      "audio": "clips/shock-rescue/audio/s3-1796924632514.mp3",
-      "cues": [
-        {
-          "text": "ขั้นสอง ถ้าตัดไฟไม่ได้",
-          "start": 0,
-          "end": 1.45
-        },
-        {
-          "text": "ยืนบนของแห้ง",
-          "start": 1.85,
-          "end": 2.85
-        },
-        {
-          "text": "ใช้ไม้แห้ง",
-          "start": 3.25,
-          "end": 4.22
-        },
-        {
-          "text": "หรือพลาสติกแห้ง",
-          "start": 4.34,
-          "end": 5.56
-        },
-        {
-          "text": "เขี่ยสายไฟออก",
-          "start": 5.68,
-          "end": 6.71
-        },
-        {
-          "text": "ห้ามใช้มือเปล่า",
-          "start": 7.11,
-          "end": 8.02
-        },
-        {
-          "text": "หรือของเปียก",
-          "start": 8.14,
-          "end": 9.01
-        }
-      ],
-      "duration": 9.4,
       "bgQuery": "wooden floor",
       "photoQuery": "wooden broom",
       "photoLabel": "ไม้แห้ง",
@@ -159,50 +72,6 @@
       ],
       "narration": "ขั้นสาม โทร 1669 ทันที <short pause> ขั้นสี่ ถ้าไม่หายใจ <short pause> และคุณเคยเรียน ซีพีอาร์ <short pause> เริ่มกดหน้าอก ระหว่างรอรถพยาบาล",
       "pose": "idea",
-      "audio": "clips/shock-rescue/audio/s4-1796924644051.mp3",
-      "cues": [
-        {
-          "text": "ขั้นสาม โทร",
-          "start": 0,
-          "end": 1.05
-        },
-        {
-          "text": "1669",
-          "start": 1.17,
-          "end": 2.69
-        },
-        {
-          "text": "ทันที",
-          "start": 2.97,
-          "end": 3.7
-        },
-        {
-          "text": "ขั้นสี่ ถ้าไม่หายใจ",
-          "start": 4.1,
-          "end": 5.34
-        },
-        {
-          "text": "และคุณเคยเรียน",
-          "start": 5.74,
-          "end": 6.67
-        },
-        {
-          "text": "ซีพีอาร์",
-          "start": 6.79,
-          "end": 7.57
-        },
-        {
-          "text": "เริ่มกดหน้าอก",
-          "start": 7.97,
-          "end": 8.86
-        },
-        {
-          "text": "ระหว่างรอรถพยาบาล",
-          "start": 8.98,
-          "end": 10.36
-        }
-      ],
-      "duration": 10.74,
       "bgQuery": "ambulance emergency",
       "photoQuery": "cpr training",
       "photoLabel": "กดหน้าอก ซีพีอาร์",
@@ -224,40 +93,6 @@
       "caption": "เครื่องตัดไฟรั่ว ช่วยตัดไฟก่อน",
       "narration": "และถ้าบ้านมี เครื่องตัดไฟรั่ว ที่ทำงานปกติ <short pause> หลายเหตุการณ์ จะถูกตัดไฟ ก่อนเป็นอันตรายร้ายแรง",
       "pose": "point",
-      "audio": "clips/shock-rescue/audio/s5-1796924652806.mp3",
-      "cues": [
-        {
-          "text": "และถ้าบ้านมี",
-          "start": 0,
-          "end": 0.95
-        },
-        {
-          "text": "เครื่องตัดไฟรั่ว",
-          "start": 1.07,
-          "end": 2.14
-        },
-        {
-          "text": "ที่ทำงานปกติ",
-          "start": 2.42,
-          "end": 3.48
-        },
-        {
-          "text": "หลายเหตุการณ์",
-          "start": 3.88,
-          "end": 4.89
-        },
-        {
-          "text": "จะถูกตัดไฟ",
-          "start": 5.01,
-          "end": 5.86
-        },
-        {
-          "text": "ก่อนเป็นอันตรายร้ายแรง",
-          "start": 5.98,
-          "end": 7.29
-        }
-      ],
-      "duration": 7.67,
       "bgQuery": "electrical panel",
       "photoQuery": "residual current device",
       "photoLabel": "เครื่องตัดไฟรั่ว",
@@ -275,40 +110,6 @@
       "question": "แชร์ให้คนในบ้านจำ 4 ขั้นนี้",
       "narration": "แชร์ให้คนในบ้าน จำ 4 ขั้นนี้ไว้นะครับ <long pause> ตอนหน้า ชาร์จมือถือข้ามคืน <short pause> อันตรายจริงไหม",
       "pose": "wave",
-      "audio": "clips/shock-rescue/audio/s6-1796924660087.mp3",
-      "cues": [
-        {
-          "text": "แชร์ให้คนในบ้าน จำ",
-          "start": 0,
-          "end": 1.48
-        },
-        {
-          "text": "4",
-          "start": 1.6,
-          "end": 2.06
-        },
-        {
-          "text": "ขั้นนี้ไว้นะครับ",
-          "start": 2.34,
-          "end": 3.24
-        },
-        {
-          "text": "ตอนหน้า",
-          "start": 3.94,
-          "end": 4.57
-        },
-        {
-          "text": "ชาร์จมือถือข้ามคืน",
-          "start": 4.69,
-          "end": 5.95
-        },
-        {
-          "text": "อันตรายจริงไหม",
-          "start": 6.35,
-          "end": 7.33
-        }
-      ],
-      "duration": 7.72,
       "bgQuery": "family home",
       "bg": {
         "src": "clips/shock-rescue/bg-s6-10187349.jpg",
