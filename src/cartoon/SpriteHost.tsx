@@ -4,8 +4,8 @@ import type {Pose} from './Scientist';
 
 // "ช่างไฟแลบ" (look 'changfai'): the channel owner's own electrician character, drawn as a set of poses
 // (character sheets the owner made, cut out to transparent images in public/characters/changfai).
-// Each clip pose maps to the closest picture. While the voice plays he bobs and squashes a little with
-// the voice level, so he reads as the one talking; a new pose pops in with a small bounce.
+// Each clip pose maps to the closest picture. His body stays still; while the voice plays only his mouth
+// moves (closed / small / open / wide, from the voice level). A new pose pops in with a small bounce.
 
 type Sprite = {file: string; w: number; h: number; fig: number; flip?: boolean};
 // fig = his height in the picture if he stood upright (keeps his size the same across pictures)
@@ -42,6 +42,39 @@ export const SPRITES = {
   walkLadder: S('walk-ladder', 695, 653, 600),
 } as const;
 export type SpriteName = keyof typeof SPRITES;
+
+// Mouth of each picture (source pixels: x0, y0, x1, y1) and its resting mood. The '-nm' copy of the picture
+// has that mouth painted out, so a drawn mouth can move with the voice.
+export const MOUTHS: Partial<Record<string, [number, number, number, number, 'smile' | 'frown']>> = {
+  'big-bulb': [224, 257, 304, 289, 'smile'],
+  'bulb-fist': [174, 196, 238, 223, 'smile'],
+  'cables': [263, 332, 378, 392, 'smile'],
+  'carry-ladder': [209, 203, 262, 217, 'smile'],
+  'clipboard-wave': [204, 316, 315, 374, 'smile'],
+  'confused-map': [232, 324, 275, 338, 'frown'],
+  'fix-lamp': [187, 396, 240, 435, 'smile'],
+  'idea-finger': [203, 281, 304, 325, 'smile'],
+  'ladder-climb': [265, 258, 317, 272, 'smile'],
+  'ladder-cut': [216, 255, 270, 270, 'smile'],
+  'ladder-light': [205, 293, 263, 312, 'smile'],
+  'meter': [234, 369, 326, 397, 'smile'],
+  'meter-tape': [253, 276, 343, 322, 'smile'],
+  'panel-kneel': [314, 261, 369, 277, 'smile'],
+  'panel-meter': [418, 195, 477, 218, 'smile'],
+  'pliers-kneel': [249, 271, 304, 286, 'smile'],
+  'point': [200, 289, 280, 339, 'smile'],
+  'present': [226, 330, 328, 392, 'smile'],
+  'socket-kneel': [259, 260, 336, 295, 'smile'],
+  'socket-kneel2': [338, 226, 400, 262, 'smile'],
+  'thumbs-cable': [135, 195, 198, 224, 'smile'],
+  'thumbs-screwdriver': [158, 254, 235, 292, 'smile'],
+  'walk-ladder': [286, 231, 356, 264, 'smile'],
+  'warn-sign': [178, 260, 231, 303, 'frown'],
+  'wave-bag': [250, 289, 348, 339, 'smile'],
+  'wave-point': [223, 347, 334, 405, 'smile'],
+  'wave-toolbox': [228, 311, 323, 368, 'smile'],
+  'worried-map': [137, 225, 165, 234, 'frown'],
+};
 
 export const POSE_SPRITE: Record<Pose, SpriteName> = {
   idle: 'present',
@@ -90,12 +123,47 @@ export const POSE_SPRITE: Record<Pose, SpriteName> = {
 
 const TARGET = 760; // his standing height on the 1080x1920 frame
 const MAX_W = 660;
+const LINE = '#2A1814';
 
-export const SpriteHost: React.FC<{pose: Pose; from?: Pose; frame: number; mouth: number; bottom: number; left: number}> = ({
+// A mouth drawn in the picture's own pixels, matched to the sheet's line weight and colours.
+const Mouth: React.FC<{box: [number, number, number, number, 'smile' | 'frown']; open: number; id: string}> = ({box, open, id}) => {
+  const [x0, y0, x1, y1, mood] = box;
+  const C = (x0 + x1) / 2;
+  const W = Math.max(44, Math.min(92, x1 - x0)) * (mood === 'frown' ? 0.8 : 1);
+  const T = y0 + Math.min(y1 - y0, 22) * 0.35;
+  const sw = 5.5;
+  if (open <= 0.05) {
+    const d =
+      mood === 'frown'
+        ? `M${C - W * 0.4},${T + 12} Q${C},${T} ${C + W * 0.4},${T + 12}`
+        : `M${C - W / 2},${T + 4} Q${C},${T + 4 + W * 0.24} ${C + W / 2},${T + 4}`;
+    return <path d={d} fill="none" stroke={LINE} strokeWidth={sw} strokeLinecap="round" />;
+  }
+  const w = mood === 'frown' ? W * (0.55 + 0.15 * open) : W * (0.7 + 0.3 * open);
+  const H = W * (0.16 + 0.4 * open);
+  const top = mood === 'frown' ? -H * 0.18 : W * 0.1; // upper lip curve: smiling dips, worried arches
+  const d = `M${C - w / 2},${T} Q${C},${T + top} ${C + w / 2},${T} Q${C + w / 2},${T + H * 1.25} ${C},${T + H * 1.25} Q${C - w / 2},${T + H * 1.25} ${C - w / 2},${T} Z`;
+  return (
+    <g>
+      <clipPath id={id}>
+        <path d={d} />
+      </clipPath>
+      <path d={d} fill="#5E1A1C" />
+      <g clipPath={`url(#${id})`}>
+        <ellipse cx={C} cy={T + H * 1.15} rx={w * 0.32} ry={H * 0.42} fill="#E46F7A" />
+        {mood === 'smile' && open > 0.5 && <rect x={C - w / 2} y={T - 10} width={w} height={10 + H * 0.24 + top * 0.6} fill="#FFFFFF" />}
+      </g>
+      <path d={d} fill="none" stroke={LINE} strokeWidth={sw} strokeLinejoin="round" />
+    </g>
+  );
+};
+
+export const SpriteHost: React.FC<{pose: Pose; from?: Pose; frame: number; mouth: number; speaking?: boolean; bottom: number; left: number}> = ({
   pose,
   from,
   frame,
   mouth,
+  speaking = false,
   bottom,
   left,
 }) => {
@@ -103,33 +171,21 @@ export const SpriteHost: React.FC<{pose: Pose; from?: Pose; frame: number; mouth
   const k = Math.min(TARGET / sp.fig, MAX_W / sp.w);
   const w = sp.w * k;
   const h = sp.h * k;
-  const m = Math.max(0, Math.min(1, mouth));
-  const talking = m > 0.05 ? 1 : 0;
-  // pop in when the pose changes
+  const box = MOUTHS[sp.file];
+  const lips = speaking && box;
+  // pop in when the pose changes; otherwise he stands still
   const changed = from !== undefined && POSE_SPRITE[from] !== POSE_SPRITE[pose];
-  const t = Math.min(1, frame / 9);
-  const pop = changed ? 0.9 + 0.1 * (1 - Math.pow(1 - t, 3)) + Math.sin(t * Math.PI) * 0.05 : 1;
-  // breathing, a bounce on loud syllables, a small sway while talking
-  const bob = Math.sin(frame / 12) * 5 - m * 10;
-  const sy = 1 + m * 0.035 + Math.sin(frame / 12) * 0.006;
-  const sx = 1 - m * 0.015;
-  const rot = Math.sin(frame / 9) * 1.6 * talking;
+  const t = Math.min(1, frame / 8);
+  const pop = changed ? 0.94 + 0.06 * (1 - Math.pow(1 - t, 3)) + Math.sin(t * Math.PI) * 0.03 : 1;
+  const flip = sp.flip ? 'scaleX(-1)' : undefined;
   return (
-    <div
-      style={{
-        position: 'absolute',
-        left,
-        top: bottom - h,
-        width: w,
-        height: h,
-        transformOrigin: '50% 100%',
-        transform: `translateY(${bob}px) rotate(${rot}deg) scale(${pop * sx}, ${pop * sy})`,
-      }}
-    >
-      <Img
-        src={staticFile(`characters/changfai/${sp.file}.webp`)}
-        style={{width: '100%', height: '100%', transform: sp.flip ? 'scaleX(-1)' : undefined}}
-      />
+    <div style={{position: 'absolute', left, top: bottom - h, width: w, height: h, transformOrigin: '50% 100%', transform: `scale(${pop})`}}>
+      <Img src={staticFile(`characters/changfai/${sp.file}${lips ? '-nm' : ''}.webp`)} style={{position: 'absolute', width: '100%', height: '100%', transform: flip}} />
+      {lips && (
+        <svg viewBox={`0 0 ${sp.w} ${sp.h}`} style={{position: 'absolute', width: '100%', height: '100%', transform: flip}}>
+          <Mouth box={box} open={mouth} id={`mouth-${sp.file}`} />
+        </svg>
+      )}
     </div>
   );
 };

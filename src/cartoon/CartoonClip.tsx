@@ -62,21 +62,36 @@ const poseOf = (s: Scene): Pose => ((s as {pose?: Pose}).pose ?? DEFAULT_POSE[s.
 
 // Mouth opening from the loudness of the voice around this frame. Quantised to 4 shapes, which reads
 // as cartoon lip-flap rather than a jittery puppet.
+// Voice loudness per video frame, scaled to the file's own loud syllables (so quiet and loud voices
+// both open the mouth), then snapped to 4 mouth shapes: closed, small, open, wide.
+const levelCache = new Map<string, Float32Array>();
 const useMouth = (src: string, frame: number, fps: number) => {
   const data = useAudioData(staticFile(src));
   if (!data) return 0;
-  const ch = data.channelWaveforms[0];
-  const center = Math.floor((frame / fps) * data.sampleRate);
-  const half = Math.floor(data.sampleRate / fps);
-  let sum = 0;
-  let n = 0;
-  for (let i = Math.max(0, center - half); i < Math.min(ch.length, center + half); i += 4) {
-    sum += ch[i] * ch[i];
-    n++;
+  let lv = levelCache.get(src);
+  if (!lv) {
+    const ch = data.channelWaveforms[0];
+    const step = data.sampleRate / fps;
+    const n = Math.ceil(ch.length / step);
+    const rms = new Float32Array(n);
+    for (let f = 0; f < n; f++) {
+      const a = Math.max(0, Math.floor((f - 0.5) * step));
+      const b = Math.min(ch.length, Math.floor((f + 1.5) * step));
+      let sum = 0;
+      let k = 0;
+      for (let i = a; i < b; i += 4) {
+        sum += ch[i] * ch[i];
+        k++;
+      }
+      rms[f] = k ? Math.sqrt(sum / k) : 0;
+    }
+    const sorted = Array.from(rms).filter((x) => x > 0.004).sort((x, y) => x - y);
+    const ref = sorted.length ? sorted[Math.floor(sorted.length * 0.9)] : 1;
+    lv = rms.map((x) => Math.min(1.2, x / ref));
+    levelCache.set(src, lv);
   }
-  const rms = n ? Math.sqrt(sum / n) : 0;
-  const level = Math.min(1, Math.max(0, (rms - 0.015) * 7));
-  return level < 0.08 ? 0 : level < 0.35 ? 0.3 : level < 0.65 ? 0.65 : 1;
+  const level = lv[Math.min(lv.length - 1, Math.max(0, frame))] ?? 0;
+  return level < 0.18 ? 0 : level < 0.45 ? 0.3 : level < 0.8 ? 0.65 : 1;
 };
 
 const Lab: React.FC = () => {
@@ -558,8 +573,10 @@ const TalkingHost: React.FC<{s: Scene; prev?: Scene; audio: string}> = ({s, prev
   return <HostAt s={s} prev={prev} mouth={useMouth(audio, f, fps)} />;
 };
 
+// the host's mouth moves only for his own lines, not the asker's
+const hostSpeaks = (s: Scene) => !!s.audio && (s as {voice?: string}).voice !== 'asker';
 const Host: React.FC<{s: Scene; prev?: Scene}> = ({s, prev}) =>
-  s.audio ? <TalkingHost s={s} prev={prev} audio={s.audio} /> : <HostAt s={s} prev={prev} mouth={0} />;
+  s.audio && hostSpeaks(s) ? <TalkingHost s={s} prev={prev} audio={s.audio} /> : <HostAt s={s} prev={prev} mouth={0} />;
 
 const HostLook = React.createContext<Look>('lab');
 
@@ -569,7 +586,7 @@ const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number}> = ({s, prev, mou
   const {fps} = useVideoConfig();
   const H = host === 'chibi' || host === 'young' || host === 'failab' || host === 'changfai' ? HOST_CHIBI : HOST;
   if (host === 'changfai')
-    return <SpriteHost pose={poseOf(s)} from={prev ? poseOf(prev) : undefined} frame={f} mouth={mouth} left={H.x + 20} bottom={H.y + (H.w * 900) / 600 - 14} />;
+    return <SpriteHost pose={poseOf(s)} from={prev ? poseOf(prev) : undefined} frame={f} mouth={mouth} speaking={hostSpeaks(s)} left={H.x + 20} bottom={H.y + (H.w * 900) / 600 - 14} />;
   return (
     <div style={{position: 'absolute', left: H.x, top: H.y, width: H.w, height: (H.w * 900) / 600}}>
       <Scientist look={host} pose={poseOf(s)} from={prev ? poseOf(prev) : 'idle'} frame={f} fps={fps} mouth={mouth} />
