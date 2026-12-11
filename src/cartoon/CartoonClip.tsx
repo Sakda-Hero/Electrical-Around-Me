@@ -787,13 +787,15 @@ const Teaser: React.FC<{text: string; dur: number}> = ({text, dur}) => {
   const {fps} = useVideoConfig();
   const p = pop(f, fps, 12, 10);
   const out = interpolate(f, [dur - 10, dur], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  // text width in em: long teasers shrink a little, then wrap onto two lines instead of running off screen
+  const tw = [...text.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g, '')].reduce((w, ch) => w + (/[\u0E00-\u0E7F]/.test(ch) ? 0.72 : ch === ' ' ? 0.3 : 0.6), 0);
   return (
     <div style={{position: 'absolute', right: 34, top: 176, transform: `rotate(${4 + Math.sin(f / 9) * 1.5}deg) scale(${p * out})`, transformOrigin: 'right top'}}>
       <div style={{display: 'flex', alignItems: 'center', gap: 12, background: C.yellow, border: `6px solid ${C.ink}`, borderRadius: 22, padding: '6px 22px', boxShadow: `6px 6px 0 ${C.ink}`}}>
         <svg width={40} height={44} viewBox="0 0 40 44">
           <path d="M24,2 L6,26 L18,26 L12,42 L34,16 L22,16 Z" fill={C.ink} />
         </svg>
-        <span style={{fontSize: 40, fontWeight: 700, color: C.ink, whiteSpace: 'nowrap'}}>{text}</span>
+        <span style={{fontSize: tw > 820 / 34 ? 34 : Math.min(40, Math.floor(820 / tw)), lineHeight: 1.2, fontWeight: 700, color: C.ink, whiteSpace: tw > 820 / 34 ? 'normal' : 'nowrap', maxWidth: 640, textWrap: 'balance'} as React.CSSProperties}>{text}</span>
       </div>
     </div>
   );
