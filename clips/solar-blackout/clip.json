@@ -23,10 +23,28 @@
       }
     },
     {
+      "narration": "ไฟแลบมาแล้วครับ <short pause> หลายคนคิดว่า ติดโซลาร์แล้ว ไฟดับไม่กลัว",
+      "pose": "think",
+      "bgQuery": "solar panels",
+      "photoQuery": "solar inverter",
+      "photoLabel": "ระบบออนกริด",
+      "bg": {
+        "src": "clips/solar-blackout/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "photo": {
+        "src": "clips/solar-blackout/ph-s2-1035177.jpg",
+        "credit": "tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/"
+      },
+      "type": "hook",
+      "big": "จริงมั้ย?",
+      "sub": "ติดโซลาร์แล้ว ไฟดับก็ยังมีไฟใช้"
+    },
+    {
       "type": "myth",
       "myth": "ติดโซลาร์แล้ว ไฟดับก็ยังมีไฟใช้",
       "fact": "ระบบ on-grid หยุดจ่ายไฟทันทีเมื่อไฟดับ",
-      "narration": "ไฟแลบมาแล้วครับ หลายคนคิดว่า ติดโซลาร์แล้ว ไฟดับไม่กลัว <short pause> แต่ระบบ ออนกริด ตามมาตรฐาน ต้องหยุดจ่ายไฟทันที เมื่อไฟการไฟฟ้าดับ",
+      "narration": "แต่ระบบ ออนกริด <short pause> ถูกออกแบบให้ หยุดจ่ายไฟทันที เมื่อไฟการไฟฟ้าดับ",
       "pose": "think",
       "bgQuery": "solar panels",
       "photoQuery": "solar inverter",
@@ -46,7 +64,27 @@
       "real": true,
       "art": "meter",
       "caption": "กันไฟย้อนไปหาช่าง",
-      "narration": "เหตุผลคือ ความปลอดภัย ตอนไฟดับ ช่างการไฟฟ้า อาจกำลังซ่อมสาย <short pause> ถ้าโซลาร์บ้านเรา ยังจ่ายไฟย้อนออกไป ช่างอาจโดนไฟดูดได้",
+      "narration": "เหตุผลคือ ความปลอดภัย <short pause> ตอนไฟดับ ช่างการไฟฟ้า กำลังซ่อมสายอยู่",
+      "pose": "warn",
+      "bgQuery": "power lines",
+      "photoQuery": "lineman power line",
+      "photoLabel": "ช่างซ่อมสายไฟ",
+      "bg": {
+        "src": "clips/solar-blackout/bg-s3-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      },
+      "photo": {
+        "src": "clips/solar-blackout/ph-s3-3771316.jpg",
+        "credit": "alcangel144 / Pixabay https://pixabay.com/photos/electrician-employee-job-3771316/"
+      }
+    },
+    {
+      "type": "media",
+      "need": "ภาพสายไฟฟ้าหน้าบ้าน/เสาไฟ (ไม่มีคนในภาพ หรือคนไม่เห็นหน้า)",
+      "real": true,
+      "art": "meter",
+      "caption": "กันไฟย้อนไปหาช่าง",
+      "narration": "ถ้าโซลาร์บ้านเรา ยังจ่ายไฟย้อนออกไป <short pause> ช่างอาจถูกไฟดูดได้",
       "pose": "warn",
       "bgQuery": "power lines",
       "photoQuery": "lineman power line",
@@ -64,11 +102,9 @@
       "type": "list",
       "title": "อยากมีไฟตอนไฟดับ",
       "items": [
-        "ระบบไฮบริด + แบตเตอรี่",
-        "วงจรสำรองไฟแยก",
-        "ออกแบบตั้งแต่ตอนติดตั้ง"
+        "ระบบไฮบริด + แบตเตอรี่"
       ],
-      "narration": "อยากมีไฟใช้ ตอนไฟดับ ต้องเป็นระบบ ไฮบริด ที่มีแบตเตอรี่ <short pause> และต่อ วงจรสำรองไฟ แยกไว้ <short pause> ให้ช่างออกแบบ ตั้งแต่ตอนติดตั้ง",
+      "narration": "อยากมีไฟใช้ตอนไฟดับ <short pause> ต้องเป็นระบบ ไฮบริด ที่มีแบตเตอรี่",
       "pose": "present",
       "bgQuery": "solar panels roof",
       "photoQuery": "battery storage",
@@ -83,9 +119,42 @@
       }
     },
     {
+      "type": "list",
+      "title": "อยากมีไฟตอนไฟดับ",
+      "items": [
+        "วงจรสำรองไฟแยก",
+        "ออกแบบตั้งแต่ตอนติดตั้ง"
+      ],
+      "narration": "และต่อวงจรสำรองไฟ แยกไว้ <short pause> ให้ช่างออกแบบ ตั้งแต่ตอนติดตั้ง",
+      "pose": "present",
+      "bgQuery": "solar panels roof",
+      "photoQuery": "battery storage",
+      "photoLabel": "แบตเตอรี่",
+      "bg": {
+        "src": "clips/solar-blackout/bg-s4-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-blackout/ph-s4-2476790.jpg",
+        "credit": "Akela999 / Pixabay https://pixabay.com/photos/data-center-engine-room-2476790/"
+      }
+    },
+    {
+      "type": "hook",
+      "narration": "แถวบ้านคุณ ไฟดับบ่อยมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "power outage candle",
+      "bg": {
+        "src": "clips/solar-blackout/bg-s5-10321791.jpg",
+        "credit": "Couleur / Pixabay https://pixabay.com/photos/candles-fire-lighting-atmosphere-10321791/"
+      },
+      "big": "แถวบ้านคุณ ไฟดับบ่อยไหม?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "แถวบ้านคุณ ไฟดับบ่อยไหม?",
-      "narration": "แถวบ้านคุณ ไฟดับบ่อยมั้ย บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า ขายไฟคืน 2 บาท 20 สตางค์ ต้องทำอะไรบ้าง",
+      "question": "ตอนหน้า: ขายไฟคืน 2.20 บาท ต้องทำอะไรบ้าง?",
+      "narration": "ตอนหน้า ขายไฟคืน 2 บาท 20 สตางค์ <short pause> ต้องทำอะไรบ้าง",
       "pose": "wave",
       "bgQuery": "power outage candle",
       "bg": {

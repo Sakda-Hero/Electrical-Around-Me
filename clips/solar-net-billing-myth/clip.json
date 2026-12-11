@@ -14,7 +14,7 @@
       "type": "hook",
       "big": "10 − 10 = 0?",
       "sub": "ขายไฟกลางวัน ซื้อกลางคืน",
-      "narration": "กลางวันขายไฟ 10 หน่วย กลางคืนซื้อ 10 หน่วย <short pause> หักลบกันเป็นศูนย์ จริงมั้ย",
+      "narration": "กลางวันขายไฟออก 10 หน่วย <short pause> กลางคืนซื้อเข้า 10 หน่วย",
       "pose": "curious",
       "bgQuery": "solar panels sunset",
       "bg": {
@@ -23,10 +23,40 @@
       }
     },
     {
+      "type": "hook",
+      "big": "10 − 10 = 0?",
+      "sub": "ขายไฟกลางวัน ซื้อกลางคืน",
+      "narration": "หักลบกันเป็นศูนย์ <short pause> จริงมั้ย",
+      "pose": "curious",
+      "bgQuery": "solar panels sunset",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s1-5377543.jpg",
+        "credit": "AveCalvar / Pixabay https://pixabay.com/photos/lighthouse-sea-island-ocean-sky-5377543/"
+      }
+    },
+    {
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ไม่จริงครับ <short pause> บ้านในไทย ใช้ระบบ เน็ตบิลลิ่ง",
+      "pose": "think",
+      "bgQuery": "solar house",
+      "photoQuery": "solar panels roof",
+      "photoLabel": "โซลาร์บนหลังคา",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-net-billing-myth/ph-s2-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      },
+      "type": "hook",
+      "big": "จริงมั้ย?",
+      "sub": "ขายกับซื้อ หักลบหน่วยกันได้"
+    },
+    {
       "type": "myth",
       "myth": "ขายกับซื้อ หักลบหน่วยกันได้",
       "fact": "Net Billing คิดแยก คนละราคา",
-      "narration": "ไฟแลบมาแล้วครับ ไม่จริงครับ <short pause> บ้านในไทย ใช้ระบบ เน็ตบิลลิ่ง ไฟที่ขาย กับไฟที่ซื้อ คิดแยกกัน คนละราคา",
+      "narration": "ไฟที่ขาย กับไฟที่ซื้อ คิดแยกกัน คนละราคา",
       "pose": "think",
       "bgQuery": "solar house",
       "photoQuery": "solar panels roof",
@@ -47,7 +77,7 @@
         "ซื้อ 10 × 4.6 ≈ 46 บาท",
         "จ่ายเพิ่ม ≈ 24 บาท"
       ],
-      "narration": "ตามราคารับซื้อ ขาย 10 หน่วย ได้ 22 บาท <short pause> ซื้อ 10 หน่วย ขั้นแพง จ่ายราว 46 บาท <short pause> ยังต้องจ่ายเพิ่ม 24 บาท",
+      "narration": "ขาย 10 หน่วย ได้ 22 บาท <short pause> ซื้อ 10 หน่วย จ่ายราว 46 บาท <short pause> ยังต้องจ่ายเพิ่ม 24 บาท",
       "pose": "idea",
       "bgQuery": "electricity meter",
       "photoQuery": "electricity meter",
@@ -68,7 +98,7 @@
       "art": "bill",
       "artText": "ซื้อ / ขาย",
       "caption": "ซื้อกับขายแยกกันในบิล",
-      "narration": "ในบิลจริง จะเห็นสองส่วน <short pause> หน่วยที่ซื้อ ตามปกติ กับรายได้ จากไฟที่ขาย แยกออกมา",
+      "narration": "ในบิลจริง จะเห็นสองส่วน <short pause> หน่วยที่ซื้อ ตามปกติ <short pause> กับรายได้จากไฟที่ขาย แยกออกมา",
       "pose": "point",
       "bgQuery": "thai baht",
       "bg": {
@@ -83,7 +113,7 @@
         "ใช้เอง = คุ้มสุด",
         "ขายคืน = ของแถม"
       ],
-      "narration": "สรุปง่ายๆ ไฟโซลาร์ ใช้เองคุ้มที่สุด <short pause> ขาย เป็นแค่ของแถม",
+      "narration": "สรุปง่ายๆ <short pause> ไฟโซลาร์ ใช้เองคุ้มที่สุด <short pause> ขาย เป็นแค่ของแถม",
       "pose": "proud",
       "bgQuery": "solar panels",
       "bg": {
@@ -92,9 +122,21 @@
       }
     },
     {
+      "type": "hook",
+      "narration": "บ้านไหนขายไฟอยู่ ได้เดือนละกี่บาท <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "house exterior",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s6-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "big": "บ้านคุณขายไฟได้เดือนละกี่บาท?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "บ้านคุณขายไฟได้เดือนละกี่บาท?",
-      "narration": "บ้านไหนขายไฟอยู่ ได้เดือนละกี่บาท บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร",
+      "question": "ตอนหน้า: โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร?",
+      "narration": "ตอนหน้า โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร",
       "pose": "wave",
       "bgQuery": "house exterior",
       "bg": {
