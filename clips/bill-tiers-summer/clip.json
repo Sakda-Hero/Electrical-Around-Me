@@ -53,10 +53,28 @@
     {
       "type": "calc",
       "lines": [
-        "ใช้ 300 หน่วย ≈ 1,100 บาท",
+        "ใช้ 300 หน่วย ≈ 1,100 บาท"
+      ],
+      "narration": "สมมติ เดือนปกติ ใช้ 300 หน่วย <short pause> จ่ายราว 1,100 บาท",
+      "pose": "think",
+      "bgQuery": "id:5680429",
+      "photoQuery": "split air conditioner",
+      "photoLabel": "แอร์ทำงานหนัก",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "photo": {
+        "src": "clips/bill-tiers-summer/ph-s4-6605973.jpg",
+        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+      }
+    },
+    {
+      "type": "calc",
+      "lines": [
         "ใช้ 450 หน่วย ≈ ?"
       ],
-      "narration": "เดือนปกติ ใช้ 300 หน่วย <short pause> จ่ายราว 1,100 บาท <short pause> เดือนเมษา ใช้ 450 หน่วย <short pause> ทายสิครับ จ่ายเท่าไหร่",
+      "narration": "เดือนเมษา ใช้ 450 หน่วย <short pause> ทายสิครับ จ่ายเท่าไหร่",
       "pose": "think",
       "bgQuery": "id:5680429",
       "photoQuery": "split air conditioner",
@@ -88,10 +106,9 @@
       "title": "หน้าร้อนนี้ลองทำ",
       "items": [
         "แอร์ 26 °C + พัดลม",
-        "ปิดม่านกันแดดตอนบ่าย",
-        "ล้างแอร์ก่อนหน้าร้อน"
+        "ปิดม่านกันแดดตอนบ่าย"
       ],
-      "narration": "หน้าร้อนนี้ ลองทำ 3 อย่าง <short pause> ตั้งแอร์ 26 องศา คู่กับพัดลม <short pause> ปิดม่าน กันแดดตอนบ่าย <short pause> และล้างแอร์ ก่อนเข้าหน้าร้อน",
+      "narration": "หน้าร้อนนี้ ลองทำ 3 อย่าง <short pause> ตั้งแอร์ 26 องศา คู่กับพัดลม",
       "pose": "proud",
       "bgQuery": "air conditioner",
       "photoQuery": "air conditioner cleaning",
@@ -106,9 +123,41 @@
       }
     },
     {
+      "type": "list",
+      "title": "หน้าร้อนนี้ลองทำ",
+      "items": [
+        "ล้างแอร์ก่อนหน้าร้อน"
+      ],
+      "narration": "ปิดม่าน กันแดดตอนบ่าย <short pause> และล้างแอร์ ก่อนเข้าหน้าร้อน",
+      "pose": "proud",
+      "bgQuery": "air conditioner",
+      "photoQuery": "air conditioner cleaning",
+      "photoLabel": "ล้างแอร์",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "photo": {
+        "src": "clips/bill-tiers-summer/ph-s6-6605973.jpg",
+        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+      }
+    },
+    {
+      "type": "hook",
+      "narration": "เดือนไหน ค่าไฟบ้านคุณแพงสุด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/bill-tiers-summer/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "big": "เดือนไหนค่าไฟบ้านคุณแพงสุด?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "เดือนไหนค่าไฟบ้านคุณแพงสุด?",
-      "narration": "เดือนไหน ค่าไฟบ้านคุณแพงสุด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> อยากรู้ว่าโซลาร์ ตัดหน่วยแพงได้แค่ไหน <short pause> ดูซีรีส์ โซลาร์ไม่โม้ ต่อเลย",
+      "question": "ตอนหน้า: ซีรีส์ โซลาร์ไม่โม้: ตัดหน่วยแพงได้แค่ไหน",
+      "narration": "อยากรู้ว่าโซลาร์ ตัดหน่วยแพงได้แค่ไหน <short pause> ดูซีรีส์ โซลาร์ไม่โม้ ต่อเลย",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {
@@ -137,6 +186,10 @@
     {
       "claim": "หน้าร้อนแอร์ทำงานหนักขึ้นเพราะอุณหภูมิภายนอกสูง",
       "source": "หลักการทำความเย็น (COP ลดลงเมื่ออุณหภูมิภายนอกสูง)"
+    },
+    {
+      "claim": "ชั่วโมงใช้งาน/จำนวนครั้ง/ปริมาณใช้ไฟในคลิป เป็นค่าสมมติเพื่อคำนวณ (บอกในคลิปว่า \"สมมติ\")",
+      "source": "ค่าสมมติ ผู้ชมแทนค่าของบ้านตัวเองได้"
     }
   ],
   "caption": "ทำไมค่าไฟหน้าร้อนพุ่ง ทั้งที่ใช้ไฟเพิ่มแค่ครึ่งเดียว EP.6",

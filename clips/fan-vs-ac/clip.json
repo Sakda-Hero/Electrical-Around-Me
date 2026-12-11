@@ -25,7 +25,28 @@
       "need": "ป้ายสเปกใต้ฐานพัดลมที่บ้าน ให้เห็นกำลังไฟ (W) แล้วแก้ 45 W ตามป้ายจริง",
       "real": true,
       "caption": "พัดลม 16 นิ้ว ~45 W",
-      "narration": "ไฟแลบมาแล้วครับ <short pause> เริ่มที่พัดลมตั้งพื้น 16 นิ้ว <short pause> ป้ายใต้ฐานบอกว่า กินไฟราว 45 วัตต์",
+      "narration": "ไฟแลบมาแล้วครับ <short pause> เริ่มที่พัดลมตั้งพื้น 16 นิ้ว",
+      "pose": "point",
+      "art": "fan",
+      "artText": "45 W",
+      "bgQuery": "id:926202",
+      "photoQuery": "electric fan",
+      "photoLabel": "พัดลมตั้งพื้น",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s2-926202.jpg",
+        "credit": "StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/"
+      },
+      "photo": {
+        "src": "clips/fan-vs-ac/ph-s2-926202.jpg",
+        "credit": "StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/"
+      }
+    },
+    {
+      "type": "media",
+      "need": "ป้ายสเปกใต้ฐานพัดลมที่บ้าน ให้เห็นกำลังไฟ (W) แล้วแก้ 45 W ตามป้ายจริง",
+      "real": true,
+      "caption": "พัดลม 16 นิ้ว ~45 W",
+      "narration": "ป้ายใต้ฐานบอกว่า กินไฟราว 45 วัตต์",
       "pose": "point",
       "art": "fan",
       "artText": "45 W",
@@ -45,10 +66,28 @@
       "type": "calc",
       "lines": [
         "0.045 kW × 8 ชม. = 0.36 หน่วย/คืน",
-        "0.36 × 30 ≈ 10.8 หน่วย",
+        "0.36 × 30 ≈ 10.8 หน่วย"
+      ],
+      "narration": "45 วัตต์ สมมติเปิด คืนละ 8 ชั่วโมง <short pause> ได้ 0.36 หน่วยต่อคืน",
+      "pose": "idea",
+      "bgQuery": "bedroom night lamp",
+      "photoQuery": "electric fan",
+      "photoLabel": "พัดลม 45 วัตต์",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s3-2791292.jpg",
+        "credit": "Arcaion / Pixabay https://pixabay.com/photos/replacement-lamp-night-light-brown-2791292/"
+      },
+      "photo": {
+        "src": "clips/fan-vs-ac/ph-s3-2260.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/air-blade-blowing-chrome-cool-2260/"
+      }
+    },
+    {
+      "type": "calc",
+      "lines": [
         "10.8 × 4.13 ≈ 45 บาท"
       ],
-      "narration": "45 วัตต์ คืนละ 8 ชั่วโมง <short pause> ได้ 0.36 หน่วยต่อคืน <short pause> ทั้งเดือน ราว 10.8 หน่วย <short pause> คูณ 4.13 บาท <short pause> แค่ 45 บาท",
+      "narration": "ทั้งเดือน ราว 10.8 หน่วย <short pause> คูณ 4.13 บาท <short pause> แค่ 45 บาท",
       "pose": "idea",
       "bgQuery": "bedroom night lamp",
       "photoQuery": "electric fan",
@@ -100,10 +139,9 @@
       "title": "นอนเย็น จ่ายน้อย",
       "items": [
         "แอร์ 26 °C + พัดลม",
-        "คืนไม่ร้อน ใช้พัดลมพอ",
-        "ตั้งเวลาปิดแอร์ตอนเช้ามืด"
+        "คืนไม่ร้อน ใช้พัดลมพอ"
       ],
-      "narration": "แต่ไม่ต้องทนร้อนนะครับ <short pause> เปิดแอร์ 26 องศา <short pause> แล้วเปิดพัดลมช่วย <short pause> ลมพัดผ่านตัว ทำให้เย็นขึ้น <short pause> ตั้งแอร์สูงขึ้นได้ โดยไม่ร้อน",
+      "narration": "แต่ไม่ต้องทนร้อนนะครับ <short pause> เปิดแอร์ 26 องศา <short pause> แล้วเปิดพัดลมช่วย",
       "pose": "proud",
       "bgQuery": "living room sofa",
       "photoQuery": "air conditioner remote control",
@@ -118,9 +156,41 @@
       }
     },
     {
+      "type": "list",
+      "title": "นอนเย็น จ่ายน้อย",
+      "items": [
+        "ตั้งเวลาปิดแอร์ตอนเช้ามืด"
+      ],
+      "narration": "ลมพัดผ่านตัว ทำให้เย็นขึ้น <short pause> ตั้งแอร์สูงขึ้นได้ โดยไม่ร้อน",
+      "pose": "proud",
+      "bgQuery": "living room sofa",
+      "photoQuery": "air conditioner remote control",
+      "photoLabel": "ตั้งแอร์ 26 องศา",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "photo": {
+        "src": "clips/fan-vs-ac/ph-s6-7267527.jpg",
+        "credit": "WebTechExperts / Pixabay https://pixabay.com/photos/air-conditioner-man-sofa-7267527/"
+      }
+    },
+    {
+      "type": "hook",
+      "narration": "บ้านคุณเปิดแอร์กี่องศา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "bedroom interior",
+      "bg": {
+        "src": "clips/fan-vs-ac/bg-s7-4597415.jpg",
+        "credit": "fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/"
+      },
+      "big": "บ้านคุณเปิดแอร์กี่องศา?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "บ้านคุณเปิดแอร์กี่องศา?",
-      "narration": "บ้านคุณเปิดแอร์กี่องศา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า ตู้เย็นที่ไม่เคยปิด กินเงินเท่าไหร่",
+      "question": "ตอนหน้า: ตู้เย็นไม่เคยปิด กินเงินเท่าไหร่?",
+      "narration": "ตอนหน้า ตู้เย็นที่ไม่เคยปิด กินเงินเท่าไหร่",
       "pose": "wave",
       "bgQuery": "bedroom interior",
       "bg": {
@@ -153,6 +223,10 @@
     {
       "claim": "ลมพัดผ่านตัวทำให้รู้สึกเย็นลง จึงตั้งอุณหภูมิแอร์สูงขึ้นได้",
       "source": "หลักความสบายเชิงความร้อน (ASHRAE 55 elevated air speed); ไม่ระบุตัวเลของศาที่ลดได้ในบท"
+    },
+    {
+      "claim": "ชั่วโมงใช้งาน/จำนวนครั้ง/ปริมาณใช้ไฟในคลิป เป็นค่าสมมติเพื่อคำนวณ (บอกในคลิปว่า \"สมมติ\")",
+      "source": "ค่าสมมติ ผู้ชมแทนค่าของบ้านตัวเองได้"
     }
   ],
   "caption": "เปิดพัดลมทั้งคืน กับแอร์ทั้งคืน ค่าไฟต่างกันกี่เท่า EP.2",

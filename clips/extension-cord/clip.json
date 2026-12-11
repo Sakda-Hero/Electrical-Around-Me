@@ -31,7 +31,28 @@
       "need": "ป้ายบนปลั๊กพ่วงที่บ้าน ให้เห็นตัวเลข 10A 250V และเครื่องหมาย มอก.",
       "real": true,
       "caption": "ดูตัวเลข A บนปลั๊กพ่วง",
-      "narration": "ไฟแลบมาแล้วครับ <short pause> พลิกดูหลังปลั๊กพ่วง <short pause> ตัวเลข 10A หรือ 16A <short pause> คือ กระแสสูงสุด ที่รับได้",
+      "narration": "ไฟแลบมาแล้วครับ <short pause> พลิกดูหลังปลั๊กพ่วง",
+      "pose": "point",
+      "art": "power-strip",
+      "artText": "10A",
+      "bgQuery": "power strip",
+      "photoQuery": "power strip",
+      "photoLabel": "ปลั๊กพ่วง",
+      "bg": {
+        "src": "clips/extension-cord/bg-s2-3285039.jpg",
+        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/charger-power-outlet-power-strip-3285039/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s2-4821773.jpg",
+        "credit": "papazachariasa / Pixabay https://pixabay.com/photos/connection-plug-socket-cables-4821773/"
+      }
+    },
+    {
+      "type": "media",
+      "need": "ป้ายบนปลั๊กพ่วงที่บ้าน ให้เห็นตัวเลข 10A 250V และเครื่องหมาย มอก.",
+      "real": true,
+      "caption": "ดูตัวเลข A บนปลั๊กพ่วง",
+      "narration": "ตัวเลข 10A หรือ 16A <short pause> คือ กระแสสูงสุด ที่รับได้",
       "pose": "point",
       "art": "power-strip",
       "artText": "10A",
@@ -51,10 +72,28 @@
       "type": "calc",
       "lines": [
         "10 A × 230 V = 2,300 W",
-        "กาต้มน้ำ 1,800 W + เตารีด 1,200 W",
+        "กาต้มน้ำ 1,800 W + เตารีด 1,200 W"
+      ],
+      "narration": "ปลั๊กพ่วง 10 แอมป์ คูณไฟบ้าน 230 โวลต์ <short pause> รับได้ 2,300 วัตต์",
+      "pose": "idea",
+      "bgQuery": "kitchen interior",
+      "photoQuery": "id:164672",
+      "photoLabel": "เตารีด",
+      "bg": {
+        "src": "clips/extension-cord/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s3-164672.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/ironing-iron-close-up-isolated-164672/"
+      }
+    },
+    {
+      "type": "calc",
+      "lines": [
         "= 3,000 W"
       ],
-      "narration": "ปลั๊กพ่วง 10 แอมป์ คูณไฟบ้าน 230 โวลต์ <short pause> รับได้ 2,300 วัตต์ <short pause> กาต้มน้ำ 1,800 บวกเตารีด 1,200 <short pause> รวม 3,000 วัตต์",
+      "narration": "กาต้มน้ำ 1,800 บวกเตารีด 1,200 <short pause> รวม 3,000 วัตต์",
       "pose": "idea",
       "bgQuery": "kitchen interior",
       "photoQuery": "id:164672",
@@ -89,10 +128,28 @@
       }
     },
     {
+      "narration": "เบรกเกอร์ไม่ตัด ไม่ได้แปลว่าปลอดภัย",
+      "pose": "warn",
+      "bgQuery": "electrical panel",
+      "photoQuery": "circuit breaker",
+      "photoLabel": "เบรกเกอร์",
+      "bg": {
+        "src": "clips/extension-cord/bg-s5-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s5-1080585.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
+      },
+      "type": "hook",
+      "big": "จริงมั้ย?",
+      "sub": "เบรกเกอร์ไม่ตัด แปลว่าไม่เป็นไร"
+    },
+    {
       "type": "myth",
       "myth": "เบรกเกอร์ไม่ตัด แปลว่าไม่เป็นไร",
       "fact": "สายพ่วงร้อนจนละลายได้ ก่อนเบรกเกอร์ตัด",
-      "narration": "เบรกเกอร์ไม่ตัด ไม่ได้แปลว่าปลอดภัย <short pause> เพราะเบรกเกอร์บ้าน รับได้มากกว่าปลั๊กพ่วง <short pause> สายอาจร้อนจนละลาย ก่อนมันจะตัด",
+      "narration": "เพราะเบรกเกอร์บ้าน รับได้มากกว่าปลั๊กพ่วง <short pause> สายอาจร้อนจนละลาย ก่อนมันจะตัด",
       "pose": "warn",
       "bgQuery": "electrical panel",
       "photoQuery": "circuit breaker",
@@ -110,11 +167,30 @@
       "type": "list",
       "title": "ใช้ปลั๊กพ่วงให้ปลอดภัย",
       "items": [
-        "เครื่องทำความร้อน เสียบทีละอย่าง",
+        "เครื่องทำความร้อน เสียบทีละอย่าง"
+      ],
+      "narration": "จำไว้ 3 ข้อ <short pause> ของทำความร้อน เสียบทีละอย่าง",
+      "pose": "proud",
+      "bgQuery": "home interior",
+      "photoQuery": "cable reel",
+      "photoLabel": "ม้วนสายไฟ",
+      "bg": {
+        "src": "clips/extension-cord/bg-s6-10441688.jpg",
+        "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s6-2147450.jpg",
+        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/cables-cable-cable-drum-electricity-2147450/"
+      }
+    },
+    {
+      "type": "list",
+      "title": "ใช้ปลั๊กพ่วงให้ปลอดภัย",
+      "items": [
         "แอร์ / เครื่องทำน้ำอุ่น ห้ามใช้ปลั๊กพ่วง",
         "คลายม้วนสายออกให้หมด"
       ],
-      "narration": "จำไว้ 3 ข้อ <short pause> ของทำความร้อน เสียบทีละอย่าง <short pause> แอร์ กับเครื่องทำน้ำอุ่น ห้ามใช้ปลั๊กพ่วง <short pause> และคลายม้วนสาย ออกให้หมด",
+      "narration": "แอร์ กับเครื่องทำน้ำอุ่น ห้ามใช้ปลั๊กพ่วง <short pause> และคลายม้วนสาย ออกให้หมด",
       "pose": "proud",
       "bgQuery": "home interior",
       "photoQuery": "cable reel",
@@ -156,9 +232,21 @@
       }
     },
     {
+      "type": "hook",
+      "narration": "ปลั๊กพ่วงบ้านคุณ เขียนกี่แอมป์ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/extension-cord/bg-s8-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "big": "ปลั๊กพ่วงบ้านคุณ 10A หรือ 16A?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "ปลั๊กพ่วงบ้านคุณ 10A หรือ 16A?",
-      "narration": "ปลั๊กพ่วงบ้านคุณ เขียนกี่แอมป์ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า แป๊ก ไฟดับทั้งบ้าน <short pause> เบรกเกอร์บอกอะไร",
+      "question": "ตอนหน้า: แป๊ก! ไฟดับทั้งบ้าน เบรกเกอร์บอกอะไร?",
+      "narration": "ตอนหน้า แป๊ก ไฟดับทั้งบ้าน <short pause> เบรกเกอร์บอกอะไร",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {

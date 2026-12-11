@@ -25,7 +25,28 @@
       "need": "อัดหน้าจอแอปมอนิเตอร์อินเวอร์เตอร์ ระบบ 5 kW หน้ารายเดือน ให้เห็นหน่วยที่ผลิต (ปิดชื่อลูกค้า ที่อยู่ ชื่อระบบ) แล้วแก้ 18 หน่วยตามค่าจริง",
       "real": true,
       "caption": "ข้อมูลจริงจากระบบที่ผมดูแล",
-      "narration": "ไฟแลบมาแล้วครับ <short pause> นี่คือระบบ 5 กิโลวัตต์ ที่ผมดูแลอยู่ <short pause> ผลิตไฟได้ ราว 18 หน่วยต่อวัน",
+      "narration": "ไฟแลบมาแล้วครับ <short pause> นี่คือระบบ 5 กิโลวัตต์ ที่ผมดูแลอยู่",
+      "pose": "chart",
+      "art": "solar-roof",
+      "artText": "18 หน่วย/วัน",
+      "bgQuery": "solar panels house",
+      "photoQuery": "solar panels roof",
+      "photoLabel": "โซลาร์บนหลังคา",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-payback-5kw/ph-s2-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      }
+    },
+    {
+      "type": "media",
+      "need": "อัดหน้าจอแอปมอนิเตอร์อินเวอร์เตอร์ ระบบ 5 kW หน้ารายเดือน ให้เห็นหน่วยที่ผลิต (ปิดชื่อลูกค้า ที่อยู่ ชื่อระบบ) แล้วแก้ 18 หน่วยตามค่าจริง",
+      "real": true,
+      "caption": "ข้อมูลจริงจากระบบที่ผมดูแล",
+      "narration": "ผลิตไฟได้ ราว 18 หน่วยต่อวัน",
       "pose": "chart",
       "art": "solar-roof",
       "artText": "18 หน่วย/วัน",
@@ -44,11 +65,29 @@
     {
       "type": "calc",
       "lines": [
-        "18 × 30 วัน = 540 หน่วย/เดือน",
+        "18 × 30 วัน = 540 หน่วย/เดือน"
+      ],
+      "narration": "เดือนนึง ราว 540 หน่วย <short pause> ใช้เองกลางวัน 60 เปอร์เซ็นต์",
+      "pose": "idea",
+      "bgQuery": "solar panel sun",
+      "photoQuery": "solar inverter",
+      "photoLabel": "อินเวอร์เตอร์",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s3-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "photo": {
+        "src": "clips/solar-payback-5kw/ph-s3-1035177.jpg",
+        "credit": "tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/"
+      }
+    },
+    {
+      "type": "calc",
+      "lines": [
         "ใช้เอง 60% = 324 หน่วย",
         "324 × 4.6 บาท ≈ 1,490 บาท"
       ],
-      "narration": "เดือนนึง ราว 540 หน่วย <short pause> ใช้เองกลางวัน 60 เปอร์เซ็นต์ <short pause> 324 หน่วย ที่ไม่ต้องซื้อ <short pause> เป็นหน่วยขั้นแพง ราว 4.6 บาท <short pause> ประหยัด 1,490 บาท",
+      "narration": "324 หน่วย ที่ไม่ต้องซื้อ <short pause> เป็นหน่วยขั้นแพง ราว 4.6 บาท <short pause> ประหยัด 1,490 บาท",
       "pose": "idea",
       "bgQuery": "solar panel sun",
       "photoQuery": "solar inverter",
@@ -66,10 +105,28 @@
       "type": "calc",
       "lines": [
         "ส่วนเกิน 216 หน่วย × 2.20 บาท",
-        "≈ 475 บาท",
+        "≈ 475 บาท"
+      ],
+      "narration": "อีก 216 หน่วย ขายคืนการไฟฟ้า <short pause> หน่วยละ 2 บาท 20 สตางค์",
+      "pose": "pointUp",
+      "bgQuery": "power lines",
+      "photoQuery": "electricity meter",
+      "photoLabel": "มิเตอร์ไฟ",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s4-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      },
+      "photo": {
+        "src": "clips/solar-payback-5kw/ph-s4-96863.jpg",
+        "credit": "geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/"
+      }
+    },
+    {
+      "type": "calc",
+      "lines": [
         "รวม ≈ 1,965 บาท/เดือน"
       ],
-      "narration": "อีก 216 หน่วย ขายคืนการไฟฟ้า <short pause> หน่วยละ 2 บาท 20 สตางค์ <short pause> ได้อีก 475 บาท <short pause> รวมเดือนละ ราว 1,965 บาท",
+      "narration": "ได้อีก 475 บาท <short pause> รวมเดือนละ ราว 1,965 บาท",
       "pose": "pointUp",
       "bgQuery": "power lines",
       "photoQuery": "electricity meter",
@@ -97,10 +154,28 @@
       }
     },
     {
+      "narration": "แต่ระวังคำว่า ค่าไฟเป็นศูนย์ <short pause> กลางคืนไม่มีแดด ยังต้องซื้อไฟ",
+      "pose": "warn",
+      "bgQuery": "id:2111430",
+      "photoQuery": "suburban house night",
+      "photoLabel": "กลางคืนไม่มีแดด",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s6-2111430.jpg",
+        "credit": "PaulSchneider / Pixabay https://pixabay.com/photos/barmstedt-city-road-cobblestones-2111430/"
+      },
+      "photo": {
+        "src": "clips/solar-payback-5kw/ph-s6-2111430.jpg",
+        "credit": "PaulSchneider / Pixabay https://pixabay.com/photos/barmstedt-city-road-cobblestones-2111430/"
+      },
+      "type": "hook",
+      "big": "จริงมั้ย?",
+      "sub": "ติดโซลาร์ ค่าไฟเป็นศูนย์"
+    },
+    {
       "type": "myth",
       "myth": "ติดโซลาร์ ค่าไฟเป็นศูนย์",
       "fact": "กลางคืนยังซื้อไฟ คุ้มสุดถ้าใช้ไฟกลางวัน",
-      "narration": "แต่ระวังคำว่า ค่าไฟเป็นศูนย์ <short pause> กลางคืนไม่มีแดด ยังต้องซื้อไฟ <short pause> บ้านที่ใช้ไฟ กลางคืนเป็นหลัก คืนทุนช้ากว่านี้มาก",
+      "narration": "บ้านที่ใช้ไฟ กลางคืนเป็นหลัก คืนทุนช้ากว่านี้มาก",
       "pose": "warn",
       "bgQuery": "id:2111430",
       "photoQuery": "suburban house night",
@@ -115,9 +190,21 @@
       }
     },
     {
+      "type": "hook",
+      "narration": "ค่าไฟบ้านคุณ เดือนละเท่าไหร่ <short pause> คอมเมนต์มา เดี๋ยวไฟแลบช่วยคิด <long pause>",
+      "pose": "curious",
+      "bgQuery": "house exterior",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s7-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "big": "ค่าไฟบ้านคุณเดือนละเท่าไหร่? เดี๋ยวช่วยคิด",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "ค่าไฟบ้านคุณเดือนละเท่าไหร่? เดี๋ยวช่วยคิด",
-      "narration": "ค่าไฟบ้านคุณ เดือนละเท่าไหร่ <short pause> คอมเมนต์มา เดี๋ยวไฟแลบช่วยคิด <long pause> ตอนหน้า แผงสกปรก ไฟหายไปกี่เปอร์เซ็นต์",
+      "question": "ตอนหน้า: แผงสกปรก ไฟหายไปกี่เปอร์เซ็นต์?",
+      "narration": "ตอนหน้า แผงสกปรก ไฟหายไปกี่เปอร์เซ็นต์",
       "pose": "wave",
       "bgQuery": "house exterior",
       "bg": {

@@ -28,7 +28,27 @@
       "items": [
         "ตัดไฟก่อน: เบรกเกอร์ / ถอดปลั๊ก"
       ],
-      "narration": "ไฟแลบมาแล้วครับ <short pause> ขั้นแรก ตัดไฟก่อน <short pause> ปิดเบรกเกอร์ หรือถอดปลั๊ก <short pause> ถ้าทำได้โดยไม่แตะตัวคนนั้น",
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ขั้นแรก ตัดไฟก่อน",
+      "pose": "pointUp",
+      "bgQuery": "fuse box",
+      "photoQuery": "circuit breaker",
+      "photoLabel": "ตัดไฟที่เบรกเกอร์",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s2-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "photo": {
+        "src": "clips/shock-rescue/ph-s2-1080585.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
+      }
+    },
+    {
+      "type": "list",
+      "title": "ขั้นที่ 1",
+      "items": [
+        "ตัดไฟก่อน: เบรกเกอร์ / ถอดปลั๊ก"
+      ],
+      "narration": "ปิดเบรกเกอร์ หรือถอดปลั๊ก <short pause> ถ้าทำได้โดยไม่แตะตัวคนนั้น",
       "pose": "pointUp",
       "bgQuery": "fuse box",
       "photoQuery": "circuit breaker",
@@ -46,11 +66,30 @@
       "type": "list",
       "title": "ขั้นที่ 2",
       "items": [
-        "ยืนบนของแห้ง",
+        "ยืนบนของแห้ง"
+      ],
+      "narration": "ขั้นสอง ถ้าตัดไฟไม่ได้ <short pause> ยืนบนของแห้ง",
+      "pose": "warn",
+      "bgQuery": "wooden floor",
+      "photoQuery": "wooden broom",
+      "photoLabel": "ไม้แห้ง",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s3-3117027.jpg",
+        "credit": "sabinevanerp / Pixabay https://pixabay.com/photos/doors-indoors-house-wood-window-3117027/"
+      },
+      "photo": {
+        "src": "clips/shock-rescue/ph-s3-6940275.jpg",
+        "credit": "manfredrichter / Pixabay https://pixabay.com/photos/broom-bristles-house-broom-cleaning-6940275/"
+      }
+    },
+    {
+      "type": "list",
+      "title": "ขั้นที่ 2",
+      "items": [
         "ไม้แห้ง เขี่ยสายออก",
         "ห้ามมือเปล่า / ของเปียก"
       ],
-      "narration": "ขั้นสอง ถ้าตัดไฟไม่ได้ <short pause> ยืนบนของแห้ง <short pause> ใช้ไม้แห้ง หรือพลาสติกแห้ง เขี่ยสายไฟออก <short pause> ห้ามใช้มือเปล่า หรือของเปียก",
+      "narration": "ใช้ไม้แห้ง หรือพลาสติกแห้ง เขี่ยสายไฟออก <short pause> ห้ามใช้มือเปล่า หรือของเปียก",
       "pose": "warn",
       "bgQuery": "wooden floor",
       "photoQuery": "wooden broom",
@@ -67,10 +106,28 @@
     {
       "type": "calc",
       "lines": [
-        "3. โทร 1669",
+        "3. โทร 1669"
+      ],
+      "narration": "ขั้นสาม โทร 1669 ทันที <short pause> ขั้นสี่ ถ้าไม่หายใจ",
+      "pose": "idea",
+      "bgQuery": "ambulance emergency",
+      "photoQuery": "cpr training",
+      "photoLabel": "กดหน้าอก ซีพีอาร์",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s4-3065190.jpg",
+        "credit": "PixelHeini / Pixabay https://pixabay.com/photos/vehicle-ambulance-medicine-rescue-3065190/"
+      },
+      "photo": {
+        "src": "clips/shock-rescue/ph-s4-850489.jpg",
+        "credit": "succo / Pixabay https://pixabay.com/photos/first-aid-rescue-savior-accident-850489/"
+      }
+    },
+    {
+      "type": "calc",
+      "lines": [
         "4. ไม่หายใจ → CPR ถ้าเคยเรียน"
       ],
-      "narration": "ขั้นสาม โทร 1669 ทันที <short pause> ขั้นสี่ ถ้าไม่หายใจ <short pause> และคุณเคยเรียน ซีพีอาร์ <short pause> เริ่มกดหน้าอก ระหว่างรอรถพยาบาล",
+      "narration": "และคุณเคยเรียน ซีพีอาร์ <short pause> เริ่มกดหน้าอก ระหว่างรอรถพยาบาล",
       "pose": "idea",
       "bgQuery": "ambulance emergency",
       "photoQuery": "cpr training",
@@ -91,7 +148,7 @@
       "art": "breaker",
       "artText": "30mA",
       "caption": "เครื่องตัดไฟรั่ว ช่วยตัดไฟก่อน",
-      "narration": "และถ้าบ้านมี เครื่องตัดไฟรั่ว ที่ทำงานปกติ <short pause> หลายเหตุการณ์ จะถูกตัดไฟ ก่อนเป็นอันตรายร้ายแรง",
+      "narration": "และถ้าบ้านมี เครื่องตัดไฟรั่ว ที่ทำงานปกติ",
       "pose": "point",
       "bgQuery": "electrical panel",
       "photoQuery": "residual current device",
@@ -106,9 +163,42 @@
       }
     },
     {
+      "type": "media",
+      "need": "ภาพเครื่องตัดไฟรั่วในตู้ไฟที่ปิดฝา",
+      "real": true,
+      "art": "breaker",
+      "artText": "30mA",
+      "caption": "เครื่องตัดไฟรั่ว ช่วยตัดไฟก่อน",
+      "narration": "หลายเหตุการณ์ จะถูกตัดไฟ ก่อนเป็นอันตรายร้ายแรง",
+      "pose": "point",
+      "bgQuery": "electrical panel",
+      "photoQuery": "residual current device",
+      "photoLabel": "เครื่องตัดไฟรั่ว",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s5-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      },
+      "photo": {
+        "src": "clips/shock-rescue/ph-s5-1167327.jpg",
+        "credit": "Diermaier / Pixabay https://pixabay.com/photos/circuit-breaker-fi-switch-1167327/"
+      }
+    },
+    {
+      "type": "hook",
+      "narration": "แชร์ให้คนในบ้าน จำ 4 ขั้นนี้ไว้นะครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "family home",
+      "bg": {
+        "src": "clips/shock-rescue/bg-s6-10187349.jpg",
+        "credit": "knuckles_echidna / Pixabay https://pixabay.com/photos/spring-rabbit-lady-girl-portrait-10187349/"
+      },
+      "big": "แชร์ให้คนในบ้านจำ 4 ขั้นนี้",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "แชร์ให้คนในบ้านจำ 4 ขั้นนี้",
-      "narration": "แชร์ให้คนในบ้าน จำ 4 ขั้นนี้ไว้นะครับ <long pause> ตอนหน้า ชาร์จมือถือข้ามคืน <short pause> อันตรายจริงไหม",
+      "question": "ตอนหน้า: ชาร์จมือถือข้ามคืน อันตรายจริงไหม?",
+      "narration": "ตอนหน้า ชาร์จมือถือข้ามคืน <short pause> อันตรายจริงไหม",
       "pose": "wave",
       "bgQuery": "family home",
       "bg": {

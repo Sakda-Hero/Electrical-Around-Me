@@ -25,7 +25,28 @@
       "need": "ภาพใกล้ เครื่องตัดไฟรั่ว (RCBO/RCD) ในตู้ไฟที่ปิดฝา ให้เห็นปุ่ม T/TEST และตัวเลข 30mA (เบลอยี่ห้อ)",
       "real": true,
       "caption": "ปุ่ม TEST และ 30mA",
-      "narration": "ไฟแลบมาแล้วครับ <short pause> นี่คือ เครื่องตัดไฟรั่ว หรือที่เรียกกันว่า กันดูด <short pause> ดูตัวเลข 30mA บนตัวมัน",
+      "narration": "ไฟแลบมาแล้วครับ <short pause> นี่คือ เครื่องตัดไฟรั่ว หรือที่เรียกกันว่า กันดูด",
+      "pose": "point",
+      "art": "breaker",
+      "artText": "30mA",
+      "bgQuery": "fuse box",
+      "photoQuery": "residual current device",
+      "photoLabel": "เครื่องตัดไฟรั่ว",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s2-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "photo": {
+        "src": "clips/rcd-test-button/ph-s2-1167327.jpg",
+        "credit": "Diermaier / Pixabay https://pixabay.com/photos/circuit-breaker-fi-switch-1167327/"
+      }
+    },
+    {
+      "type": "media",
+      "need": "ภาพใกล้ เครื่องตัดไฟรั่ว (RCBO/RCD) ในตู้ไฟที่ปิดฝา ให้เห็นปุ่ม T/TEST และตัวเลข 30mA (เบลอยี่ห้อ)",
+      "real": true,
+      "caption": "ปุ่ม TEST และ 30mA",
+      "narration": "ดูตัวเลข 30mA บนตัวมัน",
       "pose": "point",
       "art": "breaker",
       "artText": "30mA",
@@ -44,11 +65,23 @@
     {
       "type": "calc",
       "lines": [
-        "ไฟรั่ว 30 mA",
+        "ไฟรั่ว 30 mA"
+      ],
+      "narration": "ถ้ามีไฟรั่ว ผ่านตัวคน ถึง 30 มิลลิแอมป์",
+      "pose": "idea",
+      "bgQuery": "electricity cable",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s3-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
+    },
+    {
+      "type": "calc",
+      "lines": [
         "ตัดภายใน 0.3 วินาที",
         "รั่วมากกว่านั้น ตัดเร็วกว่านั้น"
       ],
-      "narration": "ถ้ามีไฟรั่ว ผ่านตัวคน ถึง 30 มิลลิแอมป์ <short pause> มันจะตัดไฟ ภายใน 0.3 วินาที <short pause> ช่วยลดโอกาส อันตรายถึงชีวิต ได้มาก",
+      "narration": "มันจะตัดไฟ ภายใน 0.3 วินาที <short pause> ช่วยลดโอกาส อันตรายถึงชีวิต ได้มาก",
       "pose": "idea",
       "bgQuery": "electricity cable",
       "bg": {
@@ -81,7 +114,7 @@
       "type": "myth",
       "myth": "กดแล้วไม่ตัด ก็ยังใช้ได้",
       "fact": "กดแล้วไม่ตัด = เสีย ต้องเปลี่ยน",
-      "narration": "ถ้ากดแล้วไม่ตัด <short pause> แปลว่ามันเสีย ไม่ได้ปกป้องเราแล้ว <short pause> ให้ช่างไฟมาเปลี่ยนนะครับ",
+      "narration": "ถ้ากดแล้วไม่ตัด <short pause> แปลว่ามันเสีย ไม่ได้ปกป้องเราแล้ว <short pause> ให้ช่างไฟมาเปลี่ยนนะ",
       "pose": "warn",
       "bgQuery": "electrician",
       "photoQuery": "electrician",
@@ -99,11 +132,9 @@
       "type": "list",
       "title": "จำง่ายๆ",
       "items": [
-        "กดเทสเดือนละครั้ง",
-        "บอกคนในบ้านก่อน (ไฟจะดับ)",
-        "มือแห้ง ไม่เปิดฝาตู้"
+        "กดเทสเดือนละครั้ง"
       ],
-      "narration": "จำง่ายๆ <short pause> กดเทส เดือนละครั้ง <short pause> บอกคนในบ้านก่อน เพราะไฟจะดับ <short pause> และมือต้องแห้งเสมอ",
+      "narration": "จำง่ายๆ <short pause> กดเทส เดือนละครั้ง",
       "pose": "proud",
       "bgQuery": "home interior",
       "bg": {
@@ -112,9 +143,36 @@
       }
     },
     {
+      "type": "list",
+      "title": "จำง่ายๆ",
+      "items": [
+        "บอกคนในบ้านก่อน (ไฟจะดับ)",
+        "มือแห้ง ไม่เปิดฝาตู้"
+      ],
+      "narration": "บอกคนในบ้านก่อน เพราะไฟจะดับ <short pause> และมือต้องแห้งเสมอ",
+      "pose": "proud",
+      "bgQuery": "home interior",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s6-10441688.jpg",
+        "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
+      }
+    },
+    {
+      "type": "hook",
+      "narration": "กด T แล้ว บ้านคุณตัดไหม <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/rcd-test-button/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "big": "กด T แล้ว บ้านคุณตัดไหม?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "กด T แล้ว บ้านคุณตัดไหม?",
-      "narration": "กด T แล้ว บ้านคุณตัดไหม <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า สายดิน <short pause> ทำไมปลั๊กสามขา สำคัญ",
+      "question": "ตอนหน้า: สายดิน: ทำไมปลั๊ก 3 ขา สำคัญ",
+      "narration": "ตอนหน้า สายดิน <short pause> ทำไมปลั๊กสามขา สำคัญ",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {

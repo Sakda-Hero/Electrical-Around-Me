@@ -14,7 +14,7 @@
       "type": "hook",
       "big": "10 − 10 = 0?",
       "sub": "ขายไฟกลางวัน ซื้อกลางคืน",
-      "narration": "กลางวันขายไฟออก 10 หน่วย <short pause> กลางคืนซื้อเข้า 10 หน่วย <short pause> หักลบกันเป็นศูนย์ <short pause> จริงมั้ย",
+      "narration": "กลางวันขายไฟออก 10 หน่วย <short pause> กลางคืนซื้อเข้า 10 หน่วย",
       "pose": "curious",
       "bgQuery": "solar panels sunset",
       "bg": {
@@ -23,10 +23,40 @@
       }
     },
     {
+      "type": "hook",
+      "big": "10 − 10 = 0?",
+      "sub": "ขายไฟกลางวัน ซื้อกลางคืน",
+      "narration": "หักลบกันเป็นศูนย์ <short pause> จริงมั้ย",
+      "pose": "curious",
+      "bgQuery": "solar panels sunset",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s1-5377543.jpg",
+        "credit": "AveCalvar / Pixabay https://pixabay.com/photos/lighthouse-sea-island-ocean-sky-5377543/"
+      }
+    },
+    {
+      "narration": "ไฟแลบมาแล้วครับ <short pause> ไม่จริงครับ <short pause> บ้านในไทย ใช้ระบบ เน็ตบิลลิ่ง",
+      "pose": "think",
+      "bgQuery": "solar house",
+      "photoQuery": "solar panels roof",
+      "photoLabel": "โซลาร์บนหลังคา",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-net-billing-myth/ph-s2-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      },
+      "type": "hook",
+      "big": "จริงมั้ย?",
+      "sub": "ขายกับซื้อ หักลบหน่วยกันได้"
+    },
+    {
       "type": "myth",
       "myth": "ขายกับซื้อ หักลบหน่วยกันได้",
       "fact": "Net Billing คิดแยก คนละราคา",
-      "narration": "ไฟแลบมาแล้วครับ <short pause> ไม่จริงครับ <short pause> บ้านในไทย ใช้ระบบ เน็ตบิลลิ่ง <short pause> ไฟที่ขาย กับไฟที่ซื้อ คิดแยกกัน คนละราคา",
+      "narration": "ไฟที่ขาย กับไฟที่ซื้อ คิดแยกกัน คนละราคา",
       "pose": "think",
       "bgQuery": "solar house",
       "photoQuery": "solar panels roof",
@@ -92,9 +122,21 @@
       }
     },
     {
+      "type": "hook",
+      "narration": "บ้านไหนขายไฟอยู่ ได้เดือนละกี่บาท <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "house exterior",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s6-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "big": "บ้านคุณขายไฟได้เดือนละกี่บาท?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "บ้านคุณขายไฟได้เดือนละกี่บาท?",
-      "narration": "บ้านไหนขายไฟอยู่ ได้เดือนละกี่บาท <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร",
+      "question": "ตอนหน้า: โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร?",
+      "narration": "ตอนหน้า โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร",
       "pose": "wave",
       "bgQuery": "house exterior",
       "bg": {

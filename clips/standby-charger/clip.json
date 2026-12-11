@@ -21,10 +21,28 @@
       }
     },
     {
+      "narration": "ไฟแลบมาแล้วครับ <short pause> คำตอบคือ มั่ว",
+      "pose": "think",
+      "bgQuery": "smartphone charging",
+      "photoQuery": "phone charger plug",
+      "photoLabel": "หัวชาร์จมือถือ",
+      "bg": {
+        "src": "clips/standby-charger/bg-s2-7093444.jpg",
+        "credit": "LUNEMax / Pixabay https://pixabay.com/photos/smartphone-mobile-phone-earphones-7093444/"
+      },
+      "photo": {
+        "src": "clips/standby-charger/ph-s2-3509490.jpg",
+        "credit": "ReadyElements / Pixabay https://pixabay.com/photos/two-pin-two-pin-plug-accessories-3509490/"
+      },
+      "type": "hook",
+      "big": "จริงมั้ย?",
+      "sub": "เสียบที่ชาร์จทิ้งไว้ ค่าไฟพุ่ง"
+    },
+    {
       "type": "myth",
       "myth": "เสียบที่ชาร์จทิ้งไว้ ค่าไฟพุ่ง",
       "fact": "ไม่ได้ต่อมือถือ กินไฟไม่ถึง 0.5 W",
-      "narration": "ไฟแลบมาแล้วครับ <short pause> คำตอบคือ มั่ว <short pause> ตอนไม่ได้ต่อมือถือ <short pause> หัวชาร์จดีๆ กินไฟ ไม่ถึงครึ่งวัตต์",
+      "narration": "ตอนไม่ได้ต่อมือถือ <short pause> หัวชาร์จดีๆ กินไฟ ไม่ถึงครึ่งวัตต์",
       "pose": "think",
       "bgQuery": "smartphone charging",
       "photoQuery": "phone charger plug",
@@ -58,14 +76,35 @@
       "need": "อัดคลิปปลั๊กวัดไฟ (power meter แบบเสียบปลั๊ก) วัดหัวชาร์จที่ไม่ได้ต่อมือถือ แล้ววัดหม้อหุงข้าวตอนกดอุ่น; ถ้าค่าที่วัดต่างจากบท ให้แก้บทตามค่าจริง",
       "real": true,
       "caption": "ปลั๊กวัดไฟ (ลิงก์ affiliate ในตะกร้า)",
-      "narration": "อยากรู้ค่าจริงที่บ้าน <short pause> ใช้ ปลั๊กวัดไฟ แบบนี้ <short pause> เสียบแล้วเห็นเลย เครื่องไหนกินกี่วัตต์ <short pause> ตัวที่ผมใช้ อยู่ในตะกร้าครับ",
+      "narration": "อยากรู้ค่าจริงที่บ้าน <short pause> ใช้ ปลั๊กวัดไฟ แบบนี้",
       "pose": "holdMeter",
       "product": {
         "name": "ปลั๊กวัดไฟ",
         "note": "ลิงก์ affiliate ในตะกร้า",
         "icon": "meter",
-        "at": 2
+        "at": 1
       },
+      "art": "meter",
+      "artText": "0.3 W",
+      "bgQuery": "electrical outlet wall",
+      "photoQuery": "energy meter plug",
+      "photoLabel": "ปลั๊กวัดไฟ",
+      "bg": {
+        "src": "clips/standby-charger/bg-s4-4934377.jpg",
+        "credit": "MLN_2306 / Pixabay https://pixabay.com/photos/old-plug-electric-4934377/"
+      },
+      "photo": {
+        "src": "clips/standby-charger/ph-s4-167969.jpg",
+        "credit": "AlexanderStein / Pixabay https://pixabay.com/photos/current-meter-euro-coin-energy-167969/"
+      }
+    },
+    {
+      "type": "media",
+      "need": "อัดคลิปปลั๊กวัดไฟ (power meter แบบเสียบปลั๊ก) วัดหัวชาร์จที่ไม่ได้ต่อมือถือ แล้ววัดหม้อหุงข้าวตอนกดอุ่น; ถ้าค่าที่วัดต่างจากบท ให้แก้บทตามค่าจริง",
+      "real": true,
+      "caption": "ปลั๊กวัดไฟ (ลิงก์ affiliate ในตะกร้า)",
+      "narration": "เสียบแล้วเห็นเลย เครื่องไหนกินกี่วัตต์ <short pause> ตัวที่ผมใช้ อยู่ในตะกร้าครับ",
+      "pose": "holdMeter",
       "art": "meter",
       "artText": "0.3 W",
       "bgQuery": "electrical outlet wall",
@@ -84,10 +123,29 @@
       "type": "list",
       "title": "ตัวกินไฟเงียบๆ ตัวจริง",
       "items": [
-        "เราเตอร์ / กล่องทีวี 24 ชม.",
+        "เราเตอร์ / กล่องทีวี 24 ชม."
+      ],
+      "narration": "ตัวกินไฟเงียบๆ ตัวจริง คือของที่ทำงานตลอด",
+      "pose": "pointUp",
+      "bgQuery": "living room tv",
+      "photoQuery": "internet router",
+      "photoLabel": "เราเตอร์",
+      "bg": {
+        "src": "clips/standby-charger/bg-s5-403583.jpg",
+        "credit": "mojzagrebinfo / Pixabay https://pixabay.com/photos/children-tv-child-television-home-403583/"
+      },
+      "photo": {
+        "src": "clips/standby-charger/ph-s5-2784907.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/cyberspace-data-wire-electronic-2784907/"
+      }
+    },
+    {
+      "type": "list",
+      "title": "ตัวกินไฟเงียบๆ ตัวจริง",
+      "items": [
         "หม้อหุงข้าว กดอุ่นทั้งวัน"
       ],
-      "narration": "ตัวกินไฟเงียบๆ ตัวจริง คือของที่ทำงานตลอด <short pause> เราเตอร์ กล่องทีวี <short pause> และ หม้อหุงข้าว ที่กดอุ่นไว้ทั้งวัน",
+      "narration": "เราเตอร์ กล่องทีวี <short pause> และ หม้อหุงข้าว ที่กดอุ่นไว้ทั้งวัน",
       "pose": "pointUp",
       "bgQuery": "living room tv",
       "photoQuery": "internet router",
@@ -105,10 +163,9 @@
       "type": "list",
       "title": "แต่ควรถอด ถ้า...",
       "items": [
-        "หัวชาร์จร้อนผิดปกติ",
-        "ของถูก ไม่มี มอก."
+        "หัวชาร์จร้อนผิดปกติ"
       ],
-      "narration": "แต่หัวชาร์จ ควรถอด <short pause> ถ้าร้อนผิดปกติ <short pause> หรือเป็นของถูก ไม่มี มอก. <short pause> อันนี้ เรื่องความปลอดภัย",
+      "narration": "แต่หัวชาร์จ ควรถอด <short pause> ถ้าร้อนผิดปกติ",
       "pose": "warn",
       "bgQuery": "electrical outlet",
       "photoQuery": "charger plug socket",
@@ -123,9 +180,41 @@
       }
     },
     {
+      "type": "list",
+      "title": "แต่ควรถอด ถ้า...",
+      "items": [
+        "ของถูก ไม่มี มอก."
+      ],
+      "narration": "หรือเป็นของถูก ไม่มี มอก. <short pause> อันนี้ เรื่องความปลอดภัย",
+      "pose": "warn",
+      "bgQuery": "electrical outlet",
+      "photoQuery": "charger plug socket",
+      "photoLabel": "หัวชาร์จ",
+      "bg": {
+        "src": "clips/standby-charger/bg-s6-3285039.jpg",
+        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/charger-power-outlet-power-strip-3285039/"
+      },
+      "photo": {
+        "src": "clips/standby-charger/ph-s6-1794616.jpg",
+        "credit": "markusspiske / Pixabay https://pixabay.com/photos/power-outlet-electricity-energy-1794616/"
+      }
+    },
+    {
+      "type": "hook",
+      "narration": "บ้านคุณ เสียบอะไรทิ้งไว้บ้าง <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/standby-charger/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "big": "บ้านคุณเสียบอะไรทิ้งไว้ 24 ชม.?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "บ้านคุณเสียบอะไรทิ้งไว้ 24 ชม.?",
-      "narration": "บ้านคุณ เสียบอะไรทิ้งไว้บ้าง <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า เปิดปิดแอร์บ่อยๆ เปลืองกว่า จริงหรือมั่ว",
+      "question": "ตอนหน้า: เปิดปิดแอร์บ่อย เปลืองกว่าจริงไหม?",
+      "narration": "ตอนหน้า เปิดปิดแอร์บ่อยๆ เปลืองกว่า จริงหรือมั่ว",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {

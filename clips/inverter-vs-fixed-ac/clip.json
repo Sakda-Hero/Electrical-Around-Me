@@ -46,10 +46,28 @@
     {
       "type": "calc",
       "lines": [
-        "ธรรมดา: 12,000 ÷ 12.5 ≈ 0.96 kW",
+        "ธรรมดา: 12,000 ÷ 12.5 ≈ 0.96 kW"
+      ],
+      "narration": "แอร์ธรรมดา SEER ราว 12.5 <short pause> 12,000 หาร 12.5 <short pause> กินไฟเฉลี่ย 0.96 กิโลวัตต์",
+      "pose": "idea",
+      "bgQuery": "air conditioner outdoor unit",
+      "photoQuery": "air conditioner outdoor unit",
+      "photoLabel": "คอมเพรสเซอร์แอร์",
+      "bg": {
+        "src": "clips/inverter-vs-fixed-ac/bg-s3-5910031.jpg",
+        "credit": "Jose_pachecoph / Pixabay https://pixabay.com/photos/man-mask-maintenance-work-5910031/"
+      },
+      "photo": {
+        "src": "clips/inverter-vs-fixed-ac/ph-s3-6605975.jpg",
+        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/condenser-unit-6605975/"
+      }
+    },
+    {
+      "type": "calc",
+      "lines": [
         "อินเวอร์เตอร์: 12,000 ÷ 19 ≈ 0.63 kW"
       ],
-      "narration": "แอร์ธรรมดา SEER ราว 12.5 <short pause> 12,000 หาร 12.5 <short pause> กินไฟเฉลี่ย 0.96 กิโลวัตต์ <short pause> อินเวอร์เตอร์ SEER 19 <short pause> เหลือ 0.63 กิโลวัตต์",
+      "narration": "อินเวอร์เตอร์ SEER 19 <short pause> เหลือ 0.63 กิโลวัตต์",
       "pose": "idea",
       "bgQuery": "air conditioner outdoor unit",
       "photoQuery": "air conditioner outdoor unit",
@@ -67,10 +85,22 @@
       "type": "calc",
       "lines": [
         "ธรรมดา ≈ 230 หน่วย/เดือน",
-        "อินเวอร์เตอร์ ≈ 152 หน่วย/เดือน",
+        "อินเวอร์เตอร์ ≈ 152 หน่วย/เดือน"
+      ],
+      "narration": "สมมติ เปิดคืนละ 8 ชั่วโมง 30 คืน <short pause> ธรรมดา 230 หน่วย",
+      "pose": "pointUp",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/inverter-vs-fixed-ac/bg-s4-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
+    },
+    {
+      "type": "calc",
+      "lines": [
         "ต่าง ≈ 78 หน่วย"
       ],
-      "narration": "เปิดคืนละ 8 ชั่วโมง 30 คืน <short pause> ธรรมดา 230 หน่วย <short pause> อินเวอร์เตอร์ 152 หน่วย <short pause> ต่างกัน 78 หน่วย",
+      "narration": "อินเวอร์เตอร์ 152 หน่วย <short pause> ต่างกัน 78 หน่วย",
       "pose": "pointUp",
       "bgQuery": "id:6778193",
       "bg": {
@@ -93,9 +123,21 @@
       }
     },
     {
+      "type": "hook",
+      "narration": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "pose": "curious",
+      "bgQuery": "living room interior",
+      "bg": {
+        "src": "clips/inverter-vs-fixed-ac/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "big": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา?",
+      "sub": "บอกไฟแลบในคอมเมนต์"
+    },
+    {
       "type": "end",
-      "question": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา?",
-      "narration": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause> ตอนหน้า หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่",
+      "question": "ตอนหน้า: หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่?",
+      "narration": "ตอนหน้า หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่",
       "pose": "wave",
       "bgQuery": "living room interior",
       "bg": {
@@ -120,6 +162,10 @@
     {
       "claim": "ค่าไฟเฉลี่ย 4.13 บาท/หน่วย",
       "source": "บ้านอยู่อาศัยงวด ม.ค.–เม.ย. 2570 เฉลี่ย 3.86 บาท ไม่รวม VAT (กกพ.) × 1.07; บิลจริงคิดขั้นบันได"
+    },
+    {
+      "claim": "ชั่วโมงใช้งาน/จำนวนครั้ง/ปริมาณใช้ไฟในคลิป เป็นค่าสมมติเพื่อคำนวณ (บอกในคลิปว่า \"สมมติ\")",
+      "source": "ค่าสมมติ ผู้ชมแทนค่าของบ้านตัวเองได้"
     }
   ],
   "caption": "แอร์อินเวอร์เตอร์ กับแอร์ธรรมดา ค่าไฟต่างกันเดือนละเท่าไหร่ EP.9",
