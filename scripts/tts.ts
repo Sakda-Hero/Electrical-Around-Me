@@ -111,15 +111,16 @@ function findAudio(node: unknown): string | undefined {
 }
 
 // Azure has no free-text style prompt for Thai voices; pace and pitch are set with SSML prosody instead.
-const PROSODY = {narrator: {rate: '+8%', pitch: '+0%'}, asker: {rate: '+4%', pitch: '+2%'}};
+const PROSODY = {narrator: {rate: '+0%', pitch: '+0%'}, asker: {rate: '+4%', pitch: '+2%'}};
 const xml = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-async function azure(text: string, role: 'narrator' | 'asker', out: string) {
+// The key can come from AZURE_SPEECH_KEY, or be added by the environment's network proxy (a network secret
+// that sets Ocp-Apim-Subscription-Key for <region>.tts.speech.microsoft.com), so it is optional here.
+async function azure(text: string, role: 'narrator' | 'asker', out: string, _speed = 1, ssmlBody?: string) {
   const key = process.env.AZURE_SPEECH_KEY;
-  const region = process.env.AZURE_SPEECH_REGION;
-  if (!key || !region) throw new Error('AZURE_SPEECH_KEY and AZURE_SPEECH_REGION must be set');
+  const region = process.env.AZURE_SPEECH_REGION ?? 'southeastasia';
   // Script pause tags (<short pause>, <long pause>) become SSML breaks; everything else is escaped.
-  const body = text
+  const body = ssmlBody ?? text
     .split(/(<[^>]+>)/)
     .map((part) =>
       part.startsWith('<') ? `<break time="${/long/.test(part) ? 600 : 300}ms"/>` : xml(part),
@@ -127,12 +128,12 @@ async function azure(text: string, role: 'narrator' | 'asker', out: string) {
     .join('');
   const {rate, pitch} = PROSODY[role];
   const ssml =
-    `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="th-TH">` +
+    `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="th-TH">` +
     `<voice name="${VOICES.azure[role]}"><prosody rate="${rate}" pitch="${pitch}">${body}</prosody></voice></speak>`;
   const res = await fetch(`https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
     method: 'POST',
     headers: {
-      'Ocp-Apim-Subscription-Key': key,
+      ...(key ? {'Ocp-Apim-Subscription-Key': key} : {}),
       'Content-Type': 'application/ssml+xml',
       'X-Microsoft-OutputFormat': 'audio-48khz-192kbitrate-mono-mp3',
       'User-Agent': 'clip-studio',
@@ -211,7 +212,7 @@ async function chirp(text: string, role: 'narrator' | 'asker', out: string) {
 const file = path.join(root, 'clips', id, 'clip.json');
 const clip = JSON.parse(fs.readFileSync(file, 'utf8'));
 fs.mkdirSync(path.join(root, 'public', 'clips', id, 'audio'), {recursive: true});
-opt.engine ??= process.env.GEMINI_API_KEY ? 'gemini' : process.env.AZURE_SPEECH_KEY ? 'azure' : 'edge';
+opt.engine ??= process.env.GEMINI_API_KEY ? 'gemini' : (process.env.AZURE_SPEECH_KEY || process.env.AZURE_SPEECH_REGION) ? 'azure' : 'edge';
 const engine = {gemini, botnoi, edge, azure, chirp}[opt.engine as 'gemini' | 'botnoi' | 'edge' | 'azure' | 'chirp'];
 if (!engine) throw new Error(`unknown engine ${opt.engine}`);
 console.log(`engine: ${opt.engine}`);
@@ -292,6 +293,40 @@ if (opt.engine === 'gemini' && !opt.phrases) {
       scene.duration = Math.round((d + GAP.scene) * 100) / 100;
       console.log(`scene ${i + 1}: ${scene.duration}s`);
     }
+  }
+}
+
+// Azure scene mode (default for azure): one request per scene, with the pacing rules written into the SSML:
+// a <break> after every phrase as long as pacing.ts asks for, and numbers/terms a little slower. One take per
+// scene keeps natural intonation across the sentence (per-phrase calls reset it); --phrases for the old mode.
+if (opt.engine === 'azure' && !opt.phrases) {
+  for (const [i, scene] of clip.scenes.entries()) {
+    if (scene.audio) continue;
+    const role = scene.voice === 'asker' ? 'asker' : 'narrator';
+    const list = phrases(scene.narration);
+    // Azure's Thai voices ignore most of a <break> and add ~1 s of their own around it, and <prosody> inside a
+    // sentence adds pauses too. Measured instead: a comma gives ~0.55 s (Comma-exact 100 ms) and a full stop
+    // ~0.9 s, a plain space a short natural beat. So short pause -> comma, long pause -> full stop, rest -> space;
+    // voicecheck widens any number/term beat that comes out too short.
+    const body =
+      '<mstts:silence type="Comma-exact" value="100ms"/><mstts:silence type="Sentenceboundary-exact" value="400ms"/>' +
+      `<prosody rate="${process.env.AZURE_RATE ?? '-12%'}">` +
+      list
+        .map((p, k) => xml(pronounce(p.text)) + (k === list.length - 1 ? '' : p.gapAfter >= GAP.long ? '. ' : p.gapAfter >= GAP.short ? ', ' : ' '))
+        .join('') +
+      '</prosody>';
+    chars += list.reduce((a, p) => a + pronounce(p.text).length, 0);
+    const raw = path.join(tmp, `s${i}.mp3`);
+    await azure('', role, raw, 1, body);
+    const part = path.join(tmp, `s${i}.wav`);
+    ff(['-i', raw, '-af', TRIM, '-ar', '48000', '-ac', '1', part]);
+    const rel = `clips/${id}/audio/s${i + 1}-${Date.now()}.mp3`;
+    const abs = path.join(root, 'public', rel);
+    ff(['-i', part, '-ar', '48000', '-b:a', '160k', abs]);
+    scene.audio = rel;
+    scene.cues = sceneCues(scene.narration, abs);
+    scene.duration = Math.round((dur(abs) + GAP.scene) * 100) / 100;
+    console.log(`scene ${i + 1} (${role}): ${scene.duration}s`);
   }
 }
 

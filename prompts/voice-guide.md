@@ -55,3 +55,12 @@ Every script is written in his voice, whatever the engine. The engine direction 
   correctly (checked with gemini-3.5-transcribe). Free tier: 10 requests/day, shared by everything using the key.
 - Botnoi phrase-by-phrase: very clear numbers but the voice resets every few words, which is what sounds "read".
 - SEER is spoken ซีเออร์ (ซีร์ came out as "ซี").
+
+## Azure Speech (th-TH-NiwatNeural), set up 11 Dec 2026
+- Key: network secret on the cloud environment (header Ocp-Apim-Subscription-Key for southeastasia.tts.speech.microsoft.com),
+  so run `NODE_USE_ENV_PROXY=1 npx tsx scripts/tts.ts <id> --engine azure` (Node's fetch only uses the proxy with that flag).
+- One request per scene. Measured on Niwat: `<break>` and inner `<prosody>` add ~1 s pauses of their own, so pauses are
+  written as punctuation instead: short pause = comma (~0.55 s with Comma-exact 100 ms), long pause = full stop (~0.9 s),
+  other phrase edges = a space. Whole scene at `AZURE_RATE` (default -12%).
+- Failing scene: `AZURE_RATE=-22% npx tsx scripts/tts.ts <id> --engine azure --redo N` for "too fast"; for "speaks too long
+  without a pause" add a `<short pause>` at a natural break in the narration, then redo that scene.
