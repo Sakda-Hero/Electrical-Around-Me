@@ -15,7 +15,12 @@
       "big": "ไฟประดับปีใหม่",
       "sub": "ค่าไฟ + ความปลอดภัย",
       "narration": "ไฟประดับปีใหม่ <short pause> เปิดทั้งคืนทั้งเดือน <short pause> ค่าไฟเท่าไหร่ แล้วปลอดภัยแค่ไหน",
-      "pose": "happy"
+      "pose": "happy",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/festive-lights/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,12 @@
         "LED 10 W × 6 ชม. × 30 วัน"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ไฟเส้น LED ยาว ราว 10 วัตต์",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/festive-lights/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -32,7 +42,12 @@
         "× 4.13 ≈ 7.4 บาท"
       ],
       "narration": "สมมติเปิด 6 ชั่วโมง ทั้งเดือน <short pause> แค่ 1.8 หน่วย <short pause> ไม่ถึง 8 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/festive-lights/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -41,7 +56,12 @@
         "มี มอก."
       ],
       "narration": "ที่ต้องระวังคือ ความปลอดภัย <short pause> หนึ่ง เลือกที่มี มอก.",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/festive-lights/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -51,7 +71,12 @@
         "ปลั๊กห้ามตากฝน"
       ],
       "narration": "สอง ติดนอกบ้าน ต้องเป็นแบบกันน้ำ <short pause> และปลั๊กห้ามตากฝน",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/festive-lights/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "media",
@@ -67,7 +92,18 @@
         "at": 1
       },
       "narration": "สาม ใช้ ปลั๊กตั้งเวลา <short pause> ให้ปิดเองตอนดึก",
-      "pose": "present"
+      "pose": "present",
+      "bgQuery": "id:5680429",
+      "photoQuery": "id:6743572",
+      "photoLabel": "ไฟประดับ",
+      "bg": {
+        "src": "clips/festive-lights/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "photo": {
+        "src": "clips/festive-lights/ph-s6-6743572.jpg",
+        "credit": "jrydertr / Pixabay https://pixabay.com/photos/christmas-christmas-decor-6743572/"
+      }
     },
     {
       "type": "media",
@@ -77,34 +113,65 @@
       "artText": "ตั้งเวลา",
       "caption": "ลิงก์ affiliate ในตะกร้า",
       "narration": "ไม่ต้องเปิดทิ้งตอนหลับ ประหยัดด้วย <short pause> ตัวที่ผมใช้ อยู่ในตะกร้าครับ",
-      "pose": "present"
+      "pose": "present",
+      "bgQuery": "id:10505991",
+      "photoQuery": "fairy lights",
+      "photoLabel": "ไฟประดับ",
+      "bg": {
+        "src": "clips/festive-lights/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "photo": {
+        "src": "clips/festive-lights/ph-s7-3012862.jpg",
+        "credit": "monicore / Pixabay https://pixabay.com/photos/christmas-decoration-bauble-ball-3012862/"
+      }
     },
     {
       "narration": "และอย่าต่อสายไฟประดับ ต่อกันยาวเป็นทอดๆ",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ต่อไฟประดับกี่เส้นก็ได้"
+      "sub": "ต่อไฟประดับกี่เส้นก็ได้",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/festive-lights/bg-s8-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "myth",
       "myth": "ต่อไฟประดับกี่เส้นก็ได้",
       "fact": "ต่อได้ไม่เกินที่ผู้ผลิตกำหนด",
       "narration": "เกินจำนวนที่ผู้ผลิตบอก <short pause> ดูได้ที่กล่อง",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/festive-lights/bg-s9-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "hook",
       "narration": "ปีนี้บ้านคุณ ประดับไฟมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "ปีนี้บ้านคุณประดับไฟไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/festive-lights/bg-s10-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ตอบคอมเมนต์: คำถามไฟฟ้าจากคุณ",
       "narration": "ตอนหน้า เรื่อง ไฟแลบจะตอบคำถาม จากคอมเมนต์ของคุณ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/festive-lights/bg-s11-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

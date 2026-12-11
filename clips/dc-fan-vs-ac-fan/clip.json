@@ -15,7 +15,12 @@
       "big": "พัดลม DC คุ้มไหม?",
       "sub": "DC vs ธรรมดา",
       "narration": "พัดลมดีซี <short pause> โฆษณาว่าประหยัดไฟกว่าครึ่ง <short pause> แต่แพงกว่าหลายร้อย คุ้มมั้ย",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/dc-fan-vs-ac-fan/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "45 W vs 25 W",
       "caption": "ธรรมดา vs DC",
       "narration": "ไฟแลบมาแล้วครับ <short pause> พัดลมธรรมดา 16 นิ้ว ราว 45 วัตต์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "photoQuery": "electric fan",
+      "photoLabel": "พัดลม",
+      "bg": {
+        "src": "clips/dc-fan-vs-ac-fan/bg-s2-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "photo": {
+        "src": "clips/dc-fan-vs-ac-fan/ph-s2-926202.jpg",
+        "credit": "StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "45 W vs 25 W",
       "caption": "ธรรมดา vs DC",
       "narration": "พัดลมดีซี ขนาดเท่ากัน <short pause> ราว 25 วัตต์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "photoQuery": "electric fan",
+      "photoLabel": "พัดลม",
+      "bg": {
+        "src": "clips/dc-fan-vs-ac-fan/bg-s3-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "photo": {
+        "src": "clips/dc-fan-vs-ac-fan/ph-s3-2260.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/air-blade-blowing-chrome-cool-2260/"
+      }
     },
     {
       "type": "calc",
@@ -44,7 +71,12 @@
         "DC: 0.025 × 8 × 30 = 6 หน่วย ≈ 25 บาท"
       ],
       "narration": "สมมติ เปิดคืนละ 8 ชั่วโมง <short pause> พัดลมธรรมดา ราว 45 บาทต่อเดือน",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/dc-fan-vs-ac-fan/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -52,7 +84,12 @@
         "ประหยัด ≈ 20 บาท/เดือน"
       ],
       "narration": "ดีซี ราว 25 บาท <short pause> ประหยัดได้ราว 20 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/dc-fan-vs-ac-fan/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -61,7 +98,12 @@
         "เปิดนานทุกวัน"
       ],
       "narration": "ถ้าแพงกว่า 600 บาท <short pause> คืนทุนราว 2 ปีครึ่ง",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/dc-fan-vs-ac-fan/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -71,20 +113,35 @@
         "ส่วนต่างราคาไม่มาก"
       ],
       "narration": "คุ้ม ถ้าเปิดนานทุกวัน <short pause> และชอบลมเบา เงียบ ตอนนอน",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/dc-fan-vs-ac-fan/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ใช้พัดลมแบบไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ใช้พัดลมแบบไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/dc-fan-vs-ac-fan/bg-s8-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: แอร์ห้องนอน กี่ BTU ถึงพอดี?",
       "narration": "ตอนหน้า เรื่อง แอร์ห้องนอน กี่บีทียู ถึงพอดี <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/dc-fan-vs-ac-fan/bg-s9-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

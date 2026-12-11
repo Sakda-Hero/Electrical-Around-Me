@@ -8,28 +8,49 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "ข้อสัญญาที่ต้องถาม ถ้าขายบ้าน",
-  "next": "สัญญาณเซลส์โซลาร์ที่ต้องระวัง",
+  "next": "จะติดโซลาร์กี่ kW คิดจากบิล",
   "scenes": [
     {
       "type": "hook",
       "big": "ติดฟรี 0 บาท?",
       "sub": "โซลาร์แบบเช่า / ซื้อไฟ",
       "narration": "ติดโซลาร์ฟรี 0 บาท <short pause> มีจริงมั้ย <short pause> แล้วเขาได้เงินจากไหน",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-free-ppa/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> มีจริง <short pause> แต่ไม่ใช่ของฟรี",
       "pose": "pointUp",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ติดฟรี = ได้ไฟฟรี"
+      "sub": "ติดฟรี = ได้ไฟฟรี",
+      "bgQuery": "id:5392384",
+      "photoQuery": "contract signing",
+      "photoLabel": "สัญญา",
+      "bg": {
+        "src": "clips/solar-free-ppa/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-free-ppa/ph-s2-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "myth",
       "myth": "ติดฟรี = ได้ไฟฟรี",
       "fact": "บริษัทเป็นเจ้าของ เราซื้อไฟในราคาที่ลดลง",
       "narration": "บริษัทเป็นเจ้าของแผง <short pause> เราซื้อไฟจากแผงนั้น ในราคาต่ำกว่าการไฟฟ้า",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-free-ppa/bg-s3-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "calc",
@@ -37,7 +58,12 @@
         "300 × 4.13 ≈ 1,239 บาท"
       ],
       "narration": "สมมติ ลดให้ 15 เปอร์เซ็นต์ <short pause> ใช้ไฟโซลาร์ เดือนละ 300 หน่วย",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-free-ppa/bg-s4-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "calc",
@@ -45,7 +71,12 @@
         "ลด 15% ≈ 186 บาท/เดือน"
       ],
       "narration": "ประหยัดราว 190 บาท <short pause> ถ้าติดเอง ประหยัดเต็มๆ แต่ต้องลงเงินเอง",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-free-ppa/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -54,7 +85,12 @@
         "สัญญากี่ปี"
       ],
       "narration": "ก่อนเซ็น ถาม 3 ข้อ <short pause> สัญญากี่ปี",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-free-ppa/bg-s6-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -64,20 +100,35 @@
         "หลังคารั่ว ใครรับผิดชอบ"
       ],
       "narration": "ขายบ้าน หรือย้ายออก ทำยังไง <short pause> และหลังคารั่ว ใครรับผิดชอบ",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-free-ppa/bg-s7-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "hook",
       "narration": "ถ้าเลือกได้ คุณจะติดเอง หรือแบบเช่า <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "ถ้าเลือกได้ ติดเอง หรือแบบเช่า?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-free-ppa/bg-s8-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: สัญญาณเซลส์โซลาร์ที่ต้องระวัง",
-      "narration": "ตอนหน้า เรื่อง สัญญาณเซลส์โซลาร์ ที่ต้องระวัง <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: จะติดโซลาร์กี่ kW คิดจากบิล",
+      "narration": "ตอนหน้า เรื่อง จะติดโซลาร์กี่กิโลวัตต์ <short pause> คิดจากบิลค่าไฟ <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-free-ppa/bg-s9-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     }
   ],
   "factChecks": [

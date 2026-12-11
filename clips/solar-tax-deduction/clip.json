@@ -15,21 +15,36 @@
       "big": "ลดหย่อน 2 แสน",
       "sub": "ได้คืนเท่าไหร่จริง",
       "narration": "ติดโซลาร์ ลดหย่อนภาษีได้ 2 แสน <short pause> แปลว่าได้เงินคืน 2 แสน <short pause> ใช่มั้ย",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s1-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ไม่ใช่ <short pause> ลดหย่อน คือหักออกจากเงินได้ ก่อนคิดภาษี",
       "pose": "pointUp",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ลดหย่อน 2 แสน = ได้คืน 2 แสน"
+      "sub": "ลดหย่อน 2 แสน = ได้คืน 2 แสน",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s2-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "myth",
       "myth": "ลดหย่อน 2 แสน = ได้คืน 2 แสน",
       "fact": "ประหยัดภาษี = ค่าลดหย่อน × อัตราภาษีขั้นสูงสุดของเรา",
       "narration": "เงินที่ประหยัด ขึ้นกับ ขั้นภาษีของคุณ",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s3-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "calc",
@@ -37,7 +52,12 @@
         "200,000 × 10% = 20,000 บาท"
       ],
       "narration": "สมมติ อยู่ขั้นภาษี 10 เปอร์เซ็นต์ <short pause> ลดหย่อนเต็ม 200,000 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s4-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "calc",
@@ -45,7 +65,12 @@
         "200,000 × 20% = 40,000 บาท"
       ],
       "narration": "ประหยัดภาษี 20,000 บาท <short pause> ขั้น 20 เปอร์เซ็นต์ ประหยัด 40,000 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s5-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "list",
@@ -54,7 +79,12 @@
         "ติดตั้ง 3 มี.ค. 69 – 31 ธ.ค. 71"
       ],
       "narration": "เงื่อนไขหลัก <short pause> ติดตั้งและจ่ายเงิน ช่วง 3 มีนาคม 2569 ถึงสิ้นปี 2571",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s6-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "list",
@@ -63,7 +93,12 @@
         "บ้านที่อยู่จริง ระบบ on-grid"
       ],
       "narration": "บ้านที่อยู่จริง ระบบออนกริด",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s7-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "media",
@@ -73,7 +108,18 @@
       "artText": "e-Tax Invoice",
       "caption": "ต้องมีใบนี้",
       "narration": "และต้องได้ ใบกำกับภาษีอิเล็กทรอนิกส์",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:2103627",
+      "photoQuery": "calculator tax",
+      "photoLabel": "ลดหย่อนภาษี",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s8-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      },
+      "photo": {
+        "src": "clips/solar-tax-deduction/ph-s8-385506.jpg",
+        "credit": "stevepb / Pixabay https://pixabay.com/photos/calculator-calculation-insurance-385506/"
+      }
     },
     {
       "type": "media",
@@ -83,20 +129,41 @@
       "artText": "e-Tax Invoice",
       "caption": "ต้องมีใบนี้",
       "narration": "จากผู้ขาย ที่จดภาษีมูลค่าเพิ่ม <short pause> ไม่มีใบนี้ ใช้ลดหย่อนไม่ได้",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:279374",
+      "photoQuery": "calculator tax",
+      "photoLabel": "ลดหย่อนภาษี",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s9-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      },
+      "photo": {
+        "src": "clips/solar-tax-deduction/ph-s9-4097292.jpg",
+        "credit": "stevepb / Pixabay https://pixabay.com/photos/income-tax-calculator-accounting-4097292/"
+      }
     },
     {
       "type": "hook",
       "narration": "ปีนี้ คุณจะใช้สิทธิ์นี้มั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "คุณอยู่ขั้นภาษี กี่เปอร์เซ็นต์?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s10-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ไฟโซลาร์ 1000W ราคา 300 บาท จริงไหม?",
       "narration": "ตอนหน้า เรื่อง ไฟโซลาร์ 1,000 วัตต์ ราคา 300 บาท จริงมั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/solar-tax-deduction/bg-s11-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     }
   ],
   "factChecks": [

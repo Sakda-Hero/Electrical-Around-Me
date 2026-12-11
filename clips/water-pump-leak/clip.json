@@ -15,7 +15,12 @@
       "big": "ปั๊มเดินเอง?",
       "sub": "ปั๊มน้ำกับท่อรั่ว",
       "narration": "ดึกๆ ไม่มีใครเปิดน้ำ <short pause> แต่ปั๊มน้ำ ดังขึ้นมาเอง <short pause> เสียเงินเท่าไหร่",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/water-pump-leak/bg-s1-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "300 W",
       "caption": "ปั๊มน้ำ 300 วัตต์",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ปั๊มน้ำบ้าน ราว 300 วัตต์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7405403",
+      "photoQuery": "water pump",
+      "photoLabel": "ปั๊มน้ำ",
+      "bg": {
+        "src": "clips/water-pump-leak/bg-s2-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "photo": {
+        "src": "clips/water-pump-leak/ph-s2-1008977.jpg",
+        "credit": "947051 / Pixabay https://pixabay.com/photos/water-pump-old-man-manual-good-1008977/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "300 W",
       "caption": "ปั๊มน้ำ 300 วัตต์",
       "narration": "ปั๊มเดินเอง ตอนไม่มีใครใช้น้ำ <short pause> แปลว่า น้ำรั่วอยู่ที่ไหนสักแห่ง",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7405403",
+      "photoQuery": "water pump",
+      "photoLabel": "ปั๊มน้ำ",
+      "bg": {
+        "src": "clips/water-pump-leak/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "photo": {
+        "src": "clips/water-pump-leak/ph-s3-3315162.jpg",
+        "credit": "analogicus / Pixabay https://pixabay.com/photos/pump-water-pump-hand-pump-tube-3315162/"
+      }
     },
     {
       "type": "calc",
@@ -44,7 +71,12 @@
         "0.6 × 30 = 18 หน่วย"
       ],
       "narration": "สมมติ รั่วจนปั๊มเดินเพิ่ม วันละ 2 ชั่วโมง <short pause> ได้ 0.6 หน่วยต่อวัน",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/water-pump-leak/bg-s4-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "calc",
@@ -52,7 +84,12 @@
         "18 × 4.13 ≈ 74 บาท + ค่าน้ำ"
       ],
       "narration": "เดือนนึง 18 หน่วย <short pause> ราว 74 บาท <short pause> ยังไม่รวม ค่าน้ำ",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/water-pump-leak/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -62,7 +99,12 @@
         "ดูมิเตอร์น้ำ 5 นาที"
       ],
       "narration": "ปิดก๊อกทุกจุดในบ้าน <short pause> จดเลขมิเตอร์น้ำ <short pause> รอ 5 นาที",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:1822530",
+      "bg": {
+        "src": "clips/water-pump-leak/bg-s6-1822530.jpg",
+        "credit": "sasint / Pixabay https://pixabay.com/photos/farmer-harvest-agriculture-rice-1822530/"
+      }
     },
     {
       "type": "list",
@@ -71,20 +113,35 @@
         "เลขขยับ = มีรั่ว"
       ],
       "narration": "ถ้าเลขขยับ มีรั่วแน่นอน <short pause> ที่เจอบ่อย คือชักโครก",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:1822530",
+      "bg": {
+        "src": "clips/water-pump-leak/bg-s7-1822530.jpg",
+        "credit": "sasint / Pixabay https://pixabay.com/photos/farmer-harvest-agriculture-rice-1822530/"
+      }
     },
     {
       "type": "hook",
       "narration": "ปั๊มบ้านคุณ เคยเดินเองตอนดึกมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "ปั๊มบ้านคุณ เคยเดินเองมั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/water-pump-leak/bg-s8-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ทีวีเปิดทิ้งทั้งวัน กี่บาท?",
       "narration": "ตอนหน้า เรื่อง ทีวีเปิดทิ้งทั้งวัน กี่บาท <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/water-pump-leak/bg-s9-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

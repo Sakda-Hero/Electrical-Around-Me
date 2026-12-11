@@ -8,14 +8,19 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "ตัวเลขเดียวบนสเปก บอกว่าทนร้อนแค่ไหน",
-  "next": "แผงสองหน้า บนหลังคาบ้าน คุ้มไหม?",
+  "next": "ประกันแผงโซลาร์ 25 ปี จริงไหม?",
   "scenes": [
     {
       "type": "hook",
       "big": "โมโน / โพลี / N-type",
       "sub": "เลือกแผงแบบไหน",
       "narration": "แผงโซลาร์ มีหลายแบบ <short pause> โมโน โพลี เอ็นไทป์ <short pause> เลือกแบบไหนดี",
-      "pose": "confused"
+      "pose": "confused",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-panel-types/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "โพลี: สีน้ำเงิน รุ่นเก่า"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> แผงโพลี สีน้ำเงิน รุ่นเก่า ประสิทธิภาพต่ำกว่า",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-panel-types/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -33,7 +43,12 @@
         "โมโน: สีดำ ตลาดหลักตอนนี้"
       ],
       "narration": "ตอนนี้ แทบไม่มีขายแล้ว <short pause> ส่วนใหญ่เป็นโมโน สีดำ",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-panel-types/bg-s3-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -42,7 +57,12 @@
         "P-type (PERC)"
       ],
       "narration": "โมโนก็แยกอีก <short pause> แบบพีป รุ่นที่ใช้กันมานาน",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-panel-types/bg-s4-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -51,7 +71,12 @@
         "N-type (TOPCon) ใหม่กว่า"
       ],
       "narration": "กับแบบเอ็นไทป์ รุ่นใหม่ <short pause> ประสิทธิภาพสูงขึ้น และเสื่อมช้ากว่า",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-panel-types/bg-s5-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "media",
@@ -61,7 +86,18 @@
       "artText": "−0.30%/°C",
       "caption": "ยิ่งน้อย ยิ่งทนร้อน",
       "narration": "ดูสเปกตรงนี้ <short pause> ค่าการเสียกำลัง เมื่อร้อนขึ้น",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:7857576",
+      "photoQuery": "solar panel",
+      "photoLabel": "แผงโซลาร์",
+      "bg": {
+        "src": "clips/solar-panel-types/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-panel-types/ph-s6-2138992.jpg",
+        "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      }
     },
     {
       "type": "media",
@@ -71,20 +107,41 @@
       "artText": "−0.30%/°C",
       "caption": "ยิ่งน้อย ยิ่งทนร้อน",
       "narration": "ยิ่งเลขน้อย ยิ่งทนร้อน <short pause> เมืองไทยร้อน ข้อนี้สำคัญ",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:6816102",
+      "photoQuery": "solar panel",
+      "photoLabel": "แผงโซลาร์",
+      "bg": {
+        "src": "clips/solar-panel-types/bg-s7-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      },
+      "photo": {
+        "src": "clips/solar-panel-types/ph-s7-2742302.jpg",
+        "credit": "mrganso / Pixabay https://pixabay.com/photos/photovoltaic-system-solar-2742302/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ใช้แผงแบบไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ใช้แผงแบบไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-panel-types/bg-s8-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: แผงสองหน้า บนหลังคาบ้าน คุ้มไหม?",
-      "narration": "ตอนหน้า เรื่อง แผงสองหน้า บนหลังคาบ้าน คุ้มมั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: ประกันแผงโซลาร์ 25 ปี จริงไหม?",
+      "narration": "ตอนหน้า เรื่อง ประกันแผงโซลาร์ 25 ปี <short pause> จริงมั้ย <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-panel-types/bg-s9-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

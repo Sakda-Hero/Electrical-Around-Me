@@ -15,7 +15,12 @@
       "big": "คอมเกม กี่บาท?",
       "sub": "ค่าไฟจริงของคอมเล่นเกม",
       "narration": "คอมเล่นเกม <short pause> เล่นวันละ 4 ชั่วโมง <short pause> ค่าไฟเดือนละกี่บาท",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/gaming-pc-cost/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "≈ 400 W",
       "caption": "วัดจริงด้วยปลั๊กวัดไฟ",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ตอนเล่นเกมหนักๆ",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "photoQuery": "gaming computer",
+      "photoLabel": "คอมเล่นเกม",
+      "bg": {
+        "src": "clips/gaming-pc-cost/bg-s2-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "photo": {
+        "src": "clips/gaming-pc-cost/ph-s2-593313.jpg",
+        "credit": "StartupStockPhotos / Pixabay https://pixabay.com/photos/children-win-success-video-game-593313/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "≈ 400 W",
       "caption": "วัดจริงด้วยปลั๊กวัดไฟ",
       "narration": "ทั้งเครื่อง ดึงไฟราว 400 วัตต์ <short pause> วัดจริง ด้วย ปลั๊กวัดไฟ",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "photoQuery": "gaming computer",
+      "photoLabel": "คอมเล่นเกม",
+      "bg": {
+        "src": "clips/gaming-pc-cost/bg-s3-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "photo": {
+        "src": "clips/gaming-pc-cost/ph-s3-8922413.jpg",
+        "credit": "Setupx3D / Pixabay https://pixabay.com/photos/interior-design-home-office-8922413/"
+      }
     },
     {
       "type": "calc",
@@ -43,7 +70,12 @@
         "0.4 kW × 4 ชม. = 1.6 หน่วย/วัน"
       ],
       "narration": "สมมติ เล่นวันละ 4 ชั่วโมง <short pause> ได้ 1.6 หน่วยต่อวัน",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/gaming-pc-cost/bg-s4-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "calc",
@@ -52,7 +84,12 @@
         "48 × 4.13 ≈ 198 บาท"
       ],
       "narration": "เดือนนึง 48 หน่วย <short pause> ราว 198 บาท <short pause> ยังไม่รวมจอ",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/gaming-pc-cost/bg-s5-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "list",
@@ -62,7 +99,12 @@
         "ตั้งพักเครื่องเมื่อไม่ใช้"
       ],
       "narration": "จำกัดเฟรมเรต ให้พอดีกับจอ <short pause> การ์ดจอ ไม่ต้องทำงานเกินจำเป็น",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/gaming-pc-cost/bg-s6-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "list",
@@ -71,20 +113,35 @@
         "ปิดสวิตช์ปลั๊กพ่วงหลังเลิก"
       ],
       "narration": "และตั้งพักเครื่อง เวลาไม่ใช้",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/gaming-pc-cost/bg-s7-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "hook",
       "narration": "คุณเล่นเกม วันละกี่ชั่วโมง <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "คุณเล่นเกม วันละกี่ชั่วโมง?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/gaming-pc-cost/bg-s8-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เราเตอร์ Wi-Fi เปิด 24 ชั่วโมง กี่บาท?",
       "narration": "ตอนหน้า เรื่อง เราเตอร์ไวไฟ เปิด 24 ชั่วโมง กี่บาท <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/gaming-pc-cost/bg-s9-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     }
   ],
   "factChecks": [

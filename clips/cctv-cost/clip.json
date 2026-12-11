@@ -15,7 +15,12 @@
       "big": "กล้อง 4 ตัว กี่บาท?",
       "sub": "ค่าไฟจริงของกล้องวงจรปิด",
       "narration": "กล้องวงจรปิด 4 ตัว <short pause> เปิด 24 ชั่วโมง ทุกวัน <short pause> ค่าไฟกี่บาท",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/cctv-cost/bg-s1-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "≈ 35 W",
       "caption": "กล้อง 4 + เครื่องบันทึก",
       "narration": "ไฟแลบมาแล้วครับ <short pause> กล้องหนึ่งตัว ราว 5 วัตต์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7405403",
+      "photoQuery": "security camera",
+      "photoLabel": "กล้องวงจรปิด",
+      "bg": {
+        "src": "clips/cctv-cost/bg-s2-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "photo": {
+        "src": "clips/cctv-cost/ph-s2-7267551.jpg",
+        "credit": "WebTechExperts / Pixabay https://pixabay.com/photos/cctv-surveillance-camera-cctv-7267551/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "≈ 35 W",
       "caption": "กล้อง 4 + เครื่องบันทึก",
       "narration": "4 ตัว 20 วัตต์ <short pause> บวกเครื่องบันทึก อีกราว 15 วัตต์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7405403",
+      "photoQuery": "security camera",
+      "photoLabel": "กล้องวงจรปิด",
+      "bg": {
+        "src": "clips/cctv-cost/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "photo": {
+        "src": "clips/cctv-cost/ph-s3-1124585.jpg",
+        "credit": "Peggy_Marco / Pixabay https://pixabay.com/photos/camera-monitoring-security-1124585/"
+      }
     },
     {
       "type": "calc",
@@ -45,7 +72,12 @@
         "25.2 × 4.13 ≈ 104 บาท"
       ],
       "narration": "รวม 35 วัตต์ 24 ชั่วโมง <short pause> ได้ 0.84 หน่วยต่อวัน <short pause> เดือนนึง ราว 25 หน่วย <short pause> ราว 104 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/cctv-cost/bg-s4-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "list",
@@ -54,7 +86,12 @@
         "ใช้อะแดปเตอร์ที่มากับชุด"
       ],
       "narration": "ร้อยบาทต่อเดือน <short pause> แลกกับความปลอดภัย ถือว่าคุ้ม",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/cctv-cost/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -64,20 +101,35 @@
         "ไม่ต้องปิด เพื่อความปลอดภัย"
       ],
       "narration": "แต่ใช้อะแดปเตอร์ ที่มีมาตรฐาน <short pause> ของปลอม ร้อน และเสี่ยงไฟไหม้",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/cctv-cost/bg-s6-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ มีกล้องวงจรปิด กี่ตัว <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ มีกล้องกี่ตัว?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/cctv-cost/bg-s7-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เครื่องฟอกอากาศ เปิดทั้งวัน กี่บาท?",
       "narration": "ตอนหน้า เรื่อง เครื่องฟอกอากาศ เปิดทั้งวัน กี่บาท <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/cctv-cost/bg-s8-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

@@ -15,7 +15,12 @@
       "big": "1,600 W",
       "sub": "ไดร์เป่าผม",
       "narration": "ไดร์เป่าผม 1,600 วัตต์ <short pause> วัตต์สูงกว่าแอร์อีก <short pause> ค่าไฟเดือนละเท่าไหร่",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/hair-dryer-cost/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,18 @@
         "1.6 kW × 10 นาที"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> มาลองคิดไปพร้อมกันนะครับ",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "photoQuery": "hair dryer",
+      "photoLabel": "ไดร์เป่าผม",
+      "bg": {
+        "src": "clips/hair-dryer-cost/bg-s2-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      },
+      "photo": {
+        "src": "clips/hair-dryer-cost/ph-s2-586185.jpg",
+        "credit": "RyanMcGuire / Pixabay https://pixabay.com/photos/woman-hair-drying-girl-female-586185/"
+      }
     },
     {
       "type": "calc",
@@ -31,7 +47,12 @@
         "≈ 0.27 หน่วย/วัน"
       ],
       "narration": "1.6 กิโลวัตต์ สมมติใช้ วันละ 10 นาที <short pause> ได้ 0.27 หน่วยต่อวัน",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/hair-dryer-cost/bg-s3-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "calc",
@@ -40,7 +61,12 @@
         "8 × 4.13 ≈ 33 บาท"
       ],
       "narration": "30 วัน <short pause> ราว 8 หน่วย <short pause> คูณ 4.13 บาท",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/hair-dryer-cost/bg-s4-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "counter",
@@ -49,34 +75,59 @@
       "suffix": "/เดือน",
       "label": "ไดร์วันละ 10 นาที",
       "narration": "แค่เดือนละ 33 บาท <short pause> เพราะเปิดแป๊บเดียว",
-      "pose": "happy"
+      "pose": "happy",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/hair-dryer-cost/bg-s5-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "narration": "นี่แหละ บทเรียน <short pause> วัตต์สูง ไม่ได้แพงเสมอ",
       "pose": "think",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "วัตต์สูง = ค่าไฟแพง"
+      "sub": "วัตต์สูง = ค่าไฟแพง",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/hair-dryer-cost/bg-s6-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "myth",
       "myth": "วัตต์สูง = ค่าไฟแพง",
       "fact": "แพงจริงคือ วัตต์สูง × เปิดนาน",
       "narration": "ที่แพงจริง คือ วัตต์สูง และเปิดนาน <short pause> อย่างแอร์ กับเครื่องทำน้ำอุ่น",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/hair-dryer-cost/bg-s7-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "type": "hook",
       "narration": "เครื่องไหนบ้านคุณ เปิดนานที่สุดต่อวัน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "เครื่องไหนบ้านคุณ เปิดนานสุดต่อวัน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/hair-dryer-cost/bg-s8-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เครื่องอบผ้า vs ตากแดด ต่างกันเท่าไหร่?",
       "narration": "ตอนหน้า เรื่อง เครื่องอบผ้า กับตากแดด ต่างกันเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/hair-dryer-cost/bg-s9-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     }
   ],
   "factChecks": [

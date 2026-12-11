@@ -15,7 +15,12 @@
       "big": "เด็ก + ปลั๊ก",
       "sub": "ป้องกันไฟดูด 3 ชั้น",
       "narration": "เด็กเล็ก เอานิ้ว หรือกิ๊บ แหย่รูปลั๊ก <short pause> เกิดได้ในทุกบ้าน <short pause> ป้องกันได้ 3 ชั้น",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s1-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "type": "media",
@@ -31,7 +36,18 @@
         "at": 1
       },
       "narration": "ไฟแลบมาแล้วครับ <short pause> ชั้นแรก ฝาครอบเต้ารับ",
-      "pose": "present"
+      "pose": "present",
+      "bgQuery": "id:4715347",
+      "photoQuery": "power socket",
+      "photoLabel": "เต้ารับ",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s2-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "photo": {
+        "src": "clips/outlet-kids/ph-s2-3104355.jpg",
+        "credit": "ColiN00B / Pixabay https://pixabay.com/photos/lightbulb-idea-creativity-base-3104355/"
+      }
     },
     {
       "type": "media",
@@ -41,7 +57,18 @@
       "artText": "ฝาครอบ",
       "caption": "ลิงก์ affiliate ในตะกร้า",
       "narration": "เต้ารับที่ไม่ได้ใช้ เสียบปิดไว้ <short pause> ตัวที่ผมใช้ อยู่ในตะกร้าครับ",
-      "pose": "present"
+      "pose": "present",
+      "bgQuery": "id:4715347",
+      "photoQuery": "power socket",
+      "photoLabel": "เต้ารับ",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s3-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "photo": {
+        "src": "clips/outlet-kids/ph-s3-1640438.jpg",
+        "credit": "Couleur / Pixabay https://pixabay.com/photos/light-bulb-energy-light-bulb-1640438/"
+      }
     },
     {
       "type": "list",
@@ -50,7 +77,12 @@
         "ปลั๊กพ่วง/สายชาร์จ พ้นมือเด็ก"
       ],
       "narration": "ชั้นสอง <short pause> ปลั๊กพ่วง กับสายชาร์จ",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s4-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "type": "list",
@@ -59,7 +91,12 @@
         "ไม่วางบนพื้นที่เด็กคลาน"
       ],
       "narration": "เก็บให้พ้นมือเด็ก <short pause> และไม่วางบนพื้น ที่เด็กคลาน",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -68,7 +105,12 @@
         "เครื่องตัดไฟรั่ว 30 mA"
       ],
       "narration": "ชั้นสาม ป้องกันถึงต้นทาง <short pause> บ้านต้องมี เครื่องตัดไฟรั่ว 30 มิลลิแอมป์",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -77,34 +119,59 @@
         "เครื่องตัดไฟรั่ว 30 mA"
       ],
       "narration": "ถ้าเกิดเหตุ มันจะตัดไฟให้เร็วที่สุด",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s7-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "narration": "และเวลาเปลี่ยนเต้ารับใหม่ <short pause> เลือกแบบ มีม่านนิรภัย",
       "pose": "idea",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "เต้ารับทุกแบบเหมือนกัน"
+      "sub": "เต้ารับทุกแบบเหมือนกัน",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s8-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "myth",
       "myth": "เต้ารับทุกแบบเหมือนกัน",
       "fact": "แบบมีม่านนิรภัย เปิดเมื่อเสียบสองขาพร้อมกัน",
       "narration": "รูจะเปิด เฉพาะตอนเสียบปลั๊กสองขาพร้อมกัน",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s9-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านไหนมีเด็กเล็ก ป้องกันยังไงบ้าง <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณมีเด็กเล็กไหม ป้องกันยังไง?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s10-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ใช้ไฟฟ้าในห้องน้ำ อันตรายแค่ไหน?",
       "narration": "ตอนหน้า เรื่อง ใช้ไฟฟ้าในห้องน้ำ อันตรายแค่ไหน <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/outlet-kids/bg-s11-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

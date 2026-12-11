@@ -15,21 +15,36 @@
       "big": "แผง 6 / อินเวอร์เตอร์ 5",
       "sub": "ช่างโกงหรือเปล่า",
       "narration": "แผงรวม 6 กิโลวัตต์ <short pause> แต่ อินเวอร์เตอร์ 5 กิโลวัตต์ <short pause> ช่างโกงรึเปล่า",
-      "pose": "confused"
+      "pose": "confused",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ไม่ได้โกง",
       "pose": "pointUp",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "แผงใหญ่กว่าอินเวอร์เตอร์ = ช่างโกง"
+      "sub": "แผงใหญ่กว่าอินเวอร์เตอร์ = ช่างโกง",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "myth",
       "myth": "แผงใหญ่กว่าอินเวอร์เตอร์ = ช่างโกง",
       "fact": "แผงแทบไม่เคยผลิตเต็มป้าย การติดแผงมากกว่าเป็นเรื่องปกติ",
       "narration": "แผงแทบไม่เคย ผลิตได้เต็มป้าย <short pause> เพราะความร้อน ฝุ่น และมุมแดด",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s3-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "calc",
@@ -37,7 +52,12 @@
         "แผง ÷ อินเวอร์เตอร์ ≈ 1.1–1.3"
       ],
       "narration": "แผงมากกว่า อินเวอร์เตอร์ ราว 10 ถึง 30 เปอร์เซ็นต์",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s4-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "calc",
@@ -45,7 +65,12 @@
         "เช้า/เย็น/วันเมฆ ได้เพิ่ม"
       ],
       "narration": "เป็นเรื่องปกติ <short pause> ช่วงเช้า เย็น และวันเมฆเยอะ <short pause> ได้ไฟเพิ่ม",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s5-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "media",
@@ -55,7 +80,18 @@
       "artText": "เพดาน 5 kW",
       "caption": "ยอดแบนตอนเที่ยง",
       "narration": "ตอนเที่ยงแดดจัด <short pause> ยอดผลิต อาจแบนอยู่ที่ 5 กิโลวัตต์",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:7857576",
+      "photoQuery": "solar inverter",
+      "photoLabel": "อินเวอร์เตอร์",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-dc-ac-ratio/ph-s6-1035177.jpg",
+        "credit": "tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/"
+      }
     },
     {
       "type": "media",
@@ -65,7 +101,18 @@
       "artText": "เพดาน 5 kW",
       "caption": "ยอดแบนตอนเที่ยง",
       "narration": "ไฟส่วนเกิน ถูกตัดทิ้งไปนิดหน่อย <short pause> แต่รวมทั้งวัน ได้มากกว่า",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:7857576",
+      "photoQuery": "solar inverter",
+      "photoLabel": "อินเวอร์เตอร์",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s7-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-dc-ac-ratio/ph-s7-2138992.jpg",
+        "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      }
     },
     {
       "type": "list",
@@ -74,7 +121,12 @@
         "ไม่เกินที่ผู้ผลิตกำหนด"
       ],
       "narration": "แต่ถ้าแผงใหญ่กว่ามากๆ <short pause> เกินที่ผู้ผลิต อินเวอร์เตอร์ กำหนด",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s8-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -83,20 +135,35 @@
         "ให้ช่างยืนยันตามสเปก"
       ],
       "narration": "ประกันอาจไม่คุ้มครอง <short pause> ให้ช่างยืนยันตามสเปก",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s9-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ แผงกับ อินเวอร์เตอร์ กี่กิโลวัตต์ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ แผงกับอินเวอร์เตอร์ กี่กิโลวัตต์?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s10-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: อยากเพิ่มแผงทีหลัง ทำได้ไหม?",
       "narration": "ตอนหน้า เรื่อง อยากเพิ่มแผงทีหลัง ทำได้มั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-dc-ac-ratio/bg-s11-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

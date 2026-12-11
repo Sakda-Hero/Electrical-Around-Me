@@ -13,7 +13,12 @@
       "big": "3,500 W",
       "sub": "อาบน้ำอุ่นทุกวัน ค่าไฟเท่าไหร่?",
       "narration": "เครื่องทำน้ำอุ่น 3,500 วัตต์ <short pause> สมมติ อาบวันละ 4 ครั้ง <short pause> เดือนนึงจ่ายเท่าไหร่",
-      "pose": "confused"
+      "pose": "confused",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s1-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "media",
@@ -23,7 +28,18 @@
       "narration": "ไฟแลบมาแล้วครับ <short pause> ตัวเลขนี้อยู่บน ป้ายข้างเครื่อง",
       "pose": "point",
       "art": "water-heater",
-      "artText": "3,500 W"
+      "artText": "3,500 W",
+      "bgQuery": "id:6900977",
+      "photoQuery": "id:1502736",
+      "photoLabel": "เครื่องทำน้ำอุ่น",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s2-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      },
+      "photo": {
+        "src": "clips/water-heater-cost/ph-s2-1502736.jpg",
+        "credit": "955169 / Pixabay https://pixabay.com/photos/shower-shower-head-water-waterdrop-1502736/"
+      }
     },
     {
       "type": "media",
@@ -33,7 +49,18 @@
       "narration": "ยิ่งหมุนไปทางร้อนสุด ยิ่งกินไฟเต็มกำลัง",
       "pose": "point",
       "art": "water-heater",
-      "artText": "3,500 W"
+      "artText": "3,500 W",
+      "bgQuery": "id:6900977",
+      "photoQuery": "id:1502736",
+      "photoLabel": "เครื่องทำน้ำอุ่น",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s3-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      },
+      "photo": {
+        "src": "clips/water-heater-cost/ph-s3-1502736.jpg",
+        "credit": "955169 / Pixabay https://pixabay.com/photos/shower-shower-head-water-waterdrop-1502736/"
+      }
     },
     {
       "type": "calc",
@@ -42,7 +69,12 @@
         "0.58 × 4 ครั้ง ≈ 2.3 หน่วย/วัน"
       ],
       "narration": "3.5 กิโลวัตต์ อาบครั้งละ 10 นาที <short pause> ได้ 0.58 หน่วยต่อครั้ง",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s4-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "calc",
@@ -50,7 +82,12 @@
         "2.3 × 30 วัน ≈ 70 หน่วย"
       ],
       "narration": "วันละ 4 ครั้ง ราว 2.3 หน่วย <short pause> 30 วัน ประมาณ 70 หน่วย",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s5-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "counter",
@@ -59,7 +96,12 @@
       "suffix": "/เดือน",
       "label": "ถ้าเปิดร้อนสุดทุกครั้ง",
       "narration": "คูณ 4.13 บาท <short pause> ตกเดือนละ ราว 289 บาท",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s6-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "list",
@@ -69,7 +111,12 @@
         "อาบสั้นลง 2–3 นาที"
       ],
       "narration": "อยากจ่ายน้อยลง <short pause> หมุนแค่พออุ่น <short pause> อาบให้สั้นลง 2 ถึง 3 นาที",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s7-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "media",
@@ -84,7 +131,12 @@
         "icon": "bulb",
         "at": 1
       },
-      "art": "water-heater"
+      "art": "water-heater",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s8-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "type": "media",
@@ -93,34 +145,59 @@
       "caption": "ลิงก์ affiliate ในตะกร้า",
       "narration": "ตัวที่ผมใช้ อยู่ในตะกร้าครับ",
       "pose": "present",
-      "art": "water-heater"
+      "art": "water-heater",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s9-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "narration": "เรื่องที่สำคัญกว่าค่าไฟ <short pause> ต้องมีทั้ง สายดิน และ เครื่องตัดไฟรั่ว",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "มีสายดินแล้ว ไม่ต้องมีกันดูด"
+      "sub": "มีสายดินแล้ว ไม่ต้องมีกันดูด",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s10-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "type": "myth",
       "myth": "มีสายดินแล้ว ไม่ต้องมีกันดูด",
       "fact": "ต้องมีทั้งสายดิน และเครื่องตัดไฟรั่ว",
       "narration": "ให้ช่างไฟติดตั้งเท่านั้น",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s11-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ เปิดร้อนสุด หรือแค่อุ่น <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณเปิดร้อนสุด หรือแค่อุ่น?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s12-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ชาร์จรถไฟฟ้าที่บ้าน ถูกกว่าน้ำมันจริงไหม?",
       "narration": "ตอนหน้า เรื่อง ชาร์จรถไฟฟ้าที่บ้าน ถูกกว่าน้ำมันจริงไหม <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s13-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     }
   ],
   "factChecks": [

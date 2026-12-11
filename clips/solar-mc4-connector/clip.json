@@ -8,28 +8,43 @@
   "host": "changfai",
   "safetyNote": true,
   "teaser": "หน้าตาเหมือนกัน แต่ห้ามเสียบรวมกัน",
-  "next": "เบรกเกอร์ฝั่ง DC ใช้แบบบ้านได้ไหม?",
+  "next": "ใบเสนอราคาโซลาร์ ต้องดูอะไร?",
   "scenes": [
     {
       "type": "hook",
       "big": "ข้อต่อเล็ก ไฟไหม้ใหญ่",
       "sub": "ข้อต่อสายโซลาร์",
       "narration": "ข้อต่อเล็กๆ ใต้แผงโซลาร์ <short pause> ต้นเหตุไฟไหม้ ที่หลายคนมองข้าม",
-      "pose": "scared"
+      "pose": "scared",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ข้อต่อสายแผง หน้าตาเหมือนกันหมด",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ข้อต่อหน้าตาเหมือนกัน ใช้ปนกันได้"
+      "sub": "ข้อต่อหน้าตาเหมือนกัน ใช้ปนกันได้",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "myth",
       "myth": "ข้อต่อหน้าตาเหมือนกัน ใช้ปนกันได้",
       "fact": "ต่างยี่ห้อ เสียบได้แต่หน้าสัมผัสไม่แน่น",
       "narration": "แต่ต่างยี่ห้อ ขนาดต่างกันนิดนึง <short pause> เสียบเข้ากันได้ แต่หน้าสัมผัส ไม่แน่น",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s3-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -39,7 +54,12 @@
         "พลาสติกละลาย"
       ],
       "narration": "หน้าสัมผัสไม่แน่น ไฟฟ้าวิ่งผ่านยาก <short pause> เกิดความร้อน ทุกวัน",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s4-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -48,7 +68,12 @@
         "ประกายไฟใต้แผง"
       ],
       "narration": "นานเข้า พลาสติกละลาย <short pause> เกิดประกายไฟ ใต้แผง",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s5-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "media",
@@ -58,7 +83,18 @@
       "artText": "ยี่ห้อเดียวกัน",
       "caption": "ข้อต่อต้องคู่กัน",
       "narration": "ข้อต่อที่ดี ต้องเป็นยี่ห้อ และรุ่นเดียวกัน ทั้งคู่",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7857576",
+      "photoQuery": "solar connector",
+      "photoLabel": "ข้อต่อสาย",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-mc4-connector/ph-s6-872778.jpg",
+        "credit": "chrischesneau / Pixabay https://pixabay.com/photos/installation-cabling-electricity-872778/"
+      }
     },
     {
       "type": "media",
@@ -68,7 +104,18 @@
       "artText": "ยี่ห้อเดียวกัน",
       "caption": "ข้อต่อต้องคู่กัน",
       "narration": "ย้ำกับช่าง ก่อนติดตั้ง <short pause> และให้ตรวจ ตอนล้างแผง",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7857576",
+      "photoQuery": "solar connector",
+      "photoLabel": "ข้อต่อสาย",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s7-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-mc4-connector/ph-s7-2138992.jpg",
+        "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      }
     },
     {
       "type": "list",
@@ -78,20 +125,35 @@
         "ปิดเบรกเกอร์แล้วก็ยังมีไฟ"
       ],
       "narration": "อย่าจับ หรือถอดเอง <short pause> สายฝั่งแผง มีไฟตลอด ตอนมีแดด <short pause> แม้ปิดเบรกเกอร์แล้ว",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s8-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ เคยให้ช่างตรวจข้อต่อมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ เคยให้ช่างตรวจข้อต่อมั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s9-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: เบรกเกอร์ฝั่ง DC ใช้แบบบ้านได้ไหม?",
-      "narration": "ตอนหน้า เรื่อง เบรกเกอร์ฝั่งดีซี ใช้แบบบ้านได้มั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: ใบเสนอราคาโซลาร์ ต้องดูอะไร?",
+      "narration": "ตอนหน้า เรื่อง ใบเสนอราคาโซลาร์ <short pause> ต้องดู 5 อย่าง ก่อนเซ็น <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-mc4-connector/bg-s10-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

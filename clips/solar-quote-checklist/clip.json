@@ -15,7 +15,12 @@
       "big": "ก่อนเซ็น ดู 5 ข้อ",
       "sub": "ใบเสนอราคาโซลาร์",
       "narration": "ใบเสนอราคาโซลาร์ 2 ใบ <short pause> ราคาต่างกันเป็นหมื่น <short pause> ดู 5 อย่างนี้ ก่อนเซ็น",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s1-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "kWp / รุ่น",
       "caption": "เทียบใบเสนอราคาทีละบรรทัด",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ข้อหนึ่ง ขนาดแผงรวม กี่กิโลวัตต์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:3196481",
+      "photoQuery": "document checklist",
+      "photoLabel": "ใบเสนอราคา",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s2-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      },
+      "photo": {
+        "src": "clips/solar-quote-checklist/ph-s2-1594962.jpg",
+        "credit": "andibreit / Pixabay https://pixabay.com/photos/opinion-poll-opinion-polling-survey-1594962/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "kWp / รุ่น",
       "caption": "เทียบใบเสนอราคาทีละบรรทัด",
       "narration": "ข้อสอง ยี่ห้อ รุ่น และจำนวนแผง <short pause> ต้องเขียนชัด",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:3196481",
+      "photoQuery": "document checklist",
+      "photoLabel": "ใบเสนอราคา",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s3-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      },
+      "photo": {
+        "src": "clips/solar-quote-checklist/ph-s3-427512.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/control-writing-work-clerk-form-427512/"
+      }
     },
     {
       "type": "list",
@@ -44,7 +71,12 @@
         "ประกันแผง / กำลังไฟ / อินเวอร์เตอร์"
       ],
       "narration": "ข้อสาม ประกันแผง ประกันกำลังไฟ และประกัน อินเวอร์เตอร์",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s4-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "list",
@@ -53,7 +85,12 @@
         "ประกันงานติดตั้ง + รั่วซึม"
       ],
       "narration": "ข้อสี่ ประกันงานติดตั้ง และรั่วซึม",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s5-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "list",
@@ -62,7 +99,12 @@
         "รวมงานขออนุญาต/ขายไฟ"
       ],
       "narration": "ข้อห้า รวมงานเอกสาร ขออนุญาต และขายไฟ หรือยัง",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s6-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "list",
@@ -71,27 +113,47 @@
         "อินเวอร์เตอร์ในรายชื่อการไฟฟ้า"
       ],
       "narration": "อินเวอร์เตอร์ อยู่ในรายชื่อ ที่การไฟฟ้ารับรองมั้ย <short pause> ถ้าไม่อยู่ อาจขายไฟคืนไม่ได้",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s7-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "myth",
       "myth": "ใบถูกสุด คุ้มสุด",
       "fact": "ดูว่าขาดข้อไหน ก่อนตัดสิน",
       "narration": "ใบไหนถูกกว่ามาก <short pause> ลองไล่ดูว่า ขาดข้อไหน <short pause> ถูกกว่า ไม่ได้แปลว่าคุ้มกว่า เสมอไป",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s8-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "hook",
       "narration": "ใครกำลังเทียบใบเสนอราคาอยู่ <short pause> บอกไฟแลบในคอมเมนต์ได้ครับ <long pause>",
       "pose": "curious",
       "big": "ถ้าอยากให้ช่วยดูใบเสนอราคา บอกได้",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s9-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: มิเตอร์หมุนกลับได้ จริงไหม?",
       "narration": "ตอนหน้า เรื่อง มิเตอร์หมุนกลับได้ จริงไหม <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-quote-checklist/bg-s10-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

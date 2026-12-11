@@ -15,7 +15,12 @@
       "big": "ซัก vs อบ",
       "sub": "ค่าไฟต่อครั้ง",
       "narration": "ซักผ้า กับอบผ้า <short pause> ครั้งละเท่าไหร่ <short pause> ต่างกัน กี่เท่า",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,18 @@
         "ซัก (น้ำเย็น) ≈ 0.3 หน่วย/ครั้ง"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> เครื่องซักผ้า ไม่ใช้น้ำร้อน",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "photoQuery": "washing machine",
+      "photoLabel": "เครื่องซักผ้า",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "photo": {
+        "src": "clips/dryer-vs-washer/ph-s2-413688.jpg",
+        "credit": "RyanMcGuire / Pixabay https://pixabay.com/photos/laundry-washing-machines-413688/"
+      }
     },
     {
       "type": "calc",
@@ -31,7 +47,12 @@
         "0.3 × 4.13 ≈ 1.2 บาท"
       ],
       "narration": "ครั้งละ ราว 0.3 หน่วย <short pause> ไม่ถึง 2 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -39,7 +60,12 @@
         "อบ 2.5 kW × 1 ชม. = 2.5 หน่วย"
       ],
       "narration": "เครื่องอบผ้า แบบใช้ความร้อน ราว 2,500 วัตต์",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -47,7 +73,12 @@
         "2.5 × 4.13 ≈ 10 บาท"
       ],
       "narration": "สมมติอบ ชั่วโมงนึง <short pause> 2.5 หน่วย <short pause> ราว 10 บาท",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "counter",
@@ -55,7 +86,12 @@
       "suffix": " เท่า",
       "label": "อบผ้า ÷ ซักผ้า (ต่อครั้ง)",
       "narration": "อบ แพงกว่าซัก <short pause> ราว 8 เท่า",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "list",
@@ -64,7 +100,12 @@
         "ปั่นหมาดก่อนอบ"
       ],
       "narration": "ประหยัดได้ <short pause> ปั่นหมาดให้สุด ก่อนอบ",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "list",
@@ -74,20 +115,35 @@
         "แดดดี ตากแดด"
       ],
       "narration": "อบเต็มถัง แต่ไม่อัดแน่น <short pause> วันแดดดี ตากแดดฟรี",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s8-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ อบผ้า หรือตากแดด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ อบผ้า หรือตากแดด?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s9-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: แอร์สกปรก กินไฟเพิ่มเท่าไหร่?",
       "narration": "ตอนหน้า เรื่อง แอร์สกปรก กินไฟเพิ่มเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/dryer-vs-washer/bg-s10-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

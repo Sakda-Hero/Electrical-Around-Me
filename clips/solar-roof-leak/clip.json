@@ -8,21 +8,31 @@
   "host": "changfai",
   "safetyNote": true,
   "teaser": "ข้อ 3 ต้องอยู่ในสัญญา",
-  "next": "เปิดแอร์กลางวันด้วยโซลาร์ ฟรีจริงไหม?",
+  "next": "ติดโซลาร์แล้ว ใช้ไฟตอนไหนคุ้มสุด?",
   "scenes": [
     {
       "type": "hook",
       "big": "หลังคารั่ว!",
       "sub": "หลังติดโซลาร์",
       "narration": "ติดโซลาร์ได้เดือนเดียว <short pause> ฝนตกครั้งแรก",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s1-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "hook",
       "big": "หลังคารั่ว!",
       "sub": "หลังติดโซลาร์",
       "narration": "หลังคารั่ว <short pause> ป้องกันได้ ตั้งแต่ก่อนติด",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s2-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "list",
@@ -31,7 +41,12 @@
         "ตรวจหลังคา ซ่อมก่อนวางแผง"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ข้อแรก ให้ช่างตรวจหลังคาก่อน",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "list",
@@ -40,7 +55,12 @@
         "ตรวจหลังคา ซ่อมก่อนวางแผง"
       ],
       "narration": "กระเบื้องแตก หรือโครงผุ <short pause> ซ่อมให้เสร็จ ก่อนวางแผง",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s4-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "media",
@@ -50,7 +70,18 @@
       "artText": "จุดยึด",
       "caption": "ทุกจุดเจาะต้องกันน้ำ",
       "narration": "ข้อสอง ถามวิธียึดแผง <short pause> หลังคาแต่ละแบบ ใช้ขายึดต่างกัน <short pause> ทุกจุดที่เจาะ ต้องกันน้ำ",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:2672839",
+      "photoQuery": "roof tiles",
+      "photoLabel": "หลังคา",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "photo": {
+        "src": "clips/solar-roof-leak/ph-s5-8193787.jpg",
+        "credit": "jhenning / Pixabay https://pixabay.com/photos/roof-roof-tiles-pattern-house-8193787/"
+      }
     },
     {
       "type": "list",
@@ -59,7 +90,12 @@
         "ใบรับรองโครงสร้างจากวิศวกร"
       ],
       "narration": "ข้อสาม ขอใบรับรองโครงสร้าง จากวิศวกร <short pause> และให้เขียนในสัญญาว่า",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s6-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -68,34 +104,59 @@
         "ประกันรั่วซึมจากการติดตั้ง (กี่ปี)"
       ],
       "narration": "ถ้ารั่วจากการติดตั้ง <short pause> ผู้ติดตั้งรับผิดชอบ กี่ปี",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s7-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "narration": "ถ้ารั่วแล้ว <short pause> อย่าขึ้นไปซ่อมเอง",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "รั่วนิดหน่อย ขึ้นไปยาซิลิโคนเอง"
+      "sub": "รั่วนิดหน่อย ขึ้นไปยาซิลิโคนเอง",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s8-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "myth",
       "myth": "รั่วนิดหน่อย ขึ้นไปยาซิลิโคนเอง",
       "fact": "แจ้งผู้ติดตั้ง ใต้แผงมีสายไฟ",
       "narration": "หลังคาลื่น และใต้แผงมีสายไฟ <short pause> แจ้งผู้ติดตั้ง ให้มาดู",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s9-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "type": "hook",
       "narration": "หลังคาบ้านคุณ เป็นกระเบื้อง หรือเมทัลชีท <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "หลังคาบ้านคุณเป็นแบบไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s10-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: เปิดแอร์กลางวันด้วยโซลาร์ ฟรีจริงไหม?",
-      "narration": "ตอนหน้า เรื่อง เปิดแอร์กลางวันด้วยโซลาร์ ฟรีจริงไหม <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: ติดโซลาร์แล้ว ใช้ไฟตอนไหนคุ้มสุด?",
+      "narration": "ตอนหน้า เรื่อง ติดโซลาร์แล้ว <short pause> ใช้ไฟตอนไหน คุ้มที่สุด <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/solar-roof-leak/bg-s11-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     }
   ],
   "factChecks": [

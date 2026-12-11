@@ -15,21 +15,36 @@
       "big": "อินเวอร์เตอร์ อยู่กี่ปี?",
       "sub": "ส่วนที่มักเสียก่อน",
       "narration": "แผงอยู่ได้ 25 ปี <short pause> แต่ อินเวอร์เตอร์ <short pause> อาจต้องเปลี่ยน ก่อนนั้น",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> อินเวอร์เตอร์ มีชิ้นส่วน อิเล็กทรอนิกส์เยอะ",
       "pose": "pointUp",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "อินเวอร์เตอร์อยู่ได้เท่าแผง"
+      "sub": "อินเวอร์เตอร์อยู่ได้เท่าแผง",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "myth",
       "myth": "อินเวอร์เตอร์อยู่ได้เท่าแผง",
       "fact": "ทั่วไปราว 10–15 ปี สั้นกว่าแผง",
       "narration": "อายุใช้งานทั่วไป ราว 10 ถึง 15 ปี <short pause> สั้นกว่าแผง",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s3-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "media",
@@ -39,7 +54,18 @@
       "artText": "ร่ม + ลมถ่ายเท",
       "caption": "ติดในที่ร่ม",
       "narration": "สิ่งที่ทำให้อายุสั้น คือความร้อน",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:21669",
+      "photoQuery": "solar inverter",
+      "photoLabel": "อินเวอร์เตอร์",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s4-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "photo": {
+        "src": "clips/solar-inverter-replace/ph-s4-1035177.jpg",
+        "credit": "tjg_3d / Pixabay https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/"
+      }
     },
     {
       "type": "media",
@@ -49,7 +75,18 @@
       "artText": "ร่ม + ลมถ่ายเท",
       "caption": "ติดในที่ร่ม",
       "narration": "อย่าติดกลางแดด หรือในห้องอับ <short pause> ให้มีที่ว่างรอบเครื่อง ระบายลม",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:7857576",
+      "photoQuery": "solar inverter",
+      "photoLabel": "อินเวอร์เตอร์",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s5-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-inverter-replace/ph-s5-2138992.jpg",
+        "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      }
     },
     {
       "type": "list",
@@ -58,7 +95,12 @@
         "ขึ้นรหัสเตือนบ่อย"
       ],
       "narration": "สัญญาณเตือน <short pause> ขึ้นรหัสเตือนบ่อย",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -68,7 +110,12 @@
         "ยอดผลิตตก แดดดี"
       ],
       "narration": "ดับเองตอนเที่ยง ที่ร้อนจัด <short pause> หรือยอดผลิตตก ทั้งที่แดดดี",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s7-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -77,7 +124,12 @@
         "กันงบเปลี่ยนอินเวอร์เตอร์"
       ],
       "narration": "เตรียมเงินไว้ส่วนนึง <short pause> สำหรับเปลี่ยน อินเวอร์เตอร์",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s8-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -86,20 +138,35 @@
         "ให้ช่างตรวจ ไม่เปิดเอง"
       ],
       "narration": "และให้ช่างที่ติดตั้งตรวจ ไม่เปิดเครื่องเอง",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s9-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "hook",
       "narration": "อินเวอร์เตอร์ บ้านคุณ ติดตรงไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "อินเวอร์เตอร์บ้านคุณ ติดตรงไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s10-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: แผงโซลาร์ ทนลูกเห็บไหม?",
       "narration": "ตอนหน้า เรื่อง แผงโซลาร์ ทนลูกเห็บมั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-inverter-replace/bg-s11-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

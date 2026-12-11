@@ -8,14 +8,19 @@
   "host": "changfai",
   "safetyNote": true,
   "teaser": "ถ้าเป็นบ้านเดียว อาจอันตรายกว่าที่คิด",
-  "next": "ค่าไฟพุ่ง เช็ค 4 อย่างนี้ก่อน",
+  "next": "ไฟกระชาก เครื่องใช้ไฟฟ้าพัง ป้องกันยังไง?",
   "scenes": [
     {
       "type": "hook",
       "big": "ไฟกระพริบ?",
       "sub": "ไฟตก ไฟกระพริบในบ้าน",
       "narration": "เปิดแอร์ทีไร ไฟในบ้าน กระพริบ <short pause> เกิดจากอะไร <short pause> อันตรายมั้ย",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "มอเตอร์ดึงไฟช่วงเริ่ม"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ข้อแรก กระพริบแว้บเดียว ตอนแอร์ หรือปั๊มน้ำเริ่มทำงาน",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -33,7 +43,12 @@
         "มอเตอร์ดึงไฟช่วงเริ่ม"
       ],
       "narration": "มอเตอร์ดึงไฟสูงช่วงแรก <short pause> ถ้าแค่แว้บเดียว มักไม่อันตราย",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -42,7 +57,12 @@
         "กฟน. 1130"
       ],
       "narration": "ข้อสอง กระพริบทั้งซอย <short pause> เป็นที่ระบบไฟ ของการไฟฟ้า",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s4-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "list",
@@ -51,7 +71,12 @@
         "กฟภ. 1129"
       ],
       "narration": "แจ้ง กฟน. 1130 <short pause> หรือ กฟภ. 1129",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s5-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "media",
@@ -61,7 +86,18 @@
       "artText": "จุดต่อหลวม",
       "caption": "ให้ช่างไฟตรวจ",
       "narration": "ข้อสาม เป็นบ้านเดียว และกระพริบบ่อย <short pause> อาจเป็นจุดต่อสายหลวม",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:4892237",
+      "photoQuery": "id:1603766",
+      "photoLabel": "หลอดไฟ",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s6-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      },
+      "photo": {
+        "src": "clips/voltage-drop-flicker/ph-s6-1603766.jpg",
+        "credit": "xegxef / Pixabay https://pixabay.com/photos/light-bulbs-lights-lamps-1603766/"
+      }
     },
     {
       "type": "media",
@@ -71,7 +107,18 @@
       "artText": "จุดต่อหลวม",
       "caption": "ให้ช่างไฟตรวจ",
       "narration": "จุดหลวมร้อน และเกิดประกายไฟได้ <short pause> ให้ช่างไฟตรวจ",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:4892237",
+      "photoQuery": "light bulb",
+      "photoLabel": "หลอดไฟ",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s7-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      },
+      "photo": {
+        "src": "clips/voltage-drop-flicker/ph-s7-4297386.jpg",
+        "credit": "sakulich / Pixabay https://pixabay.com/photos/merry-christmas-light-bulb-lamp-4297386/"
+      }
     },
     {
       "type": "list",
@@ -81,20 +128,35 @@
         "เรียกช่างไฟ"
       ],
       "narration": "ถ้าได้กลิ่นไหม้ หรือเห็นควัน <short pause> ปิดเบรกเกอร์เมน ถ้าทำได้ปลอดภัย <short pause> แล้วเรียกช่าง",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s8-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ไฟกระพริบบ่อยมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ไฟกระพริบบ่อยมั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s9-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: ค่าไฟพุ่ง เช็ค 4 อย่างนี้ก่อน",
-      "narration": "ตอนหน้า เรื่อง ค่าไฟพุ่ง เช็ค 4 อย่างนี้ก่อน <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: ไฟกระชาก เครื่องใช้ไฟฟ้าพัง ป้องกันยังไง?",
+      "narration": "ตอนหน้า เรื่อง ไฟกระชาก เครื่องใช้ไฟฟ้าพัง <short pause> ป้องกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/voltage-drop-flicker/bg-s10-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     }
   ],
   "factChecks": [

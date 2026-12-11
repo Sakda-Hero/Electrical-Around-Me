@@ -15,7 +15,12 @@
       "big": "3 ระบบโซลาร์",
       "sub": "เลือกแบบไหนดี",
       "narration": "โซลาร์มี 3 ระบบ <short pause> ออนกริด ไฮบริด ออฟกริด <short pause> บ้านคุณ เหมาะกับแบบไหน",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-three-systems/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "ไม่มีแบต ถูกสุด"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ออนกริด ต่อกับไฟการไฟฟ้า ไม่มีแบต",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-three-systems/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -33,7 +43,12 @@
         "ไฟดับ = ดับด้วย"
       ],
       "narration": "ถูกสุด คืนทุนเร็วสุด <short pause> แต่ไฟดับ ก็ดับด้วย",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-three-systems/bg-s3-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -43,7 +58,12 @@
         "ใช้ตอนไฟดับได้"
       ],
       "narration": "ไฮบริด ต่อการไฟฟ้า และมีแบต <short pause> เก็บไฟไว้ใช้กลางคืน หรือตอนไฟดับ <short pause> แพงขึ้น เพราะแบต",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-three-systems/bg-s4-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -52,7 +72,12 @@
         "ไม่ต่อการไฟฟ้า"
       ],
       "narration": "ออฟกริด ไม่ต่อการไฟฟ้าเลย",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-three-systems/bg-s5-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "list",
@@ -61,7 +86,12 @@
         "เหมาะกับที่ไฟเข้าไม่ถึง"
       ],
       "narration": "เหมาะกับสวน หรือที่ไฟเข้าไม่ถึง <short pause> ต้องมีแบตใหญ่ และแพงสุด",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-three-systems/bg-s6-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "media",
@@ -71,20 +101,41 @@
       "artText": "on-grid / hybrid / off-grid",
       "caption": "เลือกตามการใช้ไฟ",
       "narration": "บ้านในเมือง ใช้ไฟกลางวันเยอะ <short pause> ออนกริด มักคุ้มสุด <short pause> ถ้าไฟดับบ่อย ค่อยดูไฮบริด",
-      "pose": "present"
+      "pose": "present",
+      "bgQuery": "id:5392384",
+      "photoQuery": "solar panels",
+      "photoLabel": "แผงโซลาร์",
+      "bg": {
+        "src": "clips/solar-three-systems/bg-s7-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-three-systems/ph-s7-2138992.jpg",
+        "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ใช้ระบบไหน หรือกำลังเล็งแบบไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ใช้ระบบไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-three-systems/bg-s8-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: แบตเตอรี่ลิเธียม vs ตะกั่วกรด?",
       "narration": "ตอนหน้า เรื่อง แบตลิเธียม กับแบตตะกั่ว ต่างกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-three-systems/bg-s9-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

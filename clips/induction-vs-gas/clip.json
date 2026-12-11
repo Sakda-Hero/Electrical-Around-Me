@@ -15,7 +15,12 @@
       "big": "ไฟฟ้า vs แก๊ส",
       "sub": "ทำอาหารแบบไหนถูก",
       "narration": "เตาแม่เหล็กไฟฟ้า กับเตาแก๊ส <short pause> ทำอาหารเหมือนกัน <short pause> แบบไหนถูกกว่า",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "calc",
@@ -24,7 +29,18 @@
         "เข้าหม้อ ~40% ≈ 77 หน่วย"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> แก๊สถังละ 15 กิโล ราว 423 บาท <short pause> ให้พลังงาน ราว 190 หน่วย",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:9288111",
+      "photoQuery": "induction cooktop",
+      "photoLabel": "เตาแม่เหล็กไฟฟ้า",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "photo": {
+        "src": "clips/induction-vs-gas/ph-s2-8589971.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-house-luxury-8589971/"
+      }
     },
     {
       "type": "calc",
@@ -32,7 +48,12 @@
         "423 ÷ 77 ≈ 5.5 บาท/หน่วยที่ใช้ได้จริง"
       ],
       "narration": "แต่เตาแก๊ส ความร้อนเข้าหม้อ แค่ราว 40 เปอร์เซ็นต์",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "calc",
@@ -40,7 +61,12 @@
         "เตาไฟฟ้า ~85%"
       ],
       "narration": "ความร้อนที่ใช้ได้จริง ตกราว 5.5 บาท ต่อหน่วย",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "calc",
@@ -49,7 +75,12 @@
         "4.62 ÷ 0.85 ≈ 5.4 บาท"
       ],
       "narration": "เตาแม่เหล็กไฟฟ้า เข้าหม้อ ราว 85 เปอร์เซ็นต์ <short pause> ตกราว 4.9 ถึง 5.4 บาท",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s5-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "counter",
@@ -58,7 +89,12 @@
       "suffix": " vs 5.5",
       "label": "บาท/หน่วยความร้อนที่ใช้ได้",
       "narration": "ผลคือ <short pause> ใกล้กันมาก <short pause> ไฟฟ้าถูกกว่านิดหน่อย",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s6-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "list",
@@ -68,7 +104,12 @@
         "แก๊ส: ใช้ตอนไฟดับได้"
       ],
       "narration": "เลือกจากเรื่องอื่นดีกว่า <short pause> เตาไฟฟ้า ห้องไม่ร้อน ไม่มีเปลวไฟ",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "list",
@@ -77,20 +118,35 @@
         "หม้อต้องแม่เหล็กดูดติด"
       ],
       "narration": "เตาแก๊ส ใช้ได้ตอนไฟดับ <short pause> ใช้หม้อก้นแบน ที่แม่เหล็กดูดติด",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s8-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ใช้เตาแบบไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ใช้เตาแบบไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s9-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ปั๊มน้ำเดินเองตอนกลางคืน เสียเงินเท่าไหร่?",
       "narration": "ตอนหน้า เรื่อง ปั๊มน้ำเดินเองตอนกลางคืน เสียเงินเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/induction-vs-gas/bg-s10-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     }
   ],
   "factChecks": [

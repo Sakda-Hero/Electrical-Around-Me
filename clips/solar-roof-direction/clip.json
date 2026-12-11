@@ -8,28 +8,43 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "ทิศตะวันออก-ตก เสียไปแค่ไหน",
-  "next": "แผงควรเอียงกี่องศา?",
+  "next": "1 kW ใช้หลังคากี่ตารางเมตร?",
   "scenes": [
     {
       "type": "hook",
       "big": "ทิศไหนดีสุด?",
       "sub": "หลังคากับโซลาร์",
       "narration": "หลังคาบ้านคุณ หันทิศไหน <short pause> ติดโซลาร์แล้ว ได้ไฟต่างกัน",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-roof-direction/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ประเทศไทย อยู่เหนือเส้นศูนย์สูตร",
       "pose": "pointUp",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ทิศไหนก็ได้ไฟเท่ากัน"
+      "sub": "ทิศไหนก็ได้ไฟเท่ากัน",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-roof-direction/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "myth",
       "myth": "ทิศไหนก็ได้ไฟเท่ากัน",
       "fact": "ในไทย หลังคาทิศใต้ได้ไฟมากสุด",
       "narration": "ดวงอาทิตย์ เอียงไปทางใต้ เกือบทั้งปี <short pause> หลังคาทิศใต้ จึงได้ไฟมากสุด",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-roof-direction/bg-s3-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "media",
@@ -39,7 +54,18 @@
       "artText": "ใต้ > ออก/ตก > เหนือ",
       "caption": "ทิศใต้ได้ไฟมากสุด",
       "narration": "ทิศตะวันออก หรือตะวันตก <short pause> ได้น้อยลง ราว 5 ถึง 15 เปอร์เซ็นต์",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:5392384",
+      "photoQuery": "compass",
+      "photoLabel": "ทิศ",
+      "bg": {
+        "src": "clips/solar-roof-direction/bg-s4-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-roof-direction/ph-s4-5261062.jpg",
+        "credit": "MarandaP / Pixabay https://pixabay.com/photos/compass-orientation-map-address-5261062/"
+      }
     },
     {
       "type": "media",
@@ -49,7 +75,18 @@
       "artText": "ใต้ > ออก/ตก > เหนือ",
       "caption": "ทิศใต้ได้ไฟมากสุด",
       "narration": "ยิ่งหลังคาชัน ยิ่งเสียมาก",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:5392384",
+      "photoQuery": "compass",
+      "photoLabel": "ทิศ",
+      "bg": {
+        "src": "clips/solar-roof-direction/bg-s5-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-roof-direction/ph-s5-5137269.jpg",
+        "credit": "Ghinzo / Pixabay https://pixabay.com/photos/compass-map-retro-geography-5137269/"
+      }
     },
     {
       "type": "list",
@@ -58,7 +95,12 @@
         "ใต้ ดีสุด"
       ],
       "narration": "ทิศเหนือ เสียมากสุด <short pause> แต่ถ้าหลังคาเกือบแบน",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-roof-direction/bg-s6-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -68,20 +110,35 @@
         "เหนือ เสียมากสุด"
       ],
       "narration": "ทิศไหนก็ต่างกันไม่มาก <short pause> ให้ช่างคำนวณ ด้วยโปรแกรม ก่อนติด",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-roof-direction/bg-s7-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "hook",
       "narration": "หลังคาบ้านคุณ หันทิศไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "หลังคาบ้านคุณ หันทิศไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-roof-direction/bg-s8-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: แผงควรเอียงกี่องศา?",
-      "narration": "ตอนหน้า เรื่อง แผงควรเอียง กี่องศา <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: 1 kW ใช้หลังคากี่ตารางเมตร?",
+      "narration": "ตอนหน้า เรื่อง ติดโซลาร์ 1 กิโลวัตต์ <short pause> ใช้หลังคากี่ตารางเมตร <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-roof-direction/bg-s9-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

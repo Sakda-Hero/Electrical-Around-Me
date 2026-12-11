@@ -8,14 +8,19 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "คำนวณจากขนาดแผงบนตัวโคม",
-  "next": "ไฟโซลาร์ในสวน เลือกยังไงให้สว่างทั้งคืน?",
+  "next": "โซลาร์เซลล์ vs แผงทำน้ำร้อน ต่างกันยังไง?",
   "scenes": [
     {
       "type": "hook",
       "big": "1000W ราคา 300?",
       "sub": "ไฟสปอตไลท์โซลาร์",
       "narration": "ไฟโซลาร์ 1,000 วัตต์ <short pause> ราคา 300 บาท <short pause> จริงมั้ย",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-fake-1000w-light/bg-s1-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,12 @@
         "แผงบ้าน 2.6 ตร.ม. ≈ 600 W"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> แผงบนหลังคาบ้าน 1 แผง ใหญ่ราว 2.6 ตารางเมตร <short pause> ยังได้แค่ 600 วัตต์",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-fake-1000w-light/bg-s2-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "calc",
@@ -32,21 +42,36 @@
         "≈ 25 W สูงสุด"
       ],
       "narration": "แผงของโคมนี้ ราว 30 คูณ 40 เซนติเมตร <short pause> เล็กกว่า 20 เท่า <short pause> ผลิตได้ราว 25 วัตต์ เท่านั้น",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-fake-1000w-light/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "narration": "แผง 25 วัตต์ <short pause> จะเก็บไฟ ไปจ่ายหลอด 1,000 วัตต์ ทั้งคืน",
       "pose": "shock",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ไฟโซลาร์ 1000W สว่างเท่าหลอด 1000 วัตต์"
+      "sub": "ไฟโซลาร์ 1000W สว่างเท่าหลอด 1000 วัตต์",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/solar-fake-1000w-light/bg-s4-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "myth",
       "myth": "ไฟโซลาร์ 1000W สว่างเท่าหลอด 1000 วัตต์",
       "fact": "แผงเล็กผลิตได้ราว 25 W ตัวเลขบนกล่องไม่ใช่กำลังจริง",
       "narration": "เป็นไปไม่ได้ <short pause> ตัวเลขบนกล่อง ไม่ใช่กำลังไฟจริง",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-fake-1000w-light/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "media",
@@ -56,20 +81,41 @@
       "artText": "1000W?",
       "caption": "ดูขนาดแผงจริง",
       "narration": "ดูสเปกจริง ที่ขนาดแผง <short pause> ความจุแบต <short pause> และค่าความสว่าง ลูเมน",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:2672839",
+      "photoQuery": "solar street light",
+      "photoLabel": "ไฟโซลาร์",
+      "bg": {
+        "src": "clips/solar-fake-1000w-light/bg-s6-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "photo": {
+        "src": "clips/solar-fake-1000w-light/ph-s6-2602980.jpg",
+        "credit": "Aleksandr1984 / Pixabay https://pixabay.com/photos/solar-battery-clean-energy-pillar-2602980/"
+      }
     },
     {
       "type": "hook",
       "narration": "คุณเคยซื้อ ไฟโซลาร์แบบนี้มั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "คุณเคยซื้อ ไฟโซลาร์แบบนี้มั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-fake-1000w-light/bg-s7-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: ไฟโซลาร์ในสวน เลือกยังไงให้สว่างทั้งคืน?",
-      "narration": "ตอนหน้า เรื่อง ไฟโซลาร์ในสวน เลือกยังไง ให้สว่างทั้งคืน <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: โซลาร์เซลล์ vs แผงทำน้ำร้อน ต่างกันยังไง?",
+      "narration": "ตอนหน้า เรื่อง โซลาร์เซลล์ กับ แผงทำน้ำร้อน <short pause> ต่างกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-fake-1000w-light/bg-s8-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

@@ -15,7 +15,12 @@
       "big": "เครื่องพังพร้อมกัน?",
       "sub": "ไฟกระชาก",
       "narration": "ไฟดับแล้วกลับมา แป๊บเดียว <short pause> ทีวี เราเตอร์ เสียพร้อมกัน <short pause> เกิดจากอะไร",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/surge-protector/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,12 @@
         "ปกติ 230 V"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ไฟบ้านปกติ 230 โวลต์",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/surge-protector/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -31,21 +41,36 @@
         "ไฟกระชาก = แรงดันพุ่งชั่วพริบตา"
       ],
       "narration": "แต่ตอนไฟกลับมา หรือฟ้าผ่าใกล้ๆ <short pause> อาจกระชาก สูงขึ้นชั่วพริบตา",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/surge-protector/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "narration": "หลายคนคิดว่า ปลั๊กพ่วงทุกตัว กันไฟกระชาก <short pause> ไม่จริง",
       "pose": "think",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ปลั๊กพ่วงทุกตัวกันไฟกระชาก"
+      "sub": "ปลั๊กพ่วงทุกตัวกันไฟกระชาก",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/surge-protector/bg-s4-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "myth",
       "myth": "ปลั๊กพ่วงทุกตัวกันไฟกระชาก",
       "fact": "ต้องเป็นรุ่นกันไฟกระชาก มีค่าจูลบอก",
       "narration": "ต้องเป็นรุ่นที่เขียนว่า กันไฟกระชาก <short pause> มีค่าจูล บอกไว้ <short pause> ยิ่งสูง ยิ่งรับได้มาก",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/surge-protector/bg-s5-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "media",
@@ -61,7 +86,18 @@
         "at": 1
       },
       "narration": "ของแพงอย่างทีวี คอมพิวเตอร์ เราเตอร์",
-      "pose": "present"
+      "pose": "present",
+      "bgQuery": "id:4892237",
+      "photoQuery": "power strip",
+      "photoLabel": "ปลั๊กพ่วง",
+      "bg": {
+        "src": "clips/surge-protector/bg-s6-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      },
+      "photo": {
+        "src": "clips/surge-protector/ph-s6-4821773.jpg",
+        "credit": "papazachariasa / Pixabay https://pixabay.com/photos/connection-plug-socket-cables-4821773/"
+      }
     },
     {
       "type": "media",
@@ -71,7 +107,18 @@
       "artText": "Surge",
       "caption": "ลิงก์ affiliate ในตะกร้า",
       "narration": "เสียบผ่าน ปลั๊กกันไฟกระชาก ที่มี มอก. <short pause> ตัวที่ผมใช้ อยู่ในตะกร้าครับ",
-      "pose": "present"
+      "pose": "present",
+      "bgQuery": "id:4892237",
+      "photoQuery": "power strip",
+      "photoLabel": "ปลั๊กพ่วง",
+      "bg": {
+        "src": "clips/surge-protector/bg-s7-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      },
+      "photo": {
+        "src": "clips/surge-protector/ph-s7-4805387.jpg",
+        "credit": "congerdesign / Pixabay https://pixabay.com/photos/cable-connection-cable-salad-4805387/"
+      }
     },
     {
       "type": "list",
@@ -81,20 +128,35 @@
         "รอไฟนิ่งแล้วค่อยเสียบ"
       ],
       "narration": "และตอนไฟดับ <short pause> ถอดปลั๊กเครื่องแพงๆ ไว้ก่อน <short pause> รอไฟนิ่ง สักพัก ค่อยเสียบคืน",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/surge-protector/bg-s8-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ เคยมีเครื่องพัง เพราะไฟกระชากมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณเคยมีเครื่องพังเพราะไฟกระชากไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/surge-protector/bg-s9-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ฟ้าผ่า ฝนฟ้าคะนอง ต้องถอดปลั๊กไหม?",
       "narration": "ตอนหน้า เรื่อง ฝนฟ้าคะนอง ต้องถอดปลั๊กมั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/surge-protector/bg-s10-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     }
   ],
   "factChecks": [

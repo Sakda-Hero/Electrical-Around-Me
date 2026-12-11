@@ -15,7 +15,12 @@
       "big": "ลูกเห็บ vs แผง",
       "sub": "แผงทนแค่ไหน",
       "narration": "ลูกเห็บตกใส่แผงโซลาร์ <short pause> แผงแตกมั้ย",
-      "pose": "scared"
+      "pose": "scared",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s1-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,12 @@
         "ลูกน้ำแข็ง 25 มม."
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> แผงมาตรฐาน ต้องผ่านการทดสอบ",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s2-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "type": "calc",
@@ -32,21 +42,36 @@
         "มาตรฐาน IEC 61215"
       ],
       "narration": "ยิงลูกน้ำแข็ง ขนาด 25 มิลลิเมตร <short pause> ความเร็ว 23 เมตรต่อวินาที",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s3-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "narration": "ลูกเห็บทั่วไปในไทย <short pause> แผงที่ได้มาตรฐาน มักรับได้",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ลูกเห็บตก แผงพังแน่"
+      "sub": "ลูกเห็บตก แผงพังแน่",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s4-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "myth",
       "myth": "ลูกเห็บตก แผงพังแน่",
       "fact": "แผงมาตรฐานรับลูกเห็บทั่วไปได้ ห่วงลมแรงมากกว่า",
       "narration": "ที่พังบ่อยกว่า คือพายุลมแรง <short pause> ถ้ายึดรางไม่แน่น แผงอาจหลุด",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s5-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "media",
@@ -56,7 +81,18 @@
       "artText": "ดูจากพื้น",
       "caption": "ห้ามปีนหลังคาเอง",
       "narration": "หลังพายุ <short pause> ดูจากพื้นดิน ว่าแผงร้าว หรือขยับมั้ย <short pause> ห้ามปีนขึ้นหลังคาเอง เรียกช่าง",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7857576",
+      "photoQuery": "hail",
+      "photoLabel": "ลูกเห็บ",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-hail-storm/ph-s6-3581659.jpg",
+        "credit": "guvo59 / Pixabay https://pixabay.com/photos/man-umbrella-rain-hail-storm-run-3581659/"
+      }
     },
     {
       "type": "list",
@@ -66,7 +102,12 @@
         "เช็คยอดผลิตในแอป"
       ],
       "narration": "เช็คอีกที่ <short pause> ยอดผลิตในแอป ลดลงผิดปกติมั้ย",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s7-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -75,20 +116,35 @@
         "เช็คประกันบ้าน"
       ],
       "narration": "และดูว่า ประกันบ้าน คุ้มครองแผงด้วยรึเปล่า",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s8-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "hook",
       "narration": "แถวบ้านคุณ เคยมีลูกเห็บตกมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "แถวบ้านคุณ เคยมีลูกเห็บมั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s9-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ข้อต่อสายโซลาร์ ต้นเหตุไฟไหม้?",
       "narration": "ตอนหน้า เรื่อง ข้อต่อสายโซลาร์ ต้นเหตุไฟไหม้ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s10-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

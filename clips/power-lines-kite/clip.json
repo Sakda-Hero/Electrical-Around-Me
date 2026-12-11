@@ -15,21 +15,36 @@
       "big": "ห้ามเขี่ย!",
       "sub": "ว่าวติดสายไฟ",
       "narration": "ว่าวติดสายไฟหน้าบ้าน <short pause> เอาไม้ไผ่ เขี่ยลงมาดีมั้ย",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/power-lines-kite/bg-s1-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ห้ามเด็ดขาด",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ไม้ไผ่ไม่นำไฟ เขี่ยได้"
+      "sub": "ไม้ไผ่ไม่นำไฟ เขี่ยได้",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/power-lines-kite/bg-s2-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "type": "myth",
       "myth": "ไม้ไผ่ไม่นำไฟ เขี่ยได้",
       "fact": "ไม้ชื้น/เชือกเปียกนำไฟ อันตรายถึงชีวิต",
       "narration": "ไม้ไผ่ที่ชื้น หรือเชือกว่าวที่เปียก นำไฟได้ <short pause> สายบนเสา บางเส้นเป็น ไฟแรงสูง",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/power-lines-kite/bg-s3-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "type": "list",
@@ -39,7 +54,12 @@
         "แจ้งการไฟฟ้า"
       ],
       "narration": "ที่ทำได้ <short pause> ปล่อยไว้ อย่าดึงเชือก <short pause> แล้วโทรแจ้งการไฟฟ้า ให้มาเก็บ",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:4892237",
+      "bg": {
+        "src": "clips/power-lines-kite/bg-s4-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      }
     },
     {
       "type": "media",
@@ -49,7 +69,18 @@
       "artText": "แจ้งการไฟฟ้า",
       "caption": "กิ่งไม้แตะสาย แจ้งการไฟฟ้า",
       "narration": "เช่นเดียวกับ ต้นไม้ที่กิ่งแตะสายไฟ <short pause> ห้ามตัดเอง",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:4892237",
+      "photoQuery": "kite sky",
+      "photoLabel": "ว่าว",
+      "bg": {
+        "src": "clips/power-lines-kite/bg-s5-4892237.jpg",
+        "credit": "EdWhiteImages / Pixabay https://pixabay.com/photos/power-transmission-distribution-4892237/"
+      },
+      "photo": {
+        "src": "clips/power-lines-kite/ph-s5-2887483.jpg",
+        "credit": "cocoparisienne / Pixabay https://pixabay.com/photos/child-boy-dragon-dragon-flight-2887483/"
+      }
     },
     {
       "type": "media",
@@ -59,7 +90,18 @@
       "artText": "แจ้งการไฟฟ้า",
       "caption": "กิ่งไม้แตะสาย แจ้งการไฟฟ้า",
       "narration": "และอย่ายกบันไดอลูมิเนียม หรือท่อเหล็กยาว ใกล้สายไฟ",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7895181",
+      "photoQuery": "id:7895181",
+      "photoLabel": "เสาไฟฟ้า",
+      "bg": {
+        "src": "clips/power-lines-kite/bg-s6-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      },
+      "photo": {
+        "src": "clips/power-lines-kite/ph-s6-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     },
     {
       "type": "list",
@@ -69,20 +111,35 @@
         "กฟภ. 1129"
       ],
       "narration": "เบอร์จำง่าย <short pause> กรุงเทพ นนทบุรี สมุทรปราการ โทร 1130 <short pause> ต่างจังหวัด โทร 1129",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/power-lines-kite/bg-s7-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     },
     {
       "type": "hook",
       "narration": "แชร์ให้เด็กๆ ที่ชอบเล่นว่าวดูนะครับ <long pause>",
       "pose": "curious",
       "big": "แชร์ให้เด็กๆ ที่ชอบเล่นว่าว",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/power-lines-kite/bg-s8-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เครื่องทำน้ำอุ่นมีไฟดูดเบาๆ ทำไงดี?",
       "narration": "ตอนหน้า เรื่อง เครื่องทำน้ำอุ่น มีไฟดูดเบาๆ ทำไงดี <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:7895181",
+      "bg": {
+        "src": "clips/power-lines-kite/bg-s9-7895181.jpg",
+        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+      }
     }
   ],
   "factChecks": [

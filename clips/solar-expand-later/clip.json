@@ -8,14 +8,19 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "ข้อ 2 ทำให้แผงใหม่ ดึงแผงเก่าลง",
-  "next": "ออปติไมเซอร์ กับไมโครอินเวอร์เตอร์ ต่างกันยังไง?",
+  "next": "แผงโซลาร์ โมโน โพลี N-type ต่างกันยังไง?",
   "scenes": [
     {
       "type": "hook",
       "big": "เพิ่มแผงทีหลัง?",
       "sub": "ขยายระบบโซลาร์",
       "narration": "ติดโซลาร์ไปแล้ว <short pause> ค่าไฟยังเยอะ <short pause> อยากเพิ่มแผง ทำได้มั้ย",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-expand-later/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "รับแผงเพิ่มได้อีกไหม"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ทำได้ แต่เช็ค 3 อย่าง",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-expand-later/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -33,7 +43,12 @@
         "เต็ม → เพิ่มเครื่อง"
       ],
       "narration": "หนึ่ง อินเวอร์เตอร์ เดิม รับแผงเพิ่มได้อีกมั้ย <short pause> ถ้าเต็มแล้ว ต้องเพิ่ม อินเวอร์เตอร์",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-expand-later/bg-s3-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -42,7 +57,12 @@
         "แยกสายแผงใหม่"
       ],
       "narration": "สอง แผงรุ่นใหม่ ขนาดไม่เท่ารุ่นเก่า <short pause> ถ้าต่อในสายเดียวกัน",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-expand-later/bg-s4-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -51,7 +71,12 @@
         "แยกสายแผงใหม่"
       ],
       "narration": "แผงที่อ่อนกว่า ดึงทั้งสายลง <short pause> ควรแยกสาย",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-expand-later/bg-s5-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "media",
@@ -61,7 +86,18 @@
       "artText": "แจ้งใหม่!",
       "caption": "ขยายระบบต้องแจ้งการไฟฟ้า",
       "narration": "สาม ต้องแจ้งการไฟฟ้า ใหม่ <short pause> และถ้าขายไฟ",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:6816102",
+      "photoQuery": "solar panels roof",
+      "photoLabel": "แผงโซลาร์",
+      "bg": {
+        "src": "clips/solar-expand-later/bg-s6-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      },
+      "photo": {
+        "src": "clips/solar-expand-later/ph-s6-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      }
     },
     {
       "type": "media",
@@ -71,20 +107,41 @@
       "artText": "แจ้งใหม่!",
       "caption": "ขยายระบบต้องแจ้งการไฟฟ้า",
       "narration": "ขนาดรวม ยังต้องไม่เกิน 5 กิโลวัตต์ ต่อมิเตอร์",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5392384",
+      "photoQuery": "solar panels roof",
+      "photoLabel": "แผงโซลาร์",
+      "bg": {
+        "src": "clips/solar-expand-later/bg-s7-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-expand-later/ph-s7-2939551.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939551/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ อยากเพิ่มแผงอีกมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ อยากเพิ่มแผงมั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-expand-later/bg-s8-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: ออปติไมเซอร์ กับไมโครอินเวอร์เตอร์ ต่างกันยังไง?",
-      "narration": "ตอนหน้า เรื่อง ออปติไมเซอร์ กับไมโคร อินเวอร์เตอร์ ต่างกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: แผงโซลาร์ โมโน โพลี N-type ต่างกันยังไง?",
+      "narration": "ตอนหน้า เรื่อง แผงโซลาร์ โมโน โพลี เอ็นไทป์ <short pause> ต่างกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-expand-later/bg-s9-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

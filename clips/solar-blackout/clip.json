@@ -8,7 +8,7 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "เหตุผลเกี่ยวกับความปลอดภัยของช่างไฟ",
-  "next": "ขายไฟคืน 2.20 บาท ต้องทำอะไรบ้าง?",
+  "next": "โซลาร์ 3 ระบบ ต่างกันยังไง?",
   "scenes": [
     {
       "type": "hook",
@@ -325,15 +325,14 @@
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: ขายไฟคืน 2.20 บาท ต้องทำอะไรบ้าง?",
-      "narration": "ตอนหน้า เรื่อง ขายไฟคืน 2 บาท 20 สตางค์ <short pause> ต้องทำอะไรบ้าง <short pause> ฝากติดตามด้วยนะครับ",
+      "question": "ตอนหน้า: โซลาร์ 3 ระบบ ต่างกันยังไง?",
+      "narration": "ตอนหน้า เรื่อง โซลาร์ 3 ระบบ <short pause> ต่างกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "power outage candle",
       "bg": {
         "src": "clips/solar-blackout/bg-s5-10321791.jpg",
         "credit": "Couleur / Pixabay https://pixabay.com/photos/candles-fire-lighting-atmosphere-10321791/"
       },
-      "audio": "clips/solar-blackout/audio/s9-1796974629436.fix.mp3",
       "cues": [
         {
           "text": "ตอนหน้า เรื่อง",

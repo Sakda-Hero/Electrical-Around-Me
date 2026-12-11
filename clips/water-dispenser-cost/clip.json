@@ -15,7 +15,12 @@
       "big": "ตู้กดน้ำ กี่บาท?",
       "sub": "ค่าไฟจริงของตู้กดน้ำร้อนเย็น",
       "narration": "ตู้กดน้ำร้อนเย็น <short pause> เสียบทิ้งไว้ทั้งวัน <short pause> เดือนนึงกี่บาท",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/water-dispenser-cost/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,12 @@
       "artText": "ร้อน + เย็น",
       "caption": "ตู้กดน้ำร้อนเย็น",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ตู้นี้ ทำสองอย่างพร้อมกัน",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/water-dispenser-cost/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +45,12 @@
       "artText": "ร้อน + เย็น",
       "caption": "ตู้กดน้ำร้อนเย็น",
       "narration": "ต้มน้ำร้อน และทำน้ำเย็น <short pause> ฉลาก บอกการใช้ไฟ ต่อวัน",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/water-dispenser-cost/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "calc",
@@ -44,7 +59,12 @@
         "36 × 4.13 ≈ 149 บาท"
       ],
       "narration": "สมมติ ใช้ไฟวันละ 1.2 หน่วย <short pause> เดือนนึง 36 หน่วย <short pause> ราว 149 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/water-dispenser-cost/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "list",
@@ -54,7 +74,12 @@
         "ตั้งห่างผนัง ระบายความร้อน"
       ],
       "narration": "หลังตู้ มีสวิตช์ แยกน้ำร้อน <short pause> ปิดตอนกลางคืน หรือตอนไม่อยู่บ้าน",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/water-dispenser-cost/bg-s5-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "list",
@@ -63,20 +88,35 @@
         "ไม่ใช้นาน ถอดปลั๊ก"
       ],
       "narration": "ประหยัดได้ ไม่ต้องรักษาน้ำให้ร้อน ทั้งคืน",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/water-dispenser-cost/bg-s6-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ มีตู้กดน้ำร้อนเย็นมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ มีตู้กดน้ำมั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/water-dispenser-cost/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: กล้องวงจรปิด 4 ตัว กินไฟเท่าไหร่?",
       "narration": "ตอนหน้า เรื่อง กล้องวงจรปิด 4 ตัว กินไฟเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/water-dispenser-cost/bg-s8-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     }
   ],
   "factChecks": [

@@ -15,21 +15,36 @@
       "big": "ประกัน 25 ปี?",
       "sub": "อ่านใบรับประกันแผง",
       "narration": "แผงโซลาร์ ประกัน 25 ปี <short pause> พังปีที่ 15 <short pause> เคลมได้มั้ย",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s1-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ประกันแผง มีสองแบบ",
       "pose": "pointUp",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ประกัน 25 ปี = พังเมื่อไหร่ก็เปลี่ยนให้"
+      "sub": "ประกัน 25 ปี = พังเมื่อไหร่ก็เปลี่ยนให้",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s2-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "myth",
       "myth": "ประกัน 25 ปี = พังเมื่อไหร่ก็เปลี่ยนให้",
       "fact": "ตัวสินค้า 12–15 ปี / กำลังผลิต 25–30 ปี",
       "narration": "ประกันตัวสินค้า ส่วนใหญ่ 12 ถึง 15 ปี <short pause> ประกันกำลังผลิต 25 ถึง 30 ปี",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:3196481",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s3-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      }
     },
     {
       "type": "calc",
@@ -37,7 +52,12 @@
         "ปีที่ 25–30"
       ],
       "narration": "ประกันกำลังผลิต แปลว่า <short pause> ปีที่ 25 แผงต้องยังผลิตได้",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s4-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "calc",
@@ -45,7 +65,12 @@
         "≥ ~80–87% ของตอนใหม่"
       ],
       "narration": "ไม่ต่ำกว่า ราว 80 ถึง 87 เปอร์เซ็นต์ ของตอนใหม่",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s5-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -54,7 +79,12 @@
         "แผง: สินค้า + กำลังผลิต"
       ],
       "narration": "อย่าลืม <short pause> อินเวอร์เตอร์ ประกันสั้นกว่า มักแค่ 5 ถึง 10 ปี",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -64,7 +94,12 @@
         "งานติดตั้ง: ขอเป็นเอกสาร"
       ],
       "narration": "และงานติดตั้ง ประกันกับบริษัทที่ติด <short pause> ขอเป็นลายลักษณ์อักษร",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s7-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "media",
@@ -74,20 +109,41 @@
       "artText": "เก็บเอกสาร!",
       "caption": "ใบรับประกัน + ใบเสร็จ",
       "narration": "เก็บใบรับประกัน กับใบเสร็จ ไว้ด้วยกัน <short pause> ถ่ายรูปเลขซีเรียล เก็บไว้ในมือถือ",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7857576",
+      "photoQuery": "warranty document",
+      "photoLabel": "ใบรับประกัน",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s8-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-warranty/ph-s8-1614223.jpg",
+        "credit": "myrfa / Pixabay https://pixabay.com/photos/files-paper-office-paperwork-stack-1614223/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ได้ประกันแผงกี่ปี <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ได้ประกันกี่ปี?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s9-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: อินเวอร์เตอร์ ต้องเปลี่ยนตอนไหน?",
       "narration": "ตอนหน้า เรื่อง อินเวอร์เตอร์ ต้องเปลี่ยนตอนไหน <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-warranty/bg-s10-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

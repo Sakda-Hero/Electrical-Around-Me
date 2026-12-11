@@ -15,7 +15,12 @@
       "big": "ทีวีทั้งวัน กี่บาท?",
       "sub": "ค่าไฟจริงของทีวี",
       "narration": "ทีวีเปิดทิ้งไว้ทั้งวัน <short pause> ให้เป็นเพื่อน <short pause> เดือนนึงกี่บาท",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/tv-cost/bg-s1-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "100 W",
       "caption": "ทีวี 55 นิ้ว ~100 วัตต์",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ทีวี 55 นิ้ว จอแอลอีดี <short pause> ป้ายหลังเครื่อง บอกราว 100 วัตต์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:5680429",
+      "photoQuery": "television living room",
+      "photoLabel": "ทีวี",
+      "bg": {
+        "src": "clips/tv-cost/bg-s2-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "photo": {
+        "src": "clips/tv-cost/ph-s2-998265.jpg",
+        "credit": "newhouse / Pixabay https://pixabay.com/photos/furniture-living-room-modern-998265/"
+      }
     },
     {
       "type": "calc",
@@ -35,7 +51,12 @@
         "30 × 4.13 ≈ 124 บาท"
       ],
       "narration": "สมมติ เปิดวันละ 10 ชั่วโมง <short pause> ได้ 1 หน่วยต่อวัน <short pause> เดือนนึง 30 หน่วย <short pause> ราว 124 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/tv-cost/bg-s3-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -45,7 +66,12 @@
         "ตั้งเวลาปิดเอง"
       ],
       "narration": "ความสว่างจอ มีผลมาก <short pause> ลดลงหน่อย ก็ประหยัดได้",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/tv-cost/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -54,20 +80,35 @@
         "ไม่ดู ปิดเลย"
       ],
       "narration": "และตั้งเวลาปิดเอง <short pause> เผื่อหลับคาทีวี",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/tv-cost/bg-s5-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ เปิดทีวีวันละกี่ชั่วโมง <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ เปิดทีวีวันละกี่ชั่วโมง?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/tv-cost/bg-s6-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: คอมเล่นเกม กินไฟเดือนละเท่าไหร่?",
       "narration": "ตอนหน้า เรื่อง คอมเล่นเกม กินไฟเดือนละเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/tv-cost/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

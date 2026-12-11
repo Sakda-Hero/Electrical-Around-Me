@@ -8,28 +8,43 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "แผงหน้าตาคล้ายกัน แต่ทำงานคนละแบบ",
-  "next": "ชาร์จรถไฟฟ้าด้วยโซลาร์ ได้กี่กิโล?",
+  "next": "ชาร์จรถไฟฟ้าที่บ้าน เดือนละเท่าไหร่?",
   "scenes": [
     {
       "type": "hook",
       "big": "แผงเหมือนกัน?",
       "sub": "โซลาร์เซลล์ vs ทำน้ำร้อน",
       "narration": "แผงบนหลังคาสองบ้านนี้ <short pause> หน้าตาคล้ายกัน <short pause> แต่ทำงานคนละแบบ",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-pv-vs-water-heater/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> โซลาร์เซลล์ เปลี่ยนแสงเป็นไฟฟ้า",
       "pose": "pointUp",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "แผงทำน้ำร้อนผลิตไฟได้ด้วย"
+      "sub": "แผงทำน้ำร้อนผลิตไฟได้ด้วย",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-pv-vs-water-heater/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "myth",
       "myth": "แผงทำน้ำร้อนผลิตไฟได้ด้วย",
       "fact": "แผงทำน้ำร้อนใช้ความร้อนอุ่นน้ำ ไม่ผลิตไฟ",
       "narration": "ส่วนแผงทำน้ำร้อน <short pause> ใช้ความร้อนจากแดด ต้มน้ำโดยตรง ไม่ผลิตไฟเลย",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-pv-vs-water-heater/bg-s3-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "calc",
@@ -37,7 +52,12 @@
         "ทำน้ำร้อน: ได้พลังงานต่อพื้นที่มากกว่า"
       ],
       "narration": "เทียบพื้นที่เท่ากัน <short pause> แผงทำน้ำร้อน เก็บพลังงานแดด ได้มากกว่า",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-pv-vs-water-heater/bg-s4-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "calc",
@@ -45,7 +65,12 @@
         "โซลาร์เซลล์: ได้ไฟ ใช้ได้ทุกอย่าง"
       ],
       "narration": "แต่ได้แค่น้ำร้อน <short pause> โซลาร์เซลล์ ได้ไฟ ใช้ได้ทุกเครื่อง",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-pv-vs-water-heater/bg-s5-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "media",
@@ -55,7 +80,18 @@
       "artText": "น้ำร้อน vs ไฟฟ้า",
       "caption": "เลือกตามการใช้",
       "narration": "บ้านที่ใช้น้ำร้อนเยอะ เช่น ครอบครัวใหญ่",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2672839",
+      "photoQuery": "solar water heater",
+      "photoLabel": "แผงทำน้ำร้อน",
+      "bg": {
+        "src": "clips/solar-pv-vs-water-heater/bg-s6-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "photo": {
+        "src": "clips/solar-pv-vs-water-heater/ph-s6-331316.jpg",
+        "credit": "Vijayanarasimha / Pixabay https://pixabay.com/photos/solar-water-heater-solar-water-331316/"
+      }
     },
     {
       "type": "media",
@@ -65,20 +101,41 @@
       "artText": "น้ำร้อน vs ไฟฟ้า",
       "caption": "เลือกตามการใช้",
       "narration": "หรือร้านอาหาร <short pause> แผงทำน้ำร้อน อาจคุ้มกว่า",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2672839",
+      "photoQuery": "solar water heater",
+      "photoLabel": "แผงทำน้ำร้อน",
+      "bg": {
+        "src": "clips/solar-pv-vs-water-heater/bg-s7-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      },
+      "photo": {
+        "src": "clips/solar-pv-vs-water-heater/ph-s7-331314.jpg",
+        "credit": "Vijayanarasimha / Pixabay https://pixabay.com/photos/solar-water-heater-shimoga-india-331314/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ใช้น้ำร้อนเยอะมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ใช้น้ำร้อนเยอะมั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-pv-vs-water-heater/bg-s8-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: ชาร์จรถไฟฟ้าด้วยโซลาร์ ได้กี่กิโล?",
-      "narration": "ตอนหน้า เรื่อง ชาร์จรถไฟฟ้า ด้วยโซลาร์ ได้กี่กิโล <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: ชาร์จรถไฟฟ้าที่บ้าน เดือนละเท่าไหร่?",
+      "narration": "ตอนหน้า เรื่อง ชาร์จรถไฟฟ้าที่บ้าน <short pause> เดือนละเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-pv-vs-water-heater/bg-s9-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

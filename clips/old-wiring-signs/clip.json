@@ -15,7 +15,12 @@
       "big": "บ้าน 20 ปี",
       "sub": "สายไฟต้องเปลี่ยนไหม",
       "narration": "บ้านอายุ 20 ปี <short pause> สายไฟเดิมตั้งแต่สร้าง <short pause> ต้องเปลี่ยนมั้ย <short pause> ดู 4 สัญญาณนี้",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s1-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "ไฟกระพริบ/หรี่ ตอนเปิดเครื่องใหญ่"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> หนึ่ง ไฟกระพริบ หรือหรี่ ตอนเปิดเครื่องใหญ่",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s2-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "list",
@@ -33,7 +43,12 @@
         "เบรกเกอร์ตัดบ่อย"
       ],
       "narration": "สอง เบรกเกอร์ตัดบ่อย",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s3-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "list",
@@ -43,7 +58,12 @@
         "เปลือกสายแข็ง กรอบ แตก"
       ],
       "narration": "สาม เต้ารับ หรือสวิตช์ อุ่นๆ หรือมีรอยไหม้ <short pause> สี่ สายที่มองเห็น เปลือกแข็ง กรอบ หรือแตก",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:102270",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s4-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      }
     },
     {
       "type": "media",
@@ -53,7 +73,18 @@
       "artText": "สายเดิม",
       "caption": "ใช้ไฟมากขึ้น แต่สายเท่าเดิม",
       "narration": "และบ้านเก่าหลายหลัง ใช้ไฟน้อยตอนสร้าง",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:102270",
+      "photoQuery": "old electrical wiring",
+      "photoLabel": "สายไฟเก่า",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s5-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "photo": {
+        "src": "clips/old-wiring-signs/ph-s5-1646435.jpg",
+        "credit": "Tama66 / Pixabay https://pixabay.com/photos/electrics-backup-box-lost-places-1646435/"
+      }
     },
     {
       "type": "media",
@@ -63,34 +94,65 @@
       "artText": "สายเดิม",
       "caption": "ใช้ไฟมากขึ้น แต่สายเท่าเดิม",
       "narration": "แต่ตอนนี้มีแอร์หลายตัว เครื่องทำน้ำอุ่น <short pause> สายเดิม อาจเล็กเกินไป",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:1843125",
+      "photoQuery": "old electrical wiring",
+      "photoLabel": "สายไฟเก่า",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s6-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      },
+      "photo": {
+        "src": "clips/old-wiring-signs/ph-s6-1845107.jpg",
+        "credit": "Pexels / Pixabay https://pixabay.com/photos/broken-dirty-electrical-wires-1845107/"
+      }
     },
     {
       "narration": "เจอข้อใดข้อหนึ่ง <short pause> ให้ช่างไฟ หรือวิศวกร ตรวจทั้งระบบ",
       "pose": "proud",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ยังใช้ได้ ไม่ต้องตรวจ"
+      "sub": "ยังใช้ได้ ไม่ต้องตรวจ",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s7-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      }
     },
     {
       "type": "myth",
       "myth": "ยังใช้ได้ ไม่ต้องตรวจ",
       "fact": "เจอสัญญาณ ให้ช่างตรวจทั้งระบบ",
       "narration": "เปลี่ยนเฉพาะจุด หรือทั้งหลัง <short pause> ให้เขาประเมิน",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s8-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ อายุกี่ปีแล้ว <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณอายุกี่ปีแล้ว?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s9-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: คัตเอาต์กับฟิวส์ ยังใช้ได้ไหม?",
       "narration": "ตอนหน้า เรื่อง คัตเอาต์กับฟิวส์ ยังใช้ได้มั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:4715347",
+      "bg": {
+        "src": "clips/old-wiring-signs/bg-s10-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      }
     }
   ],
   "factChecks": [

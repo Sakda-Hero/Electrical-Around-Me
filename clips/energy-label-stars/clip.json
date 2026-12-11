@@ -8,7 +8,7 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "ตัวเลขบนฉลาก บอกค่าไฟทั้งปีได้",
-  "next": "ตู้เย็นตั้งชิดผนัง กินไฟเพิ่มไหม?",
+  "next": "พัดลม DC ประหยัดไฟจริงไหม?",
   "scenes": [
     {
       "type": "hook",
@@ -347,8 +347,8 @@
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: ตู้เย็นตั้งชิดผนัง กินไฟเพิ่มไหม?",
-      "narration": "ตอนหน้า เรื่อง ตู้เย็นตั้งชิดผนัง <short pause> กินไฟเพิ่มมั้ย <short pause> ฝากติดตามด้วยนะครับ",
+      "question": "ตอนหน้า: พัดลม DC ประหยัดไฟจริงไหม?",
+      "narration": "ตอนหน้า เรื่อง พัดลม ดีซี <short pause> ประหยัดไฟจริงมั้ย <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
       "bgQuery": "id:10505991",
       "bg": {
@@ -356,7 +356,6 @@
         "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
       },
       "duration": 6.35,
-      "audio": "clips/energy-label-stars/audio/s10-1796985964168.fix.mp3",
       "cues": [
         {
           "text": "ตอนหน้า เรื่อง",

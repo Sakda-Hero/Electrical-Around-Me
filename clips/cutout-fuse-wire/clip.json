@@ -15,21 +15,36 @@
       "big": "ลวดทองแดงแทนฟิวส์",
       "sub": "คัตเอาต์บ้านเก่า",
       "narration": "ฟิวส์ขาดบ่อย <short pause> เลยใช้ลวดทองแดง พันแทน <short pause> ไฟไม่ตัดอีกเลย <short pause> นั่นคือปัญหา",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/cutout-fuse-wire/bg-s1-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ฟิวส์ ถูกออกแบบให้ขาด",
       "pose": "think",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ลวดทองแดงแทนฟิวส์ ใช้ได้ดีกว่า"
+      "sub": "ลวดทองแดงแทนฟิวส์ ใช้ได้ดีกว่า",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/cutout-fuse-wire/bg-s2-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "myth",
       "myth": "ลวดทองแดงแทนฟิวส์ ใช้ได้ดีกว่า",
       "fact": "ไม่มีอะไรตัดไฟ สายอาจร้อนจนไฟไหม้",
       "narration": "เพื่อตัดไฟ ก่อนสายไฟจะร้อนจนไหม้ <short pause> ลวดทองแดง ไม่ขาดง่าย ก็เลย ไม่มีอะไรตัดไฟ",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2652780",
+      "bg": {
+        "src": "clips/cutout-fuse-wire/bg-s3-2652780.jpg",
+        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+      }
     },
     {
       "type": "media",
@@ -39,7 +54,18 @@
       "artText": "คัตเอาต์",
       "caption": "เปลี่ยนเป็นตู้ไฟ + เบรกเกอร์",
       "narration": "ถ้าบ้านคุณยังใช้ คัตเอาต์ แบบนี้",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:102270",
+      "photoQuery": "fuse",
+      "photoLabel": "ฟิวส์",
+      "bg": {
+        "src": "clips/cutout-fuse-wire/bg-s4-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "photo": {
+        "src": "clips/cutout-fuse-wire/ph-s4-2087389.jpg",
+        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/backup-protection-nh-fuse-2087389/"
+      }
     },
     {
       "type": "media",
@@ -49,7 +75,18 @@
       "artText": "คัตเอาต์",
       "caption": "เปลี่ยนเป็นตู้ไฟ + เบรกเกอร์",
       "narration": "ถึงเวลาเปลี่ยนเป็น ตู้ไฟ ที่มีเบรกเกอร์ <short pause> และ เครื่องตัดไฟรั่ว",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:102270",
+      "photoQuery": "fuse",
+      "photoLabel": "ฟิวส์",
+      "bg": {
+        "src": "clips/cutout-fuse-wire/bg-s5-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "photo": {
+        "src": "clips/cutout-fuse-wire/ph-s5-1080584.jpg",
+        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080584/"
+      }
     },
     {
       "type": "list",
@@ -58,7 +95,12 @@
         "ใช้ฟิวส์ขนาดเดิมเท่านั้น"
       ],
       "narration": "ระหว่างรอเปลี่ยน <short pause> ฟิวส์ขาด ใช้ฟิวส์ขนาดเดิมเท่านั้น",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:102270",
+      "bg": {
+        "src": "clips/cutout-fuse-wire/bg-s6-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      }
     },
     {
       "type": "list",
@@ -67,20 +109,35 @@
         "ขาดบ่อย ให้ช่างหาสาเหตุ"
       ],
       "narration": "ขาดบ่อย แปลว่ามีปัญหา <short pause> ให้ช่างไฟหาสาเหตุ",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/cutout-fuse-wire/bg-s7-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ หรือบ้านพ่อแม่ ยังมีคัตเอาต์มั้ย <short pause> แชร์คลิปนี้ให้เขาดูด้วยนะครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ยังมีคัตเอาต์ไหม?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/cutout-fuse-wire/bg-s8-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: สายไฟแรงสูง ว่าวติด ต้องทำยังไง?",
       "narration": "ตอนหน้า เรื่อง ว่าวติดสายไฟแรงสูง ต้องทำยังไง <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:1843125",
+      "bg": {
+        "src": "clips/cutout-fuse-wire/bg-s9-1843125.jpg",
+        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+      }
     }
   ],
   "factChecks": [

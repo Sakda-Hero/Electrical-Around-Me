@@ -8,14 +8,19 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "ย้ายเครื่องใช้ไฟ 3 อย่าง มาใช้ตอนเที่ยง",
-  "next": "แต่ละเดือน โซลาร์ผลิตไฟเท่ากันไหม?",
+  "next": "อยากเพิ่มแผงทีหลัง ทำได้ไหม?",
   "scenes": [
     {
       "type": "hook",
       "big": "ใช้ไฟตอนไหนคุ้ม?",
       "sub": "บ้านติดโซลาร์",
       "narration": "ติดโซลาร์แล้ว <short pause> ใช้ไฟตอนไหน คุ้มที่สุด",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "10:00–14:00",
       "caption": "ช่วงผลิตไฟสูงสุด",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ดูกราฟการผลิต ในแอป",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:5392384",
+      "photoQuery": "id:413688",
+      "photoLabel": "เครื่องซักผ้า",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-best-time/ph-s2-413688.jpg",
+        "credit": "RyanMcGuire / Pixabay https://pixabay.com/photos/laundry-washing-machines-413688/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +51,18 @@
       "artText": "10:00–14:00",
       "caption": "ช่วงผลิตไฟสูงสุด",
       "narration": "เป็นรูประฆัง <short pause> สูงสุดช่วง 10 โมง ถึงบ่าย 2",
-      "pose": "chart"
+      "pose": "chart",
+      "bgQuery": "id:5392384",
+      "photoQuery": "id:413688",
+      "photoLabel": "เครื่องซักผ้า",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s3-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-best-time/ph-s3-413688.jpg",
+        "credit": "RyanMcGuire / Pixabay https://pixabay.com/photos/laundry-washing-machines-413688/"
+      }
     },
     {
       "type": "calc",
@@ -43,7 +70,12 @@
         "ใช้เอง ≈ 4.6 บาท/หน่วย"
       ],
       "narration": "ทำไมต้องย้ายมาใช้ช่วงนี้ <short pause> ไฟที่ใช้เอง แทนไฟที่ต้องซื้อ ราว 4.6 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s4-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "calc",
@@ -51,7 +83,12 @@
         "ขายคืน 2.20 บาท/หน่วย"
       ],
       "narration": "ไฟที่เหลือส่งออก ขายได้ 2.20 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s5-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "list",
@@ -61,7 +98,12 @@
         "เตารีด"
       ],
       "narration": "ย้ายมาใช้ตอนกลางวัน ได้ง่ายๆ <short pause> เครื่องซักผ้า",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s6-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -70,7 +112,12 @@
         "ปั๊มน้ำ / ชาร์จรถไฟฟ้า"
       ],
       "narration": "เตารีด <short pause> ปั๊มน้ำ และชาร์จรถไฟฟ้า",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s7-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "list",
@@ -79,7 +126,12 @@
         "ทยอยเปิดทีละเครื่อง"
       ],
       "narration": "แต่อย่าเปิดพร้อมกันหมด <short pause> ถ้าเกินกำลังผลิต",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s8-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "list",
@@ -88,20 +140,35 @@
         "ไม่เกินกำลังผลิตตอนนั้น"
       ],
       "narration": "ส่วนที่เกิน ก็ต้องซื้อจากการไฟฟ้าอยู่ดี",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s9-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ซักผ้าตอนไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ซักผ้าตอนไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s10-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: แต่ละเดือน โซลาร์ผลิตไฟเท่ากันไหม?",
-      "narration": "ตอนหน้า เรื่อง แต่ละเดือน โซลาร์ผลิตไฟเท่ากันมั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: อยากเพิ่มแผงทีหลัง ทำได้ไหม?",
+      "narration": "ตอนหน้า เรื่อง ติดโซลาร์ไปแล้ว <short pause> อยากเพิ่มแผงทีหลัง ทำได้มั้ย <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-best-time/bg-s11-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

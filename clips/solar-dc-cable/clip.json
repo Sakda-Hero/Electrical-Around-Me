@@ -8,28 +8,43 @@
   "host": "changfai",
   "safetyNote": true,
   "teaser": "แดดเมืองไทย ทำร้ายสายไฟบ้านใน 2-3 ปี",
-  "next": "นกทำรังใต้แผง แก้ยังไง?",
+  "next": "ข้อต่อสายโซลาร์ ต้นเหตุไฟไหม้",
   "scenes": [
     {
       "type": "hook",
       "big": "สายบ้าน แทนสายโซลาร์?",
       "sub": "สายไฟฝั่งแผง",
       "narration": "สายไฟจากแผงโซลาร์ <short pause> ใช้สายไฟบ้าน ที่ถูกกว่า ได้มั้ย",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-dc-cable/bg-s1-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> สายไฟบ้าน ทำมาใช้ในร่ม หรือในท่อ",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "สายไฟบ้านใช้แทนสายโซลาร์ได้"
+      "sub": "สายไฟบ้านใช้แทนสายโซลาร์ได้",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-dc-cable/bg-s2-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "myth",
       "myth": "สายไฟบ้านใช้แทนสายโซลาร์ได้",
       "fact": "สายบ้านโดนแดดทุกวัน ฉนวนกรอบ แตก",
       "narration": "โดนแดดตรงๆ ทุกวัน <short pause> ฉนวนจะกรอบ และแตก",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-dc-cable/bg-s3-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "media",
@@ -39,7 +54,18 @@
       "artText": "PV 4–6 mm²",
       "caption": "ดูตัวพิมพ์บนสาย",
       "narration": "สายโซลาร์ ทำมาเฉพาะ <short pause> ทนแดด ทนร้อน <short pause> บนสายจะพิมพ์ว่า พีวี หรือ โซลาร์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7857576",
+      "photoQuery": "id:3936982",
+      "photoLabel": "สายไฟโซลาร์",
+      "bg": {
+        "src": "clips/solar-dc-cable/bg-s4-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-dc-cable/ph-s4-3936982.jpg",
+        "credit": "8510670 / Pixabay https://pixabay.com/photos/technician-solar-panel-renewable-3936982/"
+      }
     },
     {
       "type": "media",
@@ -49,7 +75,18 @@
       "artText": "PV 4–6 mm²",
       "caption": "ดูตัวพิมพ์บนสาย",
       "narration": "ขนาดที่เห็นบ่อย 4 หรือ 6 ตารางมิลลิเมตร",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7857576",
+      "photoQuery": "id:3482687",
+      "photoLabel": "ข้อต่อสาย",
+      "bg": {
+        "src": "clips/solar-dc-cable/bg-s5-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-dc-cable/ph-s5-3482687.jpg",
+        "credit": "thaianeoliveira / Pixabay https://pixabay.com/photos/junction-box-mounting-product-solar-3482687/"
+      }
     },
     {
       "type": "list",
@@ -60,20 +97,35 @@
         "ประกายไฟ"
       ],
       "narration": "ฉนวนแตก <short pause> ไฟรั่วลงโครงหลังคา <short pause> หรือเกิดประกายไฟ <short pause> ของถูกตอนติด อาจแพงทีหลัง",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-dc-cable/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "hook",
       "narration": "สายบนหลังคาบ้านคุณ เขียนว่าอะไร <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "สายบนหลังคาบ้านคุณ พิมพ์ว่าอะไร?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-dc-cable/bg-s7-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: นกทำรังใต้แผง แก้ยังไง?",
-      "narration": "ตอนหน้า เรื่อง นกทำรังใต้แผง แก้ยังไง <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: ข้อต่อสายโซลาร์ ต้นเหตุไฟไหม้",
+      "narration": "ตอนหน้า เรื่อง ข้อต่อสายโซลาร์ <short pause> ต้นเหตุไฟไหม้ ที่คนมองข้าม <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-dc-cable/bg-s8-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

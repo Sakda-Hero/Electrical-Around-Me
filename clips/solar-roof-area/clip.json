@@ -8,14 +8,19 @@
   "host": "changfai",
   "safetyNote": false,
   "teaser": "หลังคาบ้านคุณ ติดได้สูงสุดกี่กิโลวัตต์",
-  "next": "หลังคาแบบไหน ติดโซลาร์ได้?",
+  "next": "ติดโซลาร์แล้วหลังคารั่ว ป้องกันยังไง?",
   "scenes": [
     {
       "type": "hook",
       "big": "หลังคาติดได้กี่ kW?",
       "sub": "คิดจากพื้นที่",
       "narration": "หลังคาบ้านคุณ <short pause> ติดโซลาร์ได้ กี่กิโลวัตต์ <short pause> คิดเองได้ใน 30 วินาที",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-roof-area/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "calc",
@@ -23,7 +28,12 @@
         "1 แผง ≈ 600 W ≈ 2.6 ตร.ม."
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> แผงบ้านรุ่นใหม่ ราว 600 วัตต์ ต่อแผง",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5392384",
+      "bg": {
+        "src": "clips/solar-roof-area/bg-s2-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      }
     },
     {
       "type": "calc",
@@ -31,7 +41,12 @@
         "1 kW ≈ 1.7 แผง ≈ 4.5 ตร.ม."
       ],
       "narration": "ขนาดราว 2.6 ตารางเมตร <short pause> 1 กิโลวัตต์ ใช้แผงราว 2 แผง",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-roof-area/bg-s3-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "calc",
@@ -39,7 +54,12 @@
         "5 kW ≈ 9 แผง ≈ 23 ตร.ม."
       ],
       "narration": "ระบบ 5 กิโลวัตต์ <short pause> ใช้แผงราว 9 แผง",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/solar-roof-area/bg-s4-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "calc",
@@ -47,7 +67,12 @@
         "+ ทางเดิน/ขอบ ≈ 25–30 ตร.ม."
       ],
       "narration": "เผื่อทางเดินช่าง และขอบหลังคา <short pause> ต้องมีที่ราว 25 ถึง 30 ตารางเมตร",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:21669",
+      "bg": {
+        "src": "clips/solar-roof-area/bg-s5-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      }
     },
     {
       "type": "media",
@@ -57,20 +82,41 @@
       "artText": "5 kW ≈ 25–30 ตร.ม.",
       "caption": "เฉพาะฝั่งที่ได้แดด",
       "narration": "ใช้แค่หลังคาฝั่งที่ได้แดด <short pause> ไม่มีเงาบัง <short pause> และอย่าลืม น้ำหนักแผง กับโครงหลังคา",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:7857576",
+      "photoQuery": "solar roof",
+      "photoLabel": "หลังคาโซลาร์",
+      "bg": {
+        "src": "clips/solar-roof-area/bg-s6-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      },
+      "photo": {
+        "src": "clips/solar-roof-area/ph-s6-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      }
     },
     {
       "type": "hook",
       "narration": "หลังคาบ้านคุณ ฝั่งที่ได้แดด กว้างแค่ไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "หลังคาบ้านคุณ ฝั่งที่ได้แดด กว้างแค่ไหน?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7857576",
+      "bg": {
+        "src": "clips/solar-roof-area/bg-s7-7857576.jpg",
+        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+      }
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: หลังคาแบบไหน ติดโซลาร์ได้?",
-      "narration": "ตอนหน้า เรื่อง หลังคาแบบไหน ติดโซลาร์ได้ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "question": "ตอนหน้า: ติดโซลาร์แล้วหลังคารั่ว ป้องกันยังไง?",
+      "narration": "ตอนหน้า เรื่อง ติดโซลาร์แล้วหลังคารั่ว <short pause> ป้องกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
+      "pose": "wave",
+      "bgQuery": "id:6816102",
+      "bg": {
+        "src": "clips/solar-roof-area/bg-s8-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      }
     }
   ],
   "factChecks": [

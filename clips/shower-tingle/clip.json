@@ -15,7 +15,12 @@
       "big": "ซ่าๆ ที่มือ!",
       "sub": "ไฟดูดเบาๆ จากเครื่องทำน้ำอุ่น",
       "narration": "อาบน้ำอยู่ จับฝักบัว <short pause> รู้สึกซ่าๆ ที่มือ <short pause> นี่ไม่ใช่เรื่องเล็ก",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/shower-tingle/bg-s1-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "ออกจากจุดนั้น"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ข้อแรก ทำทันที <short pause> ออกจากจุดนั้น",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/shower-tingle/bg-s2-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "list",
@@ -33,14 +43,24 @@
         "ตัวแห้งแล้ว ปิดเบรกเกอร์เครื่อง"
       ],
       "narration": "แล้วปิดเบรกเกอร์ ของเครื่องทำน้ำอุ่น <short pause> ตอนตัวแห้งแล้ว",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/shower-tingle/bg-s3-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "myth",
       "myth": "ซ่านิดเดียว ไม่เป็นไร",
       "fact": "มีไฟรั่ว และระบบป้องกันไม่ทำงาน",
       "narration": "อาการซ่า แปลว่ามีไฟรั่ว <short pause> และไม่มีอะไรพาไฟลงดิน <short pause> หรือ เครื่องตัดไฟรั่ว ไม่ทำงาน",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:6900977",
+      "bg": {
+        "src": "clips/shower-tingle/bg-s4-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      }
     },
     {
       "type": "media",
@@ -50,7 +70,18 @@
       "artText": "ห้ามใช้!",
       "caption": "ห้ามใช้จนกว่าช่างตรวจ",
       "narration": "ห้ามใช้ต่อ จนกว่าช่างไฟ จะตรวจ <short pause> สายดิน <short pause> เครื่องตัดไฟรั่ว <short pause> และตัวเครื่อง",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:6900977",
+      "photoQuery": "id:1502736",
+      "photoLabel": "เครื่องทำน้ำอุ่น",
+      "bg": {
+        "src": "clips/shower-tingle/bg-s5-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      },
+      "photo": {
+        "src": "clips/shower-tingle/ph-s5-1502736.jpg",
+        "credit": "955169 / Pixabay https://pixabay.com/photos/shower-shower-head-water-waterdrop-1502736/"
+      }
     },
     {
       "type": "list",
@@ -59,7 +90,12 @@
         "กดปุ่ม T เดือนละครั้ง"
       ],
       "narration": "ป้องกันไว้ก่อน <short pause> กดปุ่ม T ที่ตัวกันดูดของเครื่อง เดือนละครั้ง",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/shower-tingle/bg-s6-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "type": "list",
@@ -68,20 +104,35 @@
         "ไม่ตัด → ให้ช่างเปลี่ยน"
       ],
       "narration": "ถ้ากดแล้วไม่ตัด ให้ช่างเปลี่ยน",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/shower-tingle/bg-s7-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "type": "hook",
       "narration": "แชร์ให้คนที่บ้านจำไว้นะครับ <long pause>",
       "pose": "curious",
       "big": "แชร์ให้คนที่บ้านจำ",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/shower-tingle/bg-s8-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ตอบคอมเมนต์: คำถามไฟฟ้าจากคุณ",
       "narration": "ตอนหน้า เรื่อง ไฟแลบตอบคำถาม จากคอมเมนต์ของคุณ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:6900982",
+      "bg": {
+        "src": "clips/shower-tingle/bg-s9-6900982.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900982/"
+      }
     }
   ],
   "factChecks": [

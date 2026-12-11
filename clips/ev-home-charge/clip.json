@@ -13,7 +13,12 @@
       "big": "EV vs น้ำมัน",
       "sub": "ขับเดือนละ 1,500 กม.",
       "narration": "สมมติขับ เดือนละ 1,500 กิโลเมตร <short pause> รถไฟฟ้าชาร์จบ้าน กับรถน้ำมัน <short pause> ต่างกันเท่าไหร่",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s1-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "calc",
@@ -22,7 +27,12 @@
         "1,500 กม. ≈ 225 หน่วย"
       ],
       "narration": "มาลองคิดไปพร้อมกันนะครับ <short pause> รถไฟฟ้า วิ่งร้อยกิโล ใช้ราว 15 หน่วย",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s2-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "calc",
@@ -30,7 +40,12 @@
         "+ สูญเสียตอนชาร์จ ~10% ≈ 248 หน่วย"
       ],
       "narration": "1,500 กิโล บวกที่เสียตอนชาร์จ <short pause> ราว 248 หน่วย",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s3-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "media",
@@ -40,7 +55,18 @@
       "narration": "ตัวเลขจริงของรถคุณ <short pause> ดูได้ในแอปรถ หรือแอปเครื่องชาร์จ",
       "pose": "chart",
       "art": "meter",
-      "artText": "248 kWh"
+      "artText": "248 kWh",
+      "bgQuery": "id:7405403",
+      "photoQuery": "electric car charging",
+      "photoLabel": "ชาร์จรถไฟฟ้า",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s4-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      },
+      "photo": {
+        "src": "clips/ev-home-charge/ph-s4-5212924.jpg",
+        "credit": "AKrebs60 / Pixabay https://pixabay.com/photos/charging-station-e-mobility-5212924/"
+      }
     },
     {
       "type": "calc",
@@ -49,7 +75,12 @@
         "248 × 3 ≈ 744 บาท"
       ],
       "narration": "ถ้าใช้ มิเตอร์ TOU แล้วชาร์จหลัง 4 ทุ่ม <short pause> หน่วยละราว 3 บาท <short pause> เดือนละประมาณ 744 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s5-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "calc",
@@ -58,7 +89,12 @@
         "100 × 38 บาท ≈ 3,800 บาท"
       ],
       "narration": "รถน้ำมัน วิ่งลิตรละ 15 กิโล <short pause> ต้องเติม 100 ลิตร <short pause> ลิตรละราว 38 บาท <short pause> ก็ 3,800 บาท",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:7405403",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s6-7405403.jpg",
+        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+      }
     },
     {
       "type": "counter",
@@ -67,34 +103,59 @@
       "suffix": "/เดือน",
       "label": "ส่วนต่างโดยประมาณ",
       "narration": "ต่างกันราว 3,000 บาทต่อเดือน",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s7-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "narration": "ค่าใช้จ่ายที่คนลืม <short pause> คือ ค่าเปลี่ยนมิเตอร์ กับค่าติดตั้งเครื่องชาร์จ",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ซื้อเครื่องชาร์จมา เสียบได้เลย"
+      "sub": "ซื้อเครื่องชาร์จมา เสียบได้เลย",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s8-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "myth",
       "myth": "ซื้อเครื่องชาร์จมา เสียบได้เลย",
       "fact": "ต้องเช็คมิเตอร์ สายเมน และให้ช่างติดตั้ง",
       "narration": "และให้ช่าง เช็คสายเมนบ้านก่อน",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s9-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "hook",
       "narration": "ชาร์จที่บ้าน หรือข้างนอก <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "ชาร์จที่บ้าน หรือชาร์จข้างนอก?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s10-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ทำไมค่าไฟหน้าร้อนพุ่งแรงกว่าที่ใช้?",
       "narration": "ตอนหน้า เรื่อง ทำไมค่าไฟหน้าร้อน พุ่งแรงกว่าที่ใช้ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:2672839",
+      "bg": {
+        "src": "clips/ev-home-charge/bg-s11-2672839.jpg",
+        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+      }
     }
   ],
   "factChecks": [

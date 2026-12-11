@@ -15,7 +15,12 @@
       "big": "ฟ้าคะนอง!",
       "sub": "ต้องถอดปลั๊กไหม",
       "narration": "ฟ้าร้องครืนๆ <short pause> ต้องถอดปลั๊กทีวีมั้ย <short pause> แล้วอะไร ห้ามทำ",
-      "pose": "worried"
+      "pose": "worried",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s1-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "type": "list",
@@ -24,7 +29,12 @@
         "ถอดปลั๊กทีวี / คอม / เราเตอร์"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ถอดได้ ดีกว่า <short pause> ทีวี คอมพิวเตอร์ เราเตอร์",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s2-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "type": "list",
@@ -33,21 +43,36 @@
         "ถอดสายเสาอากาศ / สายแลน"
       ],
       "narration": "ถอดทั้งปลั๊กไฟ และสายเสาอากาศ หรือสายแลน ถ้าทำได้",
-      "pose": "pointUp"
+      "pose": "pointUp",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s3-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "narration": "แต่ถ้าฟ้าผ่าแรงแล้ว <short pause> ไม่ต้องรีบวิ่งไปถอด",
       "pose": "warn",
       "type": "hook",
       "big": "จริงมั้ย?",
-      "sub": "ฟ้าผ่าแรง รีบวิ่งไปถอดปลั๊ก"
+      "sub": "ฟ้าผ่าแรง รีบวิ่งไปถอดปลั๊ก",
+      "bgQuery": "id:455124",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s4-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      }
     },
     {
       "type": "myth",
       "myth": "ฟ้าผ่าแรง รีบวิ่งไปถอดปลั๊ก",
       "fact": "พายุแรงแล้ว อยู่ห่างปลั๊กจนพายุผ่าน",
       "narration": "อยู่ห่างจากปลั๊ก และเครื่องใช้ไฟฟ้า จนกว่าพายุจะผ่าน",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -56,7 +81,12 @@
         "อาบน้ำ / ล้างจาน"
       ],
       "narration": "ข้อสาม ที่คนชอบทำ <short pause> อาบน้ำ หรือคุยโทรศัพท์บ้านแบบมีสาย ตอนฟ้าผ่า",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -65,7 +95,12 @@
         "โทรศัพท์บ้านแบบมีสาย"
       ],
       "narration": "เลี่ยงไว้ก่อนครับ",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s7-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "media",
@@ -75,7 +110,18 @@
       "artText": "หลบในอาคาร",
       "caption": "อย่าหลบใต้ต้นไม้",
       "narration": "ถ้าอยู่นอกบ้าน <short pause> อย่าหลบใต้ต้นไม้ใหญ่",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:5680429",
+      "photoQuery": "lightning",
+      "photoLabel": "ฟ้าผ่า",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s8-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      },
+      "photo": {
+        "src": "clips/lightning-storm/ph-s8-1625550.jpg",
+        "credit": "RonBerg / Pixabay https://pixabay.com/photos/lightning-lightning-bolt-night-1625550/"
+      }
     },
     {
       "type": "media",
@@ -85,20 +131,41 @@
       "artText": "หลบในอาคาร",
       "caption": "อย่าหลบใต้ต้นไม้",
       "narration": "หรือใกล้เสาไฟ <short pause> เข้าอาคาร หรือรถยนต์ ที่ปิดมิดชิด",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:10505991",
+      "photoQuery": "lightning",
+      "photoLabel": "ฟ้าผ่า",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s9-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      },
+      "photo": {
+        "src": "clips/lightning-storm/ph-s9-953118.jpg",
+        "credit": "ronomore / Pixabay https://pixabay.com/photos/thunder-thunderstorm-purple-storm-953118/"
+      }
     },
     {
       "type": "hook",
       "narration": "แชร์ให้คนที่บ้านดู ก่อนหน้าฝนนะครับ <long pause>",
       "pose": "curious",
       "big": "แชร์ให้คนที่บ้านดูก่อนหน้าฝน",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s10-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เด็กเล็กกับเต้ารับ ป้องกันยังไง?",
       "narration": "ตอนหน้า เรื่อง เด็กเล็กกับเต้ารับ ป้องกันยังไง <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/lightning-storm/bg-s11-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

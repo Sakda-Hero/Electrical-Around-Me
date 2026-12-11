@@ -15,7 +15,12 @@
       "big": "TOU คุ้มไหม?",
       "sub": "มิเตอร์คิดตามช่วงเวลา",
       "narration": "มิเตอร์ทีโอยู <short pause> ไฟกลางคืน ถูกกว่า <short pause> แต่กลางวัน แพงกว่ามาก <short pause> คุ้มมั้ย",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:5229752",
+      "bg": {
+        "src": "clips/tou-meter-worth/bg-s1-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      }
     },
     {
       "type": "calc",
@@ -24,7 +29,18 @@
         "+ เสาร์-อาทิตย์/วันหยุดทั้งวัน"
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ช่วงออฟพีค 4 ทุ่ม ถึง 9 โมงเช้า",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5229752",
+      "photoQuery": "electric meter",
+      "photoLabel": "มิเตอร์",
+      "bg": {
+        "src": "clips/tou-meter-worth/bg-s2-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      },
+      "photo": {
+        "src": "clips/tou-meter-worth/ph-s2-5229750.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229750/"
+      }
     },
     {
       "type": "calc",
@@ -32,7 +48,12 @@
         "≈ 3 บาท/หน่วย"
       ],
       "narration": "รวมเสาร์อาทิตย์ และวันหยุด <short pause> ราว 3 บาทต่อหน่วย",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5229752",
+      "bg": {
+        "src": "clips/tou-meter-worth/bg-s3-5229752.jpg",
+        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+      }
     },
     {
       "type": "calc",
@@ -41,7 +62,12 @@
         "≈ 6.4 บาท/หน่วย"
       ],
       "narration": "แต่ช่วงออนพีค วันธรรมดา 9 โมง ถึง 4 ทุ่ม <short pause> ราว 6.4 บาทต่อหน่วย <short pause> แพงกว่าเท่าตัว",
-      "pose": "think"
+      "pose": "think",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/tou-meter-worth/bg-s4-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "counter",
@@ -49,7 +75,12 @@
       "suffix": "%",
       "label": "ใช้ไฟช่วงถูก อย่างน้อย",
       "narration": "คิดคร่าวๆ <short pause> ต้องใช้ไฟช่วงออฟพีค <short pause> เกินราวครึ่งนึง ถึงเริ่มคุ้ม",
-      "pose": "shock"
+      "pose": "shock",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/tou-meter-worth/bg-s5-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "list",
@@ -59,7 +90,12 @@
         "กลางวันไม่อยู่บ้าน"
       ],
       "narration": "เหมาะกับบ้าน ชาร์จรถไฟฟ้าตอนกลางคืน <short pause> หรือกลางวันไม่อยู่บ้าน",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:2103627",
+      "bg": {
+        "src": "clips/tou-meter-worth/bg-s6-2103627.jpg",
+        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+      }
     },
     {
       "type": "list",
@@ -68,20 +104,35 @@
         "อยู่บ้านทั้งวัน → ไม่คุ้ม"
       ],
       "narration": "ถ้าอยู่บ้านเปิดแอร์ทั้งวัน อาจแพงขึ้น",
-      "pose": "warn"
+      "pose": "warn",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/tou-meter-worth/bg-s7-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ใช้ไฟตอนไหนมากสุด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ใช้ไฟตอนไหนมากสุด?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/tou-meter-worth/bg-s8-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: ไฟแลบตอบคำถามจากคอมเมนต์",
       "narration": "ตอนหน้า เรื่อง ไฟแลบตอบคำถาม จากคอมเมนต์ของคุณ <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:279374",
+      "bg": {
+        "src": "clips/tou-meter-worth/bg-s9-279374.jpg",
+        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+      }
     }
   ],
   "factChecks": [

@@ -15,7 +15,12 @@
       "big": "ฟอกอากาศ 24 ชม.?",
       "sub": "ค่าไฟจริงของเครื่องฟอกอากาศ",
       "narration": "ช่วงฝุ่น พีเอ็ม 2.5 <short pause> เปิดเครื่องฟอกอากาศ ทั้งวันทั้งคืน <short pause> เดือนนึงกี่บาท",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/air-purifier-cost/bg-s1-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,12 @@
       "artText": "10–40 W",
       "caption": "ฟอกอากาศ 10–40 วัตต์",
       "narration": "ไฟแลบมาแล้วครับ <short pause> เครื่องฟอกอากาศ ห้องนอน",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/air-purifier-cost/bg-s2-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "media",
@@ -35,7 +45,12 @@
       "artText": "10–40 W",
       "caption": "ฟอกอากาศ 10–40 วัตต์",
       "narration": "ระดับลมกลาง ราว 40 วัตต์ <short pause> โหมดนอน เหลือราว 10 วัตต์",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:6778193",
+      "bg": {
+        "src": "clips/air-purifier-cost/bg-s3-6778193.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
+      }
     },
     {
       "type": "calc",
@@ -43,7 +58,12 @@
         "0.04 kW × 24 = 0.96 หน่วย/วัน"
       ],
       "narration": "40 วัตต์ ทั้งวัน <short pause> ได้ 0.96 หน่วยต่อวัน",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/air-purifier-cost/bg-s4-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "calc",
@@ -52,7 +72,12 @@
         "โหมดนอน 10 W ≈ 30 บาท"
       ],
       "narration": "เดือนนึง ราว 29 หน่วย <short pause> ราว 119 บาท <short pause> โหมดนอน แค่ราว 30 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/air-purifier-cost/bg-s5-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -61,7 +86,12 @@
         "ปิดประตูหน้าต่าง"
       ],
       "narration": "ปิดประตูหน้าต่าง <short pause> เปิดแรงช่วงแรก แล้วค่อยลด",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:5680429",
+      "bg": {
+        "src": "clips/air-purifier-cost/bg-s6-5680429.jpg",
+        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+      }
     },
     {
       "type": "list",
@@ -71,20 +101,35 @@
         "เปลี่ยนไส้กรองตามกำหนด"
       ],
       "narration": "และไส้กรองตัน <short pause> กรองได้น้อยลง ต้องเปลี่ยนตามกำหนด",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/air-purifier-cost/bg-s7-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ เปิดเครื่องฟอกอากาศ ทั้งวันมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ เปิดเครื่องฟอกอากาศมั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/air-purifier-cost/bg-s8-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: พัดลม DC คุ้มกว่าพัดลมธรรมดาไหม?",
       "narration": "ตอนหน้า เรื่อง พัดลมดีซี คุ้มกว่าพัดลมธรรมดามั้ย <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:10505991",
+      "bg": {
+        "src": "clips/air-purifier-cost/bg-s9-10505991.jpg",
+        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+      }
     }
   ],
   "factChecks": [

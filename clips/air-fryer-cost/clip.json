@@ -15,7 +15,12 @@
       "big": "หม้อทอด กี่บาท?",
       "sub": "ค่าไฟจริงของหม้อทอดไร้น้ำมัน",
       "narration": "หม้อทอดไร้น้ำมัน <short pause> ใช้ทุกวัน <short pause> ค่าไฟเดือนละกี่บาท",
-      "pose": "curious"
+      "pose": "curious",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/air-fryer-cost/bg-s1-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "media",
@@ -25,7 +30,18 @@
       "artText": "1,500 W",
       "caption": "หม้อทอด 1,500 วัตต์",
       "narration": "ไฟแลบมาแล้วครับ <short pause> ป้ายใต้เครื่อง บอกว่า 1,500 วัตต์ <short pause> เท่าเตารีด บวกอีกครึ่ง",
-      "pose": "point"
+      "pose": "point",
+      "bgQuery": "id:9288111",
+      "photoQuery": "air fryer",
+      "photoLabel": "หม้อทอดไร้น้ำมัน",
+      "bg": {
+        "src": "clips/air-fryer-cost/bg-s2-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      },
+      "photo": {
+        "src": "clips/air-fryer-cost/ph-s2-10491699.jpg",
+        "credit": "vaxey44972 / Pixabay https://pixabay.com/photos/air-fryer-kitchen-appliance-10491699/"
+      }
     },
     {
       "type": "calc",
@@ -35,7 +51,12 @@
         "15 × 4.13 ≈ 62 บาท"
       ],
       "narration": "สมมติ ใช้วันละ 20 นาที <short pause> ได้ 0.5 หน่วยต่อวัน <short pause> เดือนนึง 15 หน่วย <short pause> ราว 62 บาท",
-      "pose": "idea"
+      "pose": "idea",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/air-fryer-cost/bg-s3-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "list",
@@ -44,7 +65,12 @@
         "อาหารชิ้นเล็ก ใช้หม้อทอด"
       ],
       "narration": "ทำของชิ้นเล็ก <short pause> หม้อทอดใช้ไฟน้อยกว่าเตาอบใบใหญ่",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:9288111",
+      "bg": {
+        "src": "clips/air-fryer-cost/bg-s4-9288111.jpg",
+        "credit": "lilitile / Pixabay https://pixabay.com/photos/kitchen-interior-design-modern-home-9288111/"
+      }
     },
     {
       "type": "list",
@@ -54,20 +80,35 @@
         "ทำหลายอย่างต่อกัน"
       ],
       "narration": "เพราะพื้นที่ที่ต้องทำให้ร้อน เล็กกว่า <short pause> และทำหลายเมนู ต่อกันทีเดียว",
-      "pose": "proud"
+      "pose": "proud",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/air-fryer-cost/bg-s5-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "hook",
       "narration": "บ้านคุณ ใช้หม้อทอดทุกวันมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
       "big": "บ้านคุณ ใช้หม้อทอดทุกวันมั้ย?",
-      "sub": "บอกไฟแลบในคอมเมนต์"
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/air-fryer-cost/bg-s6-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     },
     {
       "type": "end",
       "question": "ตอนหน้า: เตาแม่เหล็กไฟฟ้า vs เตาแก๊ส อันไหนถูก?",
       "narration": "ตอนหน้า เรื่อง เตาแม่เหล็กไฟฟ้า กับเตาแก๊ส อันไหนถูก <short pause> ฝากติดตามด้วยนะครับ",
-      "pose": "wave"
+      "pose": "wave",
+      "bgQuery": "id:7697238",
+      "bg": {
+        "src": "clips/air-fryer-cost/bg-s7-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      }
     }
   ],
   "factChecks": [
