@@ -280,10 +280,10 @@
       "label": "ส่วนต่างค่าไฟ (ตัวอย่าง)",
       "narration": "ราว 320 บาทต่อเดือน <short pause> แอร์ใช้กันเป็นสิบปี <short pause> ส่วนต่างนี้ ไม่ใช่น้อยๆ",
       "pose": "shock",
-      "bgQuery": "fp:3718215",
+      "bgQuery": "id:1156121",
       "bg": {
-        "src": "clips/inverter-vs-fixed-ac/bg-s7-fp3718215.jpg",
-        "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_3718215.htm"
+        "src": "clips/inverter-vs-fixed-ac/bg-s7-px1156121.jpg",
+        "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
       "audio": "clips/inverter-vs-fixed-ac/audio/s7-1796959005000.mp3",
       "cues": [

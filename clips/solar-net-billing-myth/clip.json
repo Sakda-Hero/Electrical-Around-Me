@@ -210,10 +210,10 @@
       "caption": "ซื้อกับขายแยกกันในบิล",
       "narration": "ในบิลจริง จะเห็นสองส่วน <short pause> หน่วยที่ซื้อ ตามปกติ <short pause> กับรายได้จากไฟที่ขาย แยกออกมา",
       "pose": "point",
-      "bgQuery": "fp:1123419",
+      "bgQuery": "id:2724241",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s6-fp1123419.jpg",
-        "credit": "Image by mrsiraphol on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_1123419.htm"
+        "src": "clips/solar-net-billing-myth/bg-s6-px2724241.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/"
       },
       "audio": "clips/solar-net-billing-myth/audio/s6-1796971623300.mp3",
       "cues": [

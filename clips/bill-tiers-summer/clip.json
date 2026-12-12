@@ -53,10 +53,10 @@
       "pose": "point",
       "art": "bill",
       "artText": "฿ 1,800",
-      "bgQuery": "fp:1123419",
+      "bgQuery": "id:2696219",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s2-fp1123419.jpg",
-        "credit": "Image by mrsiraphol on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_1123419.htm"
+        "src": "clips/bill-tiers-summer/bg-s2-px2696219.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/"
       },
       "audio": "clips/bill-tiers-summer/audio/s2-1796958925578.mp3",
       "cues": [
@@ -225,10 +225,10 @@
       "label": "ใช้ 450 หน่วย",
       "narration": "ราว 1,800 บาท <short pause> เพิ่มมา 700 <short pause> เพราะหน่วยที่เพิ่ม เป็นหน่วยที่แพงที่สุด",
       "pose": "shock",
-      "bgQuery": "fp:3718215",
+      "bgQuery": "id:1015125",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s6-fp3718215.jpg",
-        "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_3718215.htm"
+        "src": "clips/bill-tiers-summer/bg-s6-px1015125.jpg",
+        "credit": "stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/"
       },
       "audio": "clips/bill-tiers-summer/audio/s6-1796958928940.fix.mp3",
       "cues": [

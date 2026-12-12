@@ -59,3 +59,13 @@ systems), so clips can use real production graphs, bills and equipment photos. V
   background photo that matches its situation (scene fields bgQuery / photoQuery, see scripts/scene-photos.ts).
 - Search the owner's connected sources first: Magnific/Freepik stock (free, non-premium assets that allow commercial
   use), then Pixabay. Every photo is credited in CREDITS.md. No brand logos readable on the photo.
+
+## Clip standard v1 (owner's rule, 12 Dec 2026: every clip in one format)
+- Order: hook (with teaser) → content scenes → ask scene (`hook` with the comment question, sub "บอกไฟแลบในคอมเมนต์")
+  → `end` scene whose narration starts "ตอนหน้า เรื่อง …" and ends "ฝากติดตามด้วยนะครับ" (shows the next-episode card).
+- Host: ช่างไฟแลบ (look `changfai`), blue cap in every pose. Voice: one engine and voice for the whole library
+  (Azure placeholder until Botnoi Alan is topped up), passing scripts/voicecheck.ts.
+- A real photo behind every scene (`bgQuery`), Freepik free first, then Pixabay. No banknotes with the royal portrait.
+- Numbers: electricity at 4.13 baht/unit (Jan–Apr 2570) everywhere; charts carry unit and source.
+- Length 35–60 s. Every series numbered EP 1, 2, 3… without gaps; every clip has series, episode, teaser, next.
+- Output: 1080×1920 30 fps, H.264 CRF 23, AAC 48 kHz, −14 LUFS integrated, −1 dBTP (scripts/render.mjs).

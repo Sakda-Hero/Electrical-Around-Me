@@ -2,22 +2,6 @@
 
 Scene photos come from Freepik (free, non-premium photos; free Freepik content may be used commercially and on social media with attribution, given below as "Image by <author> on Freepik") and from Pixabay under the Pixabay Content License (free for commercial use, attribution not required; credited here anyway).
 
-## bill-tiers-summer
-- scene 1 bg: joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/
-- scene 2 bg: Image by mrsiraphol on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_1123419.htm
-- scene 3 bg: True3DNow / Pixabay https://pixabay.com/photos/solar-calculator-pi-math-office-2505345/
-- scene 4 bg: Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm
-- scene 4 photo: Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm
-- scene 5 bg: Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm
-- scene 5 photo: Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm
-- scene 6 bg: Image by lifeforstock on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_3718215.htm
-- scene 7 bg: Image by zinkevych on Freepik https://www.freepik.com/free-photo/dark-haired-woman-running-room-air-conditioner_20879847.htm
-- scene 7 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
-- scene 8 bg: Image by zinkevych on Freepik https://www.freepik.com/free-photo/dark-haired-woman-running-room-air-conditioner_20879847.htm
-- scene 8 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
-- scene 9 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
-- scene 10 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
-
 ## extension-cord
 - scene 1 bg: MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/
 - scene 1 photo: Engin_Akyurt / Pixabay https://pixabay.com/photos/electric-kettle-tea-boiling-water-6966011/
@@ -63,20 +47,6 @@ Scene photos come from Freepik (free, non-premium photos; free Freepik content m
 - scene 9 photo: WebTechExperts / Pixabay https://pixabay.com/photos/air-conditioner-man-sofa-7267527/
 - scene 10 bg: Image by jcomp on Freepik https://www.freepik.com/free-photo/woman-wore-white-shirt-hand-placed-table-fan-looked-out_8352388.htm
 - scene 11 bg: Image by jcomp on Freepik https://www.freepik.com/free-photo/woman-wore-white-shirt-hand-placed-table-fan-looked-out_8352388.htm
-
-## inverter-vs-fixed-ac
-- scene 1 bg: Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm
-- scene 2 bg: Image by zinkevych on Freepik https://www.freepik.com/free-photo/dark-haired-woman-running-room-air-conditioner_20879847.htm
-- scene 2 photo: Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm
-- scene 3 bg: Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118733.htm
-- scene 3 photo: Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118737.htm
-- scene 4 bg: Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118733.htm
-- scene 4 photo: Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118737.htm
-- scene 5 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
-- scene 6 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
-- scene 7 bg: Image by lifeforstock on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_3718215.htm
-- scene 8 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
-- scene 9 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
 
 ## rcd-test-button
 - scene 1 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-switchboard-with-circuit-breakers-close-up_20378899.htm
@@ -132,20 +102,6 @@ Scene photos come from Freepik (free, non-premium photos; free Freepik content m
 - scene 7 photo: Akela999 / Pixabay https://pixabay.com/photos/data-center-engine-room-2476790/
 - scene 8 bg: Image by magnific on Freepik https://www.freepik.com/free-photo/side-view-hand-lighting-candle_28476177.htm
 - scene 9 bg: Image by magnific on Freepik https://www.freepik.com/free-photo/side-view-hand-lighting-candle_28476177.htm
-
-## solar-net-billing-myth
-- scene 1 bg: Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520477.htm
-- scene 2 bg: Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520477.htm
-- scene 3 bg: Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm
-- scene 3 photo: Image by wirestock on Freepik https://www.freepik.com/free-photo/aerial-view-private-house-with-solar-panels-roof_10292215.htm
-- scene 4 bg: Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm
-- scene 4 photo: Image by wirestock on Freepik https://www.freepik.com/free-photo/aerial-view-private-house-with-solar-panels-roof_10292215.htm
-- scene 5 bg: Image by magnific on Freepik https://www.freepik.com/free-photo/concrete-wall-with-meters-pipes_6405015.htm
-- scene 5 photo: geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/
-- scene 6 bg: Image by mrsiraphol on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_1123419.htm
-- scene 7 bg: Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm
-- scene 8 bg: Image by jcomp on Freepik https://www.freepik.com/free-photo/relax-house-thai-style_5554321.htm
-- scene 9 bg: Image by jcomp on Freepik https://www.freepik.com/free-photo/relax-house-thai-style_5554321.htm
 
 ## solar-payback-5kw
 - scene 1 bg: Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm
@@ -1968,3 +1924,59 @@ Scene photos come from Freepik (free, non-premium photos; free Freepik content m
 - scene 10 photo: Image by magnific on Freepik https://www.freepik.com/free-photo/top-view-socket-with-charger_8726647.htm
 - scene 11 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
 - scene 12 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
+
+## bill-tiers-summer
+- scene 1 bg: joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/
+- scene 2 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 3 bg: True3DNow / Pixabay https://pixabay.com/photos/solar-calculator-pi-math-office-2505345/
+- scene 4 bg: Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm
+- scene 4 photo: Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm
+- scene 5 bg: Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm
+- scene 5 photo: Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm
+- scene 6 bg: stevepb / Pixabay https://pixabay.com/photos/coins-calculator-budget-1015125/
+- scene 7 bg: Image by zinkevych on Freepik https://www.freepik.com/free-photo/dark-haired-woman-running-room-air-conditioner_20879847.htm
+- scene 7 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
+- scene 8 bg: Image by zinkevych on Freepik https://www.freepik.com/free-photo/dark-haired-woman-running-room-air-conditioner_20879847.htm
+- scene 8 photo: AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/
+- scene 9 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
+- scene 10 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
+
+## inverter-vs-fixed-ac
+- scene 1 bg: Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm
+- scene 2 bg: Image by zinkevych on Freepik https://www.freepik.com/free-photo/dark-haired-woman-running-room-air-conditioner_20879847.htm
+- scene 2 photo: Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm
+- scene 3 bg: Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118733.htm
+- scene 3 photo: Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118737.htm
+- scene 4 bg: Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118733.htm
+- scene 4 photo: Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118737.htm
+- scene 5 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 6 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 7 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 8 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
+- scene 9 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
+
+## solar-net-billing-myth
+- scene 1 bg: Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520477.htm
+- scene 2 bg: Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520477.htm
+- scene 3 bg: Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm
+- scene 3 photo: Image by wirestock on Freepik https://www.freepik.com/free-photo/aerial-view-private-house-with-solar-panels-roof_10292215.htm
+- scene 4 bg: Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm
+- scene 4 photo: Image by wirestock on Freepik https://www.freepik.com/free-photo/aerial-view-private-house-with-solar-panels-roof_10292215.htm
+- scene 5 bg: Image by magnific on Freepik https://www.freepik.com/free-photo/concrete-wall-with-meters-pipes_6405015.htm
+- scene 5 photo: geralt / Pixabay https://pixabay.com/photos/electricity-meter-electricity-pay-96863/
+- scene 6 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/
+- scene 7 bg: Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm
+- scene 8 bg: Image by jcomp on Freepik https://www.freepik.com/free-photo/relax-house-thai-style_5554321.htm
+- scene 9 bg: Image by jcomp on Freepik https://www.freepik.com/free-photo/relax-house-thai-style_5554321.htm
+
+## ac-cost-cartoon
+- scene 1 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 2 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
+- scene 3 bg: Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm
+- scene 4 bg: Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm
+- scene 5 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 6 bg: Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/
+- scene 7 bg: nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/
+- scene 8 bg: Image by jcomp on Freepik https://www.freepik.com/free-photo/woman-wore-white-shirt-hand-placed-table-fan-looked-out_8352388.htm
+- scene 9 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
+- scene 10 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm

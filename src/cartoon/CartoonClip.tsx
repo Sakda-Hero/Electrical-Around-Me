@@ -442,7 +442,9 @@ const End: React.FC<{s: Extract<Scene, {type: 'end'}>; dur: number}> = ({s, dur}
   const {fps} = useVideoConfig();
   const {next} = React.useContext(ClipCtx);
   const p = pop(f, fps, 0, 9);
-  const nAt = dur * 0.45;
+  // standard ending: the comment question has its own scene just before, so an end scene that announces the next
+  // episode shows the next-episode card from its first frame; older clips ask here first, then switch halfway
+  const nAt = next && /^\s*ตอนหน้า/.test(s.narration) ? 0 : dur * 0.45;
   const np = pop(f, fps, nAt, 11);
   if (next && f >= nAt) {
     // second half of the end screen: tease the next episode so the viewer follows to see it
