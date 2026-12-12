@@ -131,7 +131,6 @@ for (const [i, s] of clip.scenes.entries()) {
     const name = `${kind}-s${i + 1}-${h.id}.jpg`;
     const img = await fetch(h.url);
     if (!img.ok) throw new Error(`download ${h.url}: ${img.status}`);
-    for (const old of fs.readdirSync(dir).filter((f) => f.startsWith(`${kind}-s${i + 1}-`))) fs.unlinkSync(path.join(dir, old));
     fs.writeFileSync(path.join(dir, name), Buffer.from(await img.arrayBuffer()));
     s[field] = {src: `clips/${id}/${name}`, credit: h.credit};
     credits.push(`- scene ${i + 1} ${field}: ${s[field].credit}`);
@@ -139,6 +138,10 @@ for (const [i, s] of clip.scenes.entries()) {
   }
 }
 fs.writeFileSync(file, JSON.stringify(clip, null, 2) + '\n');
+// drop photo files no scene uses any more (a split scene can still point at its neighbour's bg-s<n> file,
+// so files are only removed once nothing references them)
+const inUse = new Set(clip.scenes.flatMap((s: {bg?: {src: string}; photo?: {src: string}}) => [s.bg?.src, s.photo?.src]).filter(Boolean).map((src: string) => path.basename(src)));
+for (const f of fs.readdirSync(dir).filter((f) => /^(bg|ph)-s\d+-.*\.jpg$/.test(f) && !inUse.has(f))) fs.unlinkSync(path.join(dir, f));
 
 // CREDITS.md keeps one section per clip, replaced on every run
 const cf = path.join(root, 'CREDITS.md');

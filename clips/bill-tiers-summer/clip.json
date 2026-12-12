@@ -29,10 +29,10 @@
       "pose": "point",
       "art": "bill",
       "artText": "฿ 1,800",
-      "bgQuery": "thai baht",
+      "bgQuery": "fp:1123419",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s2-279374.jpg",
-        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+        "src": "clips/bill-tiers-summer/bg-s2-fp1123419.jpg",
+        "credit": "Image by mrsiraphol on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_1123419.htm"
       }
     },
     {
@@ -57,16 +57,16 @@
       ],
       "narration": "สมมติ เดือนปกติ ใช้ 300 หน่วย <short pause> จ่ายราว 1,100 บาท",
       "pose": "think",
-      "bgQuery": "id:5680429",
-      "photoQuery": "split air conditioner",
+      "bgQuery": "fp:4011406",
+      "photoQuery": "fp:18830526",
       "photoLabel": "แอร์ทำงานหนัก",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s4-5680429.jpg",
-        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+        "src": "clips/bill-tiers-summer/bg-s4-fp4011406.jpg",
+        "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm"
       },
       "photo": {
-        "src": "clips/bill-tiers-summer/ph-s4-6605973.jpg",
-        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+        "src": "clips/bill-tiers-summer/ph-s4-fp18830526.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm"
       }
     },
     {
@@ -76,16 +76,16 @@
       ],
       "narration": "เดือนเมษา ใช้ 450 หน่วย <short pause> ทายสิครับ จ่ายเท่าไหร่",
       "pose": "think",
-      "bgQuery": "id:5680429",
-      "photoQuery": "split air conditioner",
+      "bgQuery": "fp:4011406",
+      "photoQuery": "fp:18830526",
       "photoLabel": "แอร์ทำงานหนัก",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s4-5680429.jpg",
-        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+        "src": "clips/bill-tiers-summer/bg-s5-fp4011406.jpg",
+        "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm"
       },
       "photo": {
-        "src": "clips/bill-tiers-summer/ph-s4-6605973.jpg",
-        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+        "src": "clips/bill-tiers-summer/ph-s5-fp18830526.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm"
       }
     },
     {
@@ -95,10 +95,10 @@
       "label": "ใช้ 450 หน่วย",
       "narration": "ราว 1,800 บาท <short pause> เพิ่มมา 700 <short pause> เพราะหน่วยที่เพิ่ม เป็นหน่วยที่แพงที่สุด",
       "pose": "shock",
-      "bgQuery": "thai baht coins",
+      "bgQuery": "fp:3718215",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s5-2103627.jpg",
-        "credit": "3724014 / Pixabay https://pixabay.com/photos/money-record-object-2103627/"
+        "src": "clips/bill-tiers-summer/bg-s6-fp3718215.jpg",
+        "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_3718215.htm"
       }
     },
     {
@@ -110,12 +110,12 @@
       ],
       "narration": "หน้าร้อนนี้ ลองทำ 3 อย่าง <short pause> ตั้งแอร์ 26 องศา คู่กับพัดลม",
       "pose": "proud",
-      "bgQuery": "air conditioner",
+      "bgQuery": "fp:20879847",
       "photoQuery": "air conditioner cleaning",
       "photoLabel": "ล้างแอร์",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s6-5680429.jpg",
-        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+        "src": "clips/bill-tiers-summer/bg-s7-fp20879847.jpg",
+        "credit": "Image by zinkevych on Freepik https://www.freepik.com/free-photo/dark-haired-woman-running-room-air-conditioner_20879847.htm"
       },
       "photo": {
         "src": "clips/bill-tiers-summer/ph-s6-6605973.jpg",
@@ -130,12 +130,12 @@
       ],
       "narration": "ปิดม่าน กันแดดตอนบ่าย <short pause> และล้างแอร์ ก่อนเข้าหน้าร้อน",
       "pose": "proud",
-      "bgQuery": "air conditioner",
+      "bgQuery": "fp:20879847",
       "photoQuery": "air conditioner cleaning",
       "photoLabel": "ล้างแอร์",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s6-5680429.jpg",
-        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+        "src": "clips/bill-tiers-summer/bg-s8-fp20879847.jpg",
+        "credit": "Image by zinkevych on Freepik https://www.freepik.com/free-photo/dark-haired-woman-running-room-air-conditioner_20879847.htm"
       },
       "photo": {
         "src": "clips/bill-tiers-summer/ph-s6-6605973.jpg",
@@ -146,10 +146,10 @@
       "type": "hook",
       "narration": "เดือนไหน ค่าไฟบ้านคุณแพงสุด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
-      "bgQuery": "living room interior",
+      "bgQuery": "fp:10896270",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s7-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/bill-tiers-summer/bg-s9-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
       },
       "big": "เดือนไหนค่าไฟบ้านคุณแพงสุด?",
       "sub": "บอกไฟแลบในคอมเมนต์"
@@ -159,10 +159,10 @@
       "question": "ตอนหน้า: โซลาร์ 5 kW คืนทุนกี่ปี?",
       "narration": "ตอนหน้า เรื่อง ติดโซลาร์ 5 กิโลวัตต์ คืนทุนกี่ปี <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
-      "bgQuery": "living room interior",
+      "bgQuery": "fp:10896270",
       "bg": {
-        "src": "clips/bill-tiers-summer/bg-s7-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/bill-tiers-summer/bg-s10-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
       }
     }
   ],

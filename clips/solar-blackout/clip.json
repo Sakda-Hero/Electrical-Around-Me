@@ -16,10 +16,10 @@
       "sub": "บ้านติดโซลาร์ on-grid",
       "narration": "กลางวันแดดเปรี้ยง แต่ไฟดับ <short pause> บ้านติดโซลาร์ ทำไมไฟก็ดับด้วย",
       "pose": "confused",
-      "bgQuery": "sunny house",
+      "bgQuery": "fp:5467187",
       "bg": {
-        "src": "clips/solar-blackout/bg-s1-2672839.jpg",
-        "credit": "sork / Pixabay https://pixabay.com/photos/croft-summer-cottage-cottage-2672839/"
+        "src": "clips/solar-blackout/bg-s1-fp5467187.jpg",
+        "credit": "Image by azerbaijan stockers on Freepik https://www.freepik.com/free-photo/modern-style-house-exterior-with-terrace_5467187.htm"
       },
       "audio": "clips/solar-blackout/audio/s1-1796958940059.fix.mp3",
       "cues": [
@@ -49,12 +49,12 @@
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> หลายคนคิดว่า ติดโซลาร์แล้ว ไฟดับไม่กลัว",
       "pose": "think",
-      "bgQuery": "solar panels",
+      "bgQuery": "fp:21520421",
       "photoQuery": "solar inverter",
       "photoLabel": "ระบบออนกริด",
       "bg": {
-        "src": "clips/solar-blackout/bg-s2-21669.jpg",
-        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+        "src": "clips/solar-blackout/bg-s2-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
       },
       "photo": {
         "src": "clips/solar-blackout/ph-s2-1035177.jpg",
@@ -94,12 +94,12 @@
       "fact": "ระบบ on-grid หยุดจ่ายไฟทันทีเมื่อไฟดับ",
       "narration": "แต่ระบบ ออนกริด <short pause> ถูกออกแบบให้ หยุดจ่ายไฟทันที <short pause> เมื่อไฟการไฟฟ้าดับ",
       "pose": "think",
-      "bgQuery": "solar panels",
+      "bgQuery": "fp:21520421",
       "photoQuery": "solar inverter",
       "photoLabel": "ระบบออนกริด",
       "bg": {
-        "src": "clips/solar-blackout/bg-s2-21669.jpg",
-        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+        "src": "clips/solar-blackout/bg-s3-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
       },
       "photo": {
         "src": "clips/solar-blackout/ph-s2-1035177.jpg",
@@ -138,16 +138,16 @@
       "caption": "กันไฟย้อนไปหาช่าง",
       "narration": "เหตุผลคือ ความปลอดภัย <short pause> ตอนไฟดับ ช่างการไฟฟ้า กำลังซ่อมสายอยู่",
       "pose": "warn",
-      "bgQuery": "power lines",
-      "photoQuery": "lineman power line",
+      "bgQuery": "fp:5388998",
+      "photoQuery": "fp:3762416",
       "photoLabel": "ช่างซ่อมสายไฟ",
       "bg": {
-        "src": "clips/solar-blackout/bg-s3-7895181.jpg",
-        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+        "src": "clips/solar-blackout/bg-s4-fp5388998.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/high-voltage-electric-pole-high-voltage-power-pole-blue-sky_5388998.htm"
       },
       "photo": {
-        "src": "clips/solar-blackout/ph-s3-3771316.jpg",
-        "credit": "alcangel144 / Pixabay https://pixabay.com/photos/electrician-employee-job-3771316/"
+        "src": "clips/solar-blackout/ph-s4-fp3762416.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/selective-focus-electricians-are-fixing-power-transmission-line-electricity-pole_3762416.htm"
       },
       "audio": "clips/solar-blackout/audio/s4-1796958943100.fix.mp3",
       "cues": [
@@ -177,16 +177,16 @@
       "caption": "กันไฟย้อนไปหาช่าง",
       "narration": "ถ้าโซลาร์บ้านเรา ยังจ่ายไฟย้อนออกไป <short pause> ช่างอาจถูกไฟดูดได้",
       "pose": "warn",
-      "bgQuery": "power lines",
-      "photoQuery": "lineman power line",
+      "bgQuery": "fp:5388998",
+      "photoQuery": "fp:3762416",
       "photoLabel": "ช่างซ่อมสายไฟ",
       "bg": {
-        "src": "clips/solar-blackout/bg-s3-7895181.jpg",
-        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+        "src": "clips/solar-blackout/bg-s5-fp5388998.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/high-voltage-electric-pole-high-voltage-power-pole-blue-sky_5388998.htm"
       },
       "photo": {
-        "src": "clips/solar-blackout/ph-s3-3771316.jpg",
-        "credit": "alcangel144 / Pixabay https://pixabay.com/photos/electrician-employee-job-3771316/"
+        "src": "clips/solar-blackout/ph-s5-fp3762416.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/selective-focus-electricians-are-fixing-power-transmission-line-electricity-pole_3762416.htm"
       },
       "audio": "clips/solar-blackout/audio/s5-1796958943940.mp3",
       "cues": [
@@ -216,12 +216,12 @@
       ],
       "narration": "อยากมีไฟใช้ตอนไฟดับ <short pause> ต้องเป็นระบบ ไฮบริด ที่มีแบตเตอรี่",
       "pose": "present",
-      "bgQuery": "solar panels roof",
+      "bgQuery": "fp:27254954",
       "photoQuery": "battery storage",
       "photoLabel": "แบตเตอรี่",
       "bg": {
-        "src": "clips/solar-blackout/bg-s4-7857576.jpg",
-        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+        "src": "clips/solar-blackout/bg-s6-fp27254954.jpg",
+        "credit": "Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm"
       },
       "photo": {
         "src": "clips/solar-blackout/ph-s4-2476790.jpg",
@@ -256,12 +256,12 @@
       ],
       "narration": "และต่อวงจรสำรองไฟ แยกไว้ <short pause> ให้ช่างออกแบบ ตั้งแต่ตอนติดตั้ง",
       "pose": "present",
-      "bgQuery": "solar panels roof",
+      "bgQuery": "fp:27254954",
       "photoQuery": "battery storage",
       "photoLabel": "แบตเตอรี่",
       "bg": {
-        "src": "clips/solar-blackout/bg-s4-7857576.jpg",
-        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+        "src": "clips/solar-blackout/bg-s7-fp27254954.jpg",
+        "credit": "Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm"
       },
       "photo": {
         "src": "clips/solar-blackout/ph-s4-2476790.jpg",
@@ -296,10 +296,10 @@
       "type": "hook",
       "narration": "แถวบ้านคุณ ไฟดับบ่อยมั้ย <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
-      "bgQuery": "power outage candle",
+      "bgQuery": "fp:28476177",
       "bg": {
-        "src": "clips/solar-blackout/bg-s5-10321791.jpg",
-        "credit": "Couleur / Pixabay https://pixabay.com/photos/candles-fire-lighting-atmosphere-10321791/"
+        "src": "clips/solar-blackout/bg-s8-fp28476177.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/side-view-hand-lighting-candle_28476177.htm"
       },
       "big": "แถวบ้านคุณ ไฟดับบ่อยไหม?",
       "sub": "บอกไฟแลบในคอมเมนต์",
@@ -328,10 +328,10 @@
       "question": "ตอนหน้า: ขายไฟคืน 2.20 บาท ต้องทำอะไรบ้าง?",
       "narration": "ตอนหน้า เรื่อง ขายไฟคืน 2 บาท 20 สตางค์ <short pause> ต้องทำอะไรบ้าง <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
-      "bgQuery": "power outage candle",
+      "bgQuery": "fp:28476177",
       "bg": {
-        "src": "clips/solar-blackout/bg-s5-10321791.jpg",
-        "credit": "Couleur / Pixabay https://pixabay.com/photos/candles-fire-lighting-atmosphere-10321791/"
+        "src": "clips/solar-blackout/bg-s9-fp28476177.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/side-view-hand-lighting-candle_28476177.htm"
       }
     }
   ],

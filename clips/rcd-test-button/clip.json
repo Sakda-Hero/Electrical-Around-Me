@@ -14,10 +14,10 @@
       "sub": "ปุ่มเล็กๆ ที่ช่วยชีวิตคนในบ้าน",
       "narration": "ปุ่มเล็กๆ ที่เขียนว่า T บนตู้ไฟบ้านคุณ <short pause> เคยกดมั้ยครับ",
       "pose": "pointUp",
-      "bgQuery": "electrical panel",
+      "bgQuery": "fp:20378899",
       "bg": {
-        "src": "clips/rcd-test-button/bg-s1-2652780.jpg",
-        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+        "src": "clips/rcd-test-button/bg-s1-fp20378899.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-switchboard-with-circuit-breakers-close-up_20378899.htm"
       },
       "audio": "clips/rcd-test-button/audio/s1-1796958968042.mp3",
       "cues": [
@@ -48,12 +48,12 @@
       "pose": "point",
       "art": "breaker",
       "artText": "30mA",
-      "bgQuery": "fuse box",
+      "bgQuery": "fp:33379015",
       "photoQuery": "residual current device",
       "photoLabel": "เครื่องตัดไฟรั่ว",
       "bg": {
-        "src": "clips/rcd-test-button/bg-s2-102270.jpg",
-        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+        "src": "clips/rcd-test-button/bg-s2-fp33379015.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-distributor-with-automatic-switches-electrical-background_33379015.htm"
       },
       "photo": {
         "src": "clips/rcd-test-button/ph-s2-1167327.jpg",
@@ -93,12 +93,12 @@
       "pose": "point",
       "art": "breaker",
       "artText": "30mA",
-      "bgQuery": "fuse box",
+      "bgQuery": "fp:33379015",
       "photoQuery": "residual current device",
       "photoLabel": "เครื่องตัดไฟรั่ว",
       "bg": {
-        "src": "clips/rcd-test-button/bg-s2-102270.jpg",
-        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+        "src": "clips/rcd-test-button/bg-s3-fp33379015.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-distributor-with-automatic-switches-electrical-background_33379015.htm"
       },
       "photo": {
         "src": "clips/rcd-test-button/ph-s2-1167327.jpg",
@@ -198,16 +198,16 @@
       "pose": "present",
       "art": "breaker",
       "artText": "TEST",
-      "bgQuery": "fuse box",
-      "photoQuery": "circuit breaker switch",
+      "bgQuery": "fp:31621916",
+      "photoQuery": "fp:4157510",
       "photoLabel": "กดปุ่ม T",
       "bg": {
-        "src": "clips/rcd-test-button/bg-s4-1843125.jpg",
-        "credit": "HeikoAL / Pixabay https://pixabay.com/photos/power-box-old-distribution-1843125/"
+        "src": "clips/rcd-test-button/bg-s6-fp31621916.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/close-up-circuit-breakers-wire-control-panel_31621916.htm"
       },
       "photo": {
-        "src": "clips/rcd-test-button/ph-s4-1096398.jpg",
-        "credit": "Turmfalke / Pixabay https://pixabay.com/photos/backup-fuses-outsider-switched-off-1096398/"
+        "src": "clips/rcd-test-button/ph-s6-fp4157510.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/man-switching-off-electric-fuse-electrical-box-wall_4157510.htm"
       },
       "audio": "clips/rcd-test-button/audio/s6-1796958972535.mp3",
       "cues": [
@@ -240,16 +240,16 @@
       "fact": "กดแล้วไม่ตัด = เสีย ต้องเปลี่ยน",
       "narration": "ถ้ากดแล้วไม่ตัด <short pause> แปลว่ามันเสีย ไม่ได้ปกป้องเราแล้ว <short pause> ให้ช่างไฟมาเปลี่ยนนะ",
       "pose": "warn",
-      "bgQuery": "electrician",
-      "photoQuery": "electrician",
+      "bgQuery": "fp:19586963",
+      "photoQuery": "fp:32846477",
       "photoLabel": "ช่างไฟ",
       "bg": {
-        "src": "clips/rcd-test-button/bg-s5-1080570.jpg",
-        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electrician-electric-electricity-1080570/"
+        "src": "clips/rcd-test-button/bg-s7-fp19586963.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_19586963.htm"
       },
       "photo": {
-        "src": "clips/rcd-test-button/ph-s5-1080554.jpg",
-        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electrician-repair-electricity-1080554/"
+        "src": "clips/rcd-test-button/ph-s7-fp32846477.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/man-electrical-technician-working-switchboard-with-fuses_32846477.htm"
       },
       "audio": "clips/rcd-test-button/audio/s7-1796958973536.fix.mp3",
       "cues": [
@@ -284,10 +284,10 @@
       ],
       "narration": "จำง่ายๆ <short pause> กดเทส เดือนละครั้ง",
       "pose": "proud",
-      "bgQuery": "home interior",
+      "bgQuery": "fp:19075349",
       "bg": {
-        "src": "clips/rcd-test-button/bg-s6-10441688.jpg",
-        "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
+        "src": "clips/rcd-test-button/bg-s8-fp19075349.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/simple-living-room-interior_19075349.htm"
       },
       "audio": "clips/rcd-test-button/audio/s8-1796958974236.mp3",
       "cues": [
@@ -313,10 +313,10 @@
       ],
       "narration": "บอกคนในบ้านก่อน เพราะไฟจะดับ <short pause> และมือต้องแห้งเสมอ",
       "pose": "proud",
-      "bgQuery": "home interior",
+      "bgQuery": "fp:19075349",
       "bg": {
-        "src": "clips/rcd-test-button/bg-s6-10441688.jpg",
-        "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
+        "src": "clips/rcd-test-button/bg-s9-fp19075349.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/simple-living-room-interior_19075349.htm"
       },
       "audio": "clips/rcd-test-button/audio/s9-1796958975052.fix.mp3",
       "cues": [
@@ -342,10 +342,10 @@
       "type": "hook",
       "narration": "กด T แล้ว บ้านคุณตัดไหม <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
-      "bgQuery": "living room interior",
+      "bgQuery": "fp:10896270",
       "bg": {
-        "src": "clips/rcd-test-button/bg-s7-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/rcd-test-button/bg-s10-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
       },
       "big": "กด T แล้ว บ้านคุณตัดไหม?",
       "sub": "บอกไฟแลบในคอมเมนต์",
@@ -374,10 +374,10 @@
       "question": "ตอนหน้า: สายดิน: ทำไมปลั๊ก 3 ขา สำคัญ",
       "narration": "ตอนหน้า เรื่อง สายดิน <short pause> ทำไมปลั๊กสามขา สำคัญ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
-      "bgQuery": "living room interior",
+      "bgQuery": "fp:10896270",
       "bg": {
-        "src": "clips/rcd-test-button/bg-s7-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/rcd-test-button/bg-s11-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
       }
     }
   ],

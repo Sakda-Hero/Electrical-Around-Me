@@ -14,10 +14,10 @@
       "sub": "โซลาร์รูฟ 5 kW",
       "narration": "ติดโซลาร์บนหลังคา 5 กิโลวัตต์ <short pause> กี่ปี ถึงจะคืนทุน",
       "pose": "think",
-      "bgQuery": "solar panels roof",
+      "bgQuery": "fp:27254954",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s1-7857576.jpg",
-        "credit": "moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/"
+        "src": "clips/solar-payback-5kw/bg-s1-fp27254954.jpg",
+        "credit": "Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm"
       },
       "audio": "clips/solar-payback-5kw/audio/s1-1796959062276.mp3",
       "cues": [
@@ -48,16 +48,16 @@
       "pose": "chart",
       "art": "solar-roof",
       "artText": "18 หน่วย/วัน",
-      "bgQuery": "solar panels house",
-      "photoQuery": "solar panels roof",
+      "bgQuery": "fp:21520421",
+      "photoQuery": "fp:10292215",
       "photoLabel": "โซลาร์บนหลังคา",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s2-5392384.jpg",
-        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+        "src": "clips/solar-payback-5kw/bg-s2-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
       },
       "photo": {
-        "src": "clips/solar-payback-5kw/ph-s2-2939560.jpg",
-        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+        "src": "clips/solar-payback-5kw/ph-s2-fp10292215.jpg",
+        "credit": "Image by wirestock on Freepik https://www.freepik.com/free-photo/aerial-view-private-house-with-solar-panels-roof_10292215.htm"
       },
       "audio": "clips/solar-payback-5kw/audio/s2-1796959063291.fix.mp3",
       "cues": [
@@ -93,16 +93,16 @@
       "pose": "chart",
       "art": "solar-roof",
       "artText": "18 หน่วย/วัน",
-      "bgQuery": "solar panels house",
-      "photoQuery": "solar panels roof",
+      "bgQuery": "fp:21520421",
+      "photoQuery": "fp:10292215",
       "photoLabel": "โซลาร์บนหลังคา",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s2-5392384.jpg",
-        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+        "src": "clips/solar-payback-5kw/bg-s3-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
       },
       "photo": {
-        "src": "clips/solar-payback-5kw/ph-s2-2939560.jpg",
-        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+        "src": "clips/solar-payback-5kw/ph-s3-fp10292215.jpg",
+        "credit": "Image by wirestock on Freepik https://www.freepik.com/free-photo/aerial-view-private-house-with-solar-panels-roof_10292215.htm"
       },
       "audio": "clips/solar-payback-5kw/audio/s3-1796959063948.fix.mp3",
       "cues": [
@@ -126,12 +126,12 @@
       ],
       "narration": "เดือนนึง ราว 540 หน่วย <short pause> ใช้เองกลางวัน 60 เปอร์เซ็นต์",
       "pose": "idea",
-      "bgQuery": "solar panel sun",
+      "bgQuery": "fp:27254974",
       "photoQuery": "solar inverter",
       "photoLabel": "อินเวอร์เตอร์",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s3-21669.jpg",
-        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+        "src": "clips/solar-payback-5kw/bg-s4-fp27254974.jpg",
+        "credit": "Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/solar-panel-generates-green-electricity_27254974.htm"
       },
       "photo": {
         "src": "clips/solar-payback-5kw/ph-s3-1035177.jpg",
@@ -170,12 +170,12 @@
       ],
       "narration": "324 หน่วย ที่ไม่ต้องซื้อ <short pause> เป็นหน่วยขั้นแพง ราว 4.6 บาท <short pause> ประหยัด 1,490 บาท",
       "pose": "idea",
-      "bgQuery": "solar panel sun",
+      "bgQuery": "fp:27254974",
       "photoQuery": "solar inverter",
       "photoLabel": "อินเวอร์เตอร์",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s3-21669.jpg",
-        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+        "src": "clips/solar-payback-5kw/bg-s5-fp27254974.jpg",
+        "credit": "Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/solar-panel-generates-green-electricity_27254974.htm"
       },
       "photo": {
         "src": "clips/solar-payback-5kw/ph-s3-1035177.jpg",
@@ -219,12 +219,12 @@
       ],
       "narration": "อีก 216 หน่วย ขายคืนการไฟฟ้า <short pause> หน่วยละ 2 บาท 20 สตางค์",
       "pose": "pointUp",
-      "bgQuery": "power lines",
+      "bgQuery": "fp:18994240",
       "photoQuery": "electricity meter",
       "photoLabel": "มิเตอร์ไฟ",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s4-7895181.jpg",
-        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+        "src": "clips/solar-payback-5kw/bg-s6-fp18994240.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/high-voltage-power-lines-blue-sky_18994240.htm"
       },
       "photo": {
         "src": "clips/solar-payback-5kw/ph-s4-96863.jpg",
@@ -262,12 +262,12 @@
       ],
       "narration": "ได้อีก 475 บาท <short pause> รวมเดือนละ ราว 1,965 บาท",
       "pose": "pointUp",
-      "bgQuery": "power lines",
+      "bgQuery": "fp:18994240",
       "photoQuery": "electricity meter",
       "photoLabel": "มิเตอร์ไฟ",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s4-7895181.jpg",
-        "credit": "artellliii72 / Pixabay https://pixabay.com/photos/electricity-tension-energy-post-7895181/"
+        "src": "clips/solar-payback-5kw/bg-s7-fp18994240.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/high-voltage-power-lines-blue-sky_18994240.htm"
       },
       "photo": {
         "src": "clips/solar-payback-5kw/ph-s4-96863.jpg",
@@ -300,10 +300,10 @@
       "label": "คืนทุนโดยประมาณ (ระบบ 140,000 บาท)",
       "narration": "ถ้าระบบราคา 140,000 บาท <short pause> คืนทุนราว 6 ปี",
       "pose": "proud",
-      "bgQuery": "solar installation",
+      "bgQuery": "fp:25192276",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s5-6816102.jpg",
-        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+        "src": "clips/solar-payback-5kw/bg-s8-fp25192276.jpg",
+        "credit": "Image by Lifestylememory on Freepik https://www.freepik.com/free-photo/specialist-technician-professional-engineer-with-laptop-tablet-maintenance-checking-installing-solar-roof-panel-factory-rooftop-sunlight-engineers-holding-tablet-check-solar-roof_25192276.htm"
       },
       "audio": "clips/solar-payback-5kw/audio/s8-1796959067987.mp3",
       "cues": [
@@ -413,10 +413,10 @@
       "type": "hook",
       "narration": "ค่าไฟบ้านคุณ เดือนละเท่าไหร่ <short pause> คอมเมนต์มา เดี๋ยวไฟแลบช่วยคิด <long pause>",
       "pose": "curious",
-      "bgQuery": "house exterior",
+      "bgQuery": "fp:5467187",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s7-7405403.jpg",
-        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+        "src": "clips/solar-payback-5kw/bg-s11-fp5467187.jpg",
+        "credit": "Image by azerbaijan stockers on Freepik https://www.freepik.com/free-photo/modern-style-house-exterior-with-terrace_5467187.htm"
       },
       "big": "ค่าไฟบ้านคุณเดือนละเท่าไหร่? เดี๋ยวช่วยคิด",
       "sub": "บอกไฟแลบในคอมเมนต์",
@@ -450,10 +450,10 @@
       "question": "ตอนหน้า: แผงสกปรก ไฟหายไปกี่เปอร์เซ็นต์?",
       "narration": "ตอนหน้า เรื่อง แผงสกปรก ไฟหายไปกี่เปอร์เซ็นต์ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
-      "bgQuery": "house exterior",
+      "bgQuery": "fp:5467187",
       "bg": {
-        "src": "clips/solar-payback-5kw/bg-s7-7405403.jpg",
-        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+        "src": "clips/solar-payback-5kw/bg-s12-fp5467187.jpg",
+        "credit": "Image by azerbaijan stockers on Freepik https://www.freepik.com/free-photo/modern-style-house-exterior-with-terrace_5467187.htm"
       }
     }
   ],
