@@ -2,74 +2,78 @@
   "id": "hot-solar",
   "title": "แดดยิ่งร้อน แผงโซลาร์ยิ่งผลิตไฟเยอะ จริงไหม",
   "style": "2. ความเชื่อผิด vs ความจริง",
+  "template": "cartoon",
   "safetyNote": false,
+  "series": "โซลาร์ไม่โม้",
+  "episode": 30,
+  "teaser": "ท้ายคลิป: 3 วิธีช่วยแผงตอนร้อนจัด",
+  "next": "ฟ้าครึ้ม ฝนตก โซลาร์ผลิตไฟได้แค่ไหน?",
+  "host": "changfai",
   "scenes": [
     {
       "type": "hook",
       "big": "ร้อนจัด = ไฟเยอะ?",
       "sub": "คนติดโซลาร์เข้าใจผิดเยอะมาก",
       "narration": "แดดเปรี้ยงๆ แบบนี้ <short pause> แผงโซลาร์ ต้องผลิตไฟได้ เยอะสุดแน่ๆ <short pause> ใช่มั้ย",
-      "voice": "asker",
       "bgQuery": "solar panels sun",
       "bg": {
         "src": "clips/hot-solar/bg-s1-5392384.jpg",
         "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
       },
-      "audio": "clips/hot-solar/audio/s1-1796978162392.mp3",
+      "audio": "clips/hot-solar/audio/s1-1797045112691.mp3",
       "cues": [
         {
           "text": "แดดเปรี้ยงๆ แบบนี้",
           "start": 0,
-          "end": 1.87
+          "end": 1.68
         },
         {
           "text": "แผงโซลาร์",
-          "start": 1.87,
-          "end": 3
+          "start": 1.68,
+          "end": 2.6
         },
         {
           "text": "ต้องผลิตไฟได้",
-          "start": 3,
-          "end": 4.13
+          "start": 2.6,
+          "end": 3.76
         },
         {
           "text": "เยอะสุดแน่ๆ",
-          "start": 4.13,
-          "end": 5.26
+          "start": 3.76,
+          "end": 4.6
         },
         {
           "text": "ใช่มั้ย",
-          "start": 5.26,
-          "end": 6.5
+          "start": 4.6,
+          "end": 5.54
         }
       ],
-      "duration": 6.85
+      "duration": 5.89
     },
     {
       "type": "myth",
       "myth": "ยิ่งร้อน แผงยิ่งผลิตไฟได้มาก",
       "fact": "แผงร้อนเกินไป ผลิตไฟได้ลดลง",
       "narration": "ใครๆ ก็คิดว่า <short pause> ยิ่งร้อน ยิ่งดี",
-      "voice": "asker",
       "bgQuery": "id:410193",
       "bg": {
         "src": "clips/hot-solar/bg-s2-410193.jpg",
         "credit": "joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/"
       },
-      "audio": "clips/hot-solar/audio/s2-1796978163322.mp3",
+      "audio": "clips/hot-solar/audio/s2-1797045113470.mp3",
       "cues": [
         {
           "text": "ใครๆ ก็คิดว่า",
           "start": 0,
-          "end": 1.76
+          "end": 1.46
         },
         {
           "text": "ยิ่งร้อน ยิ่งดี",
-          "start": 1.76,
-          "end": 3.38
+          "start": 1.46,
+          "end": 2.9
         }
       ],
-      "duration": 3.73
+      "duration": 3.25
     },
     {
       "type": "media",
@@ -91,7 +95,7 @@
         "src": "clips/hot-solar/ph-s3-2939560.jpg",
         "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
       },
-      "audio": "clips/hot-solar/audio/s3-1796978164231.mp3",
+      "audio": "clips/hot-solar/audio/s3-1797045114322.mp3",
       "cues": [
         {
           "text": "แต่ความจริงคือ",
@@ -124,8 +128,7 @@
         "src": "clips/hot-solar/bg-s4-21669.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
       },
-      "duration": 11.8,
-      "audio": "clips/hot-solar/audio/s4-1796978174599.fix.mp3",
+      "audio": "clips/hot-solar/audio/s4-1797045115163.fix.mp3",
       "cues": [
         {
           "text": "ตามสเปกแผงทั่วไป",
@@ -167,48 +170,101 @@
           "start": 10.61,
           "end": 11.45
         }
-      ]
+      ],
+      "duration": 11.8
     },
     {
-      "type": "media",
-      "need": "อัดหน้าจอกราฟผลิตไฟ วันร้อนจัด เทียบวันแดดดีอากาศเย็น (ปิดชื่อลูกค้า)",
-      "real": true,
-      "caption": "กราฟจริงจากระบบที่ดูแล",
-      "narration": "นี่กราฟจริง จากระบบที่ผมดูแล <short pause> วันแดดดี แต่อากาศเย็น <short pause> ยอดพีคสูงกว่า วันที่ร้อนจัดซะอีก",
+      "type": "chart",
+      "kind": "line",
+      "title": "กำลังผลิต ระบบ 5 kW (ตัวอย่าง)",
+      "unit": "kW",
+      "x": [
+        "6:00",
+        "7:00",
+        "8:00",
+        "9:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00"
+      ],
+      "series": [
+        {
+          "name": "แดดดี อากาศเย็น",
+          "values": [
+            0,
+            0.4,
+            1.5,
+            2.7,
+            3.7,
+            4.3,
+            4.6,
+            4.4,
+            3.8,
+            2.8,
+            1.6,
+            0.5,
+            0
+          ]
+        },
+        {
+          "name": "ร้อนจัด",
+          "values": [
+            0,
+            0.4,
+            1.4,
+            2.5,
+            3.3,
+            3.8,
+            4,
+            3.9,
+            3.4,
+            2.5,
+            1.5,
+            0.5,
+            0
+          ],
+          "dashed": true
+        }
+      ],
+      "decimals": 1,
+      "source": "ภาพประกอบหลักการ ไม่ใช่ข้อมูลจริง: แผงร้อนเสียกำลังราว 0.35% ต่อ 1°C",
+      "pose": "point",
       "bgQuery": "solar panels",
+      "narration": "ดูตัวอย่างกราฟ <short pause> วันแดดดี แต่อากาศเย็น <short pause> ยอดพีค สูงกว่าวันที่ร้อนจัด",
       "bg": {
         "src": "clips/hot-solar/bg-s5-21669.jpg",
         "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
       },
-      "audio": "clips/hot-solar/audio/s5-1796978166150.mp3",
+      "audio": "clips/hot-solar/audio/s5-1797045115927.mp3",
       "cues": [
         {
-          "text": "นี่กราฟจริง",
+          "text": "ดูตัวอย่างกราฟ",
           "start": 0,
-          "end": 0.5
-        },
-        {
-          "text": "จากระบบที่ผมดูแล",
-          "start": 0.5,
-          "end": 2.34
+          "end": 1.21
         },
         {
           "text": "วันแดดดี แต่อากาศเย็น",
-          "start": 2.34,
-          "end": 4.38
+          "start": 1.21,
+          "end": 3.25
         },
         {
-          "text": "ยอดพีคสูงกว่า",
-          "start": 4.38,
-          "end": 5.39
+          "text": "ยอดพีค",
+          "start": 3.25,
+          "end": 3.75
         },
         {
-          "text": "วันที่ร้อนจัดซะอีก",
-          "start": 5.39,
-          "end": 6.86
+          "text": "สูงกว่าวันที่ร้อนจัด",
+          "start": 3.75,
+          "end": 5.38
         }
       ],
-      "duration": 7.21
+      "duration": 5.73
     },
     {
       "type": "list",
@@ -230,7 +286,7 @@
         "src": "clips/hot-solar/ph-s6-2138992.jpg",
         "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
       },
-      "audio": "clips/hot-solar/audio/s6-1796978167318.mp3",
+      "audio": "clips/hot-solar/audio/s6-1797045116753.mp3",
       "cues": [
         {
           "text": "ช่วยได้ไง",
@@ -271,34 +327,70 @@
       "duration": 7.89
     },
     {
-      "type": "end",
-      "question": "เดือนไหนบ้านคุณผลิตไฟได้มากสุด?",
-      "narration": "บ้านไหนติดโซลาร์ <short pause> เดือนไหนผลิตได้มากสุด <short pause> มาแชร์กันหน่อยนะครับ",
-      "voice": "asker",
+      "type": "hook",
+      "big": "เดือนไหน ผลิตมากสุด?",
+      "sub": "บอกไฟแลบในคอมเมนต์",
+      "pose": "wave",
       "bgQuery": "house exterior",
+      "narration": "บ้านไหนติดโซลาร์ <short pause> เดือนไหนผลิตได้มากสุด <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "bg": {
         "src": "clips/hot-solar/bg-s7-7405403.jpg",
         "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
       },
-      "audio": "clips/hot-solar/audio/s7-1796978168520.mp3",
+      "audio": "clips/hot-solar/audio/s7-1797045118061.fix.mp3",
       "cues": [
         {
           "text": "บ้านไหนติดโซลาร์",
           "start": 0,
-          "end": 1.85
+          "end": 1.76
         },
         {
           "text": "เดือนไหนผลิตได้มากสุด",
-          "start": 1.85,
-          "end": 4.1
+          "start": 1.76,
+          "end": 3.87
         },
         {
-          "text": "มาแชร์กันหน่อยนะครับ",
-          "start": 4.1,
-          "end": 5.86
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 3.87,
+          "end": 5.95
         }
       ],
-      "duration": 7.01,
+      "duration": 6.3
+    },
+    {
+      "type": "end",
+      "pose": "wave",
+      "question": "ตอนหน้า: ฟ้าครึ้ม ฝนตก โซลาร์ผลิตไฟได้แค่ไหน?",
+      "narration": "ตอนหน้า เรื่อง <short pause> ฟ้าครึ้ม ฝนตก โซลาร์ผลิตไฟได้แค่ไหน <short pause> ฝากติดตามด้วยนะครับ",
+      "bgQuery": "fp:21520421",
+      "bg": {
+        "src": "clips/hot-solar/bg-s8-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
+      },
+      "audio": "clips/hot-solar/audio/s8-1797045118937.fix.mp3",
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.24
+        },
+        {
+          "text": "ฟ้าครึ้ม ฝนตก",
+          "start": 1.24,
+          "end": 2.51
+        },
+        {
+          "text": "โซลาร์ผลิตไฟได้แค่ไหน",
+          "start": 2.51,
+          "end": 4.68
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.68,
+          "end": 6.5
+        }
+      ],
+      "duration": 6.85,
       "tail": true
     }
   ],
@@ -316,13 +408,11 @@
       "source": "คำนวณ"
     }
   ],
-  "caption": "แดดร้อนจัด แผงโซลาร์ผลิตไฟได้มากขึ้นจริงไหม? ดูจากกราฟจริง",
+  "caption": "แดดร้อนจัด แผงโซลาร์ผลิตไฟได้มากขึ้นจริงไหม? ดูจากกราฟตัวอย่าง โซลาร์ไม่โม้ EP.30",
   "hashtags": [
     "#โซลาร์เซลล์",
     "#โซลาร์รูฟ",
     "#ความเชื่อผิด",
     "#พลังงานแสงอาทิตย์"
-  ],
-  "template": "cartoon",
-  "host": "changfai"
+  ]
 }

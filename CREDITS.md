@@ -142,17 +142,6 @@ Scene photos come from Freepik (free, non-premium photos; free Freepik content m
 - scene 7 photo: congerdesign / Pixabay https://pixabay.com/photos/cable-connection-cable-salad-4805387/
 - scene 8 bg: ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/
 
-## hot-solar
-- scene 1 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
-- scene 2 bg: joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/
-- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
-- scene 3 photo: ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/
-- scene 4 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
-- scene 5 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
-- scene 6 bg: Energieatomique / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-solar-4982779/
-- scene 6 photo: andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/
-- scene 7 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
-
 ## ac-btu-room
 - scene 1 bg: fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/
 - scene 2 bg: Pexels / Pixabay https://pixabay.com/photos/morning-bedroom-bed-door-girl-1850893/
@@ -1980,3 +1969,15 @@ Scene photos come from Freepik (free, non-premium photos; free Freepik content m
 - scene 8 bg: Image by jcomp on Freepik https://www.freepik.com/free-photo/woman-wore-white-shirt-hand-placed-table-fan-looked-out_8352388.htm
 - scene 9 bg: 23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/
 - scene 10 bg: Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm
+
+## hot-solar
+- scene 1 bg: Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/
+- scene 2 bg: joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/
+- scene 3 bg: moisemarian / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-7857576/
+- scene 3 photo: ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/
+- scene 4 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 5 bg: PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/
+- scene 6 bg: Energieatomique / Pixabay https://pixabay.com/photos/solar-panels-solar-energy-solar-4982779/
+- scene 6 photo: andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/
+- scene 7 bg: ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/
+- scene 8 bg: Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm

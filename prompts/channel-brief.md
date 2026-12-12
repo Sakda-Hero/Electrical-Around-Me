@@ -67,5 +67,5 @@ systems), so clips can use real production graphs, bills and equipment photos. V
   (Azure placeholder until Botnoi Alan is topped up), passing scripts/voicecheck.ts.
 - A real photo behind every scene (`bgQuery`), Freepik free first, then Pixabay. No banknotes with the royal portrait.
 - Numbers: electricity at 4.13 baht/unit (Jan–Apr 2570) everywhere; charts carry unit and source.
-- Length 35–60 s. Every series numbered EP 1, 2, 3… without gaps; every clip has series, episode, teaser, next.
+- Length 35–60 s (a few calculation clips run to ~67 s). Every series numbered EP 1, 2, 3… without gaps; every clip has series, episode, teaser, next.
 - Output: 1080×1920 30 fps, H.264 CRF 23, AAC 48 kHz, −14 LUFS integrated, −1 dBTP (scripts/render.mjs).
