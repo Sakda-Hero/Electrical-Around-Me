@@ -198,13 +198,17 @@ export const SpriteHost: React.FC<{
     dx = (1080 - left + 40) * Math.pow(walking, 1.6);
   } else if (changed && frame < 12) {
     walking = frame / 12;
-    steps = 2;
-    dx = -60 * (1 - (1 - Math.pow(1 - walking, 2)));
+    steps = 0;
+    dx = -40 * (1 - (0.5 - 0.5 * Math.cos(Math.PI * walking)));
   } else walking = -1;
+  // No hop and no tilt: the owner wants him to stand (or glide) still while only his mouth moves.
+  // A walk is a smooth ease with a very small gait bob; the face is always the mouth-less picture with the
+  // drawn mouth (resting when he is quiet), so the picture never swaps mid-scene.
   const ph = walking >= 0 ? walking * steps * Math.PI : 0;
-  const hop = walking >= 0 ? -Math.abs(Math.sin(ph)) * 18 : 0;
-  const tilt = walking >= 0 ? Math.sin(ph) * 3.5 : 0;
-  const lips = speaking && box && walking < 0;
+  const hop = walking >= 0 ? -Math.abs(Math.sin(ph)) * 3 : 0;
+  const tilt = 0;
+  const lips = !!box;
+  if (!speaking) mouth = 0;
   const flip = sp.flip ? 'scaleX(-1)' : undefined;
   return (
     <div

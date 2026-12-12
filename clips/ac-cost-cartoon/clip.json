@@ -14,7 +14,7 @@
       "type": "hook",
       "big": "฿???",
       "sub": "แอร์ 9,500 BTU เปิดทุกคืน",
-      "pose": "confused",
+      "pose": "present",
       "narration": "แอร์ 9,500 บีทียู เปิดคืนละ 8 ชั่วโมง <short pause> เดือนนึง ค่าไฟเท่าไหร่",
       "bgQuery": "id:6778193",
       "bg": {
@@ -53,7 +53,7 @@
       "src": "clips/ac-cost-cartoon/label-no5.png",
       "aspect": 0.9861111111111112,
       "zoom": 1.7,
-      "pose": "point",
+      "pose": "present",
       "narration": "ขั้นแรก <short pause> ส่องฉลากเบอร์ 5 ที่ข้างแอร์ <short pause> หาตัวเลขสองตัว <short pause> คือ ขนาดบีทียู กับ ค่า SEER",
       "marks": [
         {
@@ -140,7 +140,7 @@
     },
     {
       "type": "calc",
-      "pose": "idea",
+      "pose": "present",
       "lines": [
         "9,500 BTU ÷ SEER 17.20",
         "≈ 552 วัตต์",
@@ -184,7 +184,7 @@
     },
     {
       "type": "calc",
-      "pose": "pointUp",
+      "pose": "present",
       "lines": [
         "0.55 kW × 8 ชม. = 4.4 หน่วย/คืน",
         "4.4 × 30 คืน = 132 หน่วย"
@@ -227,7 +227,7 @@
     },
     {
       "type": "calc",
-      "pose": "idea",
+      "pose": "present",
       "lines": [
         "132 หน่วย × 4.13 บาท",
         "≈ 545 บาท"
@@ -264,7 +264,7 @@
       "prefix": "฿",
       "suffix": "ต่อเดือน",
       "label": "ค่าไฟแอร์อย่างเดียว",
-      "pose": "shock",
+      "pose": "present",
       "narration": "ผลออกมาแล้วครับ <short pause> แอร์ตัวเดียว <short pause> กินเงินเดือนละ ราว 545 บาท",
       "bgQuery": "id:2696219",
       "bg": {
@@ -299,7 +299,7 @@
     {
       "type": "list",
       "title": "สูตรลดค่าไฟ",
-      "pose": "proud",
+      "pose": "present",
       "items": [
         "ตั้ง 26–27 องศา",
         "ล้างแผ่นกรองทุก 2 สัปดาห์",
@@ -346,7 +346,7 @@
       "type": "hook",
       "big": "บ้านคุณแอร์กี่ตัว?",
       "sub": "บอกไฟแลบในคอมเมนต์",
-      "pose": "wave",
+      "pose": "present",
       "narration": "แล้วบ้านคุณล่ะครับ มีแอร์กี่ตัว <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "bgQuery": "id:6778193",
       "bg": {
@@ -375,7 +375,7 @@
     },
     {
       "type": "end",
-      "pose": "wave",
+      "pose": "present",
       "question": "ตอนหน้า: ตู้เย็นเปิดทั้งวัน กินไฟเดือนละกี่บาท?",
       "narration": "ตอนหน้า เรื่อง <short pause> ตู้เย็นเปิดทั้งวัน กินไฟเดือนละกี่บาท <short pause> ฝากติดตามด้วยนะครับ",
       "bgQuery": "fp:10896270",
