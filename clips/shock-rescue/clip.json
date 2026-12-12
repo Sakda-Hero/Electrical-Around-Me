@@ -49,16 +49,16 @@
       ],
       "narration": "ไฟแลบมาแล้วครับ <short pause> ขั้นแรก ตัดไฟก่อน",
       "pose": "pointUp",
-      "bgQuery": "fuse box",
-      "photoQuery": "circuit breaker",
+      "bgQuery": "fp:20660293",
+      "photoQuery": "fp:4157510",
       "photoLabel": "ตัดไฟที่เบรกเกอร์",
       "bg": {
-        "src": "clips/shock-rescue/bg-s2-102270.jpg",
-        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+        "src": "clips/shock-rescue/bg-s2-fp20660293.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-switchboard-with-circuit-breakers-close-up_20660293.htm"
       },
       "photo": {
-        "src": "clips/shock-rescue/ph-s2-1080585.jpg",
-        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
+        "src": "clips/shock-rescue/ph-s2-fp4157510.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/man-switching-off-electric-fuse-electrical-box-wall_4157510.htm"
       },
       "audio": "clips/shock-rescue/audio/s2-1796958984426.fix.mp3",
       "cues": [
@@ -83,16 +83,16 @@
       ],
       "narration": "ปิดเบรกเกอร์ หรือถอดปลั๊ก <short pause> ถ้าทำได้โดยไม่แตะตัวคนนั้น",
       "pose": "pointUp",
-      "bgQuery": "fuse box",
-      "photoQuery": "circuit breaker",
+      "bgQuery": "fp:20660293",
+      "photoQuery": "fp:4157510",
       "photoLabel": "ตัดไฟที่เบรกเกอร์",
       "bg": {
-        "src": "clips/shock-rescue/bg-s2-102270.jpg",
-        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+        "src": "clips/shock-rescue/bg-s3-fp20660293.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-switchboard-with-circuit-breakers-close-up_20660293.htm"
       },
       "photo": {
-        "src": "clips/shock-rescue/ph-s2-1080585.jpg",
-        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
+        "src": "clips/shock-rescue/ph-s3-fp4157510.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/man-switching-off-electric-fuse-electrical-box-wall_4157510.htm"
       },
       "audio": "clips/shock-rescue/audio/s3-1796958985322.fix.mp3",
       "cues": [
@@ -293,12 +293,12 @@
       "caption": "เครื่องตัดไฟรั่ว ช่วยตัดไฟก่อน",
       "narration": "และถ้าบ้านมี เครื่องตัดไฟรั่ว ที่ทำงานปกติ",
       "pose": "point",
-      "bgQuery": "electrical panel",
+      "bgQuery": "fp:33379015",
       "photoQuery": "residual current device",
       "photoLabel": "เครื่องตัดไฟรั่ว",
       "bg": {
-        "src": "clips/shock-rescue/bg-s5-2652780.jpg",
-        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+        "src": "clips/shock-rescue/bg-s8-fp33379015.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-distributor-with-automatic-switches-electrical-background_33379015.htm"
       },
       "photo": {
         "src": "clips/shock-rescue/ph-s5-1167327.jpg",
@@ -333,12 +333,12 @@
       "caption": "เครื่องตัดไฟรั่ว ช่วยตัดไฟก่อน",
       "narration": "หลายเหตุการณ์ จะถูกตัดไฟ ก่อนเป็นอันตรายร้ายแรง",
       "pose": "point",
-      "bgQuery": "electrical panel",
+      "bgQuery": "fp:33379015",
       "photoQuery": "residual current device",
       "photoLabel": "เครื่องตัดไฟรั่ว",
       "bg": {
-        "src": "clips/shock-rescue/bg-s5-2652780.jpg",
-        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+        "src": "clips/shock-rescue/bg-s9-fp33379015.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-distributor-with-automatic-switches-electrical-background_33379015.htm"
       },
       "photo": {
         "src": "clips/shock-rescue/ph-s5-1167327.jpg",
@@ -368,10 +368,10 @@
       "type": "hook",
       "narration": "แชร์ให้คนในบ้าน จำ 4 ขั้นนี้ไว้นะครับ <long pause>",
       "pose": "curious",
-      "bgQuery": "family home",
+      "bgQuery": "fp:5554321",
       "bg": {
-        "src": "clips/shock-rescue/bg-s6-10187349.jpg",
-        "credit": "knuckles_echidna / Pixabay https://pixabay.com/photos/spring-rabbit-lady-girl-portrait-10187349/"
+        "src": "clips/shock-rescue/bg-s10-fp5554321.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/relax-house-thai-style_5554321.htm"
       },
       "big": "แชร์ให้คนในบ้านจำ 4 ขั้นนี้",
       "sub": "บอกไฟแลบในคอมเมนต์",
@@ -395,10 +395,10 @@
       "question": "ตอนหน้า: ชาร์จมือถือข้ามคืน อันตรายจริงไหม?",
       "narration": "ตอนหน้า เรื่อง ชาร์จมือถือข้ามคืน <short pause> อันตรายจริงไหม <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
-      "bgQuery": "family home",
+      "bgQuery": "fp:5554321",
       "bg": {
-        "src": "clips/shock-rescue/bg-s6-10187349.jpg",
-        "credit": "knuckles_echidna / Pixabay https://pixabay.com/photos/spring-rabbit-lady-girl-portrait-10187349/"
+        "src": "clips/shock-rescue/bg-s11-fp5554321.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/relax-house-thai-style_5554321.htm"
       },
       "audio": "clips/shock-rescue/audio/s11-1796974635613.fix.mp3",
       "cues": [

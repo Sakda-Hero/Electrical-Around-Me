@@ -54,16 +54,16 @@
       "pose": "point",
       "art": "power-strip",
       "artText": "10A",
-      "bgQuery": "power strip",
-      "photoQuery": "power strip",
+      "bgQuery": "fp:19589880",
+      "photoQuery": "fp:2971586",
       "photoLabel": "ปลั๊กพ่วง",
       "bg": {
-        "src": "clips/extension-cord/bg-s2-3285039.jpg",
-        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/charger-power-outlet-power-strip-3285039/"
+        "src": "clips/extension-cord/bg-s2-fp19589880.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-closeup_19589880.htm"
       },
       "photo": {
-        "src": "clips/extension-cord/ph-s2-4821773.jpg",
-        "credit": "papazachariasa / Pixabay https://pixabay.com/photos/connection-plug-socket-cables-4821773/"
+        "src": "clips/extension-cord/ph-s2-fp2971586.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/electricity-power-supply-plug-outlet_2971586.htm"
       },
       "audio": "clips/extension-cord/audio/s2-1796958903323.fix.mp3",
       "cues": [
@@ -89,16 +89,16 @@
       "pose": "point",
       "art": "power-strip",
       "artText": "10A",
-      "bgQuery": "power strip",
-      "photoQuery": "power strip",
+      "bgQuery": "fp:19589880",
+      "photoQuery": "fp:2971586",
       "photoLabel": "ปลั๊กพ่วง",
       "bg": {
-        "src": "clips/extension-cord/bg-s2-3285039.jpg",
-        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/charger-power-outlet-power-strip-3285039/"
+        "src": "clips/extension-cord/bg-s3-fp19589880.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-closeup_19589880.htm"
       },
       "photo": {
-        "src": "clips/extension-cord/ph-s2-4821773.jpg",
-        "credit": "papazachariasa / Pixabay https://pixabay.com/photos/connection-plug-socket-cables-4821773/"
+        "src": "clips/extension-cord/ph-s3-fp2971586.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/electricity-power-supply-plug-outlet_2971586.htm"
       },
       "audio": "clips/extension-cord/audio/s3-1796958904274.fix.mp3",
       "cues": [
@@ -254,16 +254,16 @@
     {
       "narration": "เบรกเกอร์ไม่ตัด ไม่ได้แปลว่าปลอดภัย",
       "pose": "warn",
-      "bgQuery": "electrical panel",
-      "photoQuery": "circuit breaker",
+      "bgQuery": "fp:20660293",
+      "photoQuery": "fp:4157510",
       "photoLabel": "เบรกเกอร์",
       "bg": {
-        "src": "clips/extension-cord/bg-s5-2652780.jpg",
-        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+        "src": "clips/extension-cord/bg-s7-fp20660293.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-switchboard-with-circuit-breakers-close-up_20660293.htm"
       },
       "photo": {
-        "src": "clips/extension-cord/ph-s5-1080585.jpg",
-        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
+        "src": "clips/extension-cord/ph-s7-fp4157510.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/man-switching-off-electric-fuse-electrical-box-wall_4157510.htm"
       },
       "type": "hook",
       "big": "จริงมั้ย?",
@@ -289,16 +289,16 @@
       "fact": "สายพ่วงร้อนจนละลายได้ ก่อนเบรกเกอร์ตัด",
       "narration": "เพราะเบรกเกอร์บ้าน รับได้มากกว่าปลั๊กพ่วง <short pause> สายอาจร้อนจนละลาย ก่อนมันจะตัด",
       "pose": "warn",
-      "bgQuery": "electrical panel",
-      "photoQuery": "circuit breaker",
+      "bgQuery": "fp:20660293",
+      "photoQuery": "fp:4157510",
       "photoLabel": "เบรกเกอร์",
       "bg": {
-        "src": "clips/extension-cord/bg-s5-2652780.jpg",
-        "credit": "anaterate / Pixabay https://pixabay.com/photos/control-box-switch-2652780/"
+        "src": "clips/extension-cord/bg-s8-fp20660293.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/voltage-switchboard-with-circuit-breakers-close-up_20660293.htm"
       },
       "photo": {
-        "src": "clips/extension-cord/ph-s5-1080585.jpg",
-        "credit": "jarmoluk / Pixabay https://pixabay.com/photos/electric-electricity-building-1080585/"
+        "src": "clips/extension-cord/ph-s8-fp4157510.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/man-switching-off-electric-fuse-electrical-box-wall_4157510.htm"
       },
       "audio": "clips/extension-cord/audio/s8-1796959039063.fix.mp3",
       "cues": [
@@ -333,12 +333,12 @@
       ],
       "narration": "จำไว้ 3 ข้อ <short pause> ของทำความร้อน เสียบทีละอย่าง",
       "pose": "proud",
-      "bgQuery": "home interior",
+      "bgQuery": "fp:19075349",
       "photoQuery": "cable reel",
       "photoLabel": "ม้วนสายไฟ",
       "bg": {
-        "src": "clips/extension-cord/bg-s6-10441688.jpg",
-        "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
+        "src": "clips/extension-cord/bg-s9-fp19075349.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/simple-living-room-interior_19075349.htm"
       },
       "photo": {
         "src": "clips/extension-cord/ph-s6-2147450.jpg",
@@ -373,12 +373,12 @@
       ],
       "narration": "แอร์ กับเครื่องทำน้ำอุ่น ห้ามใช้ปลั๊กพ่วง <short pause> และคลายม้วนสาย ออกให้หมด",
       "pose": "proud",
-      "bgQuery": "home interior",
+      "bgQuery": "fp:19075349",
       "photoQuery": "cable reel",
       "photoLabel": "ม้วนสายไฟ",
       "bg": {
-        "src": "clips/extension-cord/bg-s6-10441688.jpg",
-        "credit": "Irina_Amsterdam / Pixabay https://pixabay.com/photos/christmas-decoration-mother-and-child-10441688/"
+        "src": "clips/extension-cord/bg-s10-fp19075349.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/simple-living-room-interior_19075349.htm"
       },
       "photo": {
         "src": "clips/extension-cord/ph-s6-2147450.jpg",
@@ -429,16 +429,16 @@
       },
       "art": "power-strip",
       "artText": "16A",
-      "bgQuery": "power strip plug",
-      "photoQuery": "power strip",
+      "bgQuery": "fp:20249878",
+      "photoQuery": "fp:3533284",
       "photoLabel": "ปลั๊กพ่วง",
       "bg": {
-        "src": "clips/extension-cord/bg-s7-5123473.jpg",
-        "credit": "AJS1 / Pixabay https://pixabay.com/photos/charger-telephone-drums-smartphone-5123473/"
+        "src": "clips/extension-cord/bg-s11-fp20249878.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-close-up-concept-technology-everyday-life_20249878.htm"
       },
       "photo": {
-        "src": "clips/extension-cord/ph-s7-4805387.jpg",
-        "credit": "congerdesign / Pixabay https://pixabay.com/photos/cable-connection-cable-salad-4805387/"
+        "src": "clips/extension-cord/ph-s11-fp3533284.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/electrician-working-house-repair-installation_3533284.htm"
       },
       "audio": "clips/extension-cord/audio/s11-1796958911144.fix.mp3",
       "cues": [
@@ -469,10 +469,10 @@
       "type": "hook",
       "narration": "ปลั๊กพ่วงบ้านคุณ เขียนกี่แอมป์ <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
-      "bgQuery": "living room interior",
+      "bgQuery": "fp:10896270",
       "bg": {
-        "src": "clips/extension-cord/bg-s8-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/extension-cord/bg-s12-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
       },
       "big": "ปลั๊กพ่วงบ้านคุณ 10A หรือ 16A?",
       "sub": "บอกไฟแลบในคอมเมนต์",
@@ -501,10 +501,10 @@
       "question": "ตอนหน้า: แป๊ก! ไฟดับทั้งบ้าน เบรกเกอร์บอกอะไร?",
       "narration": "ตอนหน้า เรื่อง แป๊ก ไฟดับทั้งบ้าน <short pause> เบรกเกอร์บอกอะไร <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
-      "bgQuery": "living room interior",
+      "bgQuery": "fp:10896270",
       "bg": {
-        "src": "clips/extension-cord/bg-s8-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/extension-cord/bg-s13-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
       },
       "duration": 7.14,
       "audio": "clips/extension-cord/audio/s13-1796974648411.fix.mp3",

@@ -16,10 +16,10 @@
       "sub": "แอร์ 12,000 BTU",
       "narration": "แอร์ 12,000 บีทียู เท่ากัน <short pause> อินเวอร์เตอร์ กับแอร์ธรรมดา <short pause> ค่าไฟต่างกันเท่าไหร่",
       "pose": "curious",
-      "bgQuery": "air conditioner room",
+      "bgQuery": "fp:4011406",
       "bg": {
-        "src": "clips/inverter-vs-fixed-ac/bg-s1-6572403.jpg",
-        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+        "src": "clips/inverter-vs-fixed-ac/bg-s1-fp4011406.jpg",
+        "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm"
       },
       "audio": "clips/inverter-vs-fixed-ac/audio/s1-1796958999200.fix.mp3",
       "cues": [
@@ -60,16 +60,16 @@
       "caption": "ดูค่า SEER บนฉลาก",
       "narration": "ไฟแลบมาแล้วครับ <short pause> คำตอบอยู่ที่ ค่า SEER บนฉลาก <short pause> ยิ่งสูง ยิ่งประหยัด",
       "pose": "point",
-      "bgQuery": "air conditioner",
-      "photoQuery": "split air conditioner",
+      "bgQuery": "fp:20879847",
+      "photoQuery": "fp:18830526",
       "photoLabel": "แอร์ 12,000 บีทียู",
       "bg": {
-        "src": "clips/inverter-vs-fixed-ac/bg-s2-5680429.jpg",
-        "credit": "Liqs / Pixabay https://pixabay.com/photos/indoors-living-room-furnitures-5680429/"
+        "src": "clips/inverter-vs-fixed-ac/bg-s2-fp20879847.jpg",
+        "credit": "Image by zinkevych on Freepik https://www.freepik.com/free-photo/dark-haired-woman-running-room-air-conditioner_20879847.htm"
       },
       "photo": {
-        "src": "clips/inverter-vs-fixed-ac/ph-s2-6605973.jpg",
-        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+        "src": "clips/inverter-vs-fixed-ac/ph-s2-fp18830526.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm"
       },
       "audio": "clips/inverter-vs-fixed-ac/audio/s2-1796959000327.fix.mp3",
       "cues": [
@@ -108,16 +108,16 @@
       ],
       "narration": "แอร์ธรรมดา SEER ราว 12.5 <short pause> 12,000 หาร 12.5 <short pause> กินไฟเฉลี่ย 0.96 กิโลวัตต์",
       "pose": "idea",
-      "bgQuery": "air conditioner outdoor unit",
-      "photoQuery": "air conditioner outdoor unit",
+      "bgQuery": "fp:22118733",
+      "photoQuery": "fp:22118737",
       "photoLabel": "คอมเพรสเซอร์แอร์",
       "bg": {
-        "src": "clips/inverter-vs-fixed-ac/bg-s3-5910031.jpg",
-        "credit": "Jose_pachecoph / Pixabay https://pixabay.com/photos/man-mask-maintenance-work-5910031/"
+        "src": "clips/inverter-vs-fixed-ac/bg-s3-fp22118733.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118733.htm"
       },
       "photo": {
-        "src": "clips/inverter-vs-fixed-ac/ph-s3-6605975.jpg",
-        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/condenser-unit-6605975/"
+        "src": "clips/inverter-vs-fixed-ac/ph-s3-fp22118737.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118737.htm"
       },
       "audio": "clips/inverter-vs-fixed-ac/audio/s3-1796959001239.fix.mp3",
       "cues": [
@@ -166,16 +166,16 @@
       ],
       "narration": "อินเวอร์เตอร์ SEER 19 <short pause> เหลือ 0.63 กิโลวัตต์",
       "pose": "idea",
-      "bgQuery": "air conditioner outdoor unit",
-      "photoQuery": "air conditioner outdoor unit",
+      "bgQuery": "fp:22118733",
+      "photoQuery": "fp:22118737",
       "photoLabel": "คอมเพรสเซอร์แอร์",
       "bg": {
-        "src": "clips/inverter-vs-fixed-ac/bg-s3-5910031.jpg",
-        "credit": "Jose_pachecoph / Pixabay https://pixabay.com/photos/man-mask-maintenance-work-5910031/"
+        "src": "clips/inverter-vs-fixed-ac/bg-s4-fp22118733.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118733.htm"
       },
       "photo": {
-        "src": "clips/inverter-vs-fixed-ac/ph-s3-6605975.jpg",
-        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/condenser-unit-6605975/"
+        "src": "clips/inverter-vs-fixed-ac/ph-s4-fp22118737.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/close-up-heat-pump-outside-home_22118737.htm"
       },
       "audio": "clips/inverter-vs-fixed-ac/audio/s4-1796959002086.fix.mp3",
       "cues": [
@@ -280,10 +280,10 @@
       "label": "ส่วนต่างค่าไฟ (ตัวอย่าง)",
       "narration": "ราว 320 บาทต่อเดือน <short pause> แอร์ใช้กันเป็นสิบปี <short pause> ส่วนต่างนี้ ไม่ใช่น้อยๆ",
       "pose": "shock",
-      "bgQuery": "thai baht coins",
+      "bgQuery": "fp:3718215",
       "bg": {
-        "src": "clips/inverter-vs-fixed-ac/bg-s5-279374.jpg",
-        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+        "src": "clips/inverter-vs-fixed-ac/bg-s7-fp3718215.jpg",
+        "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_3718215.htm"
       },
       "audio": "clips/inverter-vs-fixed-ac/audio/s7-1796959005000.mp3",
       "cues": [
@@ -314,10 +314,10 @@
       "type": "hook",
       "narration": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
-      "bgQuery": "living room interior",
+      "bgQuery": "fp:10896270",
       "bg": {
-        "src": "clips/inverter-vs-fixed-ac/bg-s6-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/inverter-vs-fixed-ac/bg-s8-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
       },
       "big": "แอร์บ้านคุณ อินเวอร์เตอร์ หรือธรรมดา?",
       "sub": "บอกไฟแลบในคอมเมนต์",
@@ -351,10 +351,10 @@
       "question": "ตอนหน้า: หม้อหุงข้าวกดอุ่นทั้งวัน กินไฟเท่าไหร่?",
       "narration": "ตอนหน้า เรื่อง หม้อหุงข้าว <short pause> กดอุ่นทั้งวัน กินไฟเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
-      "bgQuery": "living room interior",
+      "bgQuery": "fp:10896270",
       "bg": {
-        "src": "clips/inverter-vs-fixed-ac/bg-s6-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/inverter-vs-fixed-ac/bg-s9-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
       },
       "duration": 6.66,
       "audio": "clips/inverter-vs-fixed-ac/audio/s9-1796974654825.fix.mp3",

@@ -54,15 +54,15 @@
       "art": "fan",
       "artText": "45 W",
       "bgQuery": "id:926202",
-      "photoQuery": "electric fan",
+      "photoQuery": "fp:11062168",
       "photoLabel": "พัดลมตั้งพื้น",
       "bg": {
         "src": "clips/fan-vs-ac/bg-s2-926202.jpg",
         "credit": "StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/"
       },
       "photo": {
-        "src": "clips/fan-vs-ac/ph-s2-926202.jpg",
-        "credit": "StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/"
+        "src": "clips/fan-vs-ac/ph-s2-fp11062168.jpg",
+        "credit": "Image by wirestock on Freepik https://www.freepik.com/free-photo/closeup-shot-white-desk-fan-wooden-table_11062168.htm"
       },
       "audio": "clips/fan-vs-ac/audio/s2-1796958868140.mp3",
       "cues": [
@@ -94,15 +94,15 @@
       "art": "fan",
       "artText": "45 W",
       "bgQuery": "id:926202",
-      "photoQuery": "electric fan",
+      "photoQuery": "fp:11062168",
       "photoLabel": "พัดลมตั้งพื้น",
       "bg": {
         "src": "clips/fan-vs-ac/bg-s2-926202.jpg",
         "credit": "StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/"
       },
       "photo": {
-        "src": "clips/fan-vs-ac/ph-s2-926202.jpg",
-        "credit": "StockSnap / Pixabay https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/"
+        "src": "clips/fan-vs-ac/ph-s3-fp11062168.jpg",
+        "credit": "Image by wirestock on Freepik https://www.freepik.com/free-photo/closeup-shot-white-desk-fan-wooden-table_11062168.htm"
       },
       "audio": "clips/fan-vs-ac/audio/s3-1796958869106.mp3",
       "cues": [
@@ -133,15 +133,15 @@
       "narration": "45 วัตต์ สมมติเปิด คืนละ 8 ชั่วโมง <short pause> ได้ 0.36 หน่วยต่อคืน",
       "pose": "idea",
       "bgQuery": "bedroom night lamp",
-      "photoQuery": "electric fan",
+      "photoQuery": "fp:69788279",
       "photoLabel": "พัดลม 45 วัตต์",
       "bg": {
         "src": "clips/fan-vs-ac/bg-s3-2791292.jpg",
         "credit": "Arcaion / Pixabay https://pixabay.com/photos/replacement-lamp-night-light-brown-2791292/"
       },
       "photo": {
-        "src": "clips/fan-vs-ac/ph-s3-2260.jpg",
-        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/air-blade-blowing-chrome-cool-2260/"
+        "src": "clips/fan-vs-ac/ph-s4-fp69788279.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/modern-round-desk-fan-with-simple-background_69788279.htm"
       },
       "audio": "clips/fan-vs-ac/audio/s4-1796958870042.fix.mp3",
       "cues": [
@@ -176,15 +176,15 @@
       "narration": "ทั้งเดือน ราว 10.8 หน่วย <short pause> คูณ 4.13 บาท <short pause> แค่ 45 บาท",
       "pose": "idea",
       "bgQuery": "bedroom night lamp",
-      "photoQuery": "electric fan",
+      "photoQuery": "fp:69788279",
       "photoLabel": "พัดลม 45 วัตต์",
       "bg": {
         "src": "clips/fan-vs-ac/bg-s3-2791292.jpg",
         "credit": "Arcaion / Pixabay https://pixabay.com/photos/replacement-lamp-night-light-brown-2791292/"
       },
       "photo": {
-        "src": "clips/fan-vs-ac/ph-s3-2260.jpg",
-        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/air-blade-blowing-chrome-cool-2260/"
+        "src": "clips/fan-vs-ac/ph-s5-fp69788279.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/modern-round-desk-fan-with-simple-background_69788279.htm"
       },
       "audio": "clips/fan-vs-ac/audio/s5-1796958871159.mp3",
       "cues": [
@@ -219,16 +219,16 @@
       ],
       "narration": "ส่วนแอร์ 9,500 บีทียู จากตอนแรก <short pause> เดือนละ 132 หน่วย <short pause> ราว 545 บาท",
       "pose": "think",
-      "bgQuery": "air conditioner room",
-      "photoQuery": "split air conditioner",
+      "bgQuery": "fp:4011406",
+      "photoQuery": "fp:18830520",
       "photoLabel": "แอร์ติดผนัง",
       "bg": {
-        "src": "clips/fan-vs-ac/bg-s4-6572403.jpg",
-        "credit": "kieumy16021997 / Pixabay https://pixabay.com/photos/apartment-living-room-6572403/"
+        "src": "clips/fan-vs-ac/bg-s6-fp4011406.jpg",
+        "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm"
       },
       "photo": {
-        "src": "clips/fan-vs-ac/ph-s4-6605973.jpg",
-        "credit": "AlfLucio / Pixabay https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/"
+        "src": "clips/fan-vs-ac/ph-s6-fp18830520.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830520.htm"
       },
       "audio": "clips/fan-vs-ac/audio/s6-1796958872134.fix.mp3",
       "cues": [
@@ -267,10 +267,10 @@
       "label": "แอร์ ÷ พัดลม",
       "narration": "หารกันดู <short pause> แอร์แพงกว่าพัดลม <short pause> ราว 12 เท่า",
       "pose": "shock",
-      "bgQuery": "air conditioner indoor unit",
+      "bgQuery": "fp:18100370",
       "bg": {
-        "src": "clips/fan-vs-ac/bg-s5-5910031.jpg",
-        "credit": "Jose_pachecoph / Pixabay https://pixabay.com/photos/man-mask-maintenance-work-5910031/"
+        "src": "clips/fan-vs-ac/bg-s7-fp18100370.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18100370.htm"
       },
       "audio": "clips/fan-vs-ac/audio/s7-1796958872846.mp3",
       "cues": [
@@ -301,12 +301,12 @@
       ],
       "narration": "แต่ไม่ต้องทนร้อนนะครับ <short pause> เปิดแอร์ 26 องศา <short pause> แล้วเปิดพัดลมช่วย",
       "pose": "proud",
-      "bgQuery": "living room sofa",
+      "bgQuery": "fp:14890905",
       "photoQuery": "air conditioner remote control",
       "photoLabel": "ตั้งแอร์ 26 องศา",
       "bg": {
-        "src": "clips/fan-vs-ac/bg-s6-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/fan-vs-ac/bg-s8-fp14890905.jpg",
+        "credit": "Image by wirestock on Freepik https://www.freepik.com/free-photo/vertical-shot-small-table-with-mug-it-near-beige-sofa-lights_14890905.htm"
       },
       "photo": {
         "src": "clips/fan-vs-ac/ph-s6-7267527.jpg",
@@ -345,12 +345,12 @@
       ],
       "narration": "ลมพัดผ่านตัว ทำให้เย็นขึ้น <short pause> ตั้งแอร์สูงขึ้นได้ โดยไม่ร้อน",
       "pose": "proud",
-      "bgQuery": "living room sofa",
+      "bgQuery": "fp:14890905",
       "photoQuery": "air conditioner remote control",
       "photoLabel": "ตั้งแอร์ 26 องศา",
       "bg": {
-        "src": "clips/fan-vs-ac/bg-s6-10505991.jpg",
-        "credit": "ahmetyuksek / Pixabay https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/"
+        "src": "clips/fan-vs-ac/bg-s9-fp14890905.jpg",
+        "credit": "Image by wirestock on Freepik https://www.freepik.com/free-photo/vertical-shot-small-table-with-mug-it-near-beige-sofa-lights_14890905.htm"
       },
       "photo": {
         "src": "clips/fan-vs-ac/ph-s6-7267527.jpg",
@@ -385,10 +385,10 @@
       "type": "hook",
       "narration": "บ้านคุณเปิดแอร์กี่องศา <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
-      "bgQuery": "bedroom interior",
+      "bgQuery": "fp:8352388",
       "bg": {
-        "src": "clips/fan-vs-ac/bg-s7-4597415.jpg",
-        "credit": "fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/"
+        "src": "clips/fan-vs-ac/bg-s10-fp8352388.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/woman-wore-white-shirt-hand-placed-table-fan-looked-out_8352388.htm"
       },
       "big": "บ้านคุณเปิดแอร์กี่องศา?",
       "sub": "บอกไฟแลบในคอมเมนต์",
@@ -412,10 +412,10 @@
       "question": "ตอนหน้า: ตู้เย็นไม่เคยปิด กินเงินเท่าไหร่?",
       "narration": "ตอนหน้า เรื่อง ตู้เย็นที่ไม่เคยปิด กินเงินเท่าไหร่ <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
-      "bgQuery": "bedroom interior",
+      "bgQuery": "fp:8352388",
       "bg": {
-        "src": "clips/fan-vs-ac/bg-s7-4597415.jpg",
-        "credit": "fotografierende / Pixabay https://pixabay.com/photos/camera-book-candle-read-cozy-bed-4597415/"
+        "src": "clips/fan-vs-ac/bg-s11-fp8352388.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/woman-wore-white-shirt-hand-placed-table-fan-looked-out_8352388.htm"
       },
       "audio": "clips/fan-vs-ac/audio/s11-1796974611679.fix.mp3",
       "cues": [

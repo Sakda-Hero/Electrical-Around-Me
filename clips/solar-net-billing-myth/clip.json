@@ -16,10 +16,10 @@
       "sub": "ขายไฟกลางวัน ซื้อกลางคืน",
       "narration": "กลางวันขายไฟออก 10 หน่วย <short pause> กลางคืนซื้อเข้า 10 หน่วย",
       "pose": "curious",
-      "bgQuery": "solar panels sunset",
+      "bgQuery": "fp:21520477",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s1-5377543.jpg",
-        "credit": "AveCalvar / Pixabay https://pixabay.com/photos/lighthouse-sea-island-ocean-sky-5377543/"
+        "src": "clips/solar-net-billing-myth/bg-s1-fp21520477.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520477.htm"
       },
       "audio": "clips/solar-net-billing-myth/audio/s1-1796971599213.mp3",
       "cues": [
@@ -52,10 +52,10 @@
       "sub": "ขายไฟกลางวัน ซื้อกลางคืน",
       "narration": "หักลบกันเป็นศูนย์ <short pause> จริงมั้ย",
       "pose": "curious",
-      "bgQuery": "solar panels sunset",
+      "bgQuery": "fp:21520477",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s1-5377543.jpg",
-        "credit": "AveCalvar / Pixabay https://pixabay.com/photos/lighthouse-sea-island-ocean-sky-5377543/"
+        "src": "clips/solar-net-billing-myth/bg-s2-fp21520477.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520477.htm"
       },
       "audio": "clips/solar-net-billing-myth/audio/s2-1796971601836.mp3",
       "cues": [
@@ -75,16 +75,16 @@
     {
       "narration": "ไฟแลบมาแล้วครับ <short pause> ไม่จริงครับ <short pause> บ้านในไทย ใช้ระบบ เน็ตบิลลิ่ง",
       "pose": "think",
-      "bgQuery": "solar house",
-      "photoQuery": "solar panels roof",
+      "bgQuery": "fp:27254954",
+      "photoQuery": "fp:10292215",
       "photoLabel": "โซลาร์บนหลังคา",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s2-5392384.jpg",
-        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+        "src": "clips/solar-net-billing-myth/bg-s3-fp27254954.jpg",
+        "credit": "Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm"
       },
       "photo": {
-        "src": "clips/solar-net-billing-myth/ph-s2-2939560.jpg",
-        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+        "src": "clips/solar-net-billing-myth/ph-s3-fp10292215.jpg",
+        "credit": "Image by wirestock on Freepik https://www.freepik.com/free-photo/aerial-view-private-house-with-solar-panels-roof_10292215.htm"
       },
       "type": "hook",
       "big": "จริงมั้ย?",
@@ -120,16 +120,16 @@
       "fact": "Net Billing คิดแยก คนละราคา",
       "narration": "ไฟที่ขาย กับไฟที่ซื้อ คิดแยกกัน คนละราคา",
       "pose": "think",
-      "bgQuery": "solar house",
-      "photoQuery": "solar panels roof",
+      "bgQuery": "fp:27254954",
+      "photoQuery": "fp:10292215",
       "photoLabel": "โซลาร์บนหลังคา",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s2-5392384.jpg",
-        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+        "src": "clips/solar-net-billing-myth/bg-s4-fp27254954.jpg",
+        "credit": "Image by Oleksandr Ryzhkov on Freepik https://www.freepik.com/free-photo/close-up-solar-photovoltaic-panels_27254954.htm"
       },
       "photo": {
-        "src": "clips/solar-net-billing-myth/ph-s2-2939560.jpg",
-        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+        "src": "clips/solar-net-billing-myth/ph-s4-fp10292215.jpg",
+        "credit": "Image by wirestock on Freepik https://www.freepik.com/free-photo/aerial-view-private-house-with-solar-panels-roof_10292215.htm"
       },
       "audio": "clips/solar-net-billing-myth/audio/s4-1796971609841.mp3",
       "cues": [
@@ -155,12 +155,12 @@
       ],
       "narration": "ขาย 10 หน่วย ได้ 22 บาท <short pause> ซื้อ 10 หน่วย จ่ายราว 46 บาท <short pause> ยังต้องจ่ายเพิ่ม 24 บาท",
       "pose": "idea",
-      "bgQuery": "electricity meter",
+      "bgQuery": "fp:6405015",
       "photoQuery": "electricity meter",
       "photoLabel": "มิเตอร์ไฟ",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s3-5229752.jpg",
-        "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
+        "src": "clips/solar-net-billing-myth/bg-s5-fp6405015.jpg",
+        "credit": "Image by magnific on Freepik https://www.freepik.com/free-photo/concrete-wall-with-meters-pipes_6405015.htm"
       },
       "photo": {
         "src": "clips/solar-net-billing-myth/ph-s3-96863.jpg",
@@ -210,10 +210,10 @@
       "caption": "ซื้อกับขายแยกกันในบิล",
       "narration": "ในบิลจริง จะเห็นสองส่วน <short pause> หน่วยที่ซื้อ ตามปกติ <short pause> กับรายได้จากไฟที่ขาย แยกออกมา",
       "pose": "point",
-      "bgQuery": "thai baht",
+      "bgQuery": "fp:1123419",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s4-279374.jpg",
-        "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
+        "src": "clips/solar-net-billing-myth/bg-s6-fp1123419.jpg",
+        "credit": "Image by mrsiraphol on Freepik https://www.freepik.com/free-photo/thai-banknote-cash_1123419.htm"
       },
       "audio": "clips/solar-net-billing-myth/audio/s6-1796971623300.mp3",
       "cues": [
@@ -254,10 +254,10 @@
       ],
       "narration": "สรุปง่ายๆ <short pause> ไฟโซลาร์ ใช้เองคุ้มที่สุด <short pause> ขาย เป็นแค่ของแถม",
       "pose": "proud",
-      "bgQuery": "solar panels",
+      "bgQuery": "fp:21520421",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s5-21669.jpg",
-        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+        "src": "clips/solar-net-billing-myth/bg-s7-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
       },
       "audio": "clips/solar-net-billing-myth/audio/s7-1796971629682.mp3",
       "cues": [
@@ -288,10 +288,10 @@
       "type": "hook",
       "narration": "บ้านไหนขายไฟอยู่ ได้เดือนละกี่บาท <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
       "pose": "curious",
-      "bgQuery": "house exterior",
+      "bgQuery": "fp:5554321",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s6-7405403.jpg",
-        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+        "src": "clips/solar-net-billing-myth/bg-s8-fp5554321.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/relax-house-thai-style_5554321.htm"
       },
       "big": "บ้านคุณขายไฟได้เดือนละกี่บาท?",
       "sub": "บอกไฟแลบในคอมเมนต์",
@@ -320,10 +320,10 @@
       "question": "ตอนหน้า: โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร?",
       "narration": "ตอนหน้า เรื่อง โซลาร์ปั๊มน้ำเกษตร ต้องรู้อะไร <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "wave",
-      "bgQuery": "house exterior",
+      "bgQuery": "fp:5554321",
       "bg": {
-        "src": "clips/solar-net-billing-myth/bg-s6-7405403.jpg",
-        "credit": "ValterM / Pixabay https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+        "src": "clips/solar-net-billing-myth/bg-s9-fp5554321.jpg",
+        "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/relax-house-thai-style_5554321.htm"
       },
       "audio": "clips/solar-net-billing-myth/audio/s9-1796971638313.fix.mp3",
       "cues": [
