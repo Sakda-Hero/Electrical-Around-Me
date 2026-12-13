@@ -606,6 +606,10 @@ const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number; walk: Walk}> = ({
   );
 };
 
+// Channel rule (owner, 13 Dec 2026): no selling while the channel grows to 1,000 followers. Product cards stay
+// in clip.json for later but are not drawn; set to true when the owner says to start the basket.
+const SHOP = false;
+
 // Shoppable product card (affiliate item): slides up over the board's lower right with a pulsing basket button.
 const ProductIcon: React.FC<{icon: 'fan' | 'plug' | 'bulb' | 'meter'}> = ({icon}) => (
   <svg width={150} height={150} viewBox="0 0 150 150">
@@ -764,7 +768,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean; 
       {s.photo && <PhotoCard src={s.photo.src} label={s.photoLabel} still={prev?.photo?.src === s.photo.src} />}
       <Host s={s} prev={prev} walk={{dur, first, last}} />
       <Bubble text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} cues={s.cues} />
-      {s.product && <ProductCard p={s.product} />}
+      {SHOP && s.product && <ProductCard p={s.product} />}
     </AbsoluteFill>
   );
 };

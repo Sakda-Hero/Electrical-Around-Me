@@ -77,3 +77,11 @@ systems), so clips can use real production graphs, bills and equipment photos. V
 4. เฉลย: the answer as a big number ("เฉลยครับ …"), then what to do about it (tips/product).
 Then the standard ask scene and the ตอนหน้า end scene. Tag each scene with "beat" in clip.json.
 The host stands still in one pose (walks in and out smoothly); only his mouth moves.
+
+## No selling for now (owner, 13 Dec 2026)
+The channel is growing followers first (TikTok's creator route to the basket needs 1,000 followers). Until the owner says
+otherwise, no clip sells anything: no product card (the renderer has SHOP = false in CartoonClip.tsx, so `product` in
+clip.json is not drawn), no "อยู่ในตะกร้า" / link lines in narration, no shop wording in captions. New scripts must not
+include them. These clips still say a basket line in their narration and must have it rewritten and re-voiced before
+posting: surge-protector, standby-charger, festive-lights, rice-cooker-warm, water-heater-cost, solar-garden-light,
+outlet-kids, led-vs-fluorescent, extension-cord. ac-cost-ep1-fan is an archived basket version; post ac-cost-ep1.
