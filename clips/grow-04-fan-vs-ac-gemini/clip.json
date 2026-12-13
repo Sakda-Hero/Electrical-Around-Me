@@ -162,26 +162,26 @@
         {
           "text": "8 ชั่วโมง",
           "start": 1.52,
-          "end": 1.88
+          "end": 1.87
         },
         {
           "text": "ทั้งเดือน",
-          "start": 1.88,
+          "start": 1.87,
           "end": 3.11
         },
         {
           "text": "ราว 10.8 หน่วย",
           "start": 3.11,
-          "end": 5.03
+          "end": 5.02
         },
         {
           "text": "แค่ 45 บาท",
-          "start": 5.03,
-          "end": 6.79
+          "start": 5.02,
+          "end": 6.5
         }
       ],
       "audio": "clips/grow-04-fan-vs-ac-gemini/audio/s3-1797176371019.fix.mp3",
-      "duration": 6.99
+      "duration": 6.7
     },
     {
       "type": "calc",
@@ -329,20 +329,20 @@
       "big": "บ้านคุณเปิดแอร์กี่องศา?",
       "sub": "บอกไฟแลบในคอมเมนต์",
       "beat": "ชวนคอมเมนต์",
+      "duration": 4.09,
       "cues": [
         {
           "text": "บ้านคุณเปิดแอร์กี่องศา",
           "start": 0,
-          "end": 1.76
+          "end": 2.22
         },
         {
           "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 1.76,
-          "end": 3.5
+          "start": 2.22,
+          "end": 3.89
         }
       ],
-      "audio": "clips/grow-04-fan-vs-ac-gemini/audio/s7-1797176372888.fix.mp3",
-      "duration": 3.7
+      "audio": "clips/grow-04-fan-vs-ac-gemini/audio/s7-1797178924599.fix.mp3"
     },
     {
       "type": "end",
