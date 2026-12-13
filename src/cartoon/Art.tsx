@@ -66,7 +66,7 @@ const AcBedroom: React.FC<{f: number; text?: string}> = ({f, text = '12,000 BTU'
   </svg>
 );
 
-const EnergyLabel: React.FC<{f: number}> = ({f}) => {
+const EnergyLabel: React.FC<{f: number; text?: string}> = ({f, text}) => {
   const glow = 0.5 + 0.5 * Math.sin(f / 4);
   return (
     <svg viewBox="0 0 880 560" width="100%" height="100%">
@@ -76,7 +76,7 @@ const EnergyLabel: React.FC<{f: number}> = ({f}) => {
       {[110, 150, 190, 230].map((y) => (
         <rect key={y} x={100} y={y} width={250} height={14} rx={7} fill="#D5DDEA" />
       ))}
-      <text x={225} y={300} fontSize={30} fontWeight={700} fill="#9FB0C8" textAnchor="middle">INVERTER</text>
+      {!text && <text x={225} y={300} fontSize={30} fontWeight={700} fill="#9FB0C8" textAnchor="middle">INVERTER</text>}
       {/* generic yellow energy-saving label (not a copy of a real one) */}
       <g transform={`translate(420 40) rotate(${Math.sin(f / 20) * 1.5} 200 240)`}>
         <rect width={400} height={480} rx={18} fill={Y} stroke={INK} strokeWidth={9} />
@@ -92,8 +92,8 @@ const EnergyLabel: React.FC<{f: number}> = ({f}) => {
         ))}
         {/* the line to read: power draw */}
         <rect x={20} y={338} width={360} height={110} rx={14} fill="#FFF7DA" stroke={INK} strokeWidth={7} />
-        <text x={200} y={382} fontSize={32} fontWeight={600} fill={INK} textAnchor="middle">กำลังไฟฟ้า</text>
-        <text x={200} y={432} fontSize={46} fontWeight={700} fill={INK} textAnchor="middle">≈ 0.8 kW</text>
+        <text x={200} y={382} fontSize={32} fontWeight={600} fill={INK} textAnchor="middle">{text ? 'ฉลากบอก' : 'กำลังไฟฟ้า'}</text>
+        <text x={200} y={432} fontSize={46} fontWeight={700} fill={INK} textAnchor="middle">{text ?? '≈ 0.8 kW'}</text>
         <rect x={12} y={330} width={376} height={126} rx={18} fill="none" stroke="#FF5C5C" strokeWidth={8} opacity={glow} />
       </g>
       {/* magnifying glass */}
@@ -265,7 +265,7 @@ export const Art: React.FC<{k: ArtKey; f: number; text?: string}> = ({k, f, text
     case 'ac-bedroom':
       return <AcBedroom f={f} text={text} />;
     case 'energy-label':
-      return <EnergyLabel f={f} />;
+      return <EnergyLabel f={f} text={text} />;
     case 'solar-roof':
       return <SolarRoof f={f} text={text} />;
     case 'fridge':
