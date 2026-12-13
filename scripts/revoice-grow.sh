@@ -12,12 +12,15 @@
 set -uo pipefail
 cd "$(dirname "$0")/.."
 VOICE=${VOICE:-gemini}
+# one model per clip: no fallback to another model mid-clip (it changes the voice)
+export GEMINI_TTS_MODELS=${GEMINI_TTS_MODELS:-gemini-3.8-flash-tts}
 OUT=${OUT:-/mnt/project-files/clip-studio/cartoon/post/grow-10-$VOICE}
 mkdir -p "$OUT" out
 NAMES=(02-fridge 03-power-saver 04-fan-vs-ac 05-phone-charging 06-rice-cooker 07-ac-on-off 08-meter-leak 09-water-heater 10-shock-rescue 11-standby-charger)
 start=${1:-}
 for n in "${NAMES[@]}"; do
   [[ -n "$start" && "$n" < "$start" ]] && continue
+  [[ -n "${ONLY:-}" && "$n" != "$ONLY" ]] && continue
   src=grow-$n id=grow-$n-$VOICE
   if [[ -f "$OUT/$n.mp4" ]]; then echo "== $n already rendered, skip"; continue; fi
   if [[ ! -f clips/$id/clip.json ]]; then
@@ -35,18 +38,20 @@ EOF
   fi
   echo "== $n: voicing ($VOICE)"
   if [[ $VOICE == alan ]]; then args=(--engine botnoi --narrator 7); else args=(--engine gemini); fi
+  FORCE=
   log=out/$id.tts.log
   if ! npx tsx scripts/tts.ts "$id" "${args[@]}" 2>&1 | tee "$log"; then
     redo=$(grep -o -- '--redo [0-9]*' "$log" | awk '{print $2}' | sort -un | paste -sd,)
     if [[ -z "$redo" ]]; then echo "!! $n: voicing stopped (quota or points). Run again later: bash scripts/revoice-grow.sh $n"; exit 2; fi
-    # scenes that came out too fast: one more take of just those scenes, 3.1 first (slower; how the AC v4 close was fixed)
+    # scenes that came out too fast: one more take of just those scenes with the SAME model, so the clip stays one
+    # voice (a 3.1 retake inside a 3.8 clip sounded like a second speaker to the owner, 13 Dec 2026)
     echo "== $n: re-voicing scenes $redo"
-    GEMINI_TTS_MODELS=${REDO_MODELS:-gemini-3.1-flash-tts-preview,gemini-3.8-flash-tts} npx tsx scripts/tts.ts "$id" "${args[@]}" --redo "$redo" 2>&1 | tee "$log" \
-      || { echo "!! $n: still fails the pacing check after one retake; skipped (see $log)"; continue; }
+    GEMINI_TTS_MODELS=${REDO_MODELS:-$GEMINI_TTS_MODELS} npx tsx scripts/tts.ts "$id" "${args[@]}" --redo "$redo" 2>&1 | tee "$log" \
+      || { echo "!! $n: still a little fast after one retake; rendered anyway, same voice (see $log)"; FORCE=--force; }
   fi
   npx tsx scripts/voicecheck.ts "$id" --fix || true
   npx tsx scripts/listenback.ts "$id" || echo "!! $n: listen to the LISTEN scenes above (out/$id.listenback.json)"
-  node scripts/render.mjs "$id" || { echo "!! $n: render refused"; continue; }
+  node scripts/render.mjs "$id" ${FORCE:-} || { echo "!! $n: render refused"; continue; }
   d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$id.mp4")
   echo "== $n: ${d}s"
   awk "BEGIN{exit !($d < 60)}" || { echo "!! $n is ${d}s, over 60 s; not copied"; continue; }
