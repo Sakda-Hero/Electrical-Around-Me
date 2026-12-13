@@ -13,36 +13,42 @@
     {
       "type": "hook",
       "big": "฿???",
-      "sub": "แอร์ 9,500 BTU เปิดทุกคืน",
+      "sub": "เบอร์ 5 เปิดแค่ตอนนอน",
       "pose": "present",
-      "narration": "แอร์ 9,500 บีทียู เปิดคืนละ 8 ชั่วโมง <short pause> เดือนนึง ค่าไฟเท่าไหร่",
+      "narration": "แอร์เบอร์ 5 เปิดแค่ตอนนอน <short pause> ค่าไฟคงไม่กี่ตังค์ <short pause> จริงเหรอครับ",
       "bgQuery": "id:6778193",
       "bg": {
         "src": "clips/ac-cost-cartoon/bg-s1-px6778193.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
       },
-      "duration": 5.82,
-      "audio": "clips/ac-cost-cartoon/audio/s1-1797044597407.fix.mp3",
+      "duration": 6.09,
+      "beat": "ฮุค",
+      "audio": "clips/ac-cost-cartoon/audio/s1-1797131489075.fix.mp3",
       "cues": [
         {
-          "text": "แอร์ 9,500 บีทียู",
+          "text": "แอร์เบอร์",
           "start": 0,
-          "end": 1.86
+          "end": 0.76
         },
         {
-          "text": "เปิดคืนละ",
-          "start": 1.86,
-          "end": 2.8
+          "text": "5",
+          "start": 0.76,
+          "end": 1.08
         },
         {
-          "text": "8 ชั่วโมง",
-          "start": 2.8,
-          "end": 3.84
+          "text": "เปิดแค่ตอนนอน",
+          "start": 1.08,
+          "end": 2.39
         },
         {
-          "text": "เดือนนึง ค่าไฟเท่าไหร่",
-          "start": 3.84,
-          "end": 5.47
+          "text": "ค่าไฟคงไม่กี่ตังค์",
+          "start": 2.39,
+          "end": 4.5
+        },
+        {
+          "text": "จริงเหรอครับ",
+          "start": 4.5,
+          "end": 5.74
         }
       ]
     },
@@ -54,7 +60,7 @@
       "aspect": 0.9861111111111112,
       "zoom": 1.7,
       "pose": "present",
-      "narration": "ขั้นแรก <short pause> ส่องฉลากเบอร์ 5 ที่ข้างแอร์ <short pause> หาตัวเลขสองตัว <short pause> คือ ขนาดบีทียู กับ ค่า SEER",
+      "narration": "แอร์ห้องนอน 9,500 บีทียู <short pause> เปิดคืนละ 8 ชั่วโมง <short pause> ดูฉลากเบอร์ 5 <short pause> มีขนาดบีทียู <short pause> กับค่า SEER",
       "marks": [
         {
           "type": "blur",
@@ -83,7 +89,7 @@
           "y": 0.818,
           "w": 0.38,
           "h": 0.048,
-          "at": 5.4,
+          "at": 6.1,
           "label": "ขนาด BTU",
           "labelSide": "top"
         },
@@ -93,7 +99,7 @@
           "y": 0.758,
           "w": 0.31,
           "h": 0.1,
-          "at": 6.7,
+          "at": 7.73,
           "label": "SEER",
           "labelSide": "top"
         }
@@ -103,38 +109,44 @@
         "src": "clips/ac-cost-cartoon/bg-s3-fp4011406.jpg",
         "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm"
       },
-      "duration": 7.79,
-      "audio": "clips/ac-cost-cartoon/audio/s3-1797044545411.fix.mp3",
+      "duration": 9.01,
+      "beat": "บริบท",
+      "audio": "clips/ac-cost-cartoon/audio/s2-1797131490177.mp3",
       "cues": [
         {
-          "text": "ขั้นแรก",
+          "text": "แอร์ห้องนอน",
           "start": 0,
-          "end": 0.85
+          "end": 0.93
         },
         {
-          "text": "ส่อง ฉลากเบอร์ 5",
-          "start": 0.85,
-          "end": 2.37
+          "text": "9,500 บีทียู",
+          "start": 0.93,
+          "end": 2.45
         },
         {
-          "text": "ที่ข้างแอร์",
-          "start": 2.37,
-          "end": 3.33
+          "text": "เปิดคืนละ",
+          "start": 2.45,
+          "end": 3.32
         },
         {
-          "text": "หาตัวเลขสองตัว",
-          "start": 3.33,
-          "end": 5.12
+          "text": "8 ชั่วโมง",
+          "start": 3.32,
+          "end": 5.01
         },
         {
-          "text": "คือ ขนาดบีทียู กับ",
-          "start": 5.12,
-          "end": 6.64
+          "text": "ดู ฉลากเบอร์ 5",
+          "start": 5.01,
+          "end": 5.84
         },
         {
-          "text": "ค่า SEER",
-          "start": 6.64,
-          "end": 7.44
+          "text": "มีขนาดบีทียู",
+          "start": 5.84,
+          "end": 7.47
+        },
+        {
+          "text": "กับ ค่า SEER",
+          "start": 7.47,
+          "end": 8.66
         }
       ]
     },
@@ -146,153 +158,172 @@
         "≈ 552 วัตต์",
         "≈ 0.55 kW (กำลังไฟเฉลี่ย)"
       ],
-      "narration": "เอา 9,500 บีทียู หารด้วย SEER 17.2 <short pause> ได้กำลังไฟเฉลี่ย ราว 0.55 กิโลวัตต์",
+      "narration": "เอา 9,500 หารด้วย SEER 17.2 <short pause> ได้กำลังไฟเฉลี่ย ราว 0.55 กิโลวัตต์",
       "bgQuery": "fp:18830526",
       "bg": {
         "src": "clips/ac-cost-cartoon/bg-s4-fp18830526.jpg",
         "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm"
       },
-      "audio": "clips/ac-cost-cartoon/audio/s3-1797044567381.fix.mp3",
+      "duration": 7.86,
+      "beat": "บริบท",
+      "audio": "clips/ac-cost-cartoon/audio/s3-1797131491163.fix.mp3",
       "cues": [
         {
-          "text": "เอา 9,500 บีทียู",
+          "text": "เอา 9,500",
           "start": 0,
-          "end": 2.11
+          "end": 0.61
         },
         {
           "text": "หารด้วย SEER",
-          "start": 2.11,
-          "end": 3.04
+          "start": 0.61,
+          "end": 2.81
         },
         {
           "text": "17.2",
-          "start": 3.04,
-          "end": 4.24
+          "start": 2.81,
+          "end": 3.94
         },
         {
           "text": "ได้ กำลังไฟเฉลี่ย",
-          "start": 4.24,
-          "end": 6.21
+          "start": 3.94,
+          "end": 6.12
         },
         {
           "text": "ราว 0.55 กิโลวัตต์",
-          "start": 6.21,
-          "end": 7.46
+          "start": 6.12,
+          "end": 7.51
         }
-      ],
-      "duration": 7.81
+      ]
     },
     {
       "type": "calc",
       "pose": "present",
       "lines": [
-        "0.55 kW × 8 ชม. = 4.4 หน่วย/คืน",
-        "4.4 × 30 คืน = 132 หน่วย"
+        "0.55 kW × 8 ชม. × 30 คืน",
+        "= 132 หน่วย/เดือน"
       ],
-      "narration": "0.55 กิโลวัตต์ คูณ 8 ชั่วโมง ได้ 4.4 หน่วยต่อคืน <short pause> คูณ 30 คืน เป็น 132 หน่วย",
+      "narration": "คูณ 8 ชั่วโมง คูณ 30 คืน <short pause> เดือนนึงใช้ไฟ 132 หน่วย <short pause> ฟังดูไม่เยอะใช่มั้ยครับ",
       "bgQuery": "id:1156121",
       "bg": {
         "src": "clips/ac-cost-cartoon/bg-s5-px1156121.jpg",
         "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
-      "audio": "clips/ac-cost-cartoon/audio/s5-1797044523242.fix.mp3",
+      "duration": 7.24,
+      "beat": "บริบท",
+      "audio": "clips/ac-cost-cartoon/audio/s4-1797131492042.fix.mp3",
       "cues": [
         {
-          "text": "0.55 กิโลวัตต์",
-          "start": 0,
-          "end": 1.53
-        },
-        {
           "text": "คูณ 8 ชั่วโมง",
-          "start": 1.53,
-          "end": 2.99
-        },
-        {
-          "text": "ได้ 4.4 หน่วยต่อคืน",
-          "start": 2.99,
-          "end": 4.48
+          "start": 0,
+          "end": 0.55
         },
         {
           "text": "คูณ 30 คืน",
-          "start": 4.48,
-          "end": 5.47
+          "start": 0.55,
+          "end": 1.69
         },
         {
-          "text": "เป็น 132 หน่วย",
-          "start": 5.47,
-          "end": 7.58
+          "text": "เดือนนึงใช้ไฟ",
+          "start": 1.69,
+          "end": 2.37
+        },
+        {
+          "text": "132 หน่วย",
+          "start": 2.37,
+          "end": 5.11
+        },
+        {
+          "text": "ฟังดูไม่เยอะใช่มั้ยครับ",
+          "start": 5.11,
+          "end": 6.89
         }
-      ],
-      "duration": 7.93
+      ]
     },
     {
       "type": "calc",
       "pose": "present",
       "lines": [
-        "132 หน่วย × 4.13 บาท",
+        "แต่… 132 หน่วย × 4.13 บาท",
         "≈ 545 บาท"
       ],
-      "narration": "ค่าไฟเฉลี่ย หน่วยละ 4.13 บาท <short pause> คูณเข้าไปเลย",
+      "narration": "แต่ <short pause> ไฟทุกหน่วยมีราคา <short pause> หน่วยละ 4.13 บาท <short pause> คูณเข้าไปเลย",
       "bgQuery": "id:1156121",
       "bg": {
         "src": "clips/ac-cost-cartoon/bg-s6-px1156121.jpg",
         "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
-      "audio": "clips/ac-cost-cartoon/audio/s5-1797044568187.mp3",
+      "duration": 6.04,
+      "beat": "แต่",
+      "audio": "clips/ac-cost-cartoon/audio/s5-1797131492856.mp3",
       "cues": [
         {
-          "text": "ค่าไฟเฉลี่ย หน่วยละ",
+          "text": "แต่",
           "start": 0,
-          "end": 1.15
+          "end": 0.53
         },
         {
-          "text": "4.13 บาท",
-          "start": 1.15,
-          "end": 2.83
+          "text": "ไฟทุกหน่วยมีราคา",
+          "start": 0.53,
+          "end": 2.37
+        },
+        {
+          "text": "หน่วยละ 4.13 บาท",
+          "start": 2.37,
+          "end": 4.42
         },
         {
           "text": "คูณเข้าไปเลย",
-          "start": 2.83,
-          "end": 4.08
+          "start": 4.42,
+          "end": 5.69
         }
-      ],
-      "duration": 4.43
+      ]
     },
     {
       "type": "counter",
       "to": 545,
       "prefix": "฿",
       "suffix": "ต่อเดือน",
-      "label": "ค่าไฟแอร์อย่างเดียว",
+      "label": "ปีละราว 6,540 บาท",
       "pose": "present",
-      "narration": "ผลออกมาแล้วครับ <short pause> แอร์ตัวเดียว <short pause> กินเงินเดือนละ ราว 545 บาท",
+      "narration": "เฉลยครับ <short pause> แอร์ตัวเดียว เดือนละราว 545 บาท <short pause> ปีนึงกว่า 6,500 บาท",
       "bgQuery": "id:2696219",
       "bg": {
         "src": "clips/ac-cost-cartoon/bg-s7-px2696219.jpg",
         "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/"
       },
-      "duration": 6.35,
-      "audio": "clips/ac-cost-cartoon/audio/s7-1797044546320.fix.mp3",
+      "duration": 7.14,
+      "beat": "เฉลย",
+      "audio": "clips/ac-cost-cartoon/audio/s6-1797131493725.fix.mp3",
       "cues": [
         {
-          "text": "ผลออกมาแล้วครับ",
+          "text": "เฉลยครับ",
           "start": 0,
-          "end": 1.52
+          "end": 0.95
         },
         {
           "text": "แอร์ตัวเดียว",
-          "start": 1.52,
-          "end": 2.92
+          "start": 0.95,
+          "end": 1.47
         },
         {
-          "text": "กินเงินเดือนละ ราว",
-          "start": 2.92,
-          "end": 5.33
+          "text": "เดือนละราว",
+          "start": 1.47,
+          "end": 3.5
         },
         {
           "text": "545 บาท",
-          "start": 5.33,
-          "end": 6
+          "start": 3.5,
+          "end": 4.35
+        },
+        {
+          "text": "ปีนึงกว่า",
+          "start": 4.35,
+          "end": 5.13
+        },
+        {
+          "text": "6,500 บาท",
+          "start": 5.13,
+          "end": 6.79
         }
       ]
     },
@@ -305,7 +336,7 @@
         "ล้างแผ่นกรองทุก 2 สัปดาห์",
         "เปิดพัดลมช่วย"
       ],
-      "narration": "สูตรลดค่าไฟ <short pause> ตั้ง 26 ถึง 27 องศา <short pause> ล้างแผ่นกรองทุกสองอาทิตย์ <short pause> แล้วเปิดพัดลมช่วย",
+      "narration": "ข่าวดีคือ ลดได้ <short pause> ตั้ง 26 ถึง 27 องศา <short pause> ล้างแผ่นกรองทุกสองอาทิตย์ <short pause> แล้วเปิดพัดลมช่วย",
       "product": {
         "name": "พัดลมตั้งพื้น",
         "note": "เปิดคู่แอร์ ตั้ง 27 องศาก็เย็นสบาย",
@@ -317,28 +348,29 @@
         "src": "clips/ac-cost-cartoon/bg-s8-fp8352388.jpg",
         "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/woman-wore-white-shirt-hand-placed-table-fan-looked-out_8352388.htm"
       },
-      "duration": 8.15,
-      "audio": "clips/ac-cost-cartoon/audio/s7-1797044589077.mp3",
+      "duration": 8.29,
+      "beat": "เฉลย",
+      "audio": "clips/ac-cost-cartoon/audio/s7-1797131494614.mp3",
       "cues": [
         {
-          "text": "สูตรลดค่าไฟ",
+          "text": "ข่าวดีคือ ลดได้",
           "start": 0,
-          "end": 1.32
+          "end": 1.47
         },
         {
           "text": "ตั้ง 26 ถึง 27 องศา",
-          "start": 1.32,
-          "end": 4.04
+          "start": 1.47,
+          "end": 4.19
         },
         {
           "text": "ล้างแผ่นกรองทุกสองอาทิตย์",
-          "start": 4.04,
-          "end": 6.16
+          "start": 4.19,
+          "end": 6.3
         },
         {
           "text": "แล้วเปิดพัดลมช่วย",
-          "start": 6.16,
-          "end": 7.8
+          "start": 6.3,
+          "end": 7.94
         }
       ]
     },
@@ -371,7 +403,8 @@
           "end": 4.68
         }
       ],
-      "duration": 5.03
+      "duration": 5.03,
+      "beat": "ชวนคอมเมนต์"
     },
     {
       "type": "end",
@@ -407,7 +440,8 @@
           "end": 6.53
         }
       ],
-      "tail": true
+      "tail": true,
+      "beat": "ตอนหน้า"
     }
   ],
   "factChecks": [
@@ -426,6 +460,10 @@
     {
       "claim": "0.55 × 8 = 4.4 หน่วย; 4.4 × 30 = 132 หน่วย; 132 × 4.13 = 545.2 บาท",
       "source": "คำนวณ"
+    },
+    {
+      "claim": "545 × 12 = 6,540 บาทต่อปี (ถ้าเปิดแบบเดียวกันทั้งปี)",
+      "source": "คำนวณ"
     }
   ],
   "caption": "แอร์ 9,500 BTU เปิดทุกคืน ค่าไฟเดือนละเท่าไหร่? มาคิดไปพร้อมกับไฟแลบ ค่าไฟจริงของ... EP.1",
@@ -434,5 +472,6 @@
     "#ค่าไฟ",
     "#แอร์",
     "#ประหยัดไฟ"
-  ]
+  ],
+  "story": "ฮุค-บริบท-แต่-เฉลย"
 }

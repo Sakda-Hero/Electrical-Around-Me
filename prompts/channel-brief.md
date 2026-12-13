@@ -69,3 +69,11 @@ systems), so clips can use real production graphs, bills and equipment photos. V
 - Numbers: electricity at 4.13 baht/unit (Jan–Apr 2570) everywhere; charts carry unit and source.
 - Length 35–60 s (a few calculation clips run to ~67 s). Every series numbered EP 1, 2, 3… without gaps; every clip has series, episode, teaser, next.
 - Output: 1080×1920 30 fps, H.264 CRF 23, AAC 48 kHz, −14 LUFS integrated, −1 dBTP (scripts/render.mjs).
+
+## Storytelling: ฮุค-บริบท-แต่-เฉลย (owner's rule, from the ac-cost-cartoon sample)
+1. ฮุค: a belief or question the viewer holds ("เบอร์ 5 เปิดแค่ตอนนอน ค่าไฟคงไม่กี่ตังค์ จริงเหรอ"), with a big ฿??? / ? card.
+2. บริบท: the facts and working, step by step, ending on a line that makes the belief feel right ("ฟังดูไม่เยอะใช่มั้ย").
+3. แต่: one scene that opens with "แต่" and turns it around (the thing people forget).
+4. เฉลย: the answer as a big number ("เฉลยครับ …"), then what to do about it (tips/product).
+Then the standard ask scene and the ตอนหน้า end scene. Tag each scene with "beat" in clip.json.
+The host stands still in one pose (walks in and out smoothly); only his mouth moves.
