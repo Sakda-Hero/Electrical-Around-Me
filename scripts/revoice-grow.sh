@@ -9,7 +9,7 @@
 # (no TTS spend), checked by listenback.ts (free transcription), rendered, and copied to OUT with the same file name.
 # Alan costs about 0.2 Botnoi points per letter, ~87-115 points a clip, ~980 for all 10. tts.ts saves every
 # finished scene, so a rerun after a quota/points stop continues where it stopped. Scenes flagged by listenback are NOT re-voiced automatically.
-set -euo pipefail
+set -uo pipefail
 cd "$(dirname "$0")/.."
 VOICE=${VOICE:-gemini}
 OUT=${OUT:-/mnt/project-files/clip-studio/cartoon/post/grow-10-$VOICE}
@@ -35,10 +35,18 @@ EOF
   fi
   echo "== $n: voicing ($VOICE)"
   if [[ $VOICE == alan ]]; then args=(--engine botnoi --narrator 7); else args=(--engine gemini); fi
-  npx tsx scripts/tts.ts "$id" "${args[@]}" || { echo "!! $n: voicing stopped (quota or points). Run again later: bash scripts/revoice-grow.sh $n"; exit 2; }
+  log=out/$id.tts.log
+  if ! npx tsx scripts/tts.ts "$id" "${args[@]}" 2>&1 | tee "$log"; then
+    redo=$(grep -o -- '--redo [0-9]*' "$log" | awk '{print $2}' | sort -un | paste -sd,)
+    if [[ -z "$redo" ]]; then echo "!! $n: voicing stopped (quota or points). Run again later: bash scripts/revoice-grow.sh $n"; exit 2; fi
+    # scenes that came out too fast: one more take of just those scenes, 3.1 first (slower; how the AC v4 close was fixed)
+    echo "== $n: re-voicing scenes $redo"
+    GEMINI_TTS_MODELS=${REDO_MODELS:-gemini-3.1-flash-tts-preview,gemini-3.8-flash-tts} npx tsx scripts/tts.ts "$id" "${args[@]}" --redo "$redo" 2>&1 | tee "$log" \
+      || { echo "!! $n: still fails the pacing check after one retake; skipped (see $log)"; continue; }
+  fi
   npx tsx scripts/voicecheck.ts "$id" --fix || true
   npx tsx scripts/listenback.ts "$id" || echo "!! $n: listen to the LISTEN scenes above (out/$id.listenback.json)"
-  node scripts/render.mjs "$id"
+  node scripts/render.mjs "$id" || { echo "!! $n: render refused"; continue; }
   d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$id.mp4")
   echo "== $n: ${d}s"
   awk "BEGIN{exit !($d < 60)}" || { echo "!! $n is ${d}s, over 60 s; not copied"; continue; }

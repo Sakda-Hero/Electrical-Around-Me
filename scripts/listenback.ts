@@ -19,7 +19,11 @@ const {values: opt, positionals} = parseArgs({allowPositionals: true, options: {
 async function transcribe(file: string): Promise<string> {
   const wav = path.join(os.tmpdir(), `lb-${process.pid}-${Date.now()}.wav`);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', file, '-ac', '1', '-ar', '16000', wav]);
-  try { return (await asr(wav)).trim(); } finally { fs.rmSync(wav, {force: true}); }
+  try {
+    for (let k = 1; ; k++) {
+      try { return (await asr(wav)).trim(); } catch (e) { if (k >= 3 || String(e).includes('quota')) throw e; await new Promise((r) => setTimeout(r, 10000 * k)); } // dropped connections
+    }
+  } finally { fs.rmSync(wav, {force: true}); }
 }
 
 // compare on base letters only (no spaces, punctuation, vowel/tone marks), like voicecheck's rate measure
@@ -50,8 +54,10 @@ const rows: {scene: number; expected: string; heard: string; score: number}[] = 
 for (const [i, s] of clip.scenes.entries()) {
   if (!s.audio) continue;
   const expected = phrases(s.narration).map((p) => pronounce(p.text)).join(' ');
-  const heard = await transcribe(path.join(root, 'public', s.audio));
-  const score = similarity(expected, heard);
+  let heard: string;
+  try { heard = await transcribe(path.join(root, 'public', s.audio)); }
+  catch (e) { console.log(`listen-back skipped from scene ${i + 1}: ${String(e).slice(0, 120)}`); process.exit(3); }
+  const score = similarity(expected, pronounce(heard)); // the transcriber writes digits; read them the same way
   rows.push({scene: i + 1, expected, heard, score});
   if (!opt.json) console.log(`${score < 0.85 ? 'LISTEN' : 'ok    '} s${i + 1} ${score.toFixed(2)}\n  script: ${expected}\n  heard:  ${heard}`);
 }
