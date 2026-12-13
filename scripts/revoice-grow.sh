@@ -50,6 +50,7 @@ EOF
       || { echo "!! $n: still a little fast after one retake; rendered anyway, same voice (see $log)"; FORCE=--force; }
   fi
   npx tsx scripts/voicecheck.ts "$id" --fix || true
+  npx tsx scripts/leadin.ts "$id" 0.5
   npx tsx scripts/listenback.ts "$id" || echo "!! $n: listen to the LISTEN scenes above (out/$id.listenback.json)"
   node scripts/render.mjs "$id" ${FORCE:-} || { echo "!! $n: render refused"; continue; }
   d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$id.mp4")

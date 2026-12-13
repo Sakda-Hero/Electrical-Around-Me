@@ -65,27 +65,28 @@
       "cues": [
         {
           "text": "พัดลม กับแอร์",
-          "start": 0,
-          "end": 1.2
+          "start": 0.5,
+          "end": 1.7
         },
         {
           "text": "เปิดทั้งคืน",
-          "start": 1.2,
-          "end": 2.42
+          "start": 1.7,
+          "end": 2.92
         },
         {
           "text": "ค่าไฟต่างกัน กี่เท่า",
-          "start": 2.42,
-          "end": 3.89
+          "start": 2.92,
+          "end": 4.39
         },
         {
           "text": "ทายไว้ในใจก่อนเลย",
-          "start": 3.89,
-          "end": 5.5
+          "start": 4.39,
+          "end": 6
         }
       ],
-      "audio": "clips/grow-04-fan-vs-ac-gemini/audio/s1-1797176369997.fix.mp3",
-      "duration": 5.7
+      "audio": "clips/grow-04-fan-vs-ac-gemini/audio/s1-1797176369997.fix.lead.mp3",
+      "duration": 6.2,
+      "leadIn": 0.5
     },
     {
       "type": "media",
