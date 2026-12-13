@@ -1,6 +1,23 @@
 // Google's Thai voices have no custom pronunciation support, so technical terms are spelled out
 // before synthesis. Subtitles keep the original text. Add words here when a voice reads one wrong.
 const RULES: [RegExp, string][] = [
+  // prices with satang are said as baht and satang: 4.13 บาท -> สี่บาท สิบสามสตางค์ (engines said "สี่จุดหนึ่งสาม")
+  [/(\d[\d,]*)\.(\d{2})\s*บาท/g, '$1บาท $2สตางค์'],
+  // ranges: 26-27 องศา -> 26 ถึง 27 องศา (engines read the dash as "ขีด" or skip it)
+  [/(\d)\s*[-–]\s*(\d)/g, '$1 ถึง $2'],
+  // "per": บาท/หน่วย -> บาทต่อหน่วย
+  [/\s*\/\s*(หน่วย|เดือน|ปี|วัน|ชม\.|ชั่วโมง|คืน|kWh)/g, ' ต่อ$1'],
+  [/กฟน\./g, 'กอฟอนอ'],
+  [/กฟภ\./g, 'กอฟอพอ'],
+  [/\bMEA\b/g, 'เอ็มอีเอ'],
+  [/\bPEA\b/g, 'พีอีเอ'],
+  [/\bAC\b/g, 'เอซี'],
+  [/\bDC\b/g, 'ดีซี'],
+  [/\bkVA\b/g, 'เควีเอ'],
+  [/(\d[\d,.]*)\s*Hz\b/g, '$1 เฮิรตซ์'],
+  [/\b[Ii]nverter\b/g, 'อินเวอร์เตอร์'],
+  [/\b[Bb]reaker\b/g, 'เบรกเกอร์'],
+  [/ฯลฯ/g, 'และอื่นๆ'],
   [/\b1669\b/g, 'หนึ่ง หก หก เก้า'], // hotlines are read digit by digit
   [/(\d[\d,.]*)\s*kWh/gi, '$1 กิโลวัตต์ชั่วโมง'],
   [/(\d[\d,.]*)\s*kWp/gi, '$1 กิโลวัตต์พีค'],
@@ -26,7 +43,7 @@ const RULES: [RegExp, string][] = [
   [/มอก\./g, 'มอกอ'],
   [/(^|[^A-Za-z])T(?![A-Za-z])/g, '$1ที'], // the TEST button on an RCD ("ปุ่ม T")
   [/กม\./g, 'กิโลเมตร'],
-  [/\bSEER\b/g, 'ซีเออร์'],
+  [/\bSEER\b/g, 'ซีเออ'], // ซีเออร์ came out with a falling tone (ซีเอ้อ) in every engine; without ร์ it is mid tone
   [/ชม\./g, 'ชั่วโมง'],
   [/÷/g, ' หารด้วย '],
   [/×/g, ' คูณ '],

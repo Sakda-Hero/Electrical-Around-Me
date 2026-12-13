@@ -19,7 +19,7 @@ export const TERMS = [
   'หน่วยต่อปี', 'เครื่องตัดไฟรั่ว', 'มิเตอร์ TOU', 'ขั้นบันได', 'เกินพิกัด', 'ลัดวงจร', 'ปลั๊กวัดไฟ', 'กระแสสูงสุด',
 ];
 
-export const GAP = {word: 0.12, term: 0.28, short: 0.4, long: 0.7, scene: 0.35};
+export const GAP = {word: 0.12, term: 0.28, short: 0.4, long: 0.7, scene: 0.2};
 export const MAX_CHARS = 22;
 export const SLOW = 0.88; // speed for phrases with numbers or terms (1 = engine default)
 

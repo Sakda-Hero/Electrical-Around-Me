@@ -32,7 +32,7 @@ second, <long pause> = one second. Questions to the viewer rise at the end. Thai
 | after a number or term phrase | 0.28 |
 | `<short pause>` | 0.40 |
 | `<long pause>` | 0.70 |
-| between scenes | 0.35 |
+| between scenes | 0.20 |
 
 ## Character: วิศวกรไฟแลบ (how he talks)
 Every script is written in his voice, whatever the engine. The engine direction is in prompts/voice-direction.txt.
@@ -68,3 +68,15 @@ listened to Azure Niwat and Gemini comparisons and found them less natural; keep
   other phrase edges = a space. Whole scene at `AZURE_RATE` (default -12%).
 - Failing scene: `AZURE_RATE=-22% npx tsx scripts/tts.ts <id> --engine azure --redo N` for "too fast"; for "speaks too long
   without a pause" add a `<short pause>` at a natural break in the narration, then redo that scene.
+
+## Tight delivery and word readings (Dec 13)
+- voicecheck --fix (run by tts) now also shortens dead air: silences longer than their break allows are cut
+  (long 0.6 s, short 0.4 s, after a number/term 0.3 s, anywhere else 0.25 s, scene edges 0.04 s). One-word
+  set-ups keep a 0.5 s dramatic beat: แต่, เฉลยครับ, ผลออกมาแล้วครับ, ข่าวดีคือ, รู้ไหมครับ (STANDARD.BEATS).
+- Gemini whole-clip takes: two <long pause> between scenes, and every cut is checked by transcribing the pieces
+  (scripts/verifycuts.ts); a cut that split a scene's words moves to the neighbouring silence.
+- `--redo N` tells Gemini the line was too fast. If 3.8 still rushes it, `GEMINI_TTS_MODELS=gemini-3.1-flash-tts-preview`.
+- Readings found by listening back to the AC clip and fixed in pronounce.ts:
+  SEER -> ซีเออ (ซีเออร์ came out ซีเอ้อ, falling tone); 4.13 บาท -> สี่บาท สิบสามสตางค์ (was สี่จุดหนึ่งสาม);
+  26-27 -> 26 ถึง 27; บาท/หน่วย -> บาทต่อหน่วย; กฟน./กฟภ. -> กอฟอนอ/กอฟอพอ; MEA, PEA, AC, DC, kVA, Hz, inverter,
+  breaker, ฯลฯ spelled for Thai reading.

@@ -33,6 +33,10 @@ export const STANDARD = {
   MAX_RUN: 3.2, // seconds of continuous speech
   MIN_TEMPO: 0.85,
   SILENCE_DB: -38,
+  // tight delivery: silences longer than these are shortened (owner: "เว้นช่องไฟให้ถูกต้อง ฟังกระชับ")
+  MAX_GAP: {long: 0.6, short: 0.4, term: 0.3, none: 0.25, beat: 0.5, edge: 0.04},
+  // one-word set-ups that get a dramatic beat after them (the twist and the reveal)
+  BEATS: ['แต่', 'เฉลยครับ', 'ผลออกมาแล้วครับ', 'ข่าวดีคือ', 'รู้ไหมครับ'],
 };
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -126,9 +130,41 @@ function quietest(file: string, t: number, win: number) {
   return best;
 }
 
+// --- tighten ------------------------------------------------------------------------------------------------
+// shorten dead air: every silence longer than its allowance (by the break the script put there) is cut down,
+// keeping its middle; edges of the scene are trimmed to a few hundredths. Returns true if anything changed.
+export function tighten(src: string, dst: string, narration: string): boolean {
+  const {d, lead, end, inner} = measure(src);
+  const segs = segments(narration);
+  const {match} = align(segs, inner, lead, end);
+  const allow = new Map<number, number>();
+  segs.slice(0, -1).forEach((sg, i) => {
+    if (match[i] < 0) return;
+    const beat = STANDARD.BEATS.some((b) => sg.text.trim() === b || sg.text.trim().endsWith(' ' + b));
+    allow.set(match[i], beat ? STANDARD.MAX_GAP.beat : sg.kind ? STANDARD.MAX_GAP[sg.kind] : STANDARD.MAX_GAP.none);
+  });
+  // [from, to] pieces of audio to keep
+  const keep: [number, number][] = [];
+  let cur = Math.max(0, lead - STANDARD.MAX_GAP.edge);
+  inner.forEach(([a, b], k) => {
+    const max = allow.get(k) ?? STANDARD.MAX_GAP.none;
+    if (b - a <= max + 0.02) return;
+    const cut0 = a + max / 2, cut1 = b - max / 2;
+    keep.push([cur, cut0]);
+    cur = cut1;
+  });
+  const stop = Math.min(d, end + STANDARD.MAX_GAP.edge);
+  keep.push([cur, stop]);
+  if (keep.length === 1 && cur < 0.05 && d - stop < 0.05) return false;
+  const filter = keep.map(([a, b], k) => `[0:a]atrim=${a.toFixed(3)}:${b.toFixed(3)},asetpts=PTS-STARTPTS[p${k}]`).join(';') +
+    `;${keep.map((_, k) => `[p${k}]`).join('')}concat=n=${keep.length}:v=0:a=1[out]`;
+  ff(['-i', src, '-filter_complex', filter, '-map', '[out]', '-ar', '48000', '-ac', '1', '-b:a', '160k', dst]);
+  return true;
+}
+
 // --- repair -------------------------------------------------------------------------------------------------
 // widen gaps at missing breaks, then slow down if still too fast; returns the new file's check
-function fixScene(file: string, narration: string, scene: number, first: ReturnType<typeof checkScene>) {
+export function fixScene(file: string, narration: string, scene: number, first: ReturnType<typeof checkScene>) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'vfix-'));
   let cur = path.join(tmp, 'in.wav');
   ff(['-i', file, '-ar', '48000', '-ac', '1', cur]);
@@ -194,9 +230,23 @@ export function checkClip(id: string, fix = false) {
       return;
     }
     let r: SceneResult = checkScene(a, s.narration, i + 1);
+    if (fix) {
+      // always tighten first (dead air out), then repair what still fails
+      const tight = a.replace(/(\.fix)?\.\w+$/, '.tight.mp3');
+      if (tighten(a, tight, s.narration)) {
+        const fixedName = a.replace(/(\.fix)?\.\w+$/, '.fix.mp3');
+        fs.renameSync(tight, fixedName);
+        s.audio = s.audio.replace(/(\.fix)?\.\w+$/, '.fix.mp3');
+        s.duration = Math.round((dur(fixedName) + GAP.scene) * 100) / 100;
+        s.cues = sceneCues(s.narration, fixedName);
+        changed = true;
+        r = checkScene(fixedName, s.narration, i + 1);
+      }
+    }
+    const cur = path.join(root, 'public', s.audio);
     if (!r.pass && fix) {
-      r = fixScene(a, s.narration, i + 1, r as ReturnType<typeof checkScene>);
-      const fixed = a.replace(/(\.fix)?\.\w+$/, '.fix.mp3');
+      r = fixScene(cur, s.narration, i + 1, r as ReturnType<typeof checkScene>);
+      const fixed = cur.replace(/(\.fix)?\.\w+$/, '.fix.mp3');
       {
         s.audio = s.audio.replace(/(\.fix)?\.\w+$/, '.fix.mp3');
         s.duration = Math.round((dur(fixed) + GAP.scene) * 100) / 100;
