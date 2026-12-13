@@ -54,7 +54,7 @@ Every script is written in his voice, whatever the engine. The engine direction 
   clip, steady voice, pauses honoured (each <long pause> came out as a 0.7-1.0 s silence), every word read
   correctly (checked with gemini-3.5-transcribe). Free tier: 10 requests/day, shared by everything using the key.
 - Botnoi phrase-by-phrase: very clear numbers but the voice resets every few words, which is what sounds "read".
-- SEER is spoken ซีเออร์ (ซีร์ came out as "ซี").
+- SEER is spoken เซีย (owner, 13 Dec 2026).
 
 ## Standard voice (owner's choice, 11 Dec 2026)
 Botnoi "Alan" (`--engine botnoi --narrator 7`), phrase by phrase with the pacing gaps, then `voicecheck`. The owner
@@ -77,6 +77,6 @@ listened to Azure Niwat and Gemini comparisons and found them less natural; keep
   (scripts/verifycuts.ts); a cut that split a scene's words moves to the neighbouring silence.
 - `--redo N` tells Gemini the line was too fast. If 3.8 still rushes it, `GEMINI_TTS_MODELS=gemini-3.1-flash-tts-preview`.
 - Readings found by listening back to the AC clip and fixed in pronounce.ts:
-  SEER -> ซีเออ (ซีเออร์ came out ซีเอ้อ, falling tone); 4.13 บาท -> สี่บาท สิบสามสตางค์ (was สี่จุดหนึ่งสาม);
+  SEER -> เซีย (owner; ซีเออ before); 4.13 บาท -> สี่บาท สิบสามสตางค์ (was สี่จุดหนึ่งสาม);
   26-27 -> 26 ถึง 27; บาท/หน่วย -> บาทต่อหน่วย; กฟน./กฟภ. -> กอฟอนอ/กอฟอพอ; MEA, PEA, AC, DC, kVA, Hz, inverter,
   breaker, ฯลฯ spelled for Thai reading.

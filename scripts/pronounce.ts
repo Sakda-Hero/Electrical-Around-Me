@@ -43,7 +43,7 @@ const RULES: [RegExp, string][] = [
   [/มอก\./g, 'มอกอ'],
   [/(^|[^A-Za-z])T(?![A-Za-z])/g, '$1ที'], // the TEST button on an RCD ("ปุ่ม T")
   [/กม\./g, 'กิโลเมตร'],
-  [/\bSEER\b/g, 'ซีเออ'], // ซีเออร์ came out with a falling tone (ซีเอ้อ) in every engine; without ร์ it is mid tone
+  [/\bSEER\b/g, 'เซีย'], // owner's reading (13 Dec 2026); earlier ซีเออร์/ซีเออ
   [/ชม\./g, 'ชั่วโมง'],
   [/÷/g, ' หารด้วย '],
   [/×/g, ' คูณ '],

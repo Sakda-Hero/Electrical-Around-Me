@@ -1,6 +1,6 @@
 // Listen-back check: transcribe each scene's voiceover and compare it with what the script asked for.
 //   npx tsx scripts/listenback.ts <clipId> [--json]
-// Uses gemini-3.5-transcribe (GEMINI_API_KEY; override with TRANSCRIBE_MODEL). Free tier, no Botnoi points.
+// Uses verifycuts' transcribe (gemini-3.5-transcribe and fallbacks, GEMINI_API_KEY). Free tier, no Botnoi points.
 // For each scene it prints the expected reading (narration after pronounce.ts) and what was heard, plus a
 // letter-level similarity. Scenes under 0.85 are listed as "listen" so a person (or the next thread) checks the
 // word before any Botnoi point is spent on a retake. Exit code 1 when any scene is flagged.
@@ -9,31 +9,17 @@ import path from 'node:path';
 import {parseArgs} from 'node:util';
 import {pronounce} from './pronounce';
 import {phrases} from './pacing';
+import os from 'node:os';
+import {execFileSync} from 'node:child_process';
+import {transcribe as asr} from './verifycuts';
 
 const root = path.resolve(import.meta.dirname, '..');
 const {values: opt, positionals} = parseArgs({allowPositionals: true, options: {json: {type: 'boolean', default: false}, file: {type: 'string'}, text: {type: 'string'}}});
-const MODEL = process.env.TRANSCRIBE_MODEL ?? 'gemini-3.5-transcribe';
-const key = process.env.GEMINI_API_KEY;
-if (!key) throw new Error('GEMINI_API_KEY is not set');
-
+// verifycuts' transcribe: free Gemini key, tries several models in turn when one is busy or out of quota
 async function transcribe(file: string): Promise<string> {
-  const data = fs.readFileSync(file).toString('base64');
-  for (let attempt = 1; ; attempt++) {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${key}`, {
-      method: 'POST',
-      headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({
-        contents: [{parts: [
-          {text: 'Transcribe this Thai speech exactly as heard, word for word, in Thai script. Write numbers and English letters the way they are spoken, in Thai words. Output only the transcript.'},
-          {inline_data: {mime_type: 'audio/mpeg', data}},
-        ]}],
-      }),
-    });
-    if ((res.status === 429 || res.status === 503) && attempt < 4) { await new Promise((r) => setTimeout(r, 8000 * attempt)); continue; }
-    if (!res.ok) throw new Error(`transcribe ${res.status}: ${await res.text()}`);
-    const j = (await res.json()) as {candidates?: {content?: {parts?: {text?: string}[]}}[]};
-    return (j.candidates?.[0]?.content?.parts ?? []).map((p) => p.text ?? '').join('').trim();
-  }
+  const wav = path.join(os.tmpdir(), `lb-${process.pid}-${Date.now()}.wav`);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', file, '-ac', '1', '-ar', '16000', wav]);
+  try { return (await asr(wav)).trim(); } finally { fs.rmSync(wav, {force: true}); }
 }
 
 // compare on base letters only (no spaces, punctuation, vowel/tone marks), like voicecheck's rate measure
