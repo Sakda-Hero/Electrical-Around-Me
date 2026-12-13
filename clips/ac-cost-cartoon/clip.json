@@ -21,36 +21,36 @@
         "src": "clips/ac-cost-cartoon/bg-s1-px6778193.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
       },
-      "duration": 6.09,
+      "duration": 5.62,
       "beat": "ฮุค",
-      "audio": "clips/ac-cost-cartoon/audio/s1-1797131489075.fix.mp3",
       "cues": [
         {
           "text": "แอร์เบอร์",
           "start": 0,
-          "end": 0.76
-        },
-        {
-          "text": "5",
-          "start": 0.76,
           "end": 1.08
         },
         {
-          "text": "เปิดแค่ตอนนอน",
+          "text": "5",
           "start": 1.08,
-          "end": 2.39
+          "end": 1.4
+        },
+        {
+          "text": "เปิดแค่ตอนนอน",
+          "start": 1.4,
+          "end": 2.59
         },
         {
           "text": "ค่าไฟคงไม่กี่ตังค์",
-          "start": 2.39,
-          "end": 4.5
+          "start": 2.59,
+          "end": 4.43
         },
         {
           "text": "จริงเหรอครับ",
-          "start": 4.5,
-          "end": 5.74
+          "start": 4.43,
+          "end": 5.42
         }
-      ]
+      ],
+      "audio": "clips/ac-cost-cartoon/audio/s1-1797141179869.fix.mp3"
     },
     {
       "type": "media",
@@ -109,46 +109,46 @@
         "src": "clips/ac-cost-cartoon/bg-s3-fp4011406.jpg",
         "credit": "Image by lifeforstock on Freepik https://www.freepik.com/free-photo/air-conditioning-decoration-interior_4011406.htm"
       },
-      "duration": 9.01,
+      "duration": 8.89,
       "beat": "บริบท",
-      "audio": "clips/ac-cost-cartoon/audio/s2-1797131490177.mp3",
       "cues": [
         {
           "text": "แอร์ห้องนอน",
           "start": 0,
-          "end": 0.93
+          "end": 0.9
         },
         {
           "text": "9,500 บีทียู",
-          "start": 0.93,
-          "end": 2.45
+          "start": 0.9,
+          "end": 2.49
         },
         {
           "text": "เปิดคืนละ",
-          "start": 2.45,
-          "end": 3.32
+          "start": 2.49,
+          "end": 3.43
         },
         {
           "text": "8 ชั่วโมง",
-          "start": 3.32,
-          "end": 5.01
+          "start": 3.43,
+          "end": 5.12
         },
         {
           "text": "ดู ฉลากเบอร์ 5",
-          "start": 5.01,
-          "end": 5.84
+          "start": 5.12,
+          "end": 5.78
         },
         {
           "text": "มีขนาดบีทียู",
-          "start": 5.84,
-          "end": 7.47
+          "start": 5.78,
+          "end": 7.42
         },
         {
           "text": "กับ ค่า SEER",
-          "start": 7.47,
-          "end": 8.66
+          "start": 7.42,
+          "end": 8.69
         }
-      ]
+      ],
+      "audio": "clips/ac-cost-cartoon/audio/s2-1797141180231.fix.mp3"
     },
     {
       "type": "calc",
@@ -164,36 +164,36 @@
         "src": "clips/ac-cost-cartoon/bg-s4-fp18830526.jpg",
         "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/air-conditioner-mounted-white-wall_18830526.htm"
       },
-      "duration": 7.86,
+      "duration": 8.19,
       "beat": "บริบท",
-      "audio": "clips/ac-cost-cartoon/audio/s3-1797131491163.fix.mp3",
       "cues": [
         {
           "text": "เอา 9,500",
           "start": 0,
-          "end": 0.61
+          "end": 1.39
         },
         {
           "text": "หารด้วย SEER",
-          "start": 0.61,
-          "end": 2.81
+          "start": 1.39,
+          "end": 2.77
         },
         {
           "text": "17.2",
-          "start": 2.81,
-          "end": 3.94
+          "start": 2.77,
+          "end": 4.46
         },
         {
           "text": "ได้ กำลังไฟเฉลี่ย",
-          "start": 3.94,
-          "end": 6.12
+          "start": 4.46,
+          "end": 5.93
         },
         {
           "text": "ราว 0.55 กิโลวัตต์",
-          "start": 6.12,
-          "end": 7.51
+          "start": 5.93,
+          "end": 7.99
         }
-      ]
+      ],
+      "audio": "clips/ac-cost-cartoon/audio/s3-1797141180609.fix.mp3"
     },
     {
       "type": "calc",
@@ -208,36 +208,36 @@
         "src": "clips/ac-cost-cartoon/bg-s5-px1156121.jpg",
         "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
-      "duration": 7.24,
+      "duration": 7.62,
       "beat": "บริบท",
-      "audio": "clips/ac-cost-cartoon/audio/s4-1797131492042.fix.mp3",
       "cues": [
         {
           "text": "คูณ 8 ชั่วโมง",
           "start": 0,
-          "end": 0.55
+          "end": 1.24
         },
         {
           "text": "คูณ 30 คืน",
-          "start": 0.55,
-          "end": 1.69
+          "start": 1.24,
+          "end": 2.24
         },
         {
           "text": "เดือนนึงใช้ไฟ",
-          "start": 1.69,
-          "end": 2.37
+          "start": 2.24,
+          "end": 4
         },
         {
           "text": "132 หน่วย",
-          "start": 2.37,
-          "end": 5.11
+          "start": 4,
+          "end": 5.73
         },
         {
           "text": "ฟังดูไม่เยอะใช่มั้ยครับ",
-          "start": 5.11,
-          "end": 6.89
+          "start": 5.73,
+          "end": 7.42
         }
-      ]
+      ],
+      "audio": "clips/ac-cost-cartoon/audio/s4-1797141180975.fix.mp3"
     },
     {
       "type": "calc",
@@ -252,31 +252,31 @@
         "src": "clips/ac-cost-cartoon/bg-s6-px1156121.jpg",
         "credit": "Cobanams / Pixabay https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
       },
-      "duration": 6.04,
+      "duration": 6.32,
       "beat": "แต่",
-      "audio": "clips/ac-cost-cartoon/audio/s5-1797131492856.mp3",
       "cues": [
         {
           "text": "แต่",
           "start": 0,
-          "end": 0.53
+          "end": 0.55
         },
         {
           "text": "ไฟทุกหน่วยมีราคา",
-          "start": 0.53,
-          "end": 2.37
+          "start": 0.55,
+          "end": 2.43
         },
         {
           "text": "หน่วยละ 4.13 บาท",
-          "start": 2.37,
-          "end": 4.42
+          "start": 2.43,
+          "end": 4.91
         },
         {
           "text": "คูณเข้าไปเลย",
-          "start": 4.42,
-          "end": 5.69
+          "start": 4.91,
+          "end": 6.12
         }
-      ]
+      ],
+      "audio": "clips/ac-cost-cartoon/audio/s5-1797141181360.fix.mp3"
     },
     {
       "type": "counter",
@@ -291,41 +291,41 @@
         "src": "clips/ac-cost-cartoon/bg-s7-px2696219.jpg",
         "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-profit-finance-business-2696219/"
       },
-      "duration": 7.14,
+      "duration": 7.88,
       "beat": "เฉลย",
-      "audio": "clips/ac-cost-cartoon/audio/s6-1797131493725.fix.mp3",
       "cues": [
         {
           "text": "เฉลยครับ",
           "start": 0,
-          "end": 0.95
+          "end": 1.1
         },
         {
           "text": "แอร์ตัวเดียว",
-          "start": 0.95,
-          "end": 1.47
+          "start": 1.1,
+          "end": 2.28
         },
         {
           "text": "เดือนละราว",
-          "start": 1.47,
-          "end": 3.5
+          "start": 2.28,
+          "end": 4.21
         },
         {
           "text": "545 บาท",
-          "start": 3.5,
-          "end": 4.35
+          "start": 4.21,
+          "end": 5.45
         },
         {
           "text": "ปีนึงกว่า",
-          "start": 4.35,
-          "end": 5.13
+          "start": 5.45,
+          "end": 6.23
         },
         {
           "text": "6,500 บาท",
-          "start": 5.13,
-          "end": 6.79
+          "start": 6.23,
+          "end": 7.68
         }
-      ]
+      ],
+      "audio": "clips/ac-cost-cartoon/audio/s6-1797141181749.fix.mp3"
     },
     {
       "type": "list",
@@ -348,31 +348,31 @@
         "src": "clips/ac-cost-cartoon/bg-s8-fp8352388.jpg",
         "credit": "Image by jcomp on Freepik https://www.freepik.com/free-photo/woman-wore-white-shirt-hand-placed-table-fan-looked-out_8352388.htm"
       },
-      "duration": 8.29,
+      "duration": 8.41,
       "beat": "เฉลย",
-      "audio": "clips/ac-cost-cartoon/audio/s7-1797131494614.mp3",
       "cues": [
         {
           "text": "ข่าวดีคือ ลดได้",
           "start": 0,
-          "end": 1.47
+          "end": 1.17
         },
         {
           "text": "ตั้ง 26 ถึง 27 องศา",
-          "start": 1.47,
-          "end": 4.19
+          "start": 1.17,
+          "end": 3.77
         },
         {
           "text": "ล้างแผ่นกรองทุกสองอาทิตย์",
-          "start": 4.19,
-          "end": 6.3
+          "start": 3.77,
+          "end": 6.68
         },
         {
           "text": "แล้วเปิดพัดลมช่วย",
-          "start": 6.3,
-          "end": 7.94
+          "start": 6.68,
+          "end": 8.21
         }
-      ]
+      ],
+      "audio": "clips/ac-cost-cartoon/audio/s7-1797141182129.fix.mp3"
     },
     {
       "type": "hook",
@@ -385,26 +385,26 @@
         "src": "clips/ac-cost-cartoon/bg-s9-px6778193.jpg",
         "credit": "23555986 / Pixabay https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/"
       },
-      "audio": "clips/ac-cost-cartoon/audio/s9-1797044526615.fix.mp3",
+      "duration": 4.98,
+      "beat": "ชวนคอมเมนต์",
       "cues": [
         {
           "text": "แล้วบ้านคุณล่ะครับ",
           "start": 0,
-          "end": 1.32
+          "end": 1.36
         },
         {
           "text": "มีแอร์กี่ตัว",
-          "start": 1.32,
-          "end": 2.54
+          "start": 1.36,
+          "end": 2.3
         },
         {
           "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 2.54,
-          "end": 4.68
+          "start": 2.3,
+          "end": 4.78
         }
       ],
-      "duration": 5.03,
-      "beat": "ชวนคอมเมนต์"
+      "audio": "clips/ac-cost-cartoon/audio/s8-1797141274929.fix.mp3"
     },
     {
       "type": "end",
@@ -416,32 +416,32 @@
         "src": "clips/ac-cost-cartoon/bg-s10-fp10896270.jpg",
         "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
       },
-      "duration": 6.88,
-      "audio": "clips/ac-cost-cartoon/audio/s10-1797044547257.fix.mp3",
+      "duration": 5.96,
+      "beat": "ตอนหน้า",
       "cues": [
         {
           "text": "ตอนหน้า เรื่อง",
           "start": 0,
-          "end": 1.3
+          "end": 1.37
         },
         {
           "text": "ตู้เย็นเปิดทั้งวัน",
-          "start": 1.3,
-          "end": 2.86
+          "start": 1.37,
+          "end": 2.28
         },
         {
           "text": "กินไฟเดือนละกี่บาท",
-          "start": 2.86,
-          "end": 4.62
+          "start": 2.28,
+          "end": 3.88
         },
         {
           "text": "ฝากติดตามด้วยนะครับ",
-          "start": 4.62,
-          "end": 6.53
+          "start": 3.88,
+          "end": 5.76
         }
       ],
-      "tail": true,
-      "beat": "ตอนหน้า"
+      "audio": "clips/ac-cost-cartoon/audio/s9-1797141182847.fix.mp3",
+      "tail": true
     }
   ],
   "factChecks": [

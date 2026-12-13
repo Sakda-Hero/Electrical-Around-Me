@@ -26,6 +26,7 @@ import {parseArgs} from 'node:util';
 import {pronounce} from './pronounce';
 import {phrases, GAP, SLOW} from './pacing';
 import {align, type Seg} from './align';
+import {transcribe, judge} from './verifycuts';
 import {sceneCues, checkClip, report, silences} from './voicecheck';
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -73,6 +74,10 @@ const VOICES = {
 // answers 429 the next is tried: 3.8 Flash first, then 3.1 Flash preview (passed the pacing check with no fixes
 // in the Dec 2026 test) and 2.5 Flash preview. Override with GEMINI_TTS_MODELS=a,b,c.
 // (3.8 Flash-Lite is left out: with the style in the prompt it ignored the script and improvised.)
+// a re-voice is asked for because the line came out too fast or without its pauses, so say so in the direction
+const REDO_HINT = opt.redo
+  ? ' This is a retake because the first take was too fast: speak noticeably slower than usual (about 3.5 syllables a second), with a clear pause at every <short pause>.'
+  : '';
 const GEMINI_MODELS = (process.env.GEMINI_TTS_MODELS ?? 'gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts').split(',');
 
 async function gemini(text: string, role: 'narrator' | 'asker', out: string) {
@@ -88,7 +93,7 @@ async function gemini(text: string, role: 'narrator' | 'asker', out: string) {
           headers,
           body: JSON.stringify({
             model,
-            input: [{type: 'user_input', content: [{type: 'text', text, annotations: [{type: 'speech_metadata', style: STYLE[role]}]}]}],
+            input: [{type: 'user_input', content: [{type: 'text', text, annotations: [{type: 'speech_metadata', style: (STYLE[role] + REDO_HINT)}]}]}],
             response_format: {type: 'audio'},
             generation_config: {speech_config: [{voice: VOICES.gemini[role]}]},
           }),
@@ -97,7 +102,7 @@ async function gemini(text: string, role: 'narrator' | 'asker', out: string) {
           method: 'POST',
           headers,
           body: JSON.stringify({
-            contents: [{parts: [{text: `${STYLE[role]}\n\nRead this aloud exactly as written, nothing else:\n${text}`}]}],
+            contents: [{parts: [{text: `${(STYLE[role] + REDO_HINT)}\n\nRead this aloud exactly as written, nothing else:\n${text}`}]}],
             generationConfig: {responseModalities: ['AUDIO'], speechConfig: {voiceConfig: {prebuiltVoiceConfig: {voiceName: VOICES.gemini[role]}}}},
           }),
         });
@@ -274,7 +279,10 @@ if (opt.engine === 'gemini' && !opt.phrases) {
     const spoken = todo.map(({s}: {s: {narration: string}}) =>
       phrases(s.narration).map((p, k, a) => pronounce(p.text) + (k < a.length - 1 ? tag(p.gapAfter) : '')).join('').replace(/\s+/g, ' ').trim(),
     );
-    const text = spoken.join(' <long pause> ');
+    // two long pauses between scenes: a scene boundary must be the longest silence around, or the cutter can take
+    // a short pause inside a scene for it (it did: 'ปีนึงกว่า 6,500 บาท' landed in the next scene). The extra
+    // silence is trimmed again by voicecheck's tighten step.
+    const text = spoken.join(' <long pause> <long pause> ');
     chars += text.length;
     const roles = new Set(todo.map(({s}: {s: {voice?: string}}) => (s.voice === 'asker' ? 'asker' : 'narrator')));
     if (roles.size > 1) console.warn('  whole-clip mode voices every scene with the narrator; use --phrases for an asker voice');
@@ -293,8 +301,9 @@ if (opt.engine === 'gemini' && !opt.phrases) {
     todo.forEach(({s}: {s: {narration: string}}, k: number) => {
       const list = phrases(s.narration);
       list.forEach((p, n) => {
-        const g = n === list.length - 1 ? (k < todo.length - 1 ? GAP.long : 0) : p.gapAfter;
-        const [pause, min] = g >= GAP.long ? [0.85, 0.45] : g >= GAP.term ? [0.45, 0.2] : [0, 0];
+        const sceneEnd = n === list.length - 1 && k < todo.length - 1;
+        const g = n === list.length - 1 ? 0 : p.gapAfter;
+        const [pause, min] = sceneEnd ? [1.7, 1.0] : g >= GAP.long ? [0.85, 0.45] : g >= GAP.term ? [0.45, 0.2] : [0, 0];
         segs.push({text: p.text, pause, min});
         owner.push({scene: k, text: p.text});
       });
@@ -307,6 +316,35 @@ if (opt.engine === 'gemini' && !opt.phrases) {
     const cuts = [0];
     owner.forEach((o, n) => { if (n < owner.length - 1 && owner[n + 1].scene !== o.scene) cuts.push(edges[n]); });
     cuts.push(total);
+    // listen back: move any cut that split a scene's words to the neighbouring silence (scripts/verifycuts.ts)
+    const gaps = silences(wav, 0.25).map(([a, b]) => (a + b) / 2);
+    for (let round = 0; round < 3; round++) {
+      const pieces = cuts.slice(0, -1).map((c, k) => {
+        const f = path.join(tmp, `v${round}-${k}.wav`);
+        ff(['-i', wav, '-ss', String(c), '-to', String(cuts[k + 1]), '-ac', '1', '-ar', '16000', f]);
+        return f;
+      });
+      let heard: string[];
+      try {
+        heard = [];
+        for (const f of pieces) heard.push(await transcribe(f)); // one at a time: the free key is rate-limited
+      } catch (e) {
+        console.warn(`  cut check skipped: ${(e as Error).message}`);
+        break;
+      }
+      let moved = 0;
+      for (let k = 0; k < cuts.length - 2; k++) {
+        const v = judge(heard[k], heard[k + 1], todo[k].s.narration, todo[k + 1].s.narration);
+        if (!v) continue;
+        const c = cuts[k + 1];
+        const next = v > 0 ? [...gaps].reverse().find((g) => g < c - 0.1 && g > cuts[k] + 0.3) : gaps.find((g) => g > c + 0.1 && g < cuts[k + 2] - 0.3);
+        if (next === undefined) continue;
+        console.log(`  cut ${k + 1}|${k + 2} moved ${c.toFixed(2)} -> ${next.toFixed(2)} (heard "${(v > 0 ? heard[k].slice(-20) : heard[k + 1].slice(0, 20)).trim()}")`);
+        cuts[k + 1] = next;
+        moved++;
+      }
+      if (!moved) break;
+    }
     console.log(`  take ${total.toFixed(1)}s, scene cuts at ${cuts.slice(1, -1).map((c) => c.toFixed(2)).join(', ')}`);
     for (const [k, {s: scene, i}] of todo.entries()) {
       const part = path.join(tmp, `scene${i}.wav`);
