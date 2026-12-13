@@ -393,6 +393,7 @@ for (const [i, scene] of clip.scenes.entries()) {
   delete scene.tail;
   scene.cues = cues;
   scene.duration = Math.round((dur(abs) + GAP.scene) * 100) / 100; // breath between scenes
+  fs.writeFileSync(file, JSON.stringify(clip, null, 2)); // keep finished scenes if a later one fails (e.g. Botnoi out of points)
   console.log(`scene ${i + 1} (${role}): ${scene.duration}s, ${list.length} phrases: ${list.map((p) => p.text).join(' | ')}`);
 }
 fs.rmSync(tmp, {recursive: true, force: true});
