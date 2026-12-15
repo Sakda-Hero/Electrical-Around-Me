@@ -8,7 +8,7 @@
   "host": "changfai",
   "safetyNote": true,
   "teaser": "ท้ายคลิป: วิธีลดค่าไฟที่ได้ผลจริง",
-  "next": "พัดลม กับแอร์ เปิดทั้งคืน ค่าไฟต่างกันกี่เท่า?",
+  "next": "หลอด LED กับหลอดนีออน ค่าไฟต่างกันแค่ไหน?",
   "factChecks": [
     {
       "claim": "กฟผ. เตือนกล่องประหยัดไฟเป็นเรื่องหลอกลวง ไม่ช่วยประหยัดไฟ และเสี่ยงไฟช็อต/เพลิงไหม้",
@@ -52,27 +52,27 @@
       "cues": [
         {
           "text": "กล่องเล็กๆ เสียบปลั๊ก",
-          "start": 0.5,
-          "end": 2.05
+          "start": 0,
+          "end": 1.58
         },
         {
           "text": "โฆษณาว่า ค่าไฟลด",
-          "start": 2.05,
-          "end": 3.61
+          "start": 1.58,
+          "end": 3.14
         },
         {
           "text": "30 เปอร์เซ็นต์",
-          "start": 3.61,
-          "end": 5.4
+          "start": 3.14,
+          "end": 4.93
         },
         {
           "text": "จริงหรือมั่ว",
-          "start": 5.4,
-          "end": 6.6
+          "start": 4.93,
+          "end": 6.14
         }
       ],
-      "audio": "clips/grow-03-power-saver-gemini/audio/s1-1797236614634.fix.lead.mp3",
-      "duration": 6.8,
+      "audio": "clips/grow-03-power-saver-gemini/audio/s1-1797236614634.fix.lead.fix.mp3",
+      "duration": 6.34,
       "leadIn": 0.5
     },
     {
@@ -187,32 +187,32 @@
         "credit": "jillrose999 / Pixabay https://pixabay.com/photos/electric-meter-electricity-meter-5229752/"
       },
       "beat": "เฉลย",
-      "duration": 5.62,
+      "duration": 5.6,
       "cues": [
         {
           "text": "เฉลยครับ",
           "start": 0,
-          "end": 0.87
+          "end": 0.86
         },
         {
           "text": "มั่วครับ",
-          "start": 0.87,
-          "end": 2.08
+          "start": 0.86,
+          "end": 2.07
         },
         {
           "text": "การไฟฟ้า",
-          "start": 2.08,
-          "end": 3.39
+          "start": 2.07,
+          "end": 3.37
         },
         {
           "text": "ออกมาเตือนแล้ว",
-          "start": 3.39,
-          "end": 4.44
+          "start": 3.37,
+          "end": 4.42
         },
         {
           "text": "ไม่ช่วยลดค่าไฟบ้าน",
-          "start": 4.44,
-          "end": 5.42
+          "start": 4.42,
+          "end": 5.4
         }
       ],
       "audio": "clips/grow-03-power-saver-gemini/audio/s4-1797236693174.fix.mp3"
@@ -297,30 +297,30 @@
         "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
       },
       "beat": "ชวนคอมเมนต์",
-      "duration": 5.14,
+      "duration": 5.07,
       "cues": [
         {
           "text": "เคยเห็นโฆษณา",
           "start": 0,
-          "end": 0.88
+          "end": 0.87
         },
         {
           "text": "กล่องประหยัดไฟ มั้ย",
-          "start": 0.88,
-          "end": 2.31
+          "start": 0.87,
+          "end": 3.31
         },
         {
           "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 2.31,
-          "end": 4.94
+          "start": 3.31,
+          "end": 4.87
         }
       ],
       "audio": "clips/grow-03-power-saver-gemini/audio/s6-1797236693529.fix.mp3"
     },
     {
       "type": "end",
-      "question": "ตอนหน้า: พัดลม กับแอร์ เปิดทั้งคืน ค่าไฟต่างกันกี่เท่า?",
-      "narration": "ตอนหน้า เรื่อง <short pause> พัดลม กับแอร์ <short pause> เปิดทั้งคืน ค่าไฟต่างกันกี่เท่า <short pause> ฝากติดตามด้วยนะครับ",
+      "question": "ตอนหน้า: หลอด LED กับหลอดนีออน ค่าไฟต่างกันแค่ไหน?",
+      "narration": "ตอนหน้า เรื่อง <short pause> หลอด LED กับหลอดนีออน <short pause> ค่าไฟต่างกันแค่ไหน <short pause> ฝากติดตามด้วยนะครับ",
       "pose": "present",
       "bgQuery": "id:279374",
       "bg": {
@@ -328,35 +328,30 @@
         "credit": "Josch13 / Pixabay https://pixabay.com/photos/coin-cash-currency-money-pay-279374/"
       },
       "beat": "ตอนหน้า",
+      "duration": 7.21,
       "cues": [
         {
           "text": "ตอนหน้า เรื่อง",
           "start": 0,
-          "end": 1.3
+          "end": 1.25
         },
         {
-          "text": "พัดลม กับแอร์",
-          "start": 1.3,
-          "end": 2.84
+          "text": "หลอด LED กับหลอดนีออน",
+          "start": 1.25,
+          "end": 3.67
         },
         {
-          "text": "เปิดทั้งคืน",
-          "start": 2.84,
-          "end": 3.94
-        },
-        {
-          "text": "ค่าไฟต่างกันกี่เท่า",
-          "start": 3.94,
-          "end": 5.77
+          "text": "ค่าไฟต่างกันแค่ไหน",
+          "start": 3.67,
+          "end": 5.68
         },
         {
           "text": "ฝากติดตามด้วยนะครับ",
-          "start": 5.77,
-          "end": 7.15
+          "start": 5.68,
+          "end": 7.01
         }
       ],
-      "audio": "clips/grow-03-power-saver-gemini/audio/s7-1797236617098.fix.mp3",
-      "duration": 7.35,
+      "audio": "clips/grow-03-power-saver-gemini/audio/s7-1797322044753.fix.mp3",
       "tail": true
     }
   ],
