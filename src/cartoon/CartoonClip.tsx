@@ -179,7 +179,7 @@ const Hook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
     <div style={{textAlign: 'center', transform: `scale(${0.5 + 0.5 * p}) rotate(${(1 - p) * -8}deg)`}}>
       <div style={{fontSize: hookSize(s.big), fontWeight: 700, color: C.ink, lineHeight: 1.05, textShadow: `8px 8px 0 ${C.yellow}`, maxWidth: 900}}>{s.big}</div>
       {s.sub && (
-        <div style={{display: 'inline-block', marginTop: 40, fontSize: 66, fontWeight: 700, color: C.ink, background: C.yellow, padding: '8px 30px', borderRadius: 20, border: `6px solid ${C.ink}`, transform: 'rotate(-2deg)'}}>
+        <div style={{display: 'inline-block', marginTop: 40, fontSize: 66, fontWeight: 700, color: C.ink, background: C.yellow, padding: '8px 30px', borderRadius: 20, border: `6px solid ${C.ink}`, transform: 'rotate(-2deg)', maxWidth: 900, textWrap: 'balance'} as React.CSSProperties}>
           {s.sub}
         </div>
       )}
@@ -533,7 +533,10 @@ const cueChunks = (cues: {text: string; start: number}[], fps: number, max = 26)
 // Shrink the bubble text when one unbreakable phrase is wider than the bubble (Thai marks above/below take no width).
 const fitSize = (text: string) => {
   const longest = Math.max(...text.split(' ').map((w) => w.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g, '').length));
-  return Math.min(52, Math.floor(430 / (longest * 0.62)));
+  // a long phrase with no space may wrap onto a second line (Chrome breaks Thai by dictionary) instead of
+  // shrinking to an unreadable size inside the safe-zone scale (owner: titles too small on TikTok, 15 Dec 2026)
+  const total = text.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g, '').length;
+  return longest > 13 ? Math.min(58, Math.floor((2 * 400) / (total * 0.62))) : Math.min(58, Math.floor(430 / (longest * 0.62)));
 };
 
 const Bubble: React.FC<{text: string; dur: number; cues?: {text: string; start: number; end: number}[]}> = ({text, dur, cues}) => {
@@ -577,7 +580,7 @@ const Bubble: React.FC<{text: string; dur: number; cues?: {text: string; start: 
           {chunks[idx].split(' ').map((w, i) => (
             <React.Fragment key={i}>
               {i > 0 && ' '}
-              <span style={{whiteSpace: 'nowrap'}}>{w}</span>
+              <span style={{whiteSpace: baseLen(w) > 13 ? 'normal' : 'nowrap'}}>{w}</span>
             </React.Fragment>
           ))}
         </span>
