@@ -34,6 +34,13 @@ const C = {
 };
 
 const BOARD = {x: 50, y: 230, w: 980, h: 690};
+// TikTok safe zone (owner's EP.1 screenshot, Dec 2026): phones taller than 9:16 crop ~55 px off each side, the
+// search bar covers the top ~200 px, the like/comment column starts at x ~905 and the caption + promo bar cover
+// y > ~1650. Everything but the full-bleed background is drawn on a 1080x1920 layer scaled into that box.
+const SAFE = {x: 60, y: 90, s: 0.78};
+const Safe: React.FC<{children: React.ReactNode}> = ({children}) => (
+  <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, transform: `translate(${SAFE.x}px, ${SAFE.y}px) scale(${SAFE.s})`, transformOrigin: '0 0'}}>{children}</div>
+);
 const BUBBLE = {x: 455, y: 960, w: 500, h: 300};
 const HOST = {x: -40, y: 1050, w: 620};
 // the chibi mascot has a much bigger head, so he stands a little smaller and lower to clear the speech bubble
@@ -733,6 +740,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean; 
     <AbsoluteFill style={{transform: `translateX(${shake}px)`}}>
       {s.bg && <SceneBg src={s.bg.src} dur={dur} first={first || prev?.bg?.src === s.bg.src} />}
       {!first && <Sfx name="whoosh" at={0} volume={0.3} />}
+      <Safe>
       <div
         style={{
           transform: `translateX(${bx}px) rotate(${brot}deg) scale(${push})`,
@@ -769,6 +777,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean; 
       <Host s={s} prev={prev} walk={{dur, first, last}} />
       <Bubble text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} cues={s.cues} />
       {SHOP && s.product && <ProductCard p={s.product} />}
+      </Safe>
     </AbsoluteFill>
   );
 };
@@ -829,10 +838,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         from += dur;
         return seq;
       })}
-      {/* channel credit banner along the bottom */}
-      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 118, background: '#fff', borderTop: `8px solid ${C.yellow}`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-        <Img src={staticFile('brand/failab-banner.svg')} style={{height: 80}} />
-      </div>
+      <Safe>
       <Progress starts={starts} total={total} />
       {clip.teaser && (
         <Sequence from={0} durationInFrames={teaserDur}>
@@ -844,6 +850,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         <div style={{position: 'absolute', top: 176, left: 300, right: 70, textAlign: 'right', fontSize: 28, color: '#9FB0C8'}}>งานไฟฟ้าควรให้ช่างผู้ชำนาญทำ</div>
         </Sequence>
       )}
+      </Safe>
     </AbsoluteFill>
     </HostLook.Provider>
     </ClipCtx.Provider>

@@ -24,5 +24,5 @@ const probe = spawnSync('ffmpeg', ['-nostdin', '-hide_banner', '-i', raw, '-vn',
 const m = JSON.parse((probe.match(/\{[^{}]*"input_i"[^{}]*\}/) ?? ['{}'])[0]);
 let af = `loudnorm=I=${TARGET.I}:TP=${TARGET.TP}:LRA=${TARGET.LRA}`;
 if (m.input_i) af += `:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true`;
-execFileSync('ffmpeg', ['-nostdin', '-y', '-loglevel', 'error', '-i', raw, '-af', `${af},aresample=48000`, '-c:v', 'libx264', '-crf', '23', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', `out/${id}.mp4`], {stdio: 'inherit'});
-console.log(`out/${id}.mp4: ${TARGET.I} LUFS, CRF 23`);
+execFileSync('ffmpeg', ['-nostdin', '-y', '-loglevel', 'error', '-i', raw, '-af', `${af},aresample=48000`, '-c:v', 'libx264', '-crf', process.env.CRF ?? '23', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', `out/${id}.mp4`], {stdio: 'inherit'});
+console.log(`out/${id}.mp4: ${TARGET.I} LUFS, CRF ${process.env.CRF ?? 23}`);
