@@ -330,5 +330,15 @@
       "tail": true
     }
   ],
-  "voiceEngine": "gemini"
+  "voiceEngine": "gemini",
+  "cover": {
+    "tag": "จริงหรือมั่ว?",
+    "lines": [
+      "เสียบที่ชาร์จทิ้งไว้",
+      "ค่าไฟพุ่ง?"
+    ],
+    "photos": [
+      "clips/standby-charger/ph-s2-fp21128282.jpg"
+    ]
+  }
 }

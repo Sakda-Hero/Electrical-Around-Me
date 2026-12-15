@@ -355,5 +355,15 @@
       "tail": true
     }
   ],
-  "voiceEngine": "gemini"
+  "voiceEngine": "gemini",
+  "cover": {
+    "tag": "ค่าไฟจริง",
+    "lines": [
+      "กดอุ่นทั้งวัน",
+      "กินไฟกว่าหุง?"
+    ],
+    "photos": [
+      "clips/rice-cooker-warm/ph-s2-6796435.jpg"
+    ]
+  }
 }

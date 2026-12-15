@@ -334,5 +334,15 @@
       "tail": true
     }
   ],
-  "voiceEngine": "gemini"
+  "voiceEngine": "gemini",
+  "cover": {
+    "tag": "จริงหรือมั่ว?",
+    "lines": [
+      "ชาร์จข้ามคืน",
+      "แบตบวม?"
+    ],
+    "photos": [
+      "clips/phone-charging-overnight/ph-s8-2568602.jpg"
+    ]
+  }
 }

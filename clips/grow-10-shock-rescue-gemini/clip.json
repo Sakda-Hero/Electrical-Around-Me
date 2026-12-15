@@ -345,5 +345,15 @@
       "tail": true
     }
   ],
-  "voiceEngine": "gemini"
+  "voiceEngine": "gemini",
+  "cover": {
+    "tag": "ช่วยชีวิต",
+    "lines": [
+      "เห็นคนโดนไฟดูด",
+      "ห้ามทำสิ่งนี้!"
+    ],
+    "photos": [
+      "clips/shock-rescue/bg-s1-2654084.jpg"
+    ]
+  }
 }

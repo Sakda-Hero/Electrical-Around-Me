@@ -131,6 +131,9 @@ export const clipSchema = z.object({
   // next episode teased on the end screen ("ตอนหน้า: ...").
   teaser: z.string().optional(),
   next: z.string().optional(),
+  // Thumbnail shown on the profile grid: the first frames of the video (during the quiet lead-in) and a PNG to
+  // upload as the TikTok cover. tag = small label, lines = 1-2 huge headline lines, photos = 1 (or 2 for a VS).
+  cover: z.object({tag: z.string(), lines: z.array(z.string()).min(1).max(2), photos: z.array(z.string()).min(1).max(2), labels: z.array(z.string()).optional()}).optional(),
   scenes: z.array(sceneSchema).min(2),
   // Every number in the clip with where it came from, for the review step.
   factChecks: z.array(z.object({claim: z.string(), source: z.string()})).default([]),

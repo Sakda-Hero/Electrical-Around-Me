@@ -360,5 +360,15 @@
       "tail": true
     }
   ],
-  "voiceEngine": "gemini"
+  "voiceEngine": "gemini",
+  "cover": {
+    "tag": "จริงหรือมั่ว?",
+    "lines": [
+      "กล่องประหยัดไฟ",
+      "ลด 30% จริงไหม?"
+    ],
+    "photos": [
+      "clips/power-saver-scam/bg-s1-5229752.jpg"
+    ]
+  }
 }

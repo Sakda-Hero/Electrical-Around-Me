@@ -349,5 +349,15 @@
       "tail": true
     }
   ],
-  "voiceEngine": "gemini"
+  "voiceEngine": "gemini",
+  "cover": {
+    "tag": "เช็กเองได้",
+    "lines": [
+      "ไฟรั่วไหม?",
+      "ดูมิเตอร์ 1 นาที"
+    ],
+    "photos": [
+      "clips/meter-leak-check/ph-s4-96863.jpg"
+    ]
+  }
 }

@@ -415,5 +415,15 @@
       "tail": true
     }
   ],
-  "voiceEngine": "gemini"
+  "voiceEngine": "gemini",
+  "cover": {
+    "tag": "ค่าไฟจริง",
+    "lines": [
+      "ตู้เย็นเปิดทั้งวัน",
+      "เดือนละกี่บาท?"
+    ],
+    "photos": [
+      "covers/fridge-fp22209684.jpg"
+    ]
+  }
 }

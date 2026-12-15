@@ -388,5 +388,20 @@
       "tail": true
     }
   ],
-  "voiceEngine": "gemini"
+  "voiceEngine": "gemini",
+  "cover": {
+    "tag": "ค่าไฟจริง",
+    "lines": [
+      "พัดลม vs แอร์",
+      "ต่างกันกี่เท่า?"
+    ],
+    "photos": [
+      "clips/fan-vs-ac/ph-s2-fp11062168.jpg",
+      "clips/fan-vs-ac/ph-s6-fp18830520.jpg"
+    ],
+    "labels": [
+      "พัดลม",
+      "แอร์"
+    ]
+  }
 }

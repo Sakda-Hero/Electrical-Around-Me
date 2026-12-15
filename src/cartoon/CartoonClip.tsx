@@ -7,6 +7,7 @@ import {INK, Look, Pose, Scientist} from './Scientist';
 import {Art, ArtKey} from './Art';
 import {SpriteHost} from './SpriteHost';
 import {Chart, ChartSpec} from './Chart';
+import {Cover} from './Cover';
 
 // Cartoon template for the FaiLab (ไฟแลบ) channel: a cartoon scientist presents every clip in his lab.
 // Layout (1080x1920): the lab board holds the visual (top), the scientist stands bottom-left, and the
@@ -851,6 +852,12 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         </Sequence>
       )}
       </Safe>
+      {/* the cover holds the quiet lead-in before the first line, so it is the frame TikTok shows on the grid */}
+      {clip.cover && (
+        <Sequence from={0} durationInFrames={15}>
+          <Cover c={clip.cover} />
+        </Sequence>
+      )}
     </AbsoluteFill>
     </HostLook.Provider>
     </ClipCtx.Provider>

@@ -317,5 +317,15 @@
       "tail": true
     }
   ],
-  "voiceEngine": "gemini"
+  "voiceEngine": "gemini",
+  "cover": {
+    "tag": "จริงหรือมั่ว?",
+    "lines": [
+      "เปิดแอร์ทิ้งไว้",
+      "ถูกกว่าปิด?"
+    ],
+    "photos": [
+      "clips/fan-vs-ac/ph-s6-7267527.jpg"
+    ]
+  }
 }
