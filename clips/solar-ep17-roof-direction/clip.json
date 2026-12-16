@@ -1,0 +1,178 @@
+{
+  "id": "solar-ep17-roof-direction",
+  "title": "หันแผงโซลาร์ทิศไหน ได้ไฟมากที่สุด หลังคาทิศเหนือติดได้ไหม",
+  "style": "สาธิตด้วยภาพเคลื่อนไหว",
+  "series": "ไฟแลบ โซลาร์",
+  "episode": 17,
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "safetyNote": false,
+  "teaser": "ท้ายคลิป: มีหลังคาหลายด้าน เลือกด้านไหนก่อน",
+  "next": "ติดโซลาร์ แล้วทำไม บิลค่าไฟไม่ลด?",
+  "story": "ฮุค-บริบท-แต่-เฉลย",
+  "voiceEngine": "gemini",
+  "caption": "หลังคาหันทิศเหนือ ติดโซลาร์ได้ไหม? ทิศไหนได้ไฟมากสุด ดูดวงอาทิตย์เดินให้ดู ไฟแลบ EP.17",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#โซลาร์เซลล์",
+    "#โซลาร์รูฟ",
+    "#ค่าไฟ",
+    "#รู้หรือไม่",
+    "#ทิศหลังคา"
+  ],
+  "cover": {
+    "tag": "ทิศหลังคา",
+    "lines": [
+      "หันแผงทิศไหน",
+      "ได้ไฟมากสุด?"
+    ],
+    "photos": [
+      "clips/solar-roof-direction/ph-s4-5261062.jpg"
+    ],
+    "labels": [
+      "ทิศหลังคา"
+    ]
+  },
+  "factChecks": [
+    {
+      "claim": "ค่าไฟเฉลี่ย 4.13 บาท/หน่วย",
+      "source": "เดียวกับ EP.1–10: บ้านอยู่อาศัยงวด ม.ค.–เม.ย. 2570 เฉลี่ย 3.86 บาท/หน่วย × VAT 1.07 (กกพ.)"
+    },
+    {
+      "claim": "ไทยอยู่เหนือเส้นศูนย์สูตร (~6–20°N) ดวงอาทิตย์อ้อมทิศใต้เกือบทั้งปี",
+      "source": "ภูมิศาสตร์/เส้นทางดวงอาทิตย์"
+    },
+    {
+      "claim": "หลังคาชันน้อย (~15°): ใต้ 100%, ตะวันออก ~93%, ตะวันตก ~92%, เหนือ ~85%",
+      "source": "ประมาณจาก PVGIS/การจำลองตำแหน่งกรุงเทพฯ มุมเอียง 15°; ค่าจริงขึ้นกับความชันหลังคา — ตรวจด้วย PVGIS ก่อนโพสต์"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "narration": "หลังคาบ้าน หันไปทางทิศเหนือ <short pause> ติดโซลาร์ได้ไหม <short pause> แล้วทิศไหน ได้ไฟมากที่สุด",
+      "bg": {
+        "src": "clips/solar-roof-direction/ph-s4-5261062.jpg",
+        "credit": "MarandaP / Pixabay https://pixabay.com/photos/compass-orientation-map-address-5261062/"
+      },
+      "acts": [
+        {
+          "pose": "think"
+        },
+        {
+          "pose": "confusedMap",
+          "cue": "ทิศไหน"
+        }
+      ],
+      "big": "ทิศไหนดีสุด?",
+      "sub": "หลังคาทิศเหนือ ติดได้ไหม"
+    },
+    {
+      "type": "demo",
+      "narration": "บ้านเรา อยู่เหนือเส้นศูนย์สูตร <short pause> ดวงอาทิตย์ เลยอ้อมไปทางทิศใต้ เกือบทั้งปี <short pause> แผงหันทิศใต้ ได้ไฟมากที่สุด <short pause> ตะวันออก กับตะวันตก ได้ราว 90 กว่าเปอร์เซ็นต์ <short pause> ทิศเหนือ ก็ยังได้ราว 85",
+      "bg": {
+        "src": "clips/solar-roof-direction/ph-s5-5137269.jpg",
+        "credit": "Ghinzo / Pixabay https://pixabay.com/photos/compass-map-retro-geography-5137269/"
+      },
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "pointUp",
+          "cue": "แผงหัน",
+          "dx": 30
+        },
+        {
+          "pose": "thumbs",
+          "cue": "ทิศเหนือ",
+          "dx": 0
+        }
+      ],
+      "demo": "compass",
+      "title": "ดวงอาทิตย์ เดินอ้อมทิศใต้",
+      "steps": [
+        "บ้านเรา",
+        "แผงหัน",
+        "ตะวันออก",
+        "ทิศเหนือ"
+      ],
+      "params": {
+        "pct": [
+          100,
+          93,
+          92,
+          85
+        ]
+      }
+    },
+    {
+      "type": "myth",
+      "narration": "ฉะนั้น หลังคาทิศเหนือ ก็ติดได้ครับ <short pause> แค่ได้ไฟน้อยลงหน่อย <short pause> ยิ่งหลังคาชัน ยิ่งหายเยอะ",
+      "bg": {
+        "src": "clips/solar-roof-area/ph-s6-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      },
+      "acts": [
+        {
+          "pose": "ideaFinger"
+        }
+      ],
+      "myth": "หลังคาทิศเหนือ ติดไม่ได้",
+      "fact": "ติดได้ ไฟลดราว 10–15% ถ้าหลังคาไม่ชันมาก"
+    },
+    {
+      "type": "list",
+      "narration": "ถ้ามีหลังคา หลายด้าน <short pause> เลือกด้านใต้ก่อน <short pause> รองลงมา ตะวันตก กับตะวันออก <short pause> ด้านตะวันตก ได้ไฟช่วงบ่าย ตอนแอร์ทำงานหนักพอดี",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s2-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
+      },
+      "acts": [
+        {
+          "pose": "chart"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "บ่าย"
+        }
+      ],
+      "title": "เลือกด้านไหนก่อน",
+      "items": [
+        "1. ทิศใต้",
+        "2. ตะวันตก / ตะวันออก",
+        "3. ทิศเหนือ (ชันน้อยยังคุ้ม)"
+      ]
+    },
+    {
+      "type": "hook",
+      "narration": "หลังคาบ้านคุณ หันทิศไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "big": "หลังคาบ้านคุณ หันทิศไหน?"
+    },
+    {
+      "type": "end",
+      "narration": "ตอนหน้า เรื่อง <short pause> ติดโซลาร์แล้ว ทำไมบิลค่าไฟไม่ลด <short pause> ฝากติดตามด้วยนะครับ",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "question": "ตอนหน้า: ติดโซลาร์ แล้วทำไม บิลค่าไฟไม่ลด?"
+    }
+  ]
+}

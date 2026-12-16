@@ -1,0 +1,211 @@
+{
+  "id": "solar-ep16-shading",
+  "title": "เงาบังแผงโซลาร์นิดเดียว ทำไมไฟหายเยอะ",
+  "style": "สาธิตด้วยภาพเคลื่อนไหว",
+  "series": "ไฟแลบ โซลาร์",
+  "episode": 16,
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "safetyNote": false,
+  "teaser": "ท้ายคลิป: เช็คเงาก่อนติดแผง 3 ข้อ",
+  "next": "หันแผงโซลาร์ ทิศไหน ได้ไฟมากที่สุด?",
+  "story": "ฮุค-บริบท-แต่-เฉลย",
+  "voiceEngine": "gemini",
+  "caption": "กิ่งไม้บังแผงแค่แผงเดียว ทำไมไฟหายทั้งสาย? ดูภาพเปรียบเทียบกับสายยางแล้วเข้าใจเลย ไฟแลบ EP.16",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#โซลาร์เซลล์",
+    "#โซลาร์รูฟ",
+    "#ค่าไฟ",
+    "#รู้หรือไม่",
+    "#เงาบังแผง"
+  ],
+  "cover": {
+    "tag": "เงาบังแผง",
+    "lines": [
+      "เงานิดเดียว",
+      "ไฟหายเยอะ?"
+    ],
+    "photos": [
+      "clips/solar-expand-later/ph-s7-2939551.jpg"
+    ],
+    "labels": [
+      "แผงบนหลังคา"
+    ]
+  },
+  "factChecks": [
+    {
+      "claim": "ค่าไฟเฉลี่ย 4.13 บาท/หน่วย",
+      "source": "เดียวกับ EP.1–10: บ้านอยู่อาศัยงวด ม.ค.–เม.ย. 2570 เฉลี่ย 3.86 บาท/หน่วย × VAT 1.07 (กกพ.)"
+    },
+    {
+      "claim": "แผงต่ออนุกรมเป็นสาย (string) กระแสทั้งสายถูกจำกัดด้วยแผงที่ได้แสงน้อยที่สุด (บรรเทาได้ด้วย bypass diode)",
+      "source": "หลักวงจรอนุกรม / เอกสารผู้ผลิตอินเวอร์เตอร์สตริง"
+    },
+    {
+      "claim": "ภาพเกจลดลง ~40% เป็นภาพอธิบาย ค่าจริงขึ้นกับขนาดเงาและการต่อ",
+      "source": "ตัวอย่างประกอบ ไม่ใช่ค่าวัด"
+    },
+    {
+      "claim": "ออปติไมเซอร์/ไมโครอินเวอร์เตอร์ ให้แต่ละแผงทำงานแยกกัน",
+      "source": "สเปกผลิตภัณฑ์ MLPE (module-level power electronics)"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "narration": "กิ่งไม้ บังแผงโซลาร์ แค่แผงเดียว <short pause> ทำไมไฟ <short pause> หายไปเยอะกว่าที่คิด",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s11-fp5467187.jpg",
+        "credit": "Image by azerbaijan stockers on Freepik https://www.freepik.com/free-photo/modern-style-house-exterior-with-terrace_5467187.htm"
+      },
+      "acts": [
+        {
+          "pose": "think"
+        },
+        {
+          "pose": "confused",
+          "cue": "หายไป"
+        }
+      ],
+      "big": "เงานิดเดียว ไฟหายเยอะ?"
+    },
+    {
+      "type": "demo",
+      "narration": "เพราะแผงส่วนใหญ่ ต่อกันเป็นสาย <short pause> เหมือนสายยางเส้นเดียว <short pause> พอมีเงา บังแผงเดียว <short pause> ไฟทั้งสาย ไหลช้าลงตามไปด้วย",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s6-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "cables",
+          "cue": "สายยาง",
+          "dx": 30
+        },
+        {
+          "pose": "confused",
+          "cue": "ช้าลง",
+          "dx": 0
+        }
+      ],
+      "demo": "shade",
+      "title": "แผงต่อกันเป็นสาย",
+      "steps": [
+        "เพราะ",
+        "เงา"
+      ],
+      "params": {
+        "drop": 40
+      }
+    },
+    {
+      "type": "demo",
+      "narration": "วิธีแก้ <short pause> ตัดกิ่งไม้ ที่ยื่นมาบัง <short pause> ไฟก็กลับมาเต็ม <short pause> ถ้าเงาจากตึก ตัดไม่ได้ <short pause> ใช้ออปติไมเซอร์ ให้แต่ละแผง ทำงานแยกกัน",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s11-fp5467187.jpg",
+        "credit": "Image by azerbaijan stockers on Freepik https://www.freepik.com/free-photo/modern-style-house-exterior-with-terrace_5467187.htm"
+      },
+      "acts": [
+        {
+          "pose": "toolbox"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "กลับมา",
+          "dx": 30
+        },
+        {
+          "pose": "ideaFinger",
+          "cue": "ออปติ",
+          "dx": 0
+        }
+      ],
+      "demo": "shade",
+      "title": "แก้เงาบังแผง",
+      "steps": [
+        "วิธีแก้",
+        "วิธีแก้",
+        "ตัดกิ่ง"
+      ],
+      "params": {
+        "drop": 40
+      }
+    },
+    {
+      "type": "list",
+      "narration": "ก่อนติดตั้ง <short pause> ดูเงา ตั้งแต่ 9 โมง ถึงบ่าย 3 <short pause> ต้นไม้ เสา ตึกข้างบ้าน <short pause> เงาเลื่อนไปตามฤดู ด้วยนะครับ",
+      "bg": {
+        "src": "clips/solar-roof-area/ph-s6-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      },
+      "acts": [
+        {
+          "pose": "chart"
+        },
+        {
+          "pose": "point",
+          "cue": "ฤดู"
+        }
+      ],
+      "title": "เช็คเงาก่อนติดแผง",
+      "items": [
+        "ดูเงา 9:00–15:00",
+        "ต้นไม้ เสา ตึกข้างบ้าน",
+        "เงาเปลี่ยนตามฤดู"
+      ]
+    },
+    {
+      "type": "hook",
+      "narration": "เฉลยครับ <short pause> เงานิดเดียว ไฟทั้งสายลดได้จริง <short pause> หมั่นตัดกิ่งไม้ ช่วยได้เยอะ",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s2-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
+      },
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "thumbsScrewdriver",
+          "cue": "ตัดกิ่ง"
+        }
+      ],
+      "big": "จริง!",
+      "sub": "เงาแผงเดียว ลากทั้งสาย"
+    },
+    {
+      "type": "hook",
+      "narration": "บ้านคุณ มีต้นไม้บังหลังคาไหม <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "big": "มีต้นไม้ บังหลังคาไหม?"
+    },
+    {
+      "type": "end",
+      "narration": "ตอนหน้า เรื่อง <short pause> หันแผงโซลาร์ทิศไหน ได้ไฟมากที่สุด <short pause> ฝากติดตามด้วยนะครับ",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "question": "ตอนหน้า: หันแผงโซลาร์ ทิศไหน ได้ไฟมากที่สุด?"
+    }
+  ]
+}

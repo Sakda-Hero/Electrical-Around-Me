@@ -1,0 +1,216 @@
+{
+  "id": "solar-ep14-cloudy-day",
+  "title": "วันฟ้าครึ้ม ฝนตก แผงโซลาร์ยังผลิตไฟไหม",
+  "style": "สาธิตด้วยภาพเคลื่อนไหว",
+  "series": "ไฟแลบ โซลาร์",
+  "episode": 14,
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "safetyNote": false,
+  "teaser": "ท้ายคลิป: ข้อดีของฝนที่หลายคนไม่รู้",
+  "next": "แผงโซลาร์ ฝุ่นเกาะ ต้องล้างไหม?",
+  "story": "ฮุค-บริบท-แต่-เฉลย",
+  "voiceEngine": "gemini",
+  "caption": "หน้าฝน ฟ้าครึ้มทั้งวัน แผงโซลาร์หยุดผลิตไฟเลยไหม? ดูเป็นภาพให้ชัด ไฟแลบ EP.14",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#โซลาร์เซลล์",
+    "#โซลาร์รูฟ",
+    "#ค่าไฟ",
+    "#รู้หรือไม่",
+    "#หน้าฝน"
+  ],
+  "cover": {
+    "tag": "หน้าฝน",
+    "lines": [
+      "ฝนตก ฟ้าครึ้ม",
+      "แผงหยุดไหม?"
+    ],
+    "photos": [
+      "clips/solar-hail-storm/ph-s6-3581659.jpg"
+    ],
+    "labels": [
+      "วันฝนตก"
+    ]
+  },
+  "factChecks": [
+    {
+      "claim": "ค่าไฟเฉลี่ย 4.13 บาท/หน่วย",
+      "source": "เดียวกับ EP.1–10: บ้านอยู่อาศัยงวด ม.ค.–เม.ย. 2570 เฉลี่ย 3.86 บาท/หน่วย × VAT 1.07 (กกพ.)"
+    },
+    {
+      "claim": "เมฆบาง ~70%, ครึ้มทั้งวัน ~25%, ฝนหนัก ~10% ของวันแดดจัด",
+      "source": "ช่วงโดยประมาณจากรังสีกระจาย (diffuse) วันเมฆมาก 10–30% ของวันฟ้าใส; ใช้เป็นภาพอธิบาย ไม่ใช่ค่าวัด"
+    },
+    {
+      "claim": "บ้าน 5 kW วันแดดจัด ~19 หน่วย, ครึ้ม ~5, ฝนหนัก ~2",
+      "source": "คิดจาก EP.12 (19 หน่วย/วัน) × สัดส่วนด้านบน"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "narration": "หน้าฝน ฟ้าครึ้มทั้งวัน <short pause> แผงโซลาร์ <short pause> หยุดผลิตไฟเลยไหม",
+      "bg": {
+        "src": "clips/solar-hail-storm/ph-s6-3581659.jpg",
+        "credit": "guvo59 / Pixabay https://pixabay.com/photos/man-umbrella-rain-hail-storm-run-3581659/"
+      },
+      "acts": [
+        {
+          "pose": "think"
+        },
+        {
+          "pose": "confused",
+          "cue": "หยุดผลิต"
+        }
+      ],
+      "big": "ฝนตก แผงหยุดไหม?"
+    },
+    {
+      "type": "demo",
+      "narration": "ไม่หยุดครับ แต่ได้น้อยลง <short pause> วันแดดจัด เต็มร้อย <short pause> มีเมฆบางๆ เหลือราว 70 เปอร์เซ็นต์ <short pause> ครึ้มทั้งวัน เหลือราว 25 <short pause> ฝนตกหนัก อาจเหลือแค่ 10",
+      "bg": {
+        "src": "clips/solar-dirty-panels/ph-s2-2138992.jpg",
+        "credit": "andreas160578 / Pixabay https://pixabay.com/photos/photovoltaic-photovoltaic-system-2138992/"
+      },
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "confused",
+          "cue": "ครึ้ม",
+          "dx": 20
+        },
+        {
+          "pose": "warn",
+          "cue": "ฝนตก",
+          "dx": 20
+        }
+      ],
+      "demo": "clouds",
+      "title": "เมฆมากขึ้น ไฟน้อยลง",
+      "steps": [
+        "แดดจัด",
+        "เมฆบาง",
+        "ครึ้ม",
+        "ฝนตก"
+      ],
+      "params": {
+        "levels": [
+          100,
+          70,
+          25,
+          10
+        ]
+      }
+    },
+    {
+      "type": "myth",
+      "narration": "ที่ยังได้ไฟ เพราะแสง ยังทะลุเมฆ ลงมาได้บางส่วน <short pause> แผงใช้แสง <short pause> ไม่ต้องเห็นดวงอาทิตย์ก็ได้",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "ideaFinger"
+        }
+      ],
+      "myth": "ไม่เห็นดวงอาทิตย์ = ไม่มีไฟ",
+      "fact": "แสงทะลุเมฆได้ แผงยังผลิตไฟ แค่น้อยลง"
+    },
+    {
+      "type": "chart",
+      "narration": "ถ้าเป็นบ้าน 5 กิโลวัตต์ <short pause> วันแดดจัด ได้ราว 19 หน่วย <short pause> วันครึ้มทั้งวัน อาจเหลือแค่ราว 5 หน่วย",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s6-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "acts": [
+        {
+          "pose": "chart"
+        },
+        {
+          "pose": "surprised",
+          "cue": "ครึ้ม"
+        }
+      ],
+      "kind": "bar",
+      "title": "บ้าน 5 kW ผลิตไฟต่อวัน (ประมาณ)",
+      "unit": "หน่วย",
+      "data": [
+        {
+          "label": "แดดจัด",
+          "value": 19,
+          "highlight": true
+        },
+        {
+          "label": "เมฆบาง",
+          "value": 13
+        },
+        {
+          "label": "ครึ้ม",
+          "value": 5
+        },
+        {
+          "label": "ฝนหนัก",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "narration": "เฉลยครับ <short pause> ฝนตก แผงไม่หยุด แค่ผลิตน้อยลง <short pause> ฝนยังช่วยล้างฝุ่น บนแผงให้ด้วย <short pause> ดูยอดทั้งเดือน ดีกว่าดูวันเดียว",
+      "bg": {
+        "src": "clips/solar-hail-storm/bg-s1-455124.jpg",
+        "credit": "ChristopherPluta / Pixabay https://pixabay.com/photos/surface-rain-drops-raindrops-455124/"
+      },
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "ล้างฝุ่น"
+        }
+      ],
+      "title": "ฟ้าครึ้ม ฝนตก",
+      "items": [
+        "แผงไม่หยุด แค่ผลิตน้อยลง",
+        "ฝนช่วยล้างฝุ่นบนแผง",
+        "ดูยอดผลิตทั้งเดือน"
+      ]
+    },
+    {
+      "type": "hook",
+      "narration": "แถวบ้านคุณ ฝนตกบ่อยไหม <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "big": "แถวบ้านคุณ ฝนตกบ่อยไหม?"
+    },
+    {
+      "type": "end",
+      "narration": "ตอนหน้า เรื่อง <short pause> แผงโซลาร์ฝุ่นเกาะ ต้องล้างไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "question": "ตอนหน้า: แผงโซลาร์ ฝุ่นเกาะ ต้องล้างไหม?"
+    }
+  ]
+}

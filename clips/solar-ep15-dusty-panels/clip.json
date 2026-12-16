@@ -1,0 +1,217 @@
+{
+  "id": "solar-ep15-dusty-panels",
+  "title": "แผงโซลาร์ฝุ่นเกาะ ไฟหายเท่าไหร่ ต้องล้างไหม",
+  "style": "สาธิตด้วยภาพเคลื่อนไหว",
+  "series": "ไฟแลบ โซลาร์",
+  "episode": 15,
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "safetyNote": false,
+  "teaser": "ท้ายคลิป: ฝุ่นทำเสียเงินเดือนละกี่บาท",
+  "next": "เงาบังแผงนิดเดียว ไฟหายเยอะ จริงไหม?",
+  "story": "ฮุค-บริบท-แต่-เฉลย",
+  "voiceEngine": "gemini",
+  "caption": "แผงโซลาร์ไม่ได้ล้างเป็นปี ไฟหายไปเท่าไหร่? วิธีล้างที่ถูกอยู่ในคลิป ไฟแลบ EP.15",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#โซลาร์เซลล์",
+    "#โซลาร์รูฟ",
+    "#ค่าไฟ",
+    "#รู้หรือไม่",
+    "#ล้างแผงโซลาร์"
+  ],
+  "cover": {
+    "tag": "ล้างแผง",
+    "lines": [
+      "แผงฝุ่นเกาะ",
+      "ต้องล้างไหม?"
+    ],
+    "photos": [
+      "clips/solar-dirty-panels/ph-s3-2742302.jpg"
+    ],
+    "labels": [
+      "แผงฝุ่นเกาะ"
+    ]
+  },
+  "factChecks": [
+    {
+      "claim": "ค่าไฟเฉลี่ย 4.13 บาท/หน่วย",
+      "source": "เดียวกับ EP.1–10: บ้านอยู่อาศัยงวด ม.ค.–เม.ย. 2570 เฉลี่ย 3.86 บาท/หน่วย × VAT 1.07 (กกพ.)"
+    },
+    {
+      "claim": "ฝุ่นทั่วไปทำให้ผลิตลด ~5–10% (มากกว่านั้นถ้ามีขี้นกหรือคราบหนา)",
+      "source": "งานวิจัย soiling loss ในเขตร้อน (หลายงานรายงาน 5–15% ช่วงหน้าแล้ง); ใช้ 10% เป็นตัวอย่าง"
+    },
+    {
+      "claim": "570 × 10% ≈ 57 หน่วย × 4.13 ≈ 235 บาท/เดือน",
+      "source": "คำนวณจาก EP.12"
+    },
+    {
+      "claim": "ล้างด้วยน้ำเปล่า แปรงนุ่ม ช่วงแผงไม่ร้อน ไม่ใช้น้ำแรงดันสูง",
+      "source": "คู่มือการดูแลของผู้ผลิตแผงทั่วไป"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "narration": "แผงโซลาร์ ไม่ได้ล้างมาเป็นปี <short pause> ฝุ่นเกาะหนา <short pause> ไฟหายไปเท่าไหร่",
+      "bg": {
+        "src": "clips/solar-dirty-panels/ph-s3-2742302.jpg",
+        "credit": "mrganso / Pixabay https://pixabay.com/photos/photovoltaic-system-solar-2742302/"
+      },
+      "acts": [
+        {
+          "pose": "think"
+        },
+        {
+          "pose": "confused",
+          "cue": "ไฟหาย"
+        }
+      ],
+      "big": "ต้องล้างแผงไหม?",
+      "sub": "ฝุ่นเกาะ ไฟหายเท่าไหร่"
+    },
+    {
+      "type": "demo",
+      "narration": "ฝุ่น เหมือนผ้าบางๆ คลุมแผง <short pause> แสง ลงไปถึงเซลล์น้อยลง <short pause> ไฟหายราว 5 ถึง 10 เปอร์เซ็นต์ <short pause> ถ้ามีขี้นก หรือคราบหนา หายมากกว่านั้น",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s6-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "confused",
+          "cue": "ขี้นก",
+          "dx": 20
+        }
+      ],
+      "demo": "dust",
+      "title": "ฝุ่นบังแสง",
+      "steps": [
+        "ฝุ่น",
+        "แสง"
+      ],
+      "params": {
+        "loss": 10
+      }
+    },
+    {
+      "type": "demo",
+      "narration": "วิธีล้างที่ถูก <short pause> ใช้น้ำเปล่า กับแปรงขนนุ่ม <short pause> ล้างตอนเช้า หรือเย็น ที่แผงไม่ร้อน <short pause> ห้ามใช้น้ำแรงดันสูง กับสารเคมีแรงๆ",
+      "bg": {
+        "src": "clips/solar-expand-later/ph-s7-2939551.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939551/"
+      },
+      "acts": [
+        {
+          "pose": "toolbox"
+        },
+        {
+          "pose": "thumbsScrewdriver",
+          "cue": "เช้า",
+          "dx": 30
+        },
+        {
+          "pose": "warn",
+          "cue": "ห้าม",
+          "dx": 0
+        }
+      ],
+      "demo": "dust",
+      "title": "ล้างแผงให้ถูกวิธี",
+      "steps": [
+        "วิธีล้าง",
+        "วิธีล้าง",
+        "น้ำเปล่า",
+        "เช้า"
+      ],
+      "params": {
+        "loss": 10
+      }
+    },
+    {
+      "type": "hook",
+      "narration": "แต่ แผงบนหลังคาสูง <short pause> อย่าปีนขึ้นไปเองนะครับ <short pause> ตกลงมา อันตรายกว่าเยอะ <short pause> จ้างช่าง ปีละ 1 ถึง 2 ครั้งพอ",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s2-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
+      },
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "ladder",
+          "cue": "ปีน",
+          "dx": 40
+        },
+        {
+          "pose": "warn",
+          "cue": "อันตราย",
+          "dx": 0
+        },
+        {
+          "pose": "clipboardWave",
+          "cue": "จ้างช่าง",
+          "dx": 0
+        }
+      ],
+      "big": "อย่าปีนเอง!",
+      "sub": "จ้างช่าง ปีละ 1–2 ครั้ง"
+    },
+    {
+      "type": "calc",
+      "narration": "เฉลยครับ <short pause> บ้าน 5 กิโลวัตต์ ไฟหาย 10 เปอร์เซ็นต์ <short pause> ราว 57 หน่วยต่อเดือน <short pause> ก็ราว 235 บาท",
+      "bg": {
+        "src": "clips/solar-net-billing-myth/bg-s6-px2724241.jpg",
+        "credit": "nattanan23 / Pixabay https://pixabay.com/photos/money-coin-investment-business-2724241/"
+      },
+      "acts": [
+        {
+          "pose": "holdMeter"
+        },
+        {
+          "pose": "surprised",
+          "cue": "235"
+        }
+      ],
+      "lines": [
+        "570 หน่วย × 10% ≈ 57 หน่วย/เดือน",
+        "57 × 4.13 ≈ 235 บาท/เดือน"
+      ]
+    },
+    {
+      "type": "hook",
+      "narration": "บ้านคุณ ล้างแผงบ่อยแค่ไหน <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "big": "คุณล้างแผง บ่อยแค่ไหน?"
+    },
+    {
+      "type": "end",
+      "narration": "ตอนหน้า เรื่อง <short pause> เงาบังแผงนิดเดียว ไฟหายเยอะ จริงไหม <short pause> ฝากติดตามด้วยนะครับ",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "question": "ตอนหน้า: เงาบังแผงนิดเดียว ไฟหายเยอะ จริงไหม?"
+    }
+  ]
+}

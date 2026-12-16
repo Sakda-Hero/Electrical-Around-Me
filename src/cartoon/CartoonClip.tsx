@@ -168,6 +168,15 @@ const Logo: React.FC<{size: number}> = ({size}) => (
 
 // ----- board contents -----
 
+// Break lines only at the script's spaces: Chrome's Thai dictionary splits loan words like โซลาร์ mid-word.
+const words = (t: string, max = 99) =>
+  t.split(' ').map((w, i) => (
+    <React.Fragment key={i}>
+      {i > 0 && ' '}
+      <span style={{whiteSpace: w.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g, '').length > max ? 'normal' : 'nowrap'}}>{w}</span>
+    </React.Fragment>
+  ));
+
 // Thai marks above/below a consonant take no width; count only the letters that do.
 const baseLen = (t: string) => t.replace(/[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/g, '').length;
 // Big hook text: as large as fits in at most two lines on the board.
@@ -179,7 +188,7 @@ const Hook: React.FC<{s: Extract<Scene, {type: 'hook'}>}> = ({s}) => {
   const p = pop(f, fps, 0, 9);
   return (
     <div style={{textAlign: 'center', transform: `scale(${0.5 + 0.5 * p}) rotate(${(1 - p) * -8}deg)`}}>
-      <div style={{fontSize: hookSize(s.big), fontWeight: 700, color: C.ink, lineHeight: 1.05, textShadow: `8px 8px 0 ${C.yellow}`, maxWidth: 900}}>{s.big}</div>
+      <div style={{fontSize: hookSize(s.big), fontWeight: 700, color: C.ink, lineHeight: 1.05, textShadow: `8px 8px 0 ${C.yellow}`, maxWidth: 900}}>{words(s.big)}</div>
       {s.sub && (
         <div style={{display: 'inline-block', marginTop: 40, fontSize: 66, fontWeight: 700, color: C.ink, background: C.yellow, padding: '8px 30px', borderRadius: 20, border: `6px solid ${C.ink}`, transform: 'rotate(-2deg)', maxWidth: 900, textWrap: 'balance'} as React.CSSProperties}>
           {s.sub}
@@ -468,7 +477,7 @@ const End: React.FC<{s: Extract<Scene, {type: 'end'}>; dur: number}> = ({s, dur}
             <circle cx={55} cy={55} r={50} fill={C.yellow} stroke={C.ink} strokeWidth={7} />
             <path d="M44,32 L80,55 L44,78 Z" fill={C.ink} />
           </svg>
-          <div style={{fontSize: 60, fontWeight: 700, color: C.ink, lineHeight: 1.3, textAlign: 'left'}}>{next}</div>
+          <div style={{fontSize: 60, fontWeight: 700, color: C.ink, lineHeight: 1.3, textAlign: 'left'}}>{words(next, 11)}</div>
         </div>
         <div style={{display: 'inline-block', marginTop: 36, fontSize: 56, fontWeight: 700, color: C.ink, background: C.yellow, padding: '8px 40px', borderRadius: 50, border: `6px solid ${C.ink}`, transform: `scale(${pulse})`}}>
           กดติดตาม ไม่พลาดตอนต่อไป

@@ -1,0 +1,438 @@
+{
+  "id": "solar-ep11-how-it-works",
+  "title": "แผงโซลาร์เซลล์ เปลี่ยนแดดเป็นไฟได้ยังไง",
+  "style": "สาธิตด้วยภาพเคลื่อนไหว",
+  "series": "ไฟแลบ โซลาร์",
+  "episode": 11,
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "safetyNote": false,
+  "teaser": "ท้ายคลิป: แดด → ไฟบ้าน ใน 3 ขั้น",
+  "next": "ติดโซลาร์ 5 kW ผลิตไฟได้วันละกี่หน่วย?",
+  "story": "ฮุค-บริบท-แต่-เฉลย",
+  "voiceEngine": "gemini",
+  "caption": "แผงสีน้ำเงินบนหลังคา โดนแดดแล้วมีไฟใช้ได้ยังไง? ดูอนิเมชั่นแล้วเข้าใจใน 1 นาที ไฟแลบ EP.11",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#โซลาร์เซลล์",
+    "#โซลาร์รูฟ",
+    "#ค่าไฟ",
+    "#รู้หรือไม่",
+    "#ความรู้ไฟฟ้า"
+  ],
+  "cover": {
+    "tag": "โซลาร์ 101",
+    "lines": [
+      "แดดกลายเป็นไฟ",
+      "ได้ยังไง?"
+    ],
+    "photos": [
+      "clips/solar-roof-area/ph-s6-2939560.jpg"
+    ],
+    "labels": [
+      "แผงโซลาร์บนหลังคา"
+    ]
+  },
+  "factChecks": [
+    {
+      "claim": "ค่าไฟเฉลี่ย 4.13 บาท/หน่วย",
+      "source": "เดียวกับ EP.1–10: บ้านอยู่อาศัยงวด ม.ค.–เม.ย. 2570 เฉลี่ย 3.86 บาท/หน่วย × VAT 1.07 (กกพ.)"
+    },
+    {
+      "claim": "เซลล์ซิลิคอน 1 เซลล์ ให้แรงดันราว 0.5–0.6 V (แรงดันวงจรเปิด ~0.6–0.7 V)",
+      "source": "หลักการเซลล์ซิลิคอน PN junction (ตำราพื้นฐาน / ดาต้าชีตเซลล์)"
+    },
+    {
+      "claim": "1 แผงมี 60–144 เซลล์ (รวมแบบครึ่งเซลล์)",
+      "source": "ดาต้าชีตแผงที่ขายในไทย เช่น 60/72 เซลล์ และ 120/144 half-cell"
+    },
+    {
+      "claim": "แผงร้อนขึ้น ผลิตไฟลดลง ~0.3–0.4%/°C",
+      "source": "Temperature coefficient of Pmax ในดาต้าชีตแผง"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "narration": "แผ่นสีน้ำเงิน บนหลังคา โดนแดด ก็มีไฟใช้ <short pause> มันทำได้ยังไง",
+      "bg": {
+        "src": "clips/solar-roof-area/ph-s6-2939560.jpg",
+        "credit": "ulleo / Pixabay https://pixabay.com/photos/solar-system-roof-power-generation-2939560/"
+      },
+      "acts": [
+        {
+          "pose": "think"
+        },
+        {
+          "pose": "ideaFinger",
+          "cue": "ทำได้"
+        }
+      ],
+      "big": "แดด → ไฟ?",
+      "sub": "แผงโซลาร์ ทำไฟจากแดดได้ยังไง",
+      "cues": [
+        {
+          "text": "แผ่นสีน้ำเงิน บนหลังคา",
+          "start": 0.5,
+          "end": 2.2
+        },
+        {
+          "text": "โดนแดด ก็มีไฟใช้",
+          "start": 2.2,
+          "end": 4.1
+        },
+        {
+          "text": "มันทำได้ยังไง",
+          "start": 4.1,
+          "end": 5.3
+        }
+      ],
+      "audio": "clips/solar-ep11-how-it-works/audio/s1-1797419971400.fix.lead.mp3",
+      "duration": 5.5,
+      "leadIn": 0.5
+    },
+    {
+      "type": "demo",
+      "narration": "หัวใจของแผง คือเซลล์ซิลิคอน สองชั้น <short pause> พอแสงแดดตกกระทบ <short pause> จะเตะอิเล็กตรอน ให้หลุด <short pause> วิ่งผ่านสายไฟ ไปทำให้หลอดไฟติด",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s5-3196481.jpg",
+        "credit": "AymaneJed / Pixabay https://pixabay.com/photos/laptop-office-hand-writing-3196481/"
+      },
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "pointUp",
+          "cue": "แสงแดด",
+          "dx": 30
+        },
+        {
+          "pose": "bigBulb",
+          "cue": "หลอดไฟ",
+          "dx": 30
+        }
+      ],
+      "demo": "pv-cell",
+      "title": "ข้างในเซลล์แสงอาทิตย์",
+      "steps": [
+        "หัวใจ",
+        "แสงแดด",
+        "สายไฟ"
+      ],
+      "duration": 10.02,
+      "cues": [
+        {
+          "text": "หัวใจของแผง",
+          "start": 0,
+          "end": 1.56
+        },
+        {
+          "text": "คือเซลล์ซิลิคอน",
+          "start": 1.56,
+          "end": 2.29
+        },
+        {
+          "text": "สองชั้น",
+          "start": 2.29,
+          "end": 3.34
+        },
+        {
+          "text": "พอแสงแดดตกกระทบ",
+          "start": 3.34,
+          "end": 4.65
+        },
+        {
+          "text": "จะเตะอิเล็กตรอน",
+          "start": 4.65,
+          "end": 6.17
+        },
+        {
+          "text": "ให้หลุด",
+          "start": 6.17,
+          "end": 7
+        },
+        {
+          "text": "วิ่งผ่านสายไฟ",
+          "start": 7,
+          "end": 8.53
+        },
+        {
+          "text": "ไปทำให้หลอดไฟติด",
+          "start": 8.53,
+          "end": 9.82
+        }
+      ],
+      "audio": "clips/solar-ep11-how-it-works/audio/s2-1797420146199.fix.mp3"
+    },
+    {
+      "type": "demo",
+      "narration": "เลยเอาเซลล์ หลายสิบเซลล์ <short pause> มาต่อเป็นแผง <short pause> ยกหลายแผง ขึ้นหลังคา <short pause> ไฟที่ได้ เป็นไฟกระแสตรง <short pause> ต้องผ่านอินเวอร์เตอร์ แปลงเป็นไฟบ้าน <short pause> ถึงจะเปิดแอร์ เปิดทีวีได้",
+      "bg": {
+        "src": "clips/solar-payback-5kw/bg-s2-fp21520421.jpg",
+        "credit": "Image by tawatchai07 on Freepik https://www.freepik.com/free-photo/solar-panels-roof-solar-cell_21520421.htm"
+      },
+      "acts": [
+        {
+          "pose": "carryLadder"
+        },
+        {
+          "pose": "ladder",
+          "cue": "ยกหลาย",
+          "dx": 40
+        },
+        {
+          "pose": "panel",
+          "cue": "อินเวอร์เตอร์",
+          "dx": 20
+        },
+        {
+          "pose": "thumbs",
+          "cue": "ทีวี",
+          "dx": 0
+        }
+      ],
+      "demo": "pv-chain",
+      "title": "จากเซลล์ ถึงปลั๊กในบ้าน",
+      "steps": [
+        "เลยเอา",
+        "ต่อเป็นแผง",
+        "ยกหลาย",
+        "อินเวอร์เตอร์"
+      ],
+      "cues": [
+        {
+          "text": "เลยเอาเซลล์",
+          "start": 0,
+          "end": 1.74
+        },
+        {
+          "text": "หลายสิบเซลล์",
+          "start": 1.74,
+          "end": 2.26
+        },
+        {
+          "text": "มาต่อเป็นแผง",
+          "start": 2.26,
+          "end": 3.54
+        },
+        {
+          "text": "ยกหลายแผง ขึ้นหลังคา",
+          "start": 3.54,
+          "end": 5.72
+        },
+        {
+          "text": "ไฟที่ได้",
+          "start": 5.72,
+          "end": 6.69
+        },
+        {
+          "text": "เป็นไฟกระแสตรง",
+          "start": 6.69,
+          "end": 8.18
+        },
+        {
+          "text": "ต้องผ่าน",
+          "start": 8.18,
+          "end": 9.04
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 9.04,
+          "end": 10.28
+        },
+        {
+          "text": "แปลงเป็นไฟบ้าน",
+          "start": 10.28,
+          "end": 12.09
+        },
+        {
+          "text": "ถึงจะเปิดแอร์",
+          "start": 12.09,
+          "end": 13.07
+        },
+        {
+          "text": "เปิดทีวีได้",
+          "start": 13.07,
+          "end": 14.04
+        }
+      ],
+      "audio": "clips/solar-ep11-how-it-works/audio/s3-1797419972154.fix.mp3",
+      "duration": 14.24
+    },
+    {
+      "type": "myth",
+      "narration": "แต่ แผงใช้แสง ไม่ได้ใช้ความร้อนนะครับ <short pause> ร้อนจัด กลับได้ไฟน้อยลงนิดหน่อย",
+      "bg": {
+        "src": "clips/hot-solar/bg-s2-410193.jpg",
+        "credit": "joakant / Pixabay https://pixabay.com/photos/sun-backlighting-sand-dune-410193/"
+      },
+      "acts": [
+        {
+          "pose": "warn"
+        },
+        {
+          "pose": "ideaFinger",
+          "cue": "ใช้แสง"
+        }
+      ],
+      "myth": "ยิ่งร้อน ยิ่งได้ไฟเยอะ",
+      "fact": "แผงใช้ \"แสง\" ร้อนจัด ไฟกลับลดลง",
+      "duration": 6.1,
+      "cues": [
+        {
+          "text": "แต่ แผงใช้แสง",
+          "start": 0,
+          "end": 0.76
+        },
+        {
+          "text": "ไม่ได้ใช้ความร้อนนะครับ",
+          "start": 0.76,
+          "end": 3.28
+        },
+        {
+          "text": "ร้อนจัด",
+          "start": 3.28,
+          "end": 4.03
+        },
+        {
+          "text": "กลับได้ไฟน้อยลงนิดหน่อย",
+          "start": 4.03,
+          "end": 5.9
+        }
+      ],
+      "audio": "clips/solar-ep11-how-it-works/audio/s4-1797420146537.fix.mp3"
+    },
+    {
+      "type": "list",
+      "narration": "สรุปครับ <short pause> แดดส่องเซลล์ <short pause> เกิดไฟกระแสตรง <short pause> อินเวอร์เตอร์แปลง เป็นไฟบ้าน",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s6-21669.jpg",
+        "credit": "PublicDomainPictures / Pixabay https://pixabay.com/photos/alternative-background-blue-cell-21669/"
+      },
+      "acts": [
+        {
+          "pose": "chart"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "ไฟบ้าน"
+        }
+      ],
+      "title": "แดด → ไฟบ้าน",
+      "items": [
+        "แดดส่องเซลล์ซิลิคอน",
+        "เกิดไฟกระแสตรง (DC)",
+        "อินเวอร์เตอร์แปลงเป็นไฟบ้าน"
+      ],
+      "cues": [
+        {
+          "text": "สรุปครับ",
+          "start": 0,
+          "end": 0.39
+        },
+        {
+          "text": "แดดส่องเซลล์",
+          "start": 0.39,
+          "end": 2.28
+        },
+        {
+          "text": "เกิดไฟกระแสตรง",
+          "start": 2.28,
+          "end": 4.13
+        },
+        {
+          "text": "อินเวอร์เตอร์",
+          "start": 4.13,
+          "end": 5.6
+        },
+        {
+          "text": "แปลง เป็นไฟบ้าน",
+          "start": 5.6,
+          "end": 6.74
+        }
+      ],
+      "audio": "clips/solar-ep11-how-it-works/audio/s5-1797419972910.fix.mp3",
+      "duration": 6.94
+    },
+    {
+      "type": "hook",
+      "narration": "บ้านคุณ อยากติดโซลาร์ไหม <short pause> บอกไฟแลบในคอมเมนต์ครับ <long pause>",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "big": "อยากติดโซลาร์ไหม?",
+      "cues": [
+        {
+          "text": "บ้านคุณ",
+          "start": 0,
+          "end": 0.96
+        },
+        {
+          "text": "อยากติดโซลาร์ไหม",
+          "start": 0.96,
+          "end": 2.01
+        },
+        {
+          "text": "บอกไฟแลบในคอมเมนต์ครับ",
+          "start": 2.01,
+          "end": 4.49
+        }
+      ],
+      "audio": "clips/solar-ep11-how-it-works/audio/s6-1797419973276.fix.mp3",
+      "duration": 4.69
+    },
+    {
+      "type": "end",
+      "narration": "ตอนหน้า เรื่อง <short pause> ติดโซลาร์ 5 kW ผลิตไฟได้วันละกี่หน่วย <short pause> ฝากติดตามด้วยนะครับ",
+      "bg": {
+        "src": "clips/solar-permit-steps/bg-s1-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "acts": [
+        {
+          "pose": "wavePoint"
+        }
+      ],
+      "question": "ตอนหน้า: ติดโซลาร์ 5 kW ผลิตไฟได้วันละกี่หน่วย?",
+      "duration": 7.3,
+      "cues": [
+        {
+          "text": "ตอนหน้า เรื่อง",
+          "start": 0,
+          "end": 1.13
+        },
+        {
+          "text": "ติดโซลาร์",
+          "start": 1.13,
+          "end": 1.71
+        },
+        {
+          "text": "5 kW",
+          "start": 1.71,
+          "end": 3.04
+        },
+        {
+          "text": "ผลิตไฟได้วันละกี่หน่วย",
+          "start": 3.04,
+          "end": 4.97
+        },
+        {
+          "text": "ฝากติดตามด้วยนะครับ",
+          "start": 4.97,
+          "end": 7.1
+        }
+      ],
+      "audio": "clips/solar-ep11-how-it-works/audio/s7-1797420146837.fix.mp3",
+      "tail": true
+    }
+  ]
+}
