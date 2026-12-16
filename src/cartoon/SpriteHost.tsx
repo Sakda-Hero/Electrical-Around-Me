@@ -171,8 +171,12 @@ export const SpriteHost: React.FC<{
   dur?: number; // scene length in frames
   walkIn?: boolean; // first scene: walk in from the left edge
   walkOut?: boolean; // last scene: walk out to the right at the end
-}> = ({pose, from, frame, mouth, speaking = false, bottom, left, dur = 0, walkIn = false, walkOut = false}) => {
-  const sp = SPRITES[POSE_SPRITE[pose] ?? 'present'];
+  // Acting (owner, 16 Dec 2026: "he should do things that fit the clip, not stand and talk"): the picture to show
+  // now, the one before it, frames since the switch, and where he stands (px from his spot) now and before.
+  act?: {sprite: SpriteName; prev?: SpriteName; since: number; dx: number; dy: number; pdx: number; pdy: number};
+  alive?: boolean; // breathe and bob with the voice instead of standing frozen
+}> = ({pose, from, frame, mouth, speaking = false, bottom, left, dur = 0, walkIn = false, walkOut = false, act, alive = false}) => {
+  const sp = SPRITES[act?.sprite ?? POSE_SPRITE[pose] ?? 'present'];
   const k = Math.min(TARGET / sp.fig, MAX_W / sp.w);
   const w = sp.w * k;
   const h = sp.h * k;
@@ -180,7 +184,7 @@ export const SpriteHost: React.FC<{
   // Walking: in from the left at the start of the clip, a couple of steps toward the board when a new
   // slide comes in, out to the right at the very end. A step = a small hop with a tilt; between walks he
   // stands still and only his mouth moves.
-  const changed = from !== undefined && POSE_SPRITE[from] !== POSE_SPRITE[pose];
+  const changed = !act && from !== undefined && POSE_SPRITE[from] !== POSE_SPRITE[pose];
   let dx = 0;
   let walking = 0; // 0..1 how far through a walk; -1 = not walking
   let steps = 0;
@@ -205,8 +209,36 @@ export const SpriteHost: React.FC<{
   // A walk is a smooth ease with a very small gait bob; the face is always the mouth-less picture with the
   // drawn mouth (resting when he is quiet), so the picture never swaps mid-scene.
   const ph = walking >= 0 ? walking * steps * Math.PI : 0;
-  const hop = walking >= 0 ? -Math.abs(Math.sin(ph)) * 3 : 0;
-  const tilt = 0;
+  let hop = walking >= 0 ? -Math.abs(Math.sin(ph)) * (alive ? 14 : 3) : 0;
+  let tilt = alive && walking >= 0 ? Math.sin(ph) * 3 : 0;
+  let sx = 1;
+  let sy = 1;
+  let ax = 0;
+  let ay = 0;
+  if (act) {
+    // walk to the new spot with a bouncy gait, and a little hop (squash and stretch) when the picture changes
+    const q = Math.min(1, act.since / 16);
+    const e = q * q * (3 - 2 * q);
+    ax = act.pdx + (act.dx - act.pdx) * e;
+    ay = act.pdy + (act.dy - act.pdy) * e;
+    const moving = Math.hypot(act.dx - act.pdx, act.dy - act.pdy) > 4 && q < 1;
+    if (moving) {
+      hop += -Math.abs(Math.sin(q * 3 * Math.PI)) * 16;
+      tilt += Math.sin(q * 3 * Math.PI) * 4;
+    }
+    if (act.prev && act.prev !== act.sprite && act.since < 12) {
+      const h = Math.sin((Math.PI * act.since) / 12);
+      hop += -h * 22;
+      sy *= 1 + 0.06 * h;
+      sx *= 1 - 0.04 * h;
+    }
+  }
+  if (alive) {
+    // breathing, and a small nod on loud syllables
+    sy *= 1 + 0.012 * Math.sin(frame / 11);
+    hop += -mouth * (speaking ? 4 : 0);
+    tilt += speaking ? Math.sin(frame / 9) * 1.2 : Math.sin(frame / 23) * 0.6;
+  }
   const lips = !!box;
   if (!speaking) mouth = 0;
   const flip = sp.flip ? 'scaleX(-1)' : undefined;
@@ -214,12 +246,12 @@ export const SpriteHost: React.FC<{
     <div
       style={{
         position: 'absolute',
-        left: left + dx,
-        top: bottom - h + hop,
+        left: left + dx + ax,
+        top: bottom - h + hop + ay,
         width: w,
         height: h,
         transformOrigin: '50% 100%',
-        transform: `rotate(${tilt}deg)`,
+        transform: `rotate(${tilt}deg) scale(${sx}, ${sy})`,
       }}
     >
       <Img src={staticFile(`characters/changfai/${sp.file}${lips ? '-nm' : ''}.webp`)} style={{position: 'absolute', width: '100%', height: '100%', transform: flip}} />

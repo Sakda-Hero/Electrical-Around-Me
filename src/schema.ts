@@ -10,6 +10,12 @@ const base = {
   // Two voices hold attention better than one on simple messages: the "asker" voices hooks and myths,
   // the "narrator" explains. Calculation-heavy scenes should stay with one narrator.
   voice: z.enum(['narrator', 'asker']).default('narrator'),
+  // Cartoon template, changfai host: what he does during the scene, in order (owner, 16 Dec 2026: "not a
+  // stiff talking head, he should act things out"). Each act starts `at` seconds into the scene (or when
+  // the voice reaches phrase `cue`), switches to `pose` with a little hop, and walks him `dx`/`dy` px from his spot.
+  acts: z.array(z.object({at: z.number().optional(), cue: z.union([z.number(), z.string()]).optional(), pose: z.string(), dx: z.number().default(0), dy: z.number().default(0)})).optional(),
+  // Lights-out: the whole frame goes dark from `dark` seconds (blackout scenes); the host carries a torch.
+  dark: z.union([z.number(), z.string()]).optional(),
   // Seconds. Filled in by the TTS step from the real audio length; estimated if absent.
   duration: z.number().optional(),
   // Path under public/ to this scene's voice file, filled in by the TTS step.
@@ -114,6 +120,15 @@ export const sceneSchema = z.discriminatedUnion('type', [
     peak: z.boolean().optional(),
     ...base,
   }),
+  // Animated explainer drawn on the board (src/cartoon/Demo.tsx). Step k starts at phrase steps[k] (default k).
+  z.object({
+    type: z.literal('demo'),
+    demo: z.enum(['pv-cell', 'pv-chain', 'day-curve', 'blackout', 'clouds', 'dust', 'shade', 'compass', 'day-vs-use', 'meter-sell', 'payback']),
+    title: z.string().optional(),
+    params: z.record(z.string(), z.unknown()).optional(),
+    steps: z.array(z.union([z.number(), z.string()])).optional(),
+    ...base,
+  }),
   // Closing question that invites comments.
   z.object({type: z.literal('end'), question: z.string(), ...base}),
 ]);
@@ -134,6 +149,9 @@ export const clipSchema = z.object({
   // Thumbnail shown on the profile grid: the first frames of the video (during the quiet lead-in) and a PNG to
   // upload as the TikTok cover. tag = small label, lines = 1-2 huge headline lines, photos = 1 (or 2 for a VS).
   cover: z.object({tag: z.string(), lines: z.array(z.string()).min(1).max(2), photos: z.array(z.string()).min(1).max(2), labels: z.array(z.string()).optional()}).optional(),
+  // Host acts out the scenes (acts, hops, breathing) instead of standing still; channel banner along the bottom.
+  acting: z.boolean().default(false),
+  banner: z.boolean().default(false),
   scenes: z.array(sceneSchema).min(2),
   // Every number in the clip with where it came from, for the review step.
   factChecks: z.array(z.object({claim: z.string(), source: z.string()})).default([]),

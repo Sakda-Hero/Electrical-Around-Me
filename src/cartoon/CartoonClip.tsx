@@ -5,7 +5,8 @@ import {loadFont} from '@remotion/fonts';
 import {ClipSpec, Scene} from '../schema';
 import {INK, Look, Pose, Scientist} from './Scientist';
 import {Art, ArtKey} from './Art';
-import {SpriteHost} from './SpriteHost';
+import {SpriteHost, SPRITES, POSE_SPRITE, SpriteName} from './SpriteHost';
+import {Demo, DemoSpec, cueIndex} from './Demo';
 import {Chart, ChartSpec} from './Chart';
 import {Cover} from './Cover';
 
@@ -66,6 +67,7 @@ const DEFAULT_POSE: Record<Scene['type'], Pose> = {
   myth: 'think',
   list: 'idea',
   chart: 'point',
+  demo: 'point',
   end: 'wave',
 };
 const poseOf = (s: Scene): Pose => ((s as {pose?: Pose}).pose ?? DEFAULT_POSE[s.type]);
@@ -499,6 +501,8 @@ const BoardContent: React.FC<{s: Scene; dur: number}> = ({s, dur}) => {
       return <Myth s={s} dur={dur} />;
     case 'chart':
       return <Chart s={s as unknown as ChartSpec} dur={dur} />;
+    case 'demo':
+      return <Demo s={s as unknown as DemoSpec} dur={dur} />;
     case 'end':
       return <End s={s} dur={dur} />;
   }
@@ -602,14 +606,107 @@ const Host: React.FC<{s: Scene; prev?: Scene; walk: Walk}> = ({s, prev, walk}) =
   s.audio && hostSpeaks(s) ? <TalkingHost s={s} prev={prev} audio={s.audio} walk={walk} /> : <HostAt s={s} prev={prev} mouth={0} walk={walk} />;
 
 const HostLook = React.createContext<Look>('lab');
+const Acting = React.createContext(false);
+
+// Which picture the host shows now and where he stands, from the scene's `acts` (or its pose).
+const spriteOf = (pose: string): SpriteName => (POSE_SPRITE as Record<string, SpriteName>)[pose] ?? (pose in SPRITES ? (pose as SpriteName) : 'present');
+type Act = {sprite: SpriteName; dx: number; dy: number; from: number};
+const actsOf = (s: Scene, fps: number): Act[] => {
+  const acts = (s as {acts?: {at?: number; cue?: number | string; pose: string; dx?: number; dy?: number}[]}).acts;
+  if (!acts?.length) return [{sprite: spriteOf(poseOf(s)), dx: 0, dy: 0, from: 0}];
+  let last = 0;
+  return acts.map((a) => {
+    let sec = a.at ?? 0;
+    if (a.cue !== undefined && s.cues?.length) {
+      const i = cueIndex(s.cues, a.cue, typeof a.cue === 'string' ? last : 0);
+      if (i >= 0) {
+        last = i;
+        sec = s.cues[Math.min(i, s.cues.length - 1)].start;
+      }
+    }
+    return {sprite: spriteOf(a.pose), dx: a.dx ?? 0, dy: a.dy ?? 0, from: Math.round(sec * fps)};
+  });
+};
+const actNow = (s: Scene, prev: Scene | undefined, f: number, fps: number) => {
+  const list = actsOf(s, fps);
+  let i = 0;
+  list.forEach((a, k) => {
+    if (f >= a.from) i = k;
+  });
+  const cur = list[i];
+  const before = i > 0 ? list[i - 1] : prev ? actsOf(prev, fps).slice(-1)[0] : undefined;
+  return {sprite: cur.sprite, prev: before?.sprite, since: f - (i > 0 ? cur.from : 0), dx: cur.dx, dy: cur.dy, pdx: before?.dx ?? 0, pdy: before?.dy ?? 0};
+};
+
+const darkAt = (s: Scene) => {
+  const d = (s as {dark?: number | string}).dark!;
+  if (typeof d === 'number') return d;
+  const i = s.cues?.length ? cueIndex(s.cues, d) : -1;
+  return i >= 0 ? s.cues![i].start : 0;
+};
+// Lights out (blackout scenes): everything but a torch beam on the board goes dark.
+const Dark: React.FC<{at: number}> = ({at}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const o = interpolate(f, [at * fps, at * fps + 4], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  if (o <= 0) return null;
+  const flicker = f - at * fps < 10 ? (Math.floor(f / 2) % 2 ? 0.6 : 1) : 1;
+  const bx = 540 + Math.sin(f / 20) * 60;
+  return <AbsoluteFill style={{opacity: o * flicker, background: `radial-gradient(ellipse 380px 300px at ${bx}px 820px, rgba(5,10,25,0) 0%, rgba(5,10,25,0.15) 55%, rgba(5,10,25,0.86) 100%)`, pointerEvents: 'none'}} />;
+};
+
+// Channel banner along the bottom (owner, 16 Dec 2026): a ไฟแลบ strip with a lightning flash running across it.
+// Sits between the host's feet and TikTok's caption area, clear of the button column on the right.
+export const Banner: React.FC = () => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const BW = 830;
+  const period = 3.2 * fps;
+  const q = (f % period) / (0.55 * fps); // bolt crosses in ~0.55 s, then rests
+  const bolt = q <= 1 ? q : -1;
+  const bx = -80 + (BW + 160) * Math.max(0, bolt);
+  const glow = bolt >= 0 ? Math.sin(Math.PI * bolt) : 0;
+  const zig = (x: number) => `M${x - 18},8 L${x + 10},36 L${x - 8},40 L${x + 20},74 L${x - 2},44 L${x + 14},40 Z`;
+  return (
+    <div style={{position: 'absolute', left: 62, top: 1566, width: BW, height: 84, borderRadius: 42, overflow: 'hidden', background: C.ink, border: `5px solid ${C.yellow}`, boxShadow: `0 0 ${18 + 30 * glow}px rgba(255,198,41,${0.35 + 0.5 * glow})`}}>
+      <svg width={BW} height={84} style={{position: 'absolute', left: 0, top: -5}}>
+        {/* faint zigzag pattern */}
+        {Array.from({length: 18}).map((_, i) => (
+          <path key={i} d={`M${i * 52 - ((f * 1.5) % 52)},70 l14,-22 l-8,0 l14,-24`} fill="none" stroke={C.yellow} strokeOpacity={0.12} strokeWidth={5} strokeLinecap="round" />
+        ))}
+        {bolt >= 0 && (
+          <>
+            <rect x={bx - 140} y={0} width={180} height={84} fill="url(#ban-sheen)" />
+            <path d={zig(bx)} fill="#FFF7C2" stroke={C.yellow} strokeWidth={4} strokeLinejoin="round" />
+          </>
+        )}
+        <defs>
+          <linearGradient id="ban-sheen" x1="0" x2="1">
+            <stop offset="0" stopColor="#FFC629" stopOpacity={0} />
+            <stop offset="1" stopColor="#FFC629" stopOpacity={0.45} />
+          </linearGradient>
+        </defs>
+      </svg>
+      <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', padding: '0 12px', gap: 14}}>
+        <div style={{transform: `rotate(${glow * 10}deg) scale(${1 + 0.12 * glow})`}}>
+          <Logo size={62} />
+        </div>
+        <span style={{fontSize: 46, fontWeight: 700, whiteSpace: 'nowrap', color: C.yellow, textShadow: `0 0 ${12 * glow}px #FFF7C2`}}>ไฟแลบ</span>
+        <span style={{fontSize: 29, fontWeight: 600, whiteSpace: 'nowrap', color: C.white, opacity: 0.92}}>ความรู้ไฟฟ้ารอบตัว</span>
+        <span style={{marginLeft: 'auto', whiteSpace: 'nowrap', fontSize: 30, fontWeight: 700, color: C.ink, background: C.yellow, borderRadius: 30, padding: '4px 20px', transform: `scale(${1 + 0.06 * Math.max(0, Math.sin(f / 6))})`}}>กดติดตาม</span>
+      </div>
+    </div>
+  );
+};
 
 const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number; walk: Walk}> = ({s, prev, mouth, walk}) => {
   const host = React.useContext(HostLook);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const H = host === 'chibi' || host === 'young' || host === 'failab' || host === 'changfai' ? HOST_CHIBI : HOST;
+  const acting = React.useContext(Acting);
   if (host === 'changfai')
-    return <SpriteHost pose={poseOf(s)} from={prev ? poseOf(prev) : undefined} frame={f} mouth={mouth} speaking={hostSpeaks(s)} dur={walk.dur} walkIn={walk.first} walkOut={walk.last} left={H.x + 20} bottom={H.y + (H.w * 900) / 600 - 14} />;
+    return <SpriteHost pose={poseOf(s)} from={prev ? poseOf(prev) : undefined} frame={f} mouth={mouth} speaking={hostSpeaks(s)} dur={walk.dur} walkIn={walk.first} walkOut={walk.last} left={H.x + 20} bottom={H.y + (H.w * 900) / 600 - 14} act={acting ? actNow(s, prev, f, fps) : undefined} alive={acting} />;
   return (
     <div style={{position: 'absolute', left: H.x, top: H.y, width: H.w, height: (H.w * 900) / 600}}>
       <Scientist look={host} pose={poseOf(s)} from={prev ? poseOf(prev) : 'idle'} frame={f} fps={fps} mouth={mouth} />
@@ -778,6 +875,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean; 
         <span style={{fontSize: 40, fontWeight: 700, color: C.yellow}}>ไฟแลบ</span>
       </div>
       {s.photo && <PhotoCard src={s.photo.src} label={s.photoLabel} still={prev?.photo?.src === s.photo.src} />}
+      {(s as {dark?: number | string}).dark !== undefined && <Dark at={darkAt(s)} />}
       <Host s={s} prev={prev} walk={{dur, first, last}} />
       <Bubble text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} cues={s.cues} />
       {SHOP && s.product && <ProductCard p={s.product} />}
@@ -825,10 +923,12 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
   const starts: number[] = [];
   clip.scenes.reduce((a, s) => (starts.push(a), a + sceneFrames(s)), 0);
   const total = clip.scenes.reduce((a, s) => a + sceneFrames(s), 0);
-  const teaserDur = clip.scenes.length > 2 ? starts[2] : total;
+  // with demo boards (their title sits where the sticker is) the sticker shows over the hook only
+  const teaserDur = clip.scenes.length > 2 ? starts[clip.scenes[1].type === 'demo' ? 1 : 2] : total;
   return (
     <ClipCtx.Provider value={{teaser: clip.teaser, next: clip.next}}>
     <HostLook.Provider value={clip.host}>
+    <Acting.Provider value={!!(clip as {acting?: boolean}).acting}>
     <AbsoluteFill style={{fontFamily: font, background: C.wall}}>
       <Lab />
       {clip.scenes.map((s, i) => {
@@ -855,6 +955,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         </Sequence>
       )}
       </Safe>
+      {(clip as {banner?: boolean}).banner && <Banner />}
       {/* the cover holds the quiet lead-in before the first line, so it is the frame TikTok shows on the grid */}
       {clip.cover && (
         <Sequence from={0} durationInFrames={15}>
@@ -862,6 +963,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         </Sequence>
       )}
     </AbsoluteFill>
+    </Acting.Provider>
     </HostLook.Provider>
     </ClipCtx.Provider>
   );
