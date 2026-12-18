@@ -22,6 +22,8 @@ Phase 1 prototype: command line. Phase 2 adds the web app (idea list, pick, revi
 
 Preview and tweak in the browser: `npm run studio`.
 
+Web dashboard (income, views, production board, trigger the steps above from the browser): see `dashboard/README.md`.
+
 ## Setup
 - Node 22, ffmpeg
 - Keys in the environment (never commit them): `PIXABAY_API_KEY`, `GEMINI_API_KEY` (Google AI Studio),
