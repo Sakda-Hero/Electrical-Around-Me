@@ -152,6 +152,8 @@ export const clipSchema = z.object({
   // Host acts out the scenes (acts, hops, breathing) instead of standing still; channel banner along the bottom.
   acting: z.boolean().default(false),
   banner: z.boolean().default(false),
+  // Product review / basket clip (owner, 18 Dec 2026): draw the shoppable product cards of this clip.
+  shop: z.boolean().default(false),
   scenes: z.array(sceneSchema).min(2),
   // Every number in the clip with where it came from, for the review step.
   factChecks: z.array(z.object({claim: z.string(), source: z.string()})).default([]),
