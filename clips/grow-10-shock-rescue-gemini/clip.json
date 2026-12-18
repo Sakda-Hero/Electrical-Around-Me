@@ -52,23 +52,23 @@
       "cues": [
         {
           "text": "เห็นคนโดนไฟดูด ตรงหน้า",
-          "start": 0.5,
-          "end": 2.36
+          "start": 1,
+          "end": 2.86
         },
         {
           "text": "สิ่งแรกที่คนส่วนใหญ่ทำ",
-          "start": 2.36,
-          "end": 4.32
+          "start": 2.86,
+          "end": 4.82
         },
         {
           "text": "คือสิ่งที่อันตรายที่สุด",
-          "start": 4.32,
-          "end": 5.97
+          "start": 4.82,
+          "end": 6.47
         }
       ],
       "audio": "clips/grow-10-shock-rescue-gemini/audio/s1-1797242289093.fix.lead.mp3",
-      "duration": 6.17,
-      "leadIn": 0.5
+      "duration": 6.67,
+      "leadIn": 1
     },
     {
       "type": "hook",

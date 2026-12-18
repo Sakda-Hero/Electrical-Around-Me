@@ -316,9 +316,49 @@ if (opt.engine === 'gemini' && !opt.phrases) {
     const cuts = [0];
     owner.forEach((o, n) => { if (n < owner.length - 1 && owner[n + 1].scene !== o.scene) cuts.push(edges[n]); });
     cuts.push(total);
+    // scene cuts by silence + length: align() can land a cut inside speech or in the wrong pause (grow-05's CTA was
+    // cut mid-word; grow-06's reveal got 1.8 s). Choose the scene breaks among the real silences (>= 0.25 s) so that
+    // each scene's length is close to its share of the script's letters, and longer silences are preferred
+    // (the take was told to make two long pauses between scenes). Dynamic programming over the candidates.
+    {
+      const sil2 = silences(wav, 0.25);
+      const start = sil2[0] && sil2[0][0] < 0.05 ? sil2[0][1] : 0;
+      const end = sil2.length && sil2[sil2.length - 1][1] > total - 0.05 ? sil2[sil2.length - 1][0] : total;
+      const cand = sil2.filter(([x, y]) => x > start + 0.5 && y < end - 0.5);
+      const L = todo.map(({s}: {s: {narration: string}}) => s.narration.replace(/<[^>]+>|\s/g, '').length);
+      const sumL = L.reduce((x: number, y: number) => x + y, 0);
+      const E = L.map((l: number) => (l / sumL) * (end - start));
+      const n = todo.length;
+      const memo = new Map<string, [number, number[]]>();
+      const best = (k: number, j: number): [number, number[]] => {
+        const key = `${k}:${j}`;
+        const hit = memo.get(key);
+        if (hit) return hit;
+        const s0 = j < 0 ? start : cand[j][1];
+        let r: [number, number[]] = [1e9, []];
+        if (k === n - 1) { const d = (end - s0 - E[k]) / E[k]; r = [d * d, []]; }
+        else for (let m = j + 1; m < cand.length; m++) {
+          const [x, y] = cand[m];
+          const d = (x - s0 - E[k]) / E[k];
+          if (d > 1.5) break;
+          const sub = best(k + 1, m);
+          const c = d * d - 3 * (y - x) + sub[0];
+          if (c < r[0]) r = [c, [m, ...sub[1]]];
+        }
+        memo.set(key, r);
+        return r;
+      };
+      const [, path] = n > 1 ? best(0, -1) : [0, []];
+      if (path.length === n - 1) {
+        const dp = path.map((m) => (cand[m][0] + cand[m][1]) / 2);
+        const old = cuts.slice(1, -1).map((c) => c.toFixed(2)).join(', ');
+        dp.forEach((c, k) => { cuts[k + 1] = c; });
+        if (old !== dp.map((c) => c.toFixed(2)).join(', ')) console.log(`  scene cuts by silence+length: ${old} -> ${dp.map((c) => c.toFixed(2)).join(', ')}`);
+      }
+    }
     // listen back: move any cut that split a scene's words to the neighbouring silence (scripts/verifycuts.ts)
     const gaps = silences(wav, 0.25).map(([a, b]) => (a + b) / 2);
-    for (let round = 0; round < 3; round++) {
+    for (let round = 0; round < (process.env.CUT_CHECK === '0' ? 0 : 3); round++) {
       const pieces = cuts.slice(0, -1).map((c, k) => {
         const f = path.join(tmp, `v${round}-${k}.wav`);
         ff(['-i', wav, '-ss', String(c), '-to', String(cuts[k + 1]), '-ac', '1', '-ar', '16000', f]);

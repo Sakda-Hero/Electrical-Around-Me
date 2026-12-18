@@ -12,6 +12,9 @@ Delivery
 - <short pause> = a clear half-second pause, usually before a reveal. <long pause> = one full second.
 - Questions to the viewer go up at the end and sound genuinely curious.
 - The final call to action is friendly and unhurried.
+- Open calmly: the first line is said at the same relaxed pace as the rest, never rushed or clipped.
+- One steady tone of voice for the whole recording: same pitch, energy and warmth in every scene, no switching
+  to a news-reader or advert voice partway.
 
 Pronunciation
 - Thai tones exactly as spoken in daily life, e.g. วัตต์ is said "หวัด" (rising tone).
