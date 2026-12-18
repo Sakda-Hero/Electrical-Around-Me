@@ -29,6 +29,7 @@ export interface IncomeEntry {
   platform: Platform | 'none';
   source: IncomeSource;
   amount: number; // THB
+  orders?: number; // items sold (affiliate / shop rows)
   clipId?: string;
   note?: string;
   origin: Origin;
@@ -73,6 +74,62 @@ export interface Publication {
   platform: Platform;
   url: string;
   publishedAt: string;
+  postId?: string; // the platform's id of the post, used by the stats sync
+  draft?: boolean; // TikTok: sent to the inbox, the owner finishes the post in the app (pins the basket)
+}
+
+// Automatic check of a rendered clip (dashboard/server/qa.ts).
+export type QaLevel = 'ok' | 'warn' | 'fail';
+export interface QaItem {
+  level: QaLevel;
+  label: string;
+  detail?: string;
+}
+export interface QaResult {
+  at: string;
+  pass: boolean; // no 'fail' items
+  items: QaItem[];
+}
+
+// One publish attempt per platform (autopilot / "post now").
+export interface PublishState {
+  status: 'pending' | 'uploading' | 'done' | 'draft' | 'failed' | 'skipped';
+  at: string;
+  error?: string;
+}
+
+// Per-platform post texts, clips/<id>/captions.json. Links are added by the code from products/products.json.
+export interface Captions {
+  youtube: {title: string; description: string};
+  tiktok: string;
+  facebook: string;
+  instagram: string;
+  hashtags?: string[];
+}
+
+export interface AutopilotConfig {
+  enabled: boolean;
+  clipsPerDay: number; // new clips started per day
+  sellRatio: number; // 0..1 share of selling (product) clips
+  minIdeas: number; // ask Claude for more ideas when fewer unpicked ideas than this
+  autoProduce: boolean; // script done -> photos + voice + render + captions + QA without asking
+  autoPublish: boolean; // QA pass -> publish without the owner pressing approve (off by default)
+  postTimes: string[]; // "HH:MM" local time, one clip per slot
+  platforms: Record<Platform, boolean>;
+  tiktokMode: 'draft' | 'direct'; // draft = TikTok inbox, owner pins the basket and posts in the app
+  youtubePrivacy: 'public' | 'unlisted' | 'private';
+  syncEveryHours: number;
+}
+
+export interface AutopilotState {
+  lastTickAt?: string;
+  lastSyncAt?: string;
+  lastSyncResult?: string;
+  lastIdeasAt?: string;
+  ytRevenueDay?: string; // last day whose YouTube revenue was fetched
+  picks: {date: string; clipId?: string; ideaKey: string; kind: 'edu' | 'sell'}[];
+  doneSlots: string[]; // "YYYY-MM-DD HH:MM" slots already used
+  log: {at: string; level: 'info' | 'warn' | 'error'; text: string}[];
 }
 
 // Dashboard-side state of a clip. The script itself stays in <repo>/clips/<id>/clip.json.
@@ -87,6 +144,11 @@ export interface ClipMeta {
   comments: ReviewComment[];
   publications: Publication[];
   ideaKey?: string;
+  kind?: 'edu' | 'sell';
+  productId?: string;
+  qa?: QaResult;
+  publish?: Partial<Record<Platform, PublishState>>;
+  postNow?: boolean; // owner pressed "post now": publish on the next autopilot tick, ignore the time slots
 }
 
 export interface Idea {
@@ -101,17 +163,20 @@ export interface Idea {
   outline: string[];
   realFootage: string;
   whyNow: string;
+  kind?: 'edu' | 'sell';
+  productId?: string;
   pickedClipId?: string;
   sample?: boolean;
 }
 
-export type JobKind = 'ideas' | 'script' | 'produce' | 'revise' | 'render';
+export type JobKind = 'ideas' | 'script' | 'produce' | 'revise' | 'render' | 'captions';
 export const JOB_KIND_LABEL: Record<JobKind, string> = {
   ideas: 'ขอไอเดียใหม่',
   script: 'เขียนสคริปต์',
   produce: 'ผลิตคลิป (ภาพ + เสียง + เรนเดอร์)',
   revise: 'แก้ตามคอมเมนต์',
   render: 'เรนเดอร์ใหม่',
+  captions: 'เขียนแคปชันทุกแพลตฟอร์ม',
 };
 export type JobStatus = 'queued' | 'running' | 'done' | 'failed' | 'cancelled';
 
@@ -159,4 +224,20 @@ export interface Db {
   jobs: Job[];
   sampleIdeas: Idea[];
   settings: Settings;
+  autopilot: AutopilotConfig;
+  autopilotState: AutopilotState;
 }
+
+export const DEFAULT_AUTOPILOT: AutopilotConfig = {
+  enabled: true,
+  clipsPerDay: 1,
+  sellRatio: 0.3,
+  minIdeas: 5,
+  autoProduce: true,
+  autoPublish: false,
+  postTimes: ['19:00'],
+  platforms: {tiktok: true, youtube: true, facebook: true, instagram: true},
+  tiktokMode: 'draft',
+  youtubePrivacy: 'public',
+  syncEveryHours: 6,
+};

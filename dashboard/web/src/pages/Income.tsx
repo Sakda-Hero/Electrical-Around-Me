@@ -2,7 +2,7 @@ import {useState} from 'react';
 import {api, refreshAll, type State} from '../api';
 import {Card, Stat, Segmented, PlatformDot, SampleTag, Empty, useAction} from '../ui';
 import {StackedBars, Legend} from '../charts';
-import {baht, compact, monthsBack, dateLabel, today, ym, pct} from '../format';
+import {baht, int, compact, monthsBack, dateLabel, today, ym, pct} from '../format';
 import {byMonth, platformSeries, sum, totalsBy} from '../stats';
 import {INCOME_SOURCES, INCOME_SOURCE_LABEL, type IncomeSource, type Platform} from '../../../server/types';
 import {PLATFORM_ORDER} from '../format';
@@ -48,6 +48,11 @@ export function Income({s}: {s: State}) {
         <Stat label={`รายได้รวม ${range} เดือน`} value={baht(total)} />
         <Stat label="เฉลี่ยต่อเดือน" value={baht(perMonth)} />
         <Stat label="เดือนนี้ (ถึงวันนี้)" value={baht(curMonth)} />
+        <Stat
+          label="ยอดขายสินค้า (ชิ้น)"
+          value={int(sum(rows, (i) => i.orders ?? 0))}
+          foot={<span className="muted">ค่าคอม affiliate {baht(sum(rows.filter((i) => i.source === 'affiliate'), (i) => i.amount))}</span>}
+        />
         <Stat
           label="แหล่งที่ทำเงินมากที่สุด"
           value={
@@ -165,7 +170,8 @@ export function Income({s}: {s: State}) {
                   </td>
                   <td>{INCOME_SOURCE_LABEL[i.source]}</td>
                   <td>
-                    {i.note ?? clipTitle(i.clipId) ?? <span className="muted">–</span>} {i.origin === 'sample' ? <SampleTag /> : <span className="tag">{i.origin === 'manual' ? 'กรอกเอง' : i.origin.replace('csv:', 'CSV ')}</span>}
+                    {i.note ?? clipTitle(i.clipId) ?? <span className="muted">–</span>}
+                    {i.orders ? <span className="muted small"> · {int(i.orders)} ชิ้น</span> : null} {i.origin === 'sample' ? <SampleTag /> : <span className="tag">{i.origin === 'manual' ? 'กรอกเอง' : i.origin.replace('csv:', 'CSV ').replace('api:', 'API ')}</span>}
                   </td>
                   <td className="r strong">{baht(i.amount, 2)}</td>
                   <td className="r">

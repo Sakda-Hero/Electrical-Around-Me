@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import type {Db} from './types';
+import {DEFAULT_AUTOPILOT, type Db} from './types';
 
 export const DASHBOARD_ROOT = path.resolve(import.meta.dirname, '..');
 // The clip pipeline (package.json with ideas/script/stock/tts/render/revise) lives one level up.
@@ -25,6 +25,8 @@ const empty = (): Db => ({
   jobs: [],
   sampleIdeas: [],
   settings: {ttsEngine: '', usdToThb: 35},
+  autopilot: structuredClone(DEFAULT_AUTOPILOT),
+  autopilotState: {picks: [], doneSlots: [], log: []},
 });
 
 let db: Db | null = null;
@@ -32,6 +34,8 @@ let db: Db | null = null;
 export function getDb(): Db {
   if (!db) {
     db = fs.existsSync(FILE) ? {...empty(), ...JSON.parse(fs.readFileSync(FILE, 'utf8'))} : empty();
+    // settings added after the file was first written
+    db!.autopilot = {...DEFAULT_AUTOPILOT, ...db!.autopilot, platforms: {...DEFAULT_AUTOPILOT.platforms, ...db!.autopilot?.platforms}};
   }
   return db!;
 }

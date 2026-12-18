@@ -7,12 +7,14 @@
     "ideas": "tsx scripts/generate.ts ideas",
     "script": "tsx scripts/generate.ts script",
     "revise": "tsx scripts/generate.ts revise",
+    "captions": "tsx scripts/generate.ts captions",
     "stock": "tsx scripts/stock.ts",
     "tts": "tsx scripts/tts.ts",
     "render": "node scripts/render.mjs",
     "voicecheck": "tsx scripts/voicecheck.ts",
     "typecheck": "tsc -p .",
-    "dashboard": "npm --prefix dashboard start"
+    "dashboard": "npm --prefix dashboard start",
+    "autopilot": "npm --prefix dashboard run autopilot"
   },
   "keywords": [],
   "author": "",

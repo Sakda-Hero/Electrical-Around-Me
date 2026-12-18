@@ -10,7 +10,14 @@ import {router as workerApi} from './worker-api';
 import {syncClipsFromRepo, clipView} from './clips';
 import {ADAPTERS, CONNECTORS, TEMPLATE_CSV, type ImportResult} from './adapters';
 import {loadSample, clearSample} from './sample';
-import {PLATFORMS, INCOME_SOURCES, type IncomeEntry, type ViewStat, type Platform} from './types';
+import {PLATFORMS, INCOME_SOURCES, type IncomeEntry, type ViewStat, type Platform, type AutopilotConfig} from './types';
+import {router as oauthRouter, connectionStatus} from './oauth';
+import {startAutopilot, tick, nextSlot} from './autopilot';
+import {syncStats} from './sync';
+import {runQa} from './qa';
+import {readCaptions, writeCaptions, postTexts} from './captions';
+import {listProducts, PRODUCTS_FILE} from './products';
+import {connected, publishing} from './publish';
 
 // API keys for the pipeline: from the environment, or the repo's .env (git-ignored).
 for (const f of [path.join(REPO_ROOT, '.env'), path.join(DASHBOARD_ROOT, '.env')])
@@ -47,6 +54,8 @@ if (PASSWORD) {
   });
 }
 
+app.use('/oauth', oauthRouter);
+
 const KEYS = [
   {key: 'ANTHROPIC_API_KEY', label: 'Claude API (ไม่จำเป็นถ้าใช้ Claude Code บนเครื่อง)', required: false},
   {key: 'PIXABAY_API_KEY', label: 'Pixabay (ภาพ stock)', required: true},
@@ -55,6 +64,9 @@ const KEYS = [
   {key: 'AZURE_SPEECH_KEY', label: 'Azure Speech (เสียงพากย์)', required: false},
   {key: 'PEXELS_API_KEY', label: 'Pexels (ภาพ stock สำรอง)', required: false},
   {key: 'CHROME_PATH', label: 'Chrome สำหรับเรนเดอร์', required: false},
+  {key: 'GOOGLE_CLIENT_ID', label: 'YouTube: Google OAuth client (โพสต์ + ดึงยอด)', required: false},
+  {key: 'META_APP_ID', label: 'Facebook/Instagram: Meta app (โพสต์ + ดึงยอด)', required: false},
+  {key: 'TIKTOK_CLIENT_KEY', label: 'TikTok: developer app (โพสต์ + ดึงยอด)', required: false},
 ];
 
 const bad = (res: express.Response, msg: string, code = 400) => res.status(code).json({error: msg});
@@ -304,6 +316,93 @@ app.put('/api/settings', (req, res) => {
   res.json(s);
 });
 
+// ---- autopilot -------------------------------------------------------------------------------------
+app.get('/api/autopilot', (_req, res) => {
+  const db = getDb();
+  res.json({
+    config: db.autopilot,
+    state: {...db.autopilotState, log: db.autopilotState.log.slice(0, 120)},
+    nextSlot: nextSlot(),
+    connections: connectionStatus(),
+    dryPublish: process.env.STUDIO_PUBLISH_DRY_RUN === '1',
+    publishing: publishing(),
+    products: listProducts(),
+    productsFile: PRODUCTS_FILE,
+    active: PIPELINE === 'local' && process.env.STUDIO_AUTOPILOT !== '0',
+  });
+});
+
+app.put('/api/autopilot', (req, res) => {
+  const cfg = getDb().autopilot;
+  const b = req.body as Partial<AutopilotConfig>;
+  if (typeof b.enabled === 'boolean') cfg.enabled = b.enabled;
+  if (typeof b.autoProduce === 'boolean') cfg.autoProduce = b.autoProduce;
+  if (typeof b.autoPublish === 'boolean') cfg.autoPublish = b.autoPublish;
+  if (b.clipsPerDay !== undefined) cfg.clipsPerDay = Math.min(5, Math.max(0, Math.round(Number(b.clipsPerDay) || 0)));
+  if (b.sellRatio !== undefined) cfg.sellRatio = Math.min(1, Math.max(0, Number(b.sellRatio) || 0));
+  if (b.minIdeas !== undefined) cfg.minIdeas = Math.min(30, Math.max(0, Math.round(Number(b.minIdeas) || 0)));
+  if (b.syncEveryHours !== undefined) cfg.syncEveryHours = Math.min(48, Math.max(1, Number(b.syncEveryHours) || 6));
+  if (Array.isArray(b.postTimes)) cfg.postTimes = [...new Set(b.postTimes.filter((t) => /^([01]\d|2[0-3]):[0-5]\d$/.test(t)))].sort();
+  if (b.platforms) for (const p of PLATFORMS) if (typeof b.platforms[p] === 'boolean') cfg.platforms[p] = b.platforms[p];
+  if (b.tiktokMode === 'draft' || b.tiktokMode === 'direct') cfg.tiktokMode = b.tiktokMode;
+  if (['public', 'unlisted', 'private'].includes(b.youtubePrivacy as string)) cfg.youtubePrivacy = b.youtubePrivacy!;
+  save();
+  res.json(cfg);
+});
+
+app.post('/api/autopilot/run', (_req, res) => {
+  void tick(true);
+  res.json({ok: true});
+});
+
+app.post('/api/autopilot/sync', async (_req, res) => {
+  res.json({result: await syncStats()});
+});
+
+app.post('/api/clips/:id/qa', async (req, res) => {
+  const c = clipOr404(req, res);
+  if (!c) return;
+  c.qa = await runQa(c.id, c.productId);
+  save();
+  res.json(clipView(c, true));
+});
+
+app.get('/api/clips/:id/captions', (req, res) => {
+  const c = clipOr404(req, res);
+  if (!c) return;
+  res.json({captions: readCaptions(c.id), final: postTexts(c.id, c.productId)});
+});
+
+app.put('/api/clips/:id/captions', (req, res) => {
+  const c = clipOr404(req, res);
+  if (!c) return;
+  const b = req.body;
+  if (!b?.youtube?.title) return bad(res, 'ต้องมีชื่อคลิป YouTube');
+  writeCaptions(c.id, {youtube: {title: String(b.youtube.title), description: String(b.youtube.description ?? '')}, tiktok: String(b.tiktok ?? ''), facebook: String(b.facebook ?? ''), instagram: String(b.instagram ?? ''), hashtags: Array.isArray(b.hashtags) ? b.hashtags.map(String) : []});
+  res.json({captions: readCaptions(c.id), final: postTexts(c.id, c.productId)});
+});
+
+app.post('/api/clips/:id/captions/generate', (req, res) => {
+  const c = clipOr404(req, res);
+  if (!c) return;
+  if (activeJobFor(c.id)) return bad(res, 'คลิปนี้มีงานค้างอยู่แล้ว');
+  res.json(createJob('captions', {clipId: c.id}));
+});
+
+// "Post now": approve and publish on the next autopilot tick (within seconds), ignoring the time slots.
+app.post('/api/clips/:id/publish', (req, res) => {
+  const c = clipOr404(req, res);
+  if (!c) return;
+  if (c.sample) return bad(res, 'คลิปตัวอย่างโพสต์ไม่ได้');
+  if (!c.publications.length && !PLATFORMS.some((p) => getDb().autopilot.platforms[p] && connected(p))) return bad(res, 'ยังไม่ได้เชื่อมต่อแพลตฟอร์มใดเลย ไปที่หน้า Autopilot เพื่อเชื่อมต่อ');
+  if (c.status !== 'published') c.status = 'approved';
+  c.approvedAt ??= nowIso();
+  c.postNow = true;
+  save();
+  setTimeout(() => void tick(), 500);
+  res.json(clipView(c, true));
+});
+
 // ---- files -----------------------------------------------------------------------------------------
 app.use('/media/out', express.static(VIDEO_DIR));
 app.use('/media/public', express.static(path.join(REPO_ROOT, 'public')));
@@ -320,10 +419,13 @@ app.use((err: Error, _req: express.Request, res: express.Response, _next: expres
 
 recoverJobs();
 syncClipsFromRepo();
+startAutopilot();
 // First start: fill the dashboard with clearly labelled sample data so every screen has something to show.
 if (process.env.STUDIO_SAMPLE !== '0') {
   const db = getDb();
   if (!db.income.length && !db.views.length && !Object.keys(db.clips).length) loadSample();
 }
 const port = Number(process.env.PORT ?? 8787);
-app.listen(port, () => console.log(`Clip Studio dashboard: http://localhost:${port}  (pipeline: ${REPO_ROOT})`));
+// On the owner's computer (tokens on disk) only this computer may open it, unless a password is set.
+const host = process.env.HOST ?? (PIPELINE === 'local' && !PASSWORD ? '127.0.0.1' : '0.0.0.0');
+app.listen(port, host, () => console.log(`Clip Studio dashboard: http://localhost:${port}  (pipeline: ${REPO_ROOT})`));

@@ -127,6 +127,7 @@ export const Icon = {
   studio: <path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V4zm-8 12V10l5 3z" />,
   jobs: <path d="M4 5h16v2H4zm0 6h10v2H4zm0 6h16v2H4zm14-7 4 2-4 2z" />,
   import: <path d="M5 20h14v-2H5zm7-17-5 5h3v6h4V8h3z" transform="rotate(180 12 12)" />,
+  autopilot: <path d="M13 2 4 14h6l-1 8 9-12h-6z" />,
   settings: <path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1L11 21h4l.4-2.9c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7" />,
 };
 export function Svg({d, size = 18}: {d: ReactNode; size?: number}) {

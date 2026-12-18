@@ -1,7 +1,7 @@
 import {useEffect, useRef, useState} from 'react';
 import {api, refreshAll, type State, type ClipView} from '../api';
-import {Card, SampleTag, StatusPill, useAction, Empty, PlatformDot, toast} from '../ui';
-import {CLIP_STATUSES, CLIP_STATUS_LABEL, PLATFORMS, PLATFORM_LABEL, type Platform} from '../../../server/types';
+import {Card, SampleTag, StatusPill, useAction, Empty, PlatformDot, toast, Segmented} from '../ui';
+import {CLIP_STATUSES, CLIP_STATUS_LABEL, PLATFORMS, PLATFORM_LABEL, type Platform, type Captions} from '../../../server/types';
 import {clock, compact, dateLabel, dateTime, int, baht, PLATFORM_ORDER, today} from '../format';
 import {clipViews, clipIncome, sum} from '../stats';
 
@@ -59,14 +59,19 @@ export function ClipDetail({s, id}: {s: State; id: string}) {
               <button className="btn" disabled={busy || !open.length || c.sample} onClick={() => act(`/api/clips/${id}/revise`, {}, 'ส่งให้ Claude แก้ตามคอมเมนต์แล้ว')} title={open.length ? '' : 'เพิ่มคอมเมนต์ก่อน'}>
                 ส่งแก้ตามคอมเมนต์ ({open.length})
               </button>
-              <button className="btn btn-primary" disabled={busy} onClick={() => act(`/api/clips/${id}/status`, {status: 'approved'}, 'อนุมัติคลิปแล้ว')}>
-                ✓ อนุมัติ
+              <button className="btn btn-primary" disabled={busy} onClick={() => act(`/api/clips/${id}/status`, {status: 'approved'}, 'อนุมัติแล้ว จะโพสต์ตามเวลาที่ตั้งไว้')}>
+                ✓ อนุมัติ (โพสต์ตามเวลา)
               </button>
             </>
           )}
           {c.status === 'approved' && (
             <button className="btn" disabled={busy} onClick={() => act(`/api/clips/${id}/status`, {status: 'review'}, 'ย้ายกลับไปรอตรวจ')}>
               ยกเลิกอนุมัติ
+            </button>
+          )}
+          {(c.status === 'review' || c.status === 'approved') && c.video && !c.sample && (
+            <button className="btn btn-primary" disabled={busy} onClick={() => act(`/api/clips/${id}/publish`, {}, 'อนุมัติแล้ว กำลังโพสต์ทุกแพลตฟอร์ม')}>
+              🚀 โพสต์เลย
             </button>
           )}
         </div>
@@ -161,8 +166,38 @@ export function ClipDetail({s, id}: {s: State; id: string}) {
             )}
           </Card>
 
+          {c.video && !c.sample && <QaCard c={c} busy={busy} onRun={() => act(`/api/clips/${id}/qa`, {}, 'ตรวจคลิปใหม่แล้ว')} />}
+
+          {c.publish && Object.keys(c.publish).length > 0 && (
+            <Card title="สถานะการโพสต์อัตโนมัติ">
+              <ul className="qa-list">
+                {PLATFORMS.filter((p) => c.publish?.[p]).map((p) => {
+                  const st = c.publish![p]!;
+                  const icon = st.status === 'done' ? '✓' : st.status === 'draft' ? '✎' : st.status === 'failed' ? '✕' : st.status === 'skipped' ? '–' : '…';
+                  const cls = st.status === 'done' || st.status === 'draft' ? 'qa-ok' : st.status === 'failed' ? 'qa-fail' : 'qa-warn';
+                  const label = {done: 'โพสต์แล้ว', draft: 'ส่งเป็นฉบับร่างแล้ว', failed: 'ไม่สำเร็จ', skipped: 'ข้าม', uploading: 'กำลังอัปโหลด', pending: 'รอ'}[st.status];
+                  return (
+                    <li key={p}>
+                      <b className={cls}>{icon}</b>
+                      <span>
+                        {PLATFORM_LABEL[p]}: {label} <small>{st.error}</small>
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+              {Object.values(c.publish).some((x) => x?.status === 'failed') && (
+                <button className="btn btn-sm" disabled={busy} onClick={() => act(`/api/clips/${id}/publish`, {}, 'ลองโพสต์ใหม่')}>
+                  ลองโพสต์ที่ไม่สำเร็จอีกครั้ง
+                </button>
+              )}
+            </Card>
+          )}
+
+          {c.hasScript && !c.sample && <CaptionsCard id={id} busy={busy} run={run} />}
+
           {(c.status === 'approved' || c.status === 'published') && (
-            <Card title="โพสต์แล้วที่ไหนบ้าง" sub="ใส่ลิงก์โพสต์ ระบบจะใช้จับคู่ยอดวิวจากไฟล์ที่นำเข้า (ยังไม่โพสต์อัตโนมัติ)">
+            <Card title="โพสต์แล้วที่ไหนบ้าง" sub="ระบบใส่ลิงก์ให้เองเมื่อโพสต์อัตโนมัติ ถ้าโพสต์เองให้ใส่ลิงก์ไว้ เพื่อจับคู่ยอดวิว">
               {c.publications.length > 0 && (
                 <ul className="pubs">
                   {c.publications.map((p) => (
@@ -227,7 +262,7 @@ export function ClipDetail({s, id}: {s: State; id: string}) {
             </Card>
           )}
 
-          {c.caption !== undefined && (
+          {c.caption !== undefined && c.sample && (
             <Card
               title="แคปชันสำหรับโพสต์"
               action={
@@ -282,5 +317,112 @@ export function ClipDetail({s, id}: {s: State; id: string}) {
         </div>
       )}
     </div>
+  );
+}
+
+function QaCard({c, busy, onRun}: {c: ClipView; busy: boolean; onRun: () => void}) {
+  const qa = c.qa;
+  const order = {fail: 0, warn: 1, ok: 2} as const;
+  return (
+    <Card
+      title="ตรวจคลิปอัตโนมัติ"
+      sub={qa ? `${qa.pass ? 'ผ่าน' : 'ไม่ผ่าน'} · ${dateTime(qa.at)}` : 'ยังไม่ได้ตรวจ'}
+      action={
+        <button className="btn btn-sm" disabled={busy} onClick={onRun}>
+          ตรวจอีกครั้ง
+        </button>
+      }
+    >
+      {qa ? (
+        <ul className="qa-list">
+          {[...qa.items].sort((a, b) => order[a.level] - order[b.level]).map((i, n) => (
+            <li key={n}>
+              <b className={`qa-${i.level}`}>{i.level === 'ok' ? '✓' : i.level === 'warn' ? '!' : '✕'}</b>
+              <span>
+                {i.label}
+                {i.detail && <small>{i.detail}</small>}
+              </span>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="muted small">กด “ตรวจอีกครั้ง” เพื่อเช็กขนาดภาพ ความยาว ความดังเสียง ช่วงเงียบ ภาพดำ และแคปชัน</p>
+      )}
+    </Card>
+  );
+}
+
+interface CapData {
+  captions: Captions | null;
+  final: Record<Platform, {title?: string; text: string}>;
+}
+
+function CaptionsCard({id, busy, run}: {id: string; busy: boolean; run: ReturnType<typeof useAction>[1]}) {
+  const [d, setD] = useState<CapData | null>(null);
+  const [edit, setEdit] = useState<Captions | null>(null);
+  const [tab, setTab] = useState<Platform>('tiktok');
+  const load = () => api<CapData>(`/api/clips/${id}/captions`).then(setD);
+  useEffect(() => {
+    load();
+  }, [id]);
+  if (!d) return null;
+  const f = d.final[tab];
+  return (
+    <Card
+      title="แคปชันแต่ละแพลตฟอร์ม"
+      sub={d.captions ? 'ลิงก์สินค้าและเครดิตภาพระบบใส่ให้เอง' : 'ยังไม่มีแคปชันที่ Claude เขียน ตอนนี้ใช้แคปชันจากสคริปต์'}
+      action={
+        <div className="row">
+          {!edit && d.captions && (
+            <button className="btn btn-sm" onClick={() => setEdit(structuredClone(d.captions!))}>
+              แก้ไข
+            </button>
+          )}
+          <button className="btn btn-sm" disabled={busy} onClick={() => run(() => api(`/api/clips/${id}/captions/generate`, {}).then(refreshAll), 'ให้ Claude เขียนแคปชันใหม่แล้ว')}>
+            เขียนใหม่
+          </button>
+        </div>
+      }
+    >
+      {edit ? (
+        <div className="cap-edit">
+          <label>
+            ชื่อคลิป YouTube ({edit.youtube.title.length}/100)
+            <input value={edit.youtube.title} onChange={(e) => setEdit({...edit, youtube: {...edit.youtube, title: e.target.value}})} />
+          </label>
+          <label>
+            คำอธิบาย YouTube
+            <textarea rows={3} value={edit.youtube.description} onChange={(e) => setEdit({...edit, youtube: {...edit.youtube, description: e.target.value}})} />
+          </label>
+          {(['tiktok', 'facebook', 'instagram'] as const).map((p) => (
+            <label key={p}>
+              {PLATFORM_LABEL[p]}
+              <textarea rows={3} value={edit[p]} onChange={(e) => setEdit({...edit, [p]: e.target.value})} />
+            </label>
+          ))}
+          <label>
+            แฮชแท็ก (เว้นวรรคคั่น)
+            <input value={(edit.hashtags ?? []).join(' ')} onChange={(e) => setEdit({...edit, hashtags: e.target.value.split(/\s+/).filter(Boolean)})} />
+          </label>
+          <div className="row">
+            <button className="btn btn-sm" onClick={() => setEdit(null)}>
+              ยกเลิก
+            </button>
+            <button className="btn btn-sm btn-primary" disabled={busy} onClick={() => run(() => api<CapData>(`/api/clips/${id}/captions`, edit, 'PUT').then((x) => (setD(x), setEdit(null))), 'บันทึกแคปชันแล้ว')}>
+              บันทึก
+            </button>
+          </div>
+        </div>
+      ) : (
+        <>
+          <Segmented value={tab} options={PLATFORMS.map((p) => [p, PLATFORM_LABEL[p]] as [Platform, string])} onChange={setTab} />
+          {f.title && <p><b>{f.title}</b></p>}
+          <p className="pre">{f.text}</p>
+          <button className="btn btn-sm" onClick={() => navigator.clipboard.writeText(f.title ? `${f.title}\n\n${f.text}` : f.text).then(() => toast('คัดลอกแล้ว'))}>
+            คัดลอก
+          </button>
+        </>
+      )}
+    </Card>
   );
 }

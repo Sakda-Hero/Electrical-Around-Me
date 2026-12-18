@@ -4,6 +4,9 @@
 import {parseCsv, pick, num, toDate} from './csv';
 import type {IncomeEntry, IncomeSource, Platform, ViewStat} from '../types';
 import {PLATFORMS, INCOME_SOURCES} from '../types';
+import {youtubeStatus} from '../platforms/youtube';
+import {metaStatus} from '../platforms/meta';
+import {tiktokStatus} from '../platforms/tiktok';
 
 export interface ImportOptions {
   periodStart?: string; // the range the export covers, when rows carry no date
@@ -165,6 +168,69 @@ export const ADAPTERS: Adapter[] = [
   ),
 ];
 
+// Affiliate / shop order reports. Each row is one order line; rows are grouped per day + product (+ sub_id)
+// into one income row with the number of items sold. Cancelled orders are skipped.
+function affiliateAdapter(id: string, label: string, hint: string, platform: Platform | 'none'): Adapter {
+  const C = {
+    date: ['purchase time', 'order time', 'order created time', 'order date', 'created time', 'click time', 'วันที่สั่งซื้อ', 'เวลาสั่งซื้อ', 'date', 'วันที่'],
+    status: ['order status', 'status', 'สถานะคำสั่งซื้อ', 'สถานะ'],
+    item: ['item name', 'product name', 'product', 'ชื่อสินค้า', 'สินค้า'],
+    qty: ['item quantity', 'qty', 'quantity', 'จำนวน', 'จำนวนสินค้า'],
+    commission: ['net commission', 'total commission', 'estimated commission', 'est. commission', 'est. payout', 'commission', 'payout', 'ค่าคอมมิชชั่น', 'ค่าคอมมิชชัน', 'คอมมิชชั่นสุทธิ', 'คอมมิชชันโดยประมาณ'],
+    sub: ['sub_id1', 'sub_id', 'subid', 'content id', 'video id', 'sub id'],
+  };
+  return {
+    id,
+    label,
+    platform: platform === 'none' ? undefined : platform,
+    hint,
+    columns: 'วันที่สั่งซื้อ, สถานะ, ชื่อสินค้า, จำนวน, ค่าคอมมิชชัน, Sub_id (ถ้าใส่รหัสคลิปไว้ในลิงก์)',
+    parse(text, opt) {
+      const {rows, headers} = parseCsv(text);
+      const res: ImportResult = {views: [], income: [], warnings: [], skipped: 0};
+      if (!headers.some((h) => C.commission.some((a) => h.toLowerCase().includes(a)))) res.warnings.push('ไม่พบคอลัมน์ค่าคอมมิชชัน ตรวจว่าเลือกรายงานคำสั่งซื้อ/Conversion report');
+      const groups = new Map<string, {date: string; item: string; sub?: string; amount: number; orders: number}>();
+      for (const r of rows) {
+        const status = (pick(r, C.status) ?? '').toLowerCase();
+        if (/cancel|ยกเลิก|invalid|ไม่สำเร็จ|refund|คืน/.test(status)) {
+          res.skipped++;
+          continue;
+        }
+        const amount = num(pick(r, C.commission));
+        if (amount === undefined) {
+          res.skipped++;
+          continue;
+        }
+        const date = toDate(pick(r, C.date)) ?? opt.periodEnd;
+        const item = pick(r, C.item) ?? 'สินค้า';
+        const sub = pick(r, C.sub);
+        const key = `${date}|${item}|${sub ?? ''}`;
+        const g = groups.get(key) ?? {date, item, sub, amount: 0, orders: 0};
+        g.amount += amount;
+        g.orders += num(pick(r, C.qty)) ?? 1;
+        groups.set(key, g);
+      }
+      for (const g of groups.values())
+        res.income.push({
+          date: g.date,
+          platform,
+          source: 'affiliate',
+          amount: Math.round(g.amount * 100) / 100,
+          orders: g.orders,
+          clipId: g.sub && /^[a-z0-9][a-z0-9-]*$/i.test(g.sub) ? g.sub : undefined,
+          note: `${label}: ${g.item}`.slice(0, 200),
+        });
+      return res;
+    },
+  };
+}
+
+ADAPTERS.push(
+  affiliateAdapter('shopee-affiliate', 'Shopee Affiliate (ยอดขาย/ค่าคอม)', 'affiliate.shopee.co.th → รายงาน → Conversion Report → ส่งออก CSV', 'none'),
+  affiliateAdapter('lazada-affiliate', 'Lazada Affiliate (ยอดขาย/ค่าคอม)', 'adsense.lazada.co.th → Report → Conversion/Order report → Export', 'none'),
+  affiliateAdapter('tiktok-shop-affiliate', 'TikTok Shop Affiliate (ยอดขาย/ค่าคอม)', 'TikTok Shop Affiliate Center (affiliate.tiktok.com) → Orders/Data → Export', 'tiktok'),
+);
+
 export const TEMPLATE_CSV =
   'date,platform,clip_id,views,likes,comments,shares,income_thb,income_source,note\n' +
   '2026-12-01,tiktok,ac-cost,12500,640,85,40,,,\n' +
@@ -173,7 +239,7 @@ export const TEMPLATE_CSV =
 
 // --- Later: direct API sync -------------------------------------------------------------------------
 // Each connector returns the same ParsedView / ParsedIncome rows as a CSV import, tagged origin "api:<id>".
-// None is switched on yet: the channels need to exist and each platform must approve access first.
+// The real sync lives in ../sync.ts (autopilot); these entries only describe the connection on the Settings page.
 export interface ApiConnector {
   id: string;
   platform: Platform;
@@ -189,20 +255,20 @@ export const CONNECTORS: ApiConnector[] = [
     platform: 'youtube',
     label: 'YouTube Analytics API',
     needs: 'Google Cloud project + OAuth ของช่อง (ยอดวิวใช้ได้ทันที, รายได้ต้องเข้าร่วม YouTube Partner Program)',
-    configured: () => Boolean(process.env.YOUTUBE_OAUTH_REFRESH_TOKEN),
+    configured: () => youtubeStatus().connected,
   },
   {
     id: 'tiktok',
     platform: 'tiktok',
     label: 'TikTok API (Display API)',
     needs: 'TikTok for Developers app ที่ผ่านการอนุมัติ (ยอดวิวต่อคลิป, ไม่มีข้อมูลรายได้)',
-    configured: () => Boolean(process.env.TIKTOK_ACCESS_TOKEN),
+    configured: () => tiktokStatus().connected,
   },
   {
     id: 'meta',
     platform: 'facebook',
     label: 'Meta Graph API (Facebook + Instagram)',
     needs: 'Meta app + Page access token พร้อมสิทธิ์ read_insights / instagram_manage_insights',
-    configured: () => Boolean(process.env.META_PAGE_TOKEN),
+    configured: () => metaStatus().connected,
   },
 ];

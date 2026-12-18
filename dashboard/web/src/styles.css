@@ -316,3 +316,21 @@ a.kcard { text-decoration: none; }
 .callout-ok { background: var(--ok-soft); color: #0c4f27; }
 .steps-howto { margin: 0; padding-left: 20px; display: grid; gap: 10px; font-size: 14px; }
 .steps-howto .log { margin: 8px 0 0; max-height: none; }
+
+/* ---- autopilot ---- */
+.stepper-wrap { flex-wrap: wrap; }
+.stepper-wrap li { flex: 1 1 180px; }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 4px 0 12px; }
+.form-grid label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--text-2); }
+.log-list { list-style: none; margin: 0; padding: 0; max-height: 420px; overflow: auto; font-size: 13.5px; }
+.log-list li { padding: 6px 0; border-bottom: 1px solid var(--line-2); line-height: 1.5; }
+.log-list li.log-warn { color: #9a6200; }
+.log-list li.log-error { color: var(--err); }
+.qa-list { list-style: none; margin: 0; padding: 0; }
+.qa-list li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line-2); font-size: 13.5px; }
+.qa-list li small { display: block; color: var(--text-3); }
+.qa-ok { color: var(--ok); } .qa-warn { color: #b77900; } .qa-fail { color: var(--err); }
+.cap-edit label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--text-2); margin-bottom: 10px; }
+.cap-edit textarea, .cap-edit input { width: 100%; }
+.btn.disabled { opacity: .5; pointer-events: none; }
+.pre { white-space: pre-wrap; }

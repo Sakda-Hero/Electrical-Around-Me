@@ -18,7 +18,7 @@ Phase 1 prototype: command line. Phase 2 adds the web app (idea list, pick, revi
    `npm run render -- <id>` – `out/<id>.mp4`
 4. You watch it and check `factChecks`
 5. `npm run revise -- <id> "0:12 ตัวเลขผิด ..."` – Claude edits only what you commented; re-run tts + render
-6. Publish (phase 3)
+6. Publish: automatic, see [AUTOPILOT.md](AUTOPILOT.md) (ideas → clip → QA → post → stats, runs when Windows starts)
 
 Preview and tweak in the browser: `npm run studio`.
 

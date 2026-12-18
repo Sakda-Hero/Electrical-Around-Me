@@ -6,3 +6,5 @@ public/clips/*/audio/
 .preview/
 .sheet.html
 .tts-*/
+.secrets/
+dashboard/data/

@@ -92,6 +92,11 @@ function runStep(job: Job, i: number, before: Set<string>) {
   });
 }
 
+// Other modules (autopilot) react to finished jobs.
+type DoneListener = (job: Job) => void;
+const listeners: DoneListener[] = [];
+export const onJobDone = (fn: DoneListener) => listeners.push(fn);
+
 // ---- shared ending -------------------------------------------------------------------------------------
 export function finishJob(job: Job, ok: boolean, error?: string, result: {clipId?: string} = {}) {
   if (job.status === 'running') job.status = ok ? 'done' : 'failed';
@@ -99,6 +104,12 @@ export function finishJob(job: Job, ok: boolean, error?: string, result: {clipId
   job.endedAt = nowIso();
   if (job.status === 'done') afterSuccess(job, result);
   save();
+  for (const fn of listeners)
+    try {
+      fn(job);
+    } catch (e) {
+      console.error(e);
+    }
 }
 
 // Move the clip along the production board once a job has worked.

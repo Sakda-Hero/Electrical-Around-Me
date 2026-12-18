@@ -23,6 +23,8 @@ const ideaSchema = z.object({
       title: z.string().describe('Thai clip title'),
       style: z.string().describe('one of the 6 channel styles, e.g. "1. คำนวณให้ดู"'),
       pillar: z.enum(['ไฟฟ้าในบ้าน', 'โซลาร์เซลล์']),
+      kind: z.enum(['edu', 'sell']).describe('edu = pure knowledge clip, sell = lesson that leads to one catalog product'),
+      productId: z.string().optional().describe('for sell ideas: the id of the product in products/products.json'),
       hook: z.string().describe('what is on screen and said in the first 3 seconds'),
       outline: z.array(z.string()).describe('4-6 beats of the clip in Thai'),
       realFootage: z.string().describe('the one real shot the person must provide'),
@@ -54,10 +56,24 @@ async function ask<T extends z.ZodType>(schema: T, prompt: string): Promise<z.in
   return res.parsed_output;
 }
 
-async function ideas(count: number) {
+const products = () => {
+  try {
+    return (JSON.parse(fs.readFileSync(path.join(root, 'products/products.json'), 'utf8')).products ?? []).filter((p: any) => p.active !== false);
+  } catch {
+    return [];
+  }
+};
+
+async function ideas(count: number, sellRatio = 0) {
+  const sell = Math.round(count * sellRatio);
+  const catalog = products();
+  const sellRule = sell && catalog.length
+    ? `Exactly ${sell} of them are selling clips (kind "sell"): a useful electrical lesson that naturally leads to ONE of these products
+(set productId; teach first, sell second; never invent specs, prices or certifications):\n${JSON.stringify(catalog, null, 1)}\nThe rest are kind "edu".`
+    : 'All of them are kind "edu".';
   const out = await ask(
     ideaSchema,
-    `Propose ${count} new clip ideas. Rotate through all 6 styles and mix both pillars.
+    `Propose ${count} new clip ideas. Rotate through all 6 styles and mix both pillars.\n${sellRule}
 Do not repeat or closely resemble these existing clips:\n${pastTitles().map((t) => `- ${t}`).join('\n') || '(none yet)'}`,
   );
   fs.mkdirSync(path.join(root, 'ideas'), {recursive: true});
@@ -76,6 +92,25 @@ async function script(ideasFile: string, n: number) {
 Here is an approved clip spec to match in tone, length and structure:\n${example}`,
   );
   save(clip);
+}
+
+const captionsSchema = z.object({
+  youtube: z.object({title: z.string().describe('max 90 characters, Thai, curiosity + keyword, ends with #shorts'), description: z.string().describe('2-4 short lines')}),
+  tiktok: z.string().describe('1-2 lines, a question that makes people comment'),
+  facebook: z.string().describe('2-4 lines, conversational'),
+  instagram: z.string().describe('2-4 lines + call to save the clip'),
+  hashtags: z.array(z.string()).describe('#ไฟแลบ + 5-8 relevant tags'),
+});
+
+async function captions(id: string) {
+  const clip = fs.readFileSync(path.join(root, 'clips', id, 'clip.json'), 'utf8');
+  const out = await ask(
+    captionsSchema,
+    `Write the post texts for this clip, Thai, same voice as the clip. No links, no prices, no claims that are not in the clip
+(links are added automatically):\n${clip}`,
+  );
+  fs.writeFileSync(path.join(root, 'clips', id, 'captions.json'), JSON.stringify(out, null, 2));
+  console.log(`saved clips/${id}/captions.json`);
 }
 
 async function revise(id: string, comments: string) {
@@ -103,7 +138,8 @@ function save(clip: z.infer<typeof clipSchema>) {
 }
 
 const [cmd, a, b] = process.argv.slice(2);
-if (cmd === 'ideas') await ideas(Number(a ?? 10));
+if (cmd === 'ideas') await ideas(Number(a ?? 10), Number(b ?? 0));
+else if (cmd === 'captions') await captions(a);
 else if (cmd === 'script') await script(a, Number(b));
 else if (cmd === 'revise') await revise(a, b);
-else console.log('usage: ideas [count] | script <ideas.json> <n> | revise <clipId> "<comments>"');
+else console.log('usage: ideas [count] [sellRatio] | captions <clipId> | script <ideas.json> <n> | revise <clipId> "<comments>"');
