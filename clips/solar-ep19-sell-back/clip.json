@@ -75,27 +75,27 @@
       "cues": [
         {
           "text": "ติดโซลาร์ แล้วขายไฟคืน",
-          "start": 0.5,
-          "end": 1.63
+          "start": 0,
+          "end": 1.16
         },
         {
           "text": "การไฟฟ้า",
-          "start": 1.63,
-          "end": 3.3
+          "start": 1.16,
+          "end": 2.84
         },
         {
           "text": "ได้หน่วยละเท่าไหร่",
-          "start": 3.3,
-          "end": 4.66
+          "start": 2.84,
+          "end": 4.09
         },
         {
           "text": "ขายแล้ว รวยไหม",
-          "start": 4.66,
-          "end": 6.28
+          "start": 4.09,
+          "end": 5.71
         }
       ],
-      "audio": "clips/solar-ep19-sell-back/audio/s1-1797421905750.fix.lead.mp3",
-      "duration": 6.48,
+      "audio": "clips/solar-ep19-sell-back/audio/s1-1797421905750.fix.lead.fix.mp3",
+      "duration": 5.91,
       "leadIn": 0.5
     },
     {
@@ -126,7 +126,41 @@
         "ไฟที่เราซื้อ",
         "ขายคืน",
         "เท่าตัว"
-      ]
+      ],
+      "cues": [
+        {
+          "text": "ไฟที่เราซื้อ ราว",
+          "start": 0,
+          "end": 1.12
+        },
+        {
+          "text": "4.13 บาทต่อหน่วย",
+          "start": 1.12,
+          "end": 3.72
+        },
+        {
+          "text": "แต่ขายคืน ได้แค่",
+          "start": 3.72,
+          "end": 5.04
+        },
+        {
+          "text": "2.20 บาท",
+          "start": 5.04,
+          "end": 6.61
+        },
+        {
+          "text": "ใช้เองคุ้มกว่า",
+          "start": 6.61,
+          "end": 8.02
+        },
+        {
+          "text": "เกือบเท่าตัว",
+          "start": 8.02,
+          "end": 8.78
+        }
+      ],
+      "audio": "clips/solar-ep19-sell-back/audio/s2-1797559727977.fix.mp3",
+      "duration": 8.98
     },
     {
       "type": "list",
@@ -326,22 +360,22 @@
         }
       ],
       "big": "ถ้าติดโซลาร์ จะติดกี่ kW?",
-      "duration": 4.78,
+      "duration": 4.93,
       "cues": [
         {
           "text": "ถ้าติดโซลาร์",
           "start": 0,
-          "end": 1.24
+          "end": 1.32
         },
         {
           "text": "คุณจะติดกี่กิโลวัตต์",
-          "start": 1.24,
-          "end": 2.89
+          "start": 1.32,
+          "end": 3
         },
         {
           "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 2.89,
-          "end": 4.58
+          "start": 3,
+          "end": 4.73
         }
       ],
       "audio": "clips/solar-ep19-sell-back/audio/s6-1797421983413.fix.mp3"
