@@ -726,6 +726,7 @@ const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number; walk: Walk}> = ({
 // Channel rule (owner, 13 Dec 2026): no selling while the channel grows to 1,000 followers. Product cards stay
 // in clip.json for later but are not drawn; set to true when the owner says to start the basket.
 const SHOP = false;
+const ShopCtx = React.createContext(false);
 
 // Shoppable product card (affiliate item): slides up over the board's lower right with a pulsing basket button.
 const ProductIcon: React.FC<{icon: 'fan' | 'plug' | 'bulb' | 'meter'}> = ({icon}) => (
@@ -800,6 +801,11 @@ const ProductCard: React.FC<{p: NonNullable<Scene['product']>}> = ({p: prod}) =>
       </div>
     </div>
   );
+};
+
+const ShopCard: React.FC<{s: Scene}> = ({s}) => {
+  const shop = React.useContext(ShopCtx);
+  return (SHOP || shop) && s.product ? <ProductCard p={s.product} /> : null;
 };
 
 // Real photo behind the scene, matching its situation. Darkened and softly blurred so the board, host and
@@ -887,7 +893,7 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean; 
       {(s as {dark?: number | string}).dark !== undefined && <Dark at={darkAt(s)} />}
       <Host s={s} prev={prev} walk={{dur, first, last}} />
       <Bubble text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} cues={s.cues} />
-      {SHOP && s.product && <ProductCard p={s.product} />}
+      <ShopCard s={s} />
       </Safe>
     </AbsoluteFill>
   );
@@ -938,6 +944,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
     <ClipCtx.Provider value={{teaser: clip.teaser, next: clip.next}}>
     <HostLook.Provider value={clip.host}>
     <Acting.Provider value={!!(clip as {acting?: boolean}).acting}>
+    <ShopCtx.Provider value={!!(clip as {shop?: boolean}).shop}>
     <AbsoluteFill style={{fontFamily: font, background: C.wall}}>
       <Lab />
       {clip.scenes.map((s, i) => {
@@ -972,6 +979,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         </Sequence>
       )}
     </AbsoluteFill>
+    </ShopCtx.Provider>
     </Acting.Provider>
     </HostLook.Provider>
     </ClipCtx.Provider>
