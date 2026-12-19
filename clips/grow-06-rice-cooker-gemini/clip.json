@@ -75,7 +75,7 @@
           "end": 6.23
         }
       ],
-      "audio": "clips/grow-06-rice-cooker-gemini/audio/s1-1797593129267.fix.lead.mp3",
+      "audio": "clips/grow-06-rice-cooker-gemini/audio/s1-1797668218351.fix.lead.mp3",
       "duration": 6.43,
       "leadIn": 1
     },
@@ -114,7 +114,7 @@
           "end": 6.62
         }
       ],
-      "audio": "clips/grow-06-rice-cooker-gemini/audio/s2-1797593129672.fix.mp3",
+      "audio": "clips/grow-06-rice-cooker-gemini/audio/s2-1797668218723.fix.mp3",
       "duration": 6.82
     },
     {
@@ -147,20 +147,20 @@
         {
           "text": "กินแค่ราว",
           "start": 1.01,
-          "end": 2.15
+          "end": 2.16
         },
         {
           "text": "50 วัตต์",
-          "start": 2.15,
-          "end": 3.16
+          "start": 2.16,
+          "end": 3.17
         },
         {
           "text": "ดูน้อยใช่มั้ยครับ",
-          "start": 3.16,
+          "start": 3.17,
           "end": 4.68
         }
       ],
-      "audio": "clips/grow-06-rice-cooker-gemini/audio/s3-1797593130146.fix.mp3",
+      "audio": "clips/grow-06-rice-cooker-gemini/audio/s3-1797668219125.fix.mp3",
       "duration": 4.88
     },
     {
@@ -180,25 +180,25 @@
         {
           "text": "แต่ถ้า กดอุ่นไว้ วันละ",
           "start": 0,
-          "end": 1.92
+          "end": 1.94
         },
         {
           "text": "12 ชั่วโมง",
-          "start": 1.92,
-          "end": 3.04
+          "start": 1.94,
+          "end": 3.06
         },
         {
           "text": "ได้ 0.6 หน่วยต่อวัน",
-          "start": 3.04,
-          "end": 5.43
+          "start": 3.06,
+          "end": 5.46
         },
         {
           "text": "มากกว่าตอนหุงซะอีก",
-          "start": 5.43,
+          "start": 5.46,
           "end": 7.06
         }
       ],
-      "audio": "clips/grow-06-rice-cooker-gemini/audio/s4-1797593130562.fix.mp3",
+      "audio": "clips/grow-06-rice-cooker-gemini/audio/s4-1797668219482.fix.mp3",
       "duration": 7.26
     },
     {
@@ -237,7 +237,7 @@
           "end": 4.61
         }
       ],
-      "audio": "clips/grow-06-rice-cooker-gemini/audio/s5-1797593131037.fix.mp3",
+      "audio": "clips/grow-06-rice-cooker-gemini/audio/s5-1797668219868.fix.mp3",
       "duration": 4.81
     },
     {
@@ -259,25 +259,25 @@
         {
           "text": "ลดได้ง่ายๆ",
           "start": 0,
-          "end": 1.11
+          "end": 1.12
         },
         {
           "text": "หุงพอดีมื้อ",
-          "start": 1.11,
-          "end": 2.55
+          "start": 1.12,
+          "end": 2.54
         },
         {
           "text": "เหลือ เก็บตู้เย็น",
-          "start": 2.55,
-          "end": 3.8
+          "start": 2.54,
+          "end": 3.25
         },
         {
           "text": "แล้วอุ่นไมโครเวฟ",
-          "start": 3.8,
+          "start": 3.25,
           "end": 4.78
         }
       ],
-      "audio": "clips/grow-06-rice-cooker-gemini/audio/s6-1797593131424.fix.mp3",
+      "audio": "clips/grow-06-rice-cooker-gemini/audio/s6-1797668220229.fix.mp3",
       "duration": 4.98
     },
     {
@@ -306,11 +306,11 @@
         {
           "text": "บอกไฟแลบในคอมเมนต์ครับ",
           "start": 2.55,
-          "end": 4.56
+          "end": 4.46
         }
       ],
-      "audio": "clips/grow-06-rice-cooker-gemini/audio/s7-1797593131860.fix.mp3",
-      "duration": 4.76
+      "audio": "clips/grow-06-rice-cooker-gemini/audio/s7-1797668220594.fix.mp3",
+      "duration": 4.66
     },
     {
       "type": "end",
@@ -332,25 +332,25 @@
         {
           "text": "เปิดปิดแอร์บ่อย",
           "start": 1.3,
-          "end": 3.1
+          "end": 3.11
         },
         {
           "text": "เปลืองกว่าเปิดทิ้งไว้",
-          "start": 3.1,
+          "start": 3.11,
           "end": 4.72
         },
         {
           "text": "จริงไหม",
           "start": 4.72,
-          "end": 5.58
+          "end": 5.57
         },
         {
           "text": "ฝากติดตามด้วยนะครับ",
-          "start": 5.58,
+          "start": 5.57,
           "end": 7.01
         }
       ],
-      "audio": "clips/grow-06-rice-cooker-gemini/audio/s8-1797593132239.fix.mp3",
+      "audio": "clips/grow-06-rice-cooker-gemini/audio/s8-1797668220944.fix.mp3",
       "duration": 7.21,
       "tail": true
     }

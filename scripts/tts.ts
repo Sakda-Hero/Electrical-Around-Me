@@ -325,7 +325,7 @@ if (opt.engine === 'gemini' && !opt.phrases) {
       const start = sil2[0] && sil2[0][0] < 0.05 ? sil2[0][1] : 0;
       const end = sil2.length && sil2[sil2.length - 1][1] > total - 0.05 ? sil2[sil2.length - 1][0] : total;
       const cand = sil2.filter(([x, y]) => x > start + 0.5 && y < end - 0.5);
-      const L = todo.map(({s}: {s: {narration: string}}) => s.narration.replace(/<[^>]+>|\s/g, '').length);
+      const L = todo.map(({s}: {s: {narration: string}}) => pronounce(s.narration.replace(/<[^>]+>/g, ' ')).replace(/\s/g, '').length);
       const sumL = L.reduce((x: number, y: number) => x + y, 0);
       const E = L.map((l: number) => (l / sumL) * (end - start));
       const n = todo.length;
@@ -349,12 +349,28 @@ if (opt.engine === 'gemini' && !opt.phrases) {
         return r;
       };
       const [, path] = n > 1 ? best(0, -1) : [0, []];
+      // align()'s cuts, each moved into the nearest silence if it sits inside speech
+      const quiet = silences(wav, 0.15);
+      const A = cuts.slice(1, -1).map((c) => {
+        if (quiet.some(([x, y]) => c >= x && c <= y)) return c;
+        const near = quiet.map(([x, y]) => (x + y) / 2).sort((x, y) => Math.abs(x - c) - Math.abs(y - c))[0];
+        return near !== undefined && Math.abs(near - c) < 1.5 ? near : c;
+      });
+      // keep whichever set gives the most even speaking rate across scenes (a wrong cut makes one scene 15-28
+      // letters/s and its neighbour slow): sum of squared log deviations from the median rate
+      const spread = (cs: number[]) => {
+        const b = [start, ...cs, end];
+        const r = L.map((l: number, k: number) => l / Math.max(0.3, b[k + 1] - b[k]));
+        const med = [...r].sort((x, y) => x - y)[Math.floor(r.length / 2)];
+        return r.reduce((t: number, x: number) => t + Math.log(x / med) ** 2, 0);
+      };
+      let pick = A;
       if (path.length === n - 1) {
-        const dp = path.map((m) => (cand[m][0] + cand[m][1]) / 2);
-        const old = cuts.slice(1, -1).map((c) => c.toFixed(2)).join(', ');
-        dp.forEach((c, k) => { cuts[k + 1] = c; });
-        if (old !== dp.map((c) => c.toFixed(2)).join(', ')) console.log(`  scene cuts by silence+length: ${old} -> ${dp.map((c) => c.toFixed(2)).join(', ')}`);
+        const D = path.map((m) => (cand[m][0] + cand[m][1]) / 2);
+        if (spread(D) < spread(A)) pick = D;
+        console.log(`  scene cuts: aligner ${A.map((c) => c.toFixed(2)).join(', ')} (spread ${spread(A).toFixed(2)}) vs silence+length ${D.map((c) => c.toFixed(2)).join(', ')} (spread ${spread(D).toFixed(2)})`);
       }
+      pick.forEach((c, k) => { cuts[k + 1] = c; });
     }
     // listen back: move any cut that split a scene's words to the neighbouring silence (scripts/verifycuts.ts)
     const gaps = silences(wav, 0.25).map(([a, b]) => (a + b) / 2);
