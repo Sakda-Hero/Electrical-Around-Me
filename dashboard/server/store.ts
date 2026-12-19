@@ -36,6 +36,8 @@ export function getDb(): Db {
     db = fs.existsSync(FILE) ? {...empty(), ...JSON.parse(fs.readFileSync(FILE, 'utf8'))} : empty();
     // settings added after the file was first written
     db!.autopilot = {...DEFAULT_AUTOPILOT, ...db!.autopilot, platforms: {...DEFAULT_AUTOPILOT.platforms, ...db!.autopilot?.platforms}};
+    // first version had one list of times for every platform
+    if (Array.isArray(db!.autopilot.postTimes)) db!.autopilot.postTimes = structuredClone(DEFAULT_AUTOPILOT.postTimes);
   }
   return db!;
 }

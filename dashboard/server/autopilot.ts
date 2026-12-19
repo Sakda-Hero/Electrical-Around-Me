@@ -10,11 +10,11 @@ import {listIdeas} from './repo';
 import {createJob, onJobDone, activeJobFor} from './jobs';
 import {pickWriter} from './pipeline';
 import {runQa} from './qa';
-import {publishClip, publishing} from './publish';
+import {publishClip, publishing, connected} from './publish';
 import {syncStats, localDate} from './sync';
-import {activeProducts} from './products';
+import {activeProducts, mergeResearch} from './products';
 import {logAutopilot} from './autopilot-log';
-import type {Job} from './types';
+import {PLATFORMS, type Job, type Platform} from './types';
 
 const TICK_MS = 2 * 60_000;
 let timer: NodeJS.Timeout | null = null;
@@ -33,29 +33,35 @@ export function startAutopilot() {
 
 export const stopAutopilot = () => timer && clearInterval(timer);
 
-// Next posting slot after now, for the UI.
-export function nextSlot(now = new Date()) {
-  const times = [...getDb().autopilot.postTimes].sort();
-  for (let d = 0; d < 2; d++)
-    for (const t of times) {
-      const [h, m] = t.split(':').map(Number);
-      const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + d, h, m);
-      if (at > now) return at.toISOString();
-    }
-  return undefined;
+// Next posting slot per platform, for the UI.
+export function nextSlots(now = new Date()): Partial<Record<Platform, string>> {
+  const out: Partial<Record<Platform, string>> = {};
+  for (const p of PLATFORMS) {
+    const times = [...(getDb().autopilot.postTimes[p] ?? [])].sort();
+    outer: for (let d = 0; d < 2; d++)
+      for (const t of times) {
+        const [h, m] = t.split(':').map(Number);
+        const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + d, h, m);
+        if (at > now) {
+          out[p] = at.toISOString();
+          break outer;
+        }
+      }
+  }
+  return out;
 }
 
-// Slots of today that have passed and were not used yet (oldest first).
-function dueSlots(now = new Date()) {
+// Slots of today for one platform that have passed and were not used yet.
+function dueSlots(p: Platform, now = new Date()) {
   const st = getDb().autopilotState;
   const today = localDate(now);
-  return [...getDb().autopilot.postTimes]
+  return [...(getDb().autopilot.postTimes[p] ?? [])]
     .sort()
     .filter((t) => {
       const [h, m] = t.split(':').map(Number);
-      return new Date(now.getFullYear(), now.getMonth(), now.getDate(), h, m) <= now && !st.doneSlots.includes(`${today} ${t}`);
+      return new Date(now.getFullYear(), now.getMonth(), now.getDate(), h, m) <= now && !st.doneSlots.includes(`${today} ${p} ${t}`);
     })
-    .map((t) => `${today} ${t}`);
+    .map((t) => `${today} ${p} ${t}`);
 }
 
 export async function tick(force = false) {
@@ -89,7 +95,13 @@ export async function tick(force = false) {
       return;
     }
     if (busyJobs().length) return; // one pipeline job at a time; come back next tick
-    const fresh = listIdeas().filter((i) => !i.pickedClipId && !i.sample);
+    if (cfg.researchEveryDays > 0 && (!st.lastResearchAt || Date.now() - Date.parse(st.lastResearchAt) > cfg.researchEveryDays * 86400_000)) {
+      st.lastResearchAt = nowIso();
+      createJob('research', {auto: true});
+      logAutopilot('info', 'ถึงรอบรีเสิร์ชสินค้าขายดีและเทคนิคขาย');
+      return;
+    }
+    const fresh = listIdeas().filter((i) => !i.pickedClipId && !i.sample && !i.file.includes('/brief-'));
     if (fresh.length < cfg.minIdeas) {
       const last = st.lastIdeasAt ? Date.parse(st.lastIdeasAt) : 0;
       if (Date.now() - last > 6 * 3600_000) {
@@ -142,16 +154,20 @@ async function postDue(onlyPostNow: boolean) {
     return;
   }
   if (onlyPostNow) return;
-  const slots = dueSlots();
-  if (!slots.length) return;
-  const ready = clips
-    .filter((c) => c.status === 'approved') // the owner's approval wins over a failed automatic check
-    .sort((a, b) => (a.approvedAt ?? a.updatedAt).localeCompare(b.approvedAt ?? b.updatedAt))[0];
-  if (!ready) return;
-  // one clip per slot; if several slots passed while the computer was off, use them all up but post only one now
-  db.autopilotState.doneSlots = [...db.autopilotState.doneSlots, ...slots].slice(-60);
-  save();
-  await publishClip(ready.id).catch((e) => logAutopilot('error', `โพสต์ไม่สำเร็จ: ${(e as Error).message}`));
+  // Each platform posts at its own best time: the oldest approved clip that is not on that platform yet.
+  for (const p of PLATFORMS) {
+    if (!db.autopilot.platforms[p] || !connected(p)) continue;
+    const slots = dueSlots(p);
+    if (!slots.length) continue;
+    const ready = clips
+      .filter((c) => c.approvedAt && (c.status === 'approved' || (c.status === 'published' && c.publish)) && !c.publications.some((x) => x.platform === p))
+      .sort((a, b) => a.approvedAt!.localeCompare(b.approvedAt!))[0];
+    if (!ready) continue;
+    // one clip per slot; slots missed while the computer was off are used up, only one clip goes out now
+    db.autopilotState.doneSlots = [...db.autopilotState.doneSlots, ...slots].slice(-120);
+    save();
+    await publishClip(ready.id, [p]).catch((e) => logAutopilot('error', `โพสต์ไม่สำเร็จ: ${(e as Error).message}`));
+  }
 }
 
 const warned = new Set<string>();
@@ -179,7 +195,12 @@ function afterJob(job: Job) {
     const pick = db.autopilotState.picks.find((p) => p.ideaKey === job.payload?.ideaKey);
     if (pick) pick.clipId = job.clipId;
     save();
-    if (cfg.enabled && cfg.autoProduce && job.payload?.auto) createJob('produce', {clipId: job.clipId, auto: true});
+    if (job.payload?.brief || (cfg.enabled && cfg.autoProduce && job.payload?.auto)) createJob('produce', {clipId: job.clipId, auto: true});
+    return;
+  }
+  if (job.kind === 'research') {
+    const n = mergeResearch();
+    logAutopilot('info', n ? `รีเสิร์ชเสร็จ พบสินค้าน่าขายใหม่ ${n} รายการ (ดูในหน้าสินค้า แล้วกดใช้และใส่ลิงก์ affiliate)` : 'รีเสิร์ชเสร็จ ไม่มีสินค้าใหม่');
     return;
   }
   if ((job.kind === 'produce' || job.kind === 'render' || job.kind === 'revise' || job.kind === 'captions') && job.clipId) {

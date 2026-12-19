@@ -334,3 +334,7 @@ a.kcard { text-decoration: none; }
 .cap-edit textarea, .cap-edit input { width: 100%; }
 .btn.disabled { opacity: .5; pointer-events: none; }
 .pre { white-space: pre-wrap; }
+.products { list-style: none; margin: 0; padding: 0; }
+.products li.product { padding: 10px 0; border-bottom: 1px solid var(--line-2); }
+.products li.product p { margin: 6px 0 0; }
+.ok { color: var(--ok); }

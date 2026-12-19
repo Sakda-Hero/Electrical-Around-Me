@@ -12,11 +12,11 @@ import {ADAPTERS, CONNECTORS, TEMPLATE_CSV, type ImportResult} from './adapters'
 import {loadSample, clearSample} from './sample';
 import {PLATFORMS, INCOME_SOURCES, type IncomeEntry, type ViewStat, type Platform, type AutopilotConfig} from './types';
 import {router as oauthRouter, connectionStatus} from './oauth';
-import {startAutopilot, tick, nextSlot} from './autopilot';
+import {startAutopilot, tick, nextSlots} from './autopilot';
 import {syncStats} from './sync';
 import {runQa} from './qa';
 import {readCaptions, writeCaptions, postTexts} from './captions';
-import {listProducts, PRODUCTS_FILE} from './products';
+import {listProducts, saveProducts, upsertProduct, latestResearch, PRODUCTS_FILE} from './products';
 import {connected, publishing} from './publish';
 
 // API keys for the pipeline: from the environment, or the repo's .env (git-ignored).
@@ -322,7 +322,7 @@ app.get('/api/autopilot', (_req, res) => {
   res.json({
     config: db.autopilot,
     state: {...db.autopilotState, log: db.autopilotState.log.slice(0, 120)},
-    nextSlot: nextSlot(),
+    nextSlots: nextSlots(),
     connections: connectionStatus(),
     dryPublish: process.env.STUDIO_PUBLISH_DRY_RUN === '1',
     publishing: publishing(),
@@ -342,12 +342,77 @@ app.put('/api/autopilot', (req, res) => {
   if (b.sellRatio !== undefined) cfg.sellRatio = Math.min(1, Math.max(0, Number(b.sellRatio) || 0));
   if (b.minIdeas !== undefined) cfg.minIdeas = Math.min(30, Math.max(0, Math.round(Number(b.minIdeas) || 0)));
   if (b.syncEveryHours !== undefined) cfg.syncEveryHours = Math.min(48, Math.max(1, Number(b.syncEveryHours) || 6));
-  if (Array.isArray(b.postTimes)) cfg.postTimes = [...new Set(b.postTimes.filter((t) => /^([01]\d|2[0-3]):[0-5]\d$/.test(t)))].sort();
+  if (b.postTimes && typeof b.postTimes === 'object')
+    for (const p of PLATFORMS)
+      if (Array.isArray(b.postTimes[p])) cfg.postTimes[p] = [...new Set(b.postTimes[p].filter((t) => /^([01]\d|2[0-3]):[0-5]\d$/.test(t)))].sort();
+  if (b.researchEveryDays !== undefined) cfg.researchEveryDays = Math.min(60, Math.max(0, Math.round(Number(b.researchEveryDays) || 0)));
   if (b.platforms) for (const p of PLATFORMS) if (typeof b.platforms[p] === 'boolean') cfg.platforms[p] = b.platforms[p];
   if (b.tiktokMode === 'draft' || b.tiktokMode === 'direct') cfg.tiktokMode = b.tiktokMode;
   if (['public', 'unlisted', 'private'].includes(b.youtubePrivacy as string)) cfg.youtubePrivacy = b.youtubePrivacy!;
   save();
   res.json(cfg);
+});
+
+// ---- briefs: "make a clip about X (and sell Y)" from the web page or `npm run brief` / Claude Code /clip ----
+app.post('/api/brief', (req, res) => {
+  const b = req.body ?? {};
+  const topic = String(b.topic ?? '').trim();
+  if (!topic) return bad(res, 'ใส่หัวข้อคลิป');
+  let productId: string | undefined = b.productId || undefined;
+  if (productId && !listProducts().some((p) => p.id === productId)) return bad(res, 'ไม่พบสินค้านี้');
+  if (!productId && String(b.productName ?? '').trim())
+    productId = upsertProduct({
+      name: String(b.productName).trim(),
+      links: {tiktokShop: b.tiktokShop || undefined, shopee: b.shopee || undefined, lazada: b.lazada || undefined},
+      features: String(b.features ?? '').split(/\n|,/).map((x: string) => x.trim()).filter(Boolean),
+    }).id;
+  const stamp = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 12);
+  const id = `brief-${stamp}`;
+  const idea = {
+    id,
+    title: topic,
+    style: productId ? 'รีวิวสินค้า' : '',
+    pillar: b.pillar === 'โซลาร์เซลล์' ? 'โซลาร์เซลล์' : 'ไฟฟ้าในบ้าน',
+    kind: productId ? 'sell' : 'edu',
+    productId,
+    brief: true,
+    hook: '',
+    outline: [],
+    notes: String(b.notes ?? '').trim(),
+    realFootage: 'none',
+    whyNow: 'เจ้าของช่องสั่งเอง',
+  };
+  const file = `brief-${stamp}.json`;
+  fs.mkdirSync(path.join(REPO_ROOT, 'ideas'), {recursive: true});
+  fs.writeFileSync(path.join(REPO_ROOT, 'ideas', file), JSON.stringify({ideas: [idea]}, null, 2));
+  const job = createJob('script', {file: `ideas/${file}`, n: 1, ideaKey: `${file}#1`, auto: true, brief: true});
+  res.json({job, productId});
+});
+
+app.get('/api/products', (_req, res) => {
+  const r = latestResearch();
+  res.json({products: listProducts(), research: {file: r.file, at: r.at, tips: r.tips}, lastResearchAt: getDb().autopilotState.lastResearchAt});
+});
+
+app.put('/api/products/:id', (req, res) => {
+  const all = listProducts();
+  const p = all.find((x) => x.id === req.params.id);
+  if (!p) return bad(res, 'ไม่พบสินค้า', 404);
+  const b = req.body ?? {};
+  if (typeof b.active === 'boolean') {
+    p.active = b.active;
+    if (b.active) p.candidate = false;
+  }
+  if (b.links) for (const k of ['tiktokShop', 'shopee', 'lazada'] as const) if (typeof b.links[k] === 'string') p.links[k] = b.links[k].trim();
+  if (typeof b.name === 'string' && b.name.trim()) p.name = b.name.trim();
+  saveProducts(all);
+  res.json(p);
+});
+
+app.post('/api/research', (_req, res) => {
+  if (getDb().jobs.some((j) => j.kind === 'research' && (j.status === 'queued' || j.status === 'running'))) return bad(res, 'กำลังรีเสิร์ชอยู่แล้ว');
+  getDb().autopilotState.lastResearchAt = nowIso();
+  res.json(createJob('research', {auto: true}));
 });
 
 app.post('/api/autopilot/run', (_req, res) => {

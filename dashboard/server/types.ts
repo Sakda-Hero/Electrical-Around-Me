@@ -114,7 +114,8 @@ export interface AutopilotConfig {
   minIdeas: number; // ask Claude for more ideas when fewer unpicked ideas than this
   autoProduce: boolean; // script done -> photos + voice + render + captions + QA without asking
   autoPublish: boolean; // QA pass -> publish without the owner pressing approve (off by default)
-  postTimes: string[]; // "HH:MM" local time, one clip per slot
+  postTimes: Record<Platform, string[]>; // "HH:MM" local time per platform, one clip per slot
+  researchEveryDays: number; // product + selling-technique research (0 = off)
   platforms: Record<Platform, boolean>;
   tiktokMode: 'draft' | 'direct'; // draft = TikTok inbox, owner pins the basket and posts in the app
   youtubePrivacy: 'public' | 'unlisted' | 'private';
@@ -126,9 +127,10 @@ export interface AutopilotState {
   lastSyncAt?: string;
   lastSyncResult?: string;
   lastIdeasAt?: string;
+  lastResearchAt?: string;
   ytRevenueDay?: string; // last day whose YouTube revenue was fetched
   picks: {date: string; clipId?: string; ideaKey: string; kind: 'edu' | 'sell'}[];
-  doneSlots: string[]; // "YYYY-MM-DD HH:MM" slots already used
+  doneSlots: string[]; // "YYYY-MM-DD <platform> HH:MM" slots already used
   log: {at: string; level: 'info' | 'warn' | 'error'; text: string}[];
 }
 
@@ -169,7 +171,7 @@ export interface Idea {
   sample?: boolean;
 }
 
-export type JobKind = 'ideas' | 'script' | 'produce' | 'revise' | 'render' | 'captions';
+export type JobKind = 'ideas' | 'script' | 'produce' | 'revise' | 'render' | 'captions' | 'research';
 export const JOB_KIND_LABEL: Record<JobKind, string> = {
   ideas: 'ขอไอเดียใหม่',
   script: 'เขียนสคริปต์',
@@ -177,6 +179,7 @@ export const JOB_KIND_LABEL: Record<JobKind, string> = {
   revise: 'แก้ตามคอมเมนต์',
   render: 'เรนเดอร์ใหม่',
   captions: 'เขียนแคปชันทุกแพลตฟอร์ม',
+  research: 'รีเสิร์ชสินค้าขายดี + เทคนิคขาย',
 };
 export type JobStatus = 'queued' | 'running' | 'done' | 'failed' | 'cancelled';
 
@@ -235,7 +238,9 @@ export const DEFAULT_AUTOPILOT: AutopilotConfig = {
   minIdeas: 5,
   autoProduce: true,
   autoPublish: false,
-  postTimes: ['19:00'],
+  // best times found in the channel research (Thai audience, weekdays)
+  postTimes: {facebook: ['08:00'], tiktok: ['11:30'], youtube: ['16:00'], instagram: ['18:00']},
+  researchEveryDays: 7,
   platforms: {tiktok: true, youtube: true, facebook: true, instagram: true},
   tiktokMode: 'draft',
   youtubePrivacy: 'public',

@@ -8,6 +8,7 @@
     "script": "tsx scripts/generate.ts script",
     "revise": "tsx scripts/generate.ts revise",
     "captions": "tsx scripts/generate.ts captions",
+    "brief": "tsx scripts/brief.ts",
     "stock": "tsx scripts/stock.ts",
     "tts": "tsx scripts/tts.ts",
     "render": "node scripts/render.mjs",

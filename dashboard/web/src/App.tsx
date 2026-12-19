@@ -10,12 +10,14 @@ import {Jobs} from './pages/Jobs';
 import {DataImport} from './pages/DataImport';
 import {SettingsPage} from './pages/Settings';
 import {AutopilotPage} from './pages/Autopilot';
+import {ProductsPage} from './pages/Products';
 
 const NAV = [
   ['', 'ภาพรวม', Icon.overview],
   ['income', 'รายได้', Icon.money],
   ['views', 'ยอดวิว', Icon.views],
   ['autopilot', 'Autopilot', Icon.autopilot],
+  ['products', 'สั่งคลิป & สินค้า', Icon.money],
   ['studio', 'ผลิตคลิป', Icon.studio],
   ['jobs', 'งานที่สั่ง', Icon.jobs],
   ['import', 'นำเข้าข้อมูล', Icon.import],
@@ -96,6 +98,8 @@ export function App() {
           <Jobs s={state} open={arg} />
         ) : page === 'import' ? (
           <DataImport s={state} />
+        ) : page === 'products' ? (
+          <ProductsPage s={state} />
         ) : page === 'autopilot' ? (
           <AutopilotPage s={state} />
         ) : page === 'settings' ? (

@@ -58,7 +58,7 @@ async function ask<T extends z.ZodType>(schema: T, prompt: string): Promise<z.in
 
 const products = () => {
   try {
-    return (JSON.parse(fs.readFileSync(path.join(root, 'products/products.json'), 'utf8')).products ?? []).filter((p: any) => p.active !== false);
+    return (JSON.parse(fs.readFileSync(path.join(root, 'products/products.json'), 'utf8')).products ?? []).filter((p: any) => p.active !== false && !p.candidate);
   } catch {
     return [];
   }

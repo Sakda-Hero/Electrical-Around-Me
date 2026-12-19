@@ -7,7 +7,7 @@ import {spawnSync} from 'node:child_process';
 import {readClipFile} from './repo';
 import {activeProducts} from './products';
 
-export type Op = 'ideas' | 'script' | 'stock' | 'photos' | 'tts' | 'voicefix' | 'leadin' | 'render' | 'revise' | 'captions';
+export type Op = 'ideas' | 'research' | 'script' | 'stock' | 'photos' | 'tts' | 'voicefix' | 'leadin' | 'render' | 'revise' | 'captions';
 export interface Step {
   label: string;
   op: Op | (string & {});
@@ -32,14 +32,14 @@ const npm = (script: string, ...args: string[]) => ['npm', 'run', '--silent', sc
 const tsx = (script: string, ...args: string[]) => ['npx', 'tsx', script, ...args];
 
 // Claude Code may only read and write files, and run the schema check. No network, no other commands.
-const claude = (prompt: string) => [
+const claude = (prompt: string, tools = 'Read,Write,Edit,Glob,Grep,Bash(npx tsx scripts/check-clip.ts:*)') => [
   process.env.CLAUDE_BIN ?? 'claude',
   '-p',
   prompt,
   '--permission-mode',
   'acceptEdits',
   '--allowedTools',
-  'Read,Write,Edit,Glob,Grep,Bash(npx tsx scripts/check-clip.ts:*)',
+  tools,
 ];
 
 const BRIEF = 'Follow prompts/channel-brief.md exactly (it is the channel rulebook).';
@@ -53,7 +53,7 @@ function claudePrompt(step: Step): string {
       const products = activeProducts();
       const sellRule = sell && products.length
         ? `Exactly ${sell} of them are selling clips ("kind":"sell"): a useful electrical lesson that naturally leads to ONE product from
-products/products.json (set "productId" to its id; style "รีวิวสินค้า"). Teach first, sell second: the product solves the problem
+products/products.json that has "active" not false and no "candidate": true (set "productId" to its id; style "รีวิวสินค้า"). Teach first, sell second: the product solves the problem
 the lesson shows; never invent specs, prices or certifications that are not in products.json. The rest are pure knowledge clips ("kind":"edu").`
         : 'All of them are knowledge clips ("kind":"edu").';
       return `${BRIEF}
@@ -61,6 +61,7 @@ Propose ${a.count} new clip ideas for this channel. Rotate through all 6 styles 
 ${sellRule}
 Do not repeat or closely resemble the titles in clips/*/clip.json or in earlier ideas/*.json files.
 If insights/top-clips.json exists, lean towards the topics and styles that got the most views there.
+If research/selling-tips.md exists, apply its techniques to the selling ideas.
 Write them to ideas/ideas-${date}.json (if that file exists, use ideas-${date}-2.json, -3 ...) as JSON:
 {"ideas":[{"id":"short-kebab-case-english","title":"Thai title","style":"e.g. 1. คำนวณให้ดู","pillar":"ไฟฟ้าในบ้าน or โซลาร์เซลล์",
 "kind":"edu or sell","productId":"only for sell",
@@ -73,6 +74,7 @@ Write the full clip spec for idea number ${a.n} in ${a.file}.
 The format is clipSchema in src/schema.ts. Match the newest approved clips in tone, length and structure:
 the cartoon template like clips/grow-02-fridge-gemini/clip.json (template "cartoon", bgQuery/photoQuery on every scene
 so the photos can be found automatically, no scene that needs the owner's own footage).
+If the idea has "brief": true, the channel owner asked for exactly this topic: keep their topic and every point in "notes".
 If the idea has "kind":"sell", follow clips/product-power-strip/clip.json instead: set "shop": true and "productId" to the idea's
 productId, and use only the facts listed for that product in products/products.json.
 Save it as clips/<idea id>/clip.json, then run: npx tsx scripts/check-clip.ts <idea id>  and fix the file until it prints OK.
@@ -86,6 +88,24 @@ change only what the comments ask for, plus anything that must change with it (n
 Keep every other scene exactly as it is, including audio and duration fields of scenes whose narration did not change;
 remove audio and duration from scenes whose narration changed. Then run: npx tsx scripts/check-clip.ts ${a.clipId}
 and fix the file until it prints OK. Finish by printing the line: saved clips/${a.clipId}/clip.json`;
+    case 'research': {
+      const d = new Date().toISOString().slice(0, 10);
+      return `${BRIEF}
+Research, with web search, which products sell best for a Thai short-video channel about household electricity and solar:
+TikTok Shop Thailand (ตะกร้าแดง/ตะกร้าเหลือง) best sellers, Shopee and Lazada best sellers and affiliate commission rates, in
+categories that fit the channel (plugs and power strips with มอก., breakers/RCBO, LED, solar lights, fans, energy meters,
+smart plugs, chargers, tools...). Prefer items that are cheap (impulse buy, roughly 100-600 baht), solve a problem a lesson
+can show, have high sales counts and good reviews, and are safe and certified. Also research selling techniques that work for
+Thai affiliate short videos (hooks, demo formats, pinning the basket, comment replies, posting times, live), with sources.
+Read products/products.json first and do not repeat products already there.
+Write research/products-${d}.json:
+{"products":[{"id":"short-kebab-case-english","name":"Thai product name as listed","why":"why it sells, with numbers if found",
+"priceRange":"e.g. 199-329 บาท","commission":"e.g. Shopee 7-10%","problem":"the problem a clip can show","features":["..."],
+"fitTopic":"which clip topic leads to it","sources":["urls"]}]}  (8-12 products, best first)
+and research/selling-tips.md (Thai, short bullet points, each with its source link).
+Never invent sales numbers: write "ไม่พบตัวเลข" when a source does not give one.
+Finish by printing the line: saved research/products-${d}.json`;
+    }
     case 'captions':
       return `${BRIEF}
 Write the post texts for the clip clips/${a.clipId}/clip.json and save them as clips/${a.clipId}/captions.json:
@@ -108,7 +128,10 @@ export function stepCommand(step: Step, opt: {ttsEngine: string; writer: Writer 
   if (step.op === 'leadin') return tsx('scripts/leadin.ts', id, '1.0');
   if (step.op === 'render') return npm('render', id);
   if (step.op === 'tts') return npm('tts', id, ...(opt.ttsEngine ? ['--engine', opt.ttsEngine] : []));
+  if (step.op === 'research' && !hasClaudeCli()) throw new Error('รีเสิร์ชต้องใช้ Claude Code (คำสั่ง claude) บนเครื่องนี้');
   if (!opt.writer) throw new Error('ไม่มีทั้ง ANTHROPIC_API_KEY และ Claude Code (คำสั่ง claude) บนเครื่องนี้');
+  // Research needs the web: only Claude Code (web search on the owner's Claude login) does that step.
+  if (step.op === 'research') return claude(claudePrompt(step), 'Read,Write,Glob,Grep,WebSearch,WebFetch');
   if (opt.writer === 'claude-code') return claude(claudePrompt(step));
   if (step.op === 'ideas') return npm('ideas', String(a.count), String(a.sellRatio ?? 0));
   if (step.op === 'script') return npm('script', String(a.file), String(a.n));
@@ -145,6 +168,8 @@ export function planSteps(kind: string, p: Record<string, any>): Step[] {
       return productionSteps(clipId);
     case 'captions':
       return [{label: 'เขียนแคปชันทุกแพลตฟอร์ม', op: 'captions', args: {clipId}}];
+    case 'research':
+      return [{label: 'Claude ค้นสินค้าขายดี + เทคนิคขาย', op: 'research', args: {}}];
     case 'revise':
       return [{label: 'Claude แก้สคริปต์ตามคอมเมนต์', op: 'revise', args: {clipId, comments: p.comments}}, ...productionSteps(clipId, true)];
     default:

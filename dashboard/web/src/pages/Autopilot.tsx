@@ -20,7 +20,7 @@ interface Product {
 interface Autopilot {
   config: AutopilotConfig;
   state: AutopilotState;
-  nextSlot?: string;
+  nextSlots: Partial<Record<Platform, string>>;
   connections: {youtube: Conn; meta: Conn; tiktok: Conn};
   dryPublish: boolean;
   publishing: boolean;
@@ -29,13 +29,13 @@ interface Autopilot {
   active: boolean;
 }
 
-const FLOW = ['คิดไอเดีย (ความรู้ + ขายของ)', 'เลือกหัวข้อของวัน', 'เขียนสคริปต์', 'ภาพ + เสียง + เรนเดอร์', 'แคปชันทุกแพลตฟอร์ม', 'ตรวจคลิปอัตโนมัติ', 'คุณดูและกดอนุมัติ', 'โพสต์ตามเวลา', 'ดึงยอดวิว / รายได้'];
+const FLOW = ['รีเสิร์ชสินค้า / คุณสั่งหัวข้อเอง', 'คิดไอเดีย (ความรู้ + ขายของ)', 'เลือกหัวข้อของวัน', 'เขียนสคริปต์', 'ภาพ + เสียง + เรนเดอร์', 'แคปชันทุกแพลตฟอร์ม', 'ตรวจคลิปอัตโนมัติ', 'คุณดูและกดอนุมัติ', 'โพสต์ตามเวลา', 'ดึงยอดวิว / รายได้'];
 
 export function AutopilotPage({s}: {s: State}) {
   const [a, setA] = useState<Autopilot | null>(null);
   const [busy, run] = useAction();
-  const [times, setTimes] = useState('');
-  const load = () => api<Autopilot>('/api/autopilot').then((x) => (setA(x), setTimes(x.config.postTimes.join(', '))));
+  const [times, setTimes] = useState<Record<Platform, string> | null>(null);
+  const load = () => api<Autopilot>('/api/autopilot').then((x) => (setA(x), setTimes((t) => t ?? (Object.fromEntries(PLATFORMS.map((p) => [p, (x.config.postTimes[p] ?? []).join(', ')])) as Record<Platform, string>))));
   useEffect(() => {
     load();
     const t = setInterval(load, 5000);
@@ -71,7 +71,7 @@ export function AutopilotPage({s}: {s: State}) {
 
       <ol className="stepper stepper-wrap">
         {FLOW.map((f, i) => (
-          <li key={f} className={i === 6 ? 'now' : ''}>
+          <li key={f} className={i === 7 ? 'now' : ''}>
             <span>{i + 1}</span>
             {f}
           </li>
@@ -94,7 +94,7 @@ export function AutopilotPage({s}: {s: State}) {
               </div>
               <div>
                 <small>โพสต์รอบถัดไป</small>
-                <b className="small">{a.nextSlot ? dateTime(a.nextSlot) : '–'}</b>
+                <b className="small">{Object.values(a.nextSlots).sort()[0] ? dateTime(Object.values(a.nextSlots).sort()[0]!) : '–'}</b>
               </div>
             </div>
             <p className="muted small">ดึงยอดล่าสุด: {a.state.lastSyncAt ? `${ago(a.state.lastSyncAt)} · ${a.state.lastSyncResult ?? ''}` : 'ยังไม่เคย'}</p>
@@ -125,6 +125,10 @@ export function AutopilotPage({s}: {s: State}) {
                 <input type="number" min={0} max={30} value={c.minIdeas} onChange={(e) => save({minIdeas: Number(e.target.value)})} />
               </label>
               <label>
+                รีเสิร์ชสินค้าขายดีทุกกี่วัน (0 = ปิด)
+                <input type="number" min={0} max={60} value={c.researchEveryDays} onChange={(e) => save({researchEveryDays: Number(e.target.value)})} />
+              </label>
+              <label>
                 ดึงยอดทุกกี่ชั่วโมง
                 <input type="number" min={1} max={48} value={c.syncEveryHours} onChange={(e) => save({syncEveryHours: Number(e.target.value)})} />
               </label>
@@ -139,13 +143,26 @@ export function AutopilotPage({s}: {s: State}) {
             </label>
           </Card>
 
-          <Card title="เวลาโพสต์" sub="โพสต์รอบละ 1 คลิป ถ้าเปิดเครื่องหลังเวลาโพสต์ จะโพสต์ทันทีที่เปิด (ภายในวันเดียวกัน)">
-            <div className="row">
-              <input value={times} onChange={(e) => setTimes(e.target.value)} placeholder="12:00, 19:00" />
-              <button className="btn btn-sm btn-primary" disabled={busy} onClick={() => save({postTimes: times.split(/[,\s]+/).filter(Boolean)})}>
-                บันทึกเวลา
-              </button>
-            </div>
+          <Card title="เวลาโพสต์แต่ละแพลตฟอร์ม" sub="ค่าเริ่มต้นมาจากรีเสิร์ชช่วงเวลาที่คนไทยดูมากที่สุด แพลตฟอร์มละ 1 คลิปต่อรอบ ถ้าเปิดเครื่องหลังเวลาโพสต์ จะโพสต์ทันทีที่เปิด (ภายในวันเดียวกัน)">
+            {times && (
+              <div className="form-grid">
+                {PLATFORMS.map((p) => (
+                  <label key={p}>
+                    <span>
+                      <PlatformDot p={p} /> {a.nextSlots[p] && <span className="muted small">ถัดไป {dateTime(a.nextSlots[p]!)}</span>}
+                    </span>
+                    <input value={times[p]} onChange={(e) => setTimes({...times, [p]: e.target.value})} placeholder="เช่น 11:30, 19:00" />
+                  </label>
+                ))}
+              </div>
+            )}
+            <button
+              className="btn btn-sm btn-primary"
+              disabled={busy || !times}
+              onClick={() => save({postTimes: Object.fromEntries(PLATFORMS.map((p) => [p, times![p].split(/[,\s]+/).filter(Boolean)])) as AutopilotConfig['postTimes']})}
+            >
+              บันทึกเวลา
+            </button>
             <div className="form-grid">
               <label>
                 TikTok
@@ -209,10 +226,10 @@ export function AutopilotPage({s}: {s: State}) {
             </table>
           </Card>
 
-          <Card title={`สินค้าที่ขาย (${a.products.length})`} sub={<>แก้ไขที่ไฟล์ <code>products/products.json</code> ใส่ลิงก์ affiliate ของคุณเอง</>}>
+          <Card title={`สินค้าที่ขาย (${a.products.filter((p) => p.active !== false).length})`} sub={<a href="#/products">จัดการสินค้า ใส่ลิงก์ และดูผลรีเสิร์ช →</a>}>
             {a.products.length ? (
               <ul className="facts">
-                {a.products.map((p) => (
+                {a.products.filter((p) => p.active !== false).map((p) => (
                   <li key={p.id}>
                     <b>
                       {p.name} {p.active === false && <span className="tag">ปิดอยู่</span>}
