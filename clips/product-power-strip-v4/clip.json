@@ -1,0 +1,506 @@
+{
+  "id": "product-power-strip-v4",
+  "title": "ปลั๊กพ่วง 2300W เสียบอะไรได้บ้าง คำนวณให้ดูทีละขั้น (อธิบาย + ขาย)",
+  "style": "คำนวณให้ดูทีละขั้น + สินค้าเป็นคำตอบ",
+  "series": "ไฟแลบ รีวิว",
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "shop": true,
+  "safetyNote": false,
+  "story": "คำถาม-ไม่ต้องเดา-ขั้น 1..4-สรุป-ตะกร้า-ชวนคอมเมนต์",
+  "voiceEngine": "gemini",
+  "caption": "ปลั๊กพ่วง 2300W เสียบอะไรได้บ้าง? ไม่ต้องเดา คำนวณให้ดูทีละขั้น ⚡ 1) ดูวัตต์สูงสุดบนปลั๊ก 2) ดูวัตต์ที่ป้ายเครื่องใช้ 3) รวมกันห้ามเกิน 4) เลือกปลั๊กที่มี มอก. ตัวในคลิปรับ 2300W ปลั๊ก 3 ขา USB + Type-C 🛒 อยู่ในตะกร้า บ้านคุณเสียบอะไรรวมกันบ้าง? คอมเมนต์บอกหน่อย",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ปลั๊กพ่วง",
+    "#มอก",
+    "#ความรู้ไฟฟ้า",
+    "#รีวิว",
+    "#ของใช้ในบ้าน"
+  ],
+  "cover": {
+    "tag": "คำนวณให้ดู",
+    "lines": [
+      "ปลั๊กพ่วง 2300W",
+      "เสียบอะไรได้บ้าง?"
+    ],
+    "photos": [
+      "clips/product-power-strip/strip.jpg"
+    ],
+    "labels": [
+      "รับได้ 2300W"
+    ]
+  },
+  "factChecks": [
+    {
+      "claim": "รับกำลังไฟสูงสุด 2300W, มอก. 2432-2555, ปลั๊ก 3 ขา, USB-A 3 ช่อง + Type-C 1 ช่อง, สายยาว 2 เมตร, รุ่น NO:N97",
+      "source": "ภาพหน้าร้านที่เจ้าของช่องส่งมา (18 ธ.ค. 2569); เช็กกับหน้าร้านจริงก่อนโพสต์"
+    },
+    {
+      "claim": "จำนวนช่องเสียบ: คลิปไม่พูดตัวเลข เพราะหน้าร้านเขียน 6 ช่อง แต่ภาพสินค้ามีเต้ารับ 7 ช่อง",
+      "source": "ภาพหน้าร้าน"
+    },
+    {
+      "claim": "หม้อหุงข้าว ราว 700W, กาต้มน้ำ ราว 1500W (ค่าทั่วไป แต่ละรุ่นต่างกัน)",
+      "source": "ป้ายสเปกเครื่องใช้ไฟฟ้าทั่วไปในตลาดไทย"
+    },
+    {
+      "claim": "สแกน QR มอก. เพื่อตรวจใบอนุญาต",
+      "source": "สมอ. (TISI) ให้ตรวจผ่าน QR บนเครื่องหมาย; สแกนของจริงก่อนโพสต์ว่าขึ้นชื่อผู้ผลิตตรงกับหน้าร้าน"
+    },
+    {
+      "claim": "2300W มาจาก 10A × 230V (ปลั๊กพ่วงตาม มอก. 2432 ทั่วไปพิกัด 10A)",
+      "source": "ค่าทั่วไปของปลั๊กพ่วง มอก. 2432; เช็กตัวเลข A บนตัวสินค้าจริง"
+    },
+    {
+      "claim": "ไดร์เป่าผม ≈ 1200W, ทีวี + ที่ชาร์จมือถือ ≈ 150W (ค่าประมาณ)",
+      "source": "ป้ายสเปกเครื่องใช้ทั่วไป แต่ละรุ่นต่างกัน"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "ปลั๊กพ่วง 2300W เสียบอะไรได้บ้าง?",
+      "sub": "ไม่ต้องเดา คำนวณให้ดู",
+      "narration": "ปลั๊กพ่วง 2300 วัตต์ เสียบอะไรได้บ้าง <short pause> ไม่ต้องเดาครับ <short pause> คำนวณให้ดูทีละขั้น",
+      "acts": [
+        {
+          "pose": "think"
+        },
+        {
+          "pose": "chart",
+          "cue": "คำนวณ"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s2-fp19589880.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-closeup_19589880.htm"
+      },
+      "photo": {
+        "src": "clips/product-power-strip/strip.jpg",
+        "credit": "ภาพสินค้าจากหน้าร้าน"
+      },
+      "photoLabel": "รับได้ 2300W",
+      "cues": [
+        {
+          "text": "ปลั๊กพ่วง",
+          "start": 1,
+          "end": 1.21
+        },
+        {
+          "text": "2300 วัตต์",
+          "start": 1.21,
+          "end": 3
+        },
+        {
+          "text": "เสียบอะไรได้บ้าง",
+          "start": 3,
+          "end": 4.57
+        },
+        {
+          "text": "ไม่ต้องเดาครับ",
+          "start": 4.57,
+          "end": 6.11
+        },
+        {
+          "text": "คำนวณให้ดูทีละขั้น",
+          "start": 6.11,
+          "end": 7.98
+        }
+      ],
+      "audio": "clips/product-power-strip-v3/audio/s1-1797674437445.fix.lead.mp3",
+      "duration": 8.18,
+      "leadIn": 1
+    },
+    {
+      "type": "media",
+      "stepTag": "ขั้น 1/4 · รู้เกณฑ์",
+      "need": "ภาพหน้าร้าน วง 2300W",
+      "real": false,
+      "src": "clips/product-power-strip/listing.jpg",
+      "aspect": 1.113,
+      "zoom": 1.6,
+      "caption": "ดูวัตต์สูงสุดบนปลั๊ก",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.03,
+          "y": 0.225,
+          "w": 0.4,
+          "h": 0.07,
+          "at": 1.6,
+          "label": "สูงสุด 2300W",
+          "labelSide": "bottom"
+        }
+      ],
+      "narration": "ขั้นแรก ดูตัวเลขบนปลั๊กก่อน <short pause> ตัวนี้รับได้สูงสุด 2300 วัตต์ <short pause> รวมกันห้ามเกินนี้",
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "warn",
+          "cue": "ห้ามเกิน"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s2-fp19589880.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-closeup_19589880.htm"
+      },
+      "cues": [
+        {
+          "text": "ขั้นแรก",
+          "start": 0,
+          "end": 0.58
+        },
+        {
+          "text": "ดูตัวเลขบนปลั๊กก่อน",
+          "start": 0.58,
+          "end": 2.08
+        },
+        {
+          "text": "ตัวนี้รับได้สูงสุด",
+          "start": 2.08,
+          "end": 3.88
+        },
+        {
+          "text": "2300 วัตต์",
+          "start": 3.88,
+          "end": 5.36
+        },
+        {
+          "text": "รวมกันห้ามเกินนี้",
+          "start": 5.36,
+          "end": 7.01
+        }
+      ],
+      "audio": "clips/product-power-strip-v3/audio/s2-1797674437851.fix.mp3",
+      "duration": 7.21
+    },
+    {
+      "type": "list",
+      "stepTag": "ขั้น 2/4 · ดูวัตต์เครื่องใช้",
+      "title": "วัตต์โดยประมาณ",
+      "items": [
+        "หม้อหุงข้าว ≈ 700 W",
+        "กาต้มน้ำ ≈ 1,500 W",
+        "ไดร์เป่าผม ≈ 1,200 W",
+        "ทีวี + ชาร์จมือถือ ≈ 150 W"
+      ],
+      "narration": "ขั้นที่สอง ดูวัตต์ที่ป้ายเครื่องใช้ <short pause> หม้อหุงข้าว ราว 700 <short pause> กาต้มน้ำ 1500 <short pause> ไดร์เป่าผม 1200 <short pause> ทีวีกับที่ชาร์จมือถือ ราว 150 วัตต์",
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "point",
+          "cue": "กาต้มน้ำ"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s1-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "cues": [
+        {
+          "text": "ขั้นที่สอง",
+          "start": 0,
+          "end": 0.83
+        },
+        {
+          "text": "ดูวัตต์ที่ป้ายเครื่องใช้",
+          "start": 0.83,
+          "end": 2.42
+        },
+        {
+          "text": "หม้อหุงข้าว ราว",
+          "start": 2.42,
+          "end": 3.65
+        },
+        {
+          "text": "700",
+          "start": 3.65,
+          "end": 4.41
+        },
+        {
+          "text": "กาต้มน้ำ",
+          "start": 4.41,
+          "end": 4.81
+        },
+        {
+          "text": "1500",
+          "start": 4.81,
+          "end": 6.53
+        },
+        {
+          "text": "ไดร์เป่าผม",
+          "start": 6.53,
+          "end": 6.76
+        },
+        {
+          "text": "1200",
+          "start": 6.76,
+          "end": 8.62
+        },
+        {
+          "text": "ทีวีกับที่ชาร์จมือถือ",
+          "start": 8.62,
+          "end": 9.68
+        },
+        {
+          "text": "ราว 150 วัตต์",
+          "start": 9.68,
+          "end": 12.02
+        }
+      ],
+      "audio": "clips/product-power-strip-v3/audio/s3-1797674438291.fix.mp3",
+      "duration": 12.22
+    },
+    {
+      "type": "calc",
+      "stepTag": "ขั้น 3/4 · รวมดู",
+      "lines": [
+        "หุงข้าว + กาต้ม = 2,200 W",
+        "+ ไดร์ = 3,400 W เกิน!",
+        "ทีวี + มือถือ = 150 W"
+      ],
+      "narration": "ขั้นที่สาม รวมดู <short pause> หม้อหุงข้าวกับกาต้มน้ำ รวม 2200 วัตต์ เกือบเต็มแล้ว <short pause> ถ้าเสียบไดร์เพิ่ม เป็น 3400 วัตต์ เกินไปมาก <short pause> แต่ทีวีกับชาร์จมือถือ แค่ 150 วัตต์ สบาย",
+      "acts": [
+        {
+          "pose": "chart"
+        },
+        {
+          "pose": "shock",
+          "cue": "เกินไปมาก"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "สบาย"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s1-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "cues": [
+        {
+          "text": "ขั้นที่สาม รวมดู",
+          "start": 0,
+          "end": 0.94
+        },
+        {
+          "text": "หม้อหุงข้าวกับกาต้มน้ำ",
+          "start": 0.94,
+          "end": 2.91
+        },
+        {
+          "text": "รวม 2200 วัตต์",
+          "start": 2.91,
+          "end": 5.09
+        },
+        {
+          "text": "เกือบเต็มแล้ว",
+          "start": 5.09,
+          "end": 6.07
+        },
+        {
+          "text": "ถ้าเสียบไดร์เพิ่ม เป็น",
+          "start": 6.07,
+          "end": 7.52
+        },
+        {
+          "text": "3400 วัตต์",
+          "start": 7.52,
+          "end": 9.19
+        },
+        {
+          "text": "เกินไปมาก",
+          "start": 9.19,
+          "end": 10.13
+        },
+        {
+          "text": "แต่ทีวีกับชาร์จมือถือ",
+          "start": 10.13,
+          "end": 11.86
+        },
+        {
+          "text": "แค่ 150 วัตต์",
+          "start": 11.86,
+          "end": 13.61
+        },
+        {
+          "text": "สบาย",
+          "start": 13.61,
+          "end": 14.52
+        }
+      ],
+      "audio": "clips/product-power-strip-v3/audio/s4-1797674438757.fix.mp3",
+      "duration": 14.72
+    },
+    {
+      "type": "media",
+      "stepTag": "ขั้น 4/4 · เลือกปลั๊กให้ถูก",
+      "need": "ตัวปลั๊กพ่วง วง USB",
+      "real": false,
+      "src": "clips/product-power-strip/strip.jpg",
+      "aspect": 0.75,
+      "zoom": 1.5,
+      "caption": "เลือกตัวที่มี มอก.",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.37,
+          "y": 0.34,
+          "w": 0.18,
+          "h": 0.3,
+          "at": 4.5,
+          "label": "USB 3 + Type-C",
+          "labelSide": "bottom"
+        }
+      ],
+      "narration": "ขั้นสุดท้าย เลือกปลั๊กที่มี มอก. <short pause> ตัวนี้รับ 2300 วัตต์ ปลั๊กสามขา มีสายดิน <short pause> มียูเอสบีกับไทป์ซี ชาร์จมือถือได้เลย",
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "point",
+          "cue": "ยูเอสบี"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s11-fp20249878.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-close-up-concept-technology-everyday-life_20249878.htm"
+      },
+      "cues": [
+        {
+          "text": "ขั้นสุดท้าย",
+          "start": 0,
+          "end": 0.74
+        },
+        {
+          "text": "เลือกปลั๊กที่มี มอก.",
+          "start": 0.74,
+          "end": 2.71
+        },
+        {
+          "text": "ตัวนี้รับ",
+          "start": 2.71,
+          "end": 3.39
+        },
+        {
+          "text": "2300 วัตต์",
+          "start": 3.39,
+          "end": 4.99
+        },
+        {
+          "text": "ปลั๊กสามขา มีสายดิน",
+          "start": 4.99,
+          "end": 6.45
+        },
+        {
+          "text": "มียูเอสบีกับไทป์ซี",
+          "start": 6.45,
+          "end": 8.47
+        },
+        {
+          "text": "ชาร์จมือถือได้เลย",
+          "start": 8.47,
+          "end": 10.01
+        }
+      ],
+      "audio": "clips/product-power-strip-v3/audio/s5-1797674439287.fix.mp3",
+      "duration": 10.21
+    },
+    {
+      "type": "hook",
+      "big": "ของร้อน เสียบทีละตัว",
+      "narration": "สรุป ของร้อน เสียบทีละตัว <short pause> ปลั๊กพ่วงตัวนี้ อยู่ในตะกร้าครับ <short pause> แล้วบ้านคุณ เสียบอะไรรวมกันบ้าง บอกในคอมเมนต์ครับ",
+      "acts": [
+        {
+          "pose": "warn"
+        },
+        {
+          "pose": "present",
+          "cue": "ปลั๊กพ่วงตัวนี้"
+        },
+        {
+          "pose": "wave",
+          "cue": "บ้านคุณ"
+        }
+      ],
+      "product": {
+        "name": "ปลั๊กพ่วง มอก.",
+        "note": "2300W · USB-C",
+        "image": "clips/product-power-strip/strip.jpg",
+        "icon": "plug",
+        "at": 2.2
+      },
+      "bg": {
+        "src": "clips/extension-cord/bg-s12-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
+      },
+      "cues": [
+        {
+          "text": "สรุป ของร้อน",
+          "start": 0,
+          "end": 0.55
+        },
+        {
+          "text": "เสียบทีละตัว",
+          "start": 0.55,
+          "end": 2.16
+        },
+        {
+          "text": "ปลั๊กพ่วงตัวนี้",
+          "start": 2.16,
+          "end": 3.52
+        },
+        {
+          "text": "อยู่ในตะกร้าครับ",
+          "start": 3.52,
+          "end": 4.72
+        },
+        {
+          "text": "แล้วบ้านคุณ",
+          "start": 5.07,
+          "end": 6.4
+        },
+        {
+          "text": "เสียบอะไรรวมกันบ้าง",
+          "start": 6.4,
+          "end": 9.21
+        },
+        {
+          "text": "บอกในคอมเมนต์ครับ",
+          "start": 9.21,
+          "end": 10.36
+        }
+      ],
+      "audio": "clips/product-power-strip-v3/audio/s6-gap.mp3",
+      "duration": 10.56,
+      "tail": true
+    }
+  ],
+  "karaoke": true,
+  "chapters": [
+    {
+      "label": "โจทย์",
+      "scene": 0
+    },
+    {
+      "label": "คำนวณ",
+      "scene": 1
+    },
+    {
+      "label": "เลือกปลั๊ก",
+      "scene": 4
+    },
+    {
+      "label": "สรุป",
+      "scene": 5
+    }
+  ]
+}

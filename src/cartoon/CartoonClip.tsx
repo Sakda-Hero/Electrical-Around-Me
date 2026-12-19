@@ -54,7 +54,7 @@ const Sfx: React.FC<{name: 'whoosh' | 'pop' | 'tick' | 'ding'; at?: number; volu
     <Audio src={staticFile(`sfx/${name}.mp3`)} volume={volume} />
   </Sequence>
 );
-const ClipCtx = React.createContext<{teaser?: string; next?: string}>({});
+const ClipCtx = React.createContext<{teaser?: string; next?: string; karaoke?: boolean}>({});
 
 const pop = (f: number, fps: number, delay = 0, damping = 12) => spring({frame: f - delay, fps, config: {damping, mass: 0.6}});
 
@@ -555,6 +555,8 @@ const fitSize = (text: string) => {
 const Bubble: React.FC<{text: string; dur: number; cues?: {text: string; start: number; end: number}[]}> = ({text, dur, cues}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
+  const {karaoke} = React.useContext(ClipCtx);
+  if (karaoke && cues?.length) return <KaraokeBubble cues={cues} />;
   let chunks: string[];
   let idx = 0;
   let start = 0;
@@ -597,6 +599,84 @@ const Bubble: React.FC<{text: string; dur: number; cues?: {text: string; start: 
             </React.Fragment>
           ))}
         </span>
+      </div>
+    </div>
+  );
+};
+
+// Karaoke bubble: phrases of the current group appear as the voice reaches them; the phrase being spoken is boxed in
+// yellow with selection handles, spoken ones stay solid, coming ones wait blurred (owner's reference, 19 Dec 2026).
+const BubbleFrame: React.FC = () => (
+  <svg width={BUBBLE.w + 40} height={BUBBLE.h + 140} style={{position: 'absolute', left: -20, top: -10}}>
+    <path
+      d={`M40,10 H${BUBBLE.w} Q${BUBBLE.w + 20},10 ${BUBBLE.w + 20},40 V${BUBBLE.h - 10} Q${BUBBLE.w + 20},${BUBBLE.h + 20} ${BUBBLE.w},${BUBBLE.h + 20} H130 L40,${BUBBLE.h + 120} L80,${BUBBLE.h + 20} H40 Q10,${BUBBLE.h + 20} 10,${BUBBLE.h - 10} V40 Q10,10 40,10 Z`}
+      fill="#fff"
+      stroke={C.ink}
+      strokeWidth={8}
+      strokeLinejoin="round"
+    />
+  </svg>
+);
+const KaraokeBubble: React.FC<{cues: {text: string; start: number; end: number}[]}> = ({cues}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = f / fps;
+  // groups of phrases that fit the bubble together
+  const groups: {text: string; start: number; end: number}[][] = [];
+  for (const c of cues) {
+    const g = groups[groups.length - 1];
+    if (g && [...g, c].map((x) => x.text).join(' ').length <= 46) g.push(c);
+    else groups.push([c]);
+  }
+  let gi = 0;
+  groups.forEach((g, i) => {
+    if (t >= g[0].start) gi = i;
+  });
+  const g = groups[gi];
+  const size = Math.min(50, Math.max(38, fitSize(g.map((x) => x.text).join(' '))));
+  let cur = -1;
+  g.forEach((c, i) => {
+    if (t >= c.start) cur = i;
+  });
+  return (
+    <div style={{position: 'absolute', left: BUBBLE.x, top: BUBBLE.y, width: BUBBLE.w, height: BUBBLE.h}}>
+      <BubbleFrame />
+      <div style={{position: 'absolute', inset: '30px 30px 20px 34px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', alignContent: 'center', justifyContent: 'center', gap: '6px 14px', textAlign: 'center'}}>
+        {g.map((c, i) => {
+          const state = i < cur ? 'done' : i === cur ? 'now' : 'next';
+          const p = state === 'now' ? spring({frame: f - Math.round(c.start * fps), fps, config: {damping: 13, mass: 0.5}}) : 1;
+          return (
+            <span
+              key={i}
+              style={{
+                position: 'relative',
+                fontSize: size,
+                fontWeight: 700,
+                lineHeight: 1.3,
+                color: state === 'next' ? '#9AA6B8' : C.ink,
+                filter: state === 'next' ? 'blur(5px)' : 'none',
+                opacity: state === 'next' ? 0.55 : 1,
+                background: state === 'now' ? C.yellow : 'transparent',
+                border: state === 'now' ? `4px solid ${C.ink}` : '4px solid transparent',
+                borderRadius: 10,
+                padding: '0 10px',
+                transform: `scale(${state === 'now' ? 0.9 + 0.1 * p : 1})`,
+                whiteSpace: baseLen(c.text) > 13 ? 'normal' : 'nowrap',
+              }}
+            >
+              {c.text}
+              {state === 'now' &&
+                [
+                  [-9, -9],
+                  [-9, 'r'],
+                  ['b', -9],
+                  ['b', 'r'],
+                ].map(([y, x], k) => (
+                  <span key={k} style={{position: 'absolute', width: 12, height: 12, background: '#fff', border: `3px solid ${C.ink}`, ...(y === 'b' ? {bottom: -9} : {top: y as number}), ...(x === 'r' ? {right: -9} : {left: x as number})}} />
+                ))}
+            </span>
+          );
+        })}
       </div>
     </div>
   );
@@ -918,6 +998,34 @@ const Progress: React.FC<{starts: number[]; total: number}> = ({starts, total}) 
   );
 };
 
+// Chapter tabs (owner's reference reel, 19 Dec 2026): numbered tabs along the top instead of the plain bar, the
+// current one filled yellow and filling up as its part plays, so the viewer sees where the clip is going.
+const ChapterTabs: React.FC<{chapters: {label: string; scene: number}[]; starts: number[]; total: number}> = ({chapters, starts, total}) => {
+  const f = useCurrentFrame();
+  const w = 940;
+  const gap = 10;
+  const tw = (w - gap * (chapters.length - 1)) / chapters.length;
+  return (
+    <div style={{position: 'absolute', left: 70, top: 128, width: w, display: 'flex', gap}}>
+      {chapters.map((c, i) => {
+        const from = starts[c.scene] ?? 0;
+        const to = i + 1 < chapters.length ? starts[chapters[i + 1].scene] ?? total : total;
+        const p = Math.max(0, Math.min(1, (f - from) / Math.max(1, to - from)));
+        const now = f >= from && f < to;
+        const done = f >= to;
+        return (
+          <div key={i} style={{position: 'relative', width: tw, height: 52, borderRadius: 26, overflow: 'hidden', border: `4px solid ${now || done ? C.yellow : 'rgba(255,255,255,0.35)'}`, background: now ? C.yellow : 'rgba(14,24,44,0.75)'}}>
+            <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: `${p * 100}%`, background: now ? 'rgba(255,255,255,0.5)' : 'rgba(255,198,41,0.35)'}} />
+            <div style={{position: 'relative', textAlign: 'center', lineHeight: '44px', fontSize: 30, fontWeight: 700, color: now ? C.ink : done ? '#fff' : 'rgba(255,255,255,0.6)', whiteSpace: 'nowrap'}}>
+              {String(i + 1).padStart(2, '0')} {c.label}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
 // Open loop from the first second: a sticker promising what comes at the end, so the viewer stays for it.
 const Teaser: React.FC<{text: string; dur: number}> = ({text, dur}) => {
   const f = useCurrentFrame();
@@ -946,7 +1054,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
   // with demo boards (their title sits where the sticker is) the sticker shows over the hook only
   const teaserDur = clip.scenes.length > 2 ? starts[clip.scenes[1].type === 'demo' ? 1 : 2] : total;
   return (
-    <ClipCtx.Provider value={{teaser: clip.teaser, next: clip.next}}>
+    <ClipCtx.Provider value={{teaser: clip.teaser, next: clip.next, karaoke: !!(clip as {karaoke?: boolean}).karaoke}}>
     <HostLook.Provider value={clip.host}>
     <Acting.Provider value={!!(clip as {acting?: boolean}).acting}>
     <ShopCtx.Provider value={!!(clip as {shop?: boolean}).shop}>
@@ -964,7 +1072,11 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         return seq;
       })}
       <Safe>
-      <Progress starts={starts} total={total} />
+      {(clip as {chapters?: {label: string; scene: number}[]}).chapters?.length ? (
+        <ChapterTabs chapters={(clip as {chapters: {label: string; scene: number}[]}).chapters} starts={starts} total={total} />
+      ) : (
+        <Progress starts={starts} total={total} />
+      )}
       {clip.teaser && (
         <Sequence from={0} durationInFrames={teaserDur}>
           <Teaser text={clip.teaser} dur={teaserDur} />

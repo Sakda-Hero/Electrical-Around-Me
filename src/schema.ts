@@ -156,6 +156,11 @@ export const clipSchema = z.object({
   banner: z.boolean().default(false),
   // Product review / basket clip (owner, 18 Dec 2026): draw the shoppable product cards of this clip.
   shop: z.boolean().default(false),
+  // Karaoke speech bubble (owner's reference reel, 19 Dec 2026): the whole phrase group is shown, the phrase being
+  // spoken sits in a yellow selection box, upcoming phrases are blurred until the voice reaches them.
+  karaoke: z.boolean().default(false),
+  // Chapter tabs in place of the plain progress bar ("01 ฮุค · 02 คำนวณ · 03 สรุป"): `scene` = first scene index.
+  chapters: z.array(z.object({label: z.string(), scene: z.number()})).optional(),
   scenes: z.array(sceneSchema).min(2),
   // Every number in the clip with where it came from, for the review step.
   factChecks: z.array(z.object({claim: z.string(), source: z.string()})).default([]),
