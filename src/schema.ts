@@ -14,6 +14,8 @@ const base = {
   // stiff talking head, he should act things out"). Each act starts `at` seconds into the scene (or when
   // the voice reaches phrase `cue`), switches to `pose` with a little hop, and walks him `dx`/`dy` px from his spot.
   acts: z.array(z.object({at: z.number().optional(), cue: z.union([z.number(), z.string()]).optional(), pose: z.string(), dx: z.number().default(0), dy: z.number().default(0)})).optional(),
+  // Step sticker on the board's top-right corner for step-by-step explainers, e.g. "ขั้น 2/4 · ดูวัตต์".
+  stepTag: z.string().optional(),
   // Lights-out: the whole frame goes dark from `dark` seconds (blackout scenes); the host carries a torch.
   dark: z.union([z.number(), z.string()]).optional(),
   // Seconds. Filled in by the TTS step from the real audio length; estimated if absent.

@@ -889,6 +889,11 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean; 
         <Logo size={64} />
         <span style={{fontSize: 40, fontWeight: 700, color: C.yellow}}>ไฟแลบ</span>
       </div>
+      {(s as {stepTag?: string}).stepTag && (
+        <div style={{position: 'absolute', right: 1080 - BOARD.x - BOARD.w - 20, top: BOARD.y - 34, transform: `rotate(3deg) scale(${Math.min(1, enter * 1.2)})`, transformOrigin: 'right center', background: C.yellow, border: `5px solid ${C.ink}`, borderRadius: 50, padding: '4px 26px', fontSize: 40, fontWeight: 700, color: C.ink, boxShadow: `5px 5px 0 ${C.ink}`, whiteSpace: 'nowrap'}}>
+          {(s as {stepTag?: string}).stepTag}
+        </div>
+      )}
       {s.photo && <PhotoCard src={s.photo.src} label={s.photoLabel} still={prev?.photo?.src === s.photo.src} />}
       {(s as {dark?: number | string}).dark !== undefined && <Dark at={darkAt(s)} />}
       <Host s={s} prev={prev} walk={{dur, first, last}} />
