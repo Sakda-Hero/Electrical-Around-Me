@@ -74,28 +74,28 @@
       "cues": [
         {
           "text": "กิ่งไม้ บังแผงโซลาร์",
-          "start": 0,
-          "end": 1.67
+          "start": 1,
+          "end": 2.47
         },
         {
           "text": "แค่แผงเดียว",
-          "start": 1.67,
-          "end": 2.52
+          "start": 2.47,
+          "end": 3.27
         },
         {
           "text": "ทำไมไฟ",
-          "start": 2.52,
-          "end": 3.83
+          "start": 3.27,
+          "end": 4.6
         },
         {
           "text": "หายไปเยอะกว่าที่คิด",
-          "start": 3.83,
-          "end": 5.45
+          "start": 4.6,
+          "end": 6.18
         }
       ],
-      "audio": "clips/solar-ep16-shading/audio/s1-1797561021769.fix.lead.fix.mp3",
-      "duration": 5.65,
-      "leadIn": 0.5
+      "audio": "clips/solar-ep16-shading/audio/s1-1797758156538.fix.lead.mp3",
+      "duration": 6.38,
+      "leadIn": 1
     },
     {
       "type": "demo",
@@ -132,36 +132,36 @@
         {
           "text": "เพราะแผงส่วนใหญ่",
           "start": 0,
-          "end": 0.99
+          "end": 1.09
         },
         {
           "text": "ต่อกันเป็นสาย",
-          "start": 0.99,
-          "end": 2.22
+          "start": 1.09,
+          "end": 2.31
         },
         {
           "text": "เหมือนสายยางเส้นเดียว",
-          "start": 2.22,
-          "end": 3.83
+          "start": 2.31,
+          "end": 4.13
         },
         {
           "text": "พอมีเงา บังแผงเดียว",
-          "start": 3.83,
-          "end": 5.95
+          "start": 4.13,
+          "end": 6.06
         },
         {
           "text": "ไฟทั้งสาย",
-          "start": 5.95,
-          "end": 7.85
+          "start": 6.06,
+          "end": 7.36
         },
         {
           "text": "ไหลช้าลงตามไปด้วย",
-          "start": 7.85,
-          "end": 8.78
+          "start": 7.36,
+          "end": 9.36
         }
       ],
-      "audio": "clips/solar-ep16-shading/audio/s2-1797561022207.fix.mp3",
-      "duration": 8.98
+      "audio": "clips/solar-ep16-shading/audio/s2-1797758156961.fix.mp3",
+      "duration": 9.56
     },
     {
       "type": "demo",
@@ -199,46 +199,46 @@
         {
           "text": "วิธีแก้",
           "start": 0,
-          "end": 0.88
+          "end": 0.87
         },
         {
           "text": "ตัดกิ่งไม้",
-          "start": 0.88,
-          "end": 1.29
+          "start": 0.87,
+          "end": 1.4
         },
         {
           "text": "ที่ยื่นมาบัง",
-          "start": 1.29,
-          "end": 2.65
+          "start": 1.4,
+          "end": 3.1
         },
         {
           "text": "ไฟก็กลับมาเต็ม",
-          "start": 2.65,
-          "end": 4.27
+          "start": 3.1,
+          "end": 3.95
         },
         {
           "text": "ถ้าเงาจากตึก ตัดไม่ได้",
-          "start": 4.27,
-          "end": 6.23
+          "start": 3.95,
+          "end": 6.32
         },
         {
           "text": "ใช้ออปติไมเซอร์",
-          "start": 6.23,
-          "end": 7.57
+          "start": 6.32,
+          "end": 8.34
         },
         {
           "text": "ให้แต่ละแผง",
-          "start": 7.57,
-          "end": 9.06
+          "start": 8.34,
+          "end": 9.18
         },
         {
           "text": "ทำงานแยกกัน",
-          "start": 9.06,
-          "end": 9.58
+          "start": 9.18,
+          "end": 10.32
         }
       ],
-      "audio": "clips/solar-ep16-shading/audio/s3-1797561022656.fix.mp3",
-      "duration": 9.78
+      "audio": "clips/solar-ep16-shading/audio/s3-1797758157496.fix.mp3",
+      "duration": 10.52
     },
     {
       "type": "list",
@@ -266,46 +266,46 @@
         {
           "text": "ก่อนติดตั้ง",
           "start": 0,
-          "end": 0.99
+          "end": 0.9
         },
         {
           "text": "ดูเงา ตั้งแต่",
-          "start": 0.99,
-          "end": 1.86
+          "start": 0.9,
+          "end": 1.66
         },
         {
           "text": "9",
-          "start": 1.86,
-          "end": 3.33
+          "start": 1.66,
+          "end": 1.89
         },
         {
           "text": "โมง ถึงบ่าย",
-          "start": 3.33,
-          "end": 3.59
+          "start": 1.89,
+          "end": 3.44
         },
         {
           "text": "3",
-          "start": 3.59,
-          "end": 4.52
+          "start": 3.44,
+          "end": 4.35
         },
         {
           "text": "ต้นไม้ เสา ตึกข้างบ้าน",
-          "start": 4.52,
-          "end": 5.27
+          "start": 4.35,
+          "end": 5.81
         },
         {
           "text": "เงาเลื่อนไปตามฤดู",
-          "start": 5.27,
-          "end": 7.86
+          "start": 5.81,
+          "end": 7.93
         },
         {
           "text": "ด้วยนะครับ",
-          "start": 7.86,
-          "end": 8.02
+          "start": 7.93,
+          "end": 8.09
         }
       ],
-      "audio": "clips/solar-ep16-shading/audio/s4-1797561023139.fix.mp3",
-      "duration": 8.22
+      "audio": "clips/solar-ep16-shading/audio/s4-1797758157978.fix.mp3",
+      "duration": 8.29
     },
     {
       "type": "hook",
@@ -329,31 +329,31 @@
         {
           "text": "เฉลยครับ",
           "start": 0,
-          "end": 0.86
+          "end": 0.84
         },
         {
           "text": "เงานิดเดียว",
-          "start": 0.86,
-          "end": 2.13
+          "start": 0.84,
+          "end": 2.06
         },
         {
           "text": "ไฟทั้งสายลดได้จริง",
-          "start": 2.13,
-          "end": 3.94
+          "start": 2.06,
+          "end": 4.02
         },
         {
           "text": "หมั่นตัดกิ่งไม้",
-          "start": 3.94,
-          "end": 4.6
+          "start": 4.02,
+          "end": 5.23
         },
         {
           "text": "ช่วยได้เยอะ",
-          "start": 4.6,
-          "end": 6.12
+          "start": 5.23,
+          "end": 6.41
         }
       ],
-      "audio": "clips/solar-ep16-shading/audio/s5-1797561023636.fix.mp3",
-      "duration": 6.32
+      "audio": "clips/solar-ep16-shading/audio/s5-1797758158521.fix.mp3",
+      "duration": 6.61
     },
     {
       "type": "hook",
@@ -368,25 +368,25 @@
         }
       ],
       "big": "มีต้นไม้ บังหลังคาไหม?",
-      "duration": 4.18,
       "cues": [
         {
           "text": "บ้านคุณ",
           "start": 0,
-          "end": 0.81
+          "end": 0.5
         },
         {
           "text": "มีต้นไม้บังหลังคาไหม",
-          "start": 0.81,
-          "end": 2.35
+          "start": 0.5,
+          "end": 2.34
         },
         {
           "text": "บอกไฟแลบในคอมเมนต์ครับ",
-          "start": 2.35,
-          "end": 3.98
+          "start": 2.34,
+          "end": 4.03
         }
       ],
-      "audio": "clips/solar-ep16-shading/audio/s6-1797561078949.fix.mp3"
+      "audio": "clips/solar-ep16-shading/audio/s6-1797758159051.fix.mp3",
+      "duration": 4.23
     },
     {
       "type": "end",
@@ -405,25 +405,25 @@
         {
           "text": "ตอนหน้า เรื่อง",
           "start": 0,
-          "end": 1.02
+          "end": 1.33
         },
         {
           "text": "หันแผงโซลาร์ทิศไหน",
-          "start": 1.02,
-          "end": 2.86
+          "start": 1.33,
+          "end": 3.25
         },
         {
           "text": "ได้ไฟมากที่สุด",
-          "start": 2.86,
-          "end": 4.17
+          "start": 3.25,
+          "end": 4.46
         },
         {
           "text": "ฝากติดตามด้วยนะครับ",
-          "start": 4.17,
+          "start": 4.46,
           "end": 5.93
         }
       ],
-      "audio": "clips/solar-ep16-shading/audio/s7-1797561024515.fix.trim.fix.mp3",
+      "audio": "clips/solar-ep16-shading/audio/s7-1797758159497.fix.mp3",
       "duration": 6.13,
       "tail": true
     }
