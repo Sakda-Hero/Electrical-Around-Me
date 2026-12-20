@@ -15,7 +15,7 @@ const len = (t: string) => t.replace(/[ัิ-ฺ็-๎]/g, '').length;
 // as big as fits in 880 px (Prompt 800 Thai letter ~0.62 em)
 const fit = (t: string) => Math.min(210, Math.floor(880 / (len(t) * 0.62)));
 
-export type CoverSpec = {tag: string; lines: string[]; photos: string[]; labels?: string[]};
+export type CoverSpec = {tag: string; lines: string[]; photos: string[]; labels?: string[]; contain?: boolean};
 
 const Card: React.FC<{src: string; w: number; h: number; x: number; y: number; rot: number; label?: string; contain?: boolean}> = ({src, w, h, x, y, rot, label, contain}) => (
   <div style={{position: 'absolute', left: x, top: y, width: w, transform: `rotate(${rot}deg)`, background: '#fff', padding: 14, borderRadius: 18, border: `7px solid ${INK}`, boxShadow: `14px 16px 0 rgba(10,18,36,0.6)`}}>
@@ -48,7 +48,7 @@ export const Cover: React.FC<{c: CoverSpec; host?: boolean}> = ({c, host = true}
           <div style={{position: 'absolute', left: 455, top: 1060, width: 150, height: 150, borderRadius: 75, background: Y, border: `8px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: HEAD, fontWeight: 800, fontSize: 64, color: INK, transform: 'rotate(-8deg)'}}>VS</div>
         </>
       ) : (
-        <Card src={c.photos[0]} w={660} h={520} x={330} y={870} rot={3} label={c.labels?.[0]} />
+        <Card src={c.photos[0]} w={660} h={520} x={330} y={870} rot={3} label={c.labels?.[0]} contain={c.contain} />
       )}
       {host && !two && (
         <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, transform: 'scale(0.82)', transformOrigin: '0 1700px'}}>

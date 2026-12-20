@@ -807,6 +807,8 @@ const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number; walk: Walk}> = ({
 // in clip.json for later but are not drawn; set to true when the owner says to start the basket.
 const SHOP = false;
 const ShopCtx = React.createContext(false);
+// Product photos shown whole (owner, 20 Dec 2026: no cut-off product pictures): polaroid and basket card fit, not crop.
+const WholeCtx = React.createContext(false);
 
 // Shoppable product card (affiliate item): slides up over the board's lower right with a pulsing basket button.
 const ProductIcon: React.FC<{icon: 'fan' | 'plug' | 'bulb' | 'meter'}> = ({icon}) => (
@@ -845,6 +847,7 @@ const ProductIcon: React.FC<{icon: 'fan' | 'plug' | 'bulb' | 'meter'}> = ({icon}
 );
 
 const ProductCard: React.FC<{p: NonNullable<Scene['product']>}> = ({p: prod}) => {
+  const whole = React.useContext(WholeCtx);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const at = prod.at * fps;
@@ -852,11 +855,11 @@ const ProductCard: React.FC<{p: NonNullable<Scene['product']>}> = ({p: prod}) =>
   const p = pop(f, fps, at, 12);
   const pulse = 1 + 0.06 * Math.max(0, Math.sin((f - at) / 5));
   return (
-    <div style={{position: 'absolute', right: 30, top: BOARD.y + BOARD.h - 165, width: 600, transform: `translateY(${(1 - p) * 300}px) rotate(${(1 - p) * 6 - 1.5}deg)`, opacity: Math.min(1, p * 1.5)}}>
+    <div style={{position: 'absolute', right: 30, top: (prod as {pos?: string}).pos === 'top' ? BOARD.y - 190 : BOARD.y + BOARD.h - 165, zIndex: 5, width: 600, transform: `translateY(${(1 - p) * 300}px) rotate(${(1 - p) * 6 - 1.5}deg)`, opacity: Math.min(1, p * 1.5)}}>
       <Sfx name="pop" at={at} volume={0.4} />
       <div style={{display: 'flex', gap: 16, alignItems: 'center', background: '#fff', border: `7px solid ${C.ink}`, borderRadius: 26, padding: 10, boxShadow: `8px 8px 0 ${C.ink}`}}>
         {prod.image ? (
-          <Img src={staticFile(prod.image)} style={{width: 104, height: 104, objectFit: 'cover', borderRadius: 18, border: `5px solid ${C.ink}`}} />
+          <Img src={staticFile(prod.image)} style={{width: 104, height: 104, objectFit: whole ? 'contain' : 'cover', background: '#fff', borderRadius: 18, border: `5px solid ${C.ink}`}} />
         ) : (
           <div style={{width: 104, height: 104}}>
             <div style={{transform: 'scale(0.693)', transformOrigin: 'left top'}}>
@@ -905,6 +908,7 @@ const SceneBg: React.FC<{src: string; dur: number; first: boolean}> = ({src, dur
 
 // Real photo of the example or demonstration in the narration, as a polaroid where the lab bench was.
 const PhotoCard: React.FC<{src: string; label?: string; still?: boolean}> = ({src, label, still}) => {
+  const whole = React.useContext(WholeCtx);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   // still: the previous scene showed the same photo, so it stays put instead of popping in again
@@ -912,7 +916,7 @@ const PhotoCard: React.FC<{src: string; label?: string; still?: boolean}> = ({sr
   return (
     <div style={{position: 'absolute', right: 34, top: 1300, width: 500, transform: `scale(${0.6 + 0.4 * p}) rotate(${3 - (1 - p) * 8}deg)`, opacity: Math.min(1, p * 1.4), background: '#fff', padding: '18px 18px 14px', borderRadius: 10, border: `6px solid ${C.ink}`, boxShadow: `10px 12px 0 rgba(10,18,36,0.55)`}}>
       {!still && <Sfx name="pop" at={10} volume={0.3} />}
-      <Img src={staticFile(src)} style={{width: '100%', height: 320, objectFit: 'cover', borderRadius: 4, display: 'block'}} />
+      <Img src={staticFile(src)} style={{width: '100%', height: whole ? 400 : 320, objectFit: whole ? 'contain' : 'cover', background: '#fff', borderRadius: 4, display: 'block'}} />
       <div style={{fontSize: 34, fontWeight: 700, color: C.ink, textAlign: 'center', marginTop: 8, whiteSpace: 'nowrap', overflow: 'hidden'}}>{label ?? 'ภาพตัวอย่าง'}</div>
     </div>
   );
@@ -1058,6 +1062,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
     <HostLook.Provider value={clip.host}>
     <Acting.Provider value={!!(clip as {acting?: boolean}).acting}>
     <ShopCtx.Provider value={!!(clip as {shop?: boolean}).shop}>
+    <WholeCtx.Provider value={!!(clip as {wholePhotos?: boolean}).wholePhotos}>
     <AbsoluteFill style={{fontFamily: font, background: C.wall}}>
       <Lab />
       {clip.scenes.map((s, i) => {
@@ -1096,6 +1101,7 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         </Sequence>
       )}
     </AbsoluteFill>
+    </WholeCtx.Provider>
     </ShopCtx.Provider>
     </Acting.Provider>
     </HostLook.Provider>

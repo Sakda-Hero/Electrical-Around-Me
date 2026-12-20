@@ -37,7 +37,7 @@ const base = {
   // `image` is a product photo under public/ the owner is allowed to use (from the shop's own listing);
   // without it a drawn icon is shown. `at` = seconds into the scene.
   product: z
-    .object({name: z.string(), note: z.string().optional(), image: z.string().optional(), icon: z.enum(['fan', 'plug', 'bulb', 'meter']).default('fan'), at: z.number().default(1)})
+    .object({name: z.string(), note: z.string().optional(), image: z.string().optional(), icon: z.enum(['fan', 'plug', 'bulb', 'meter']).default('fan'), at: z.number().default(1), pos: z.enum(['board', 'top']).optional()})
     .optional(),
   // A reaction face that pops in over the scene to mirror what the viewer should feel
   // (puzzled at a question, shocked at a big number, "aha" at a tip). Photo under public/, cropped square
@@ -150,7 +150,7 @@ export const clipSchema = z.object({
   next: z.string().optional(),
   // Thumbnail shown on the profile grid: the first frames of the video (during the quiet lead-in) and a PNG to
   // upload as the TikTok cover. tag = small label, lines = 1-2 huge headline lines, photos = 1 (or 2 for a VS).
-  cover: z.object({tag: z.string(), lines: z.array(z.string()).min(1).max(2), photos: z.array(z.string()).min(1).max(2), labels: z.array(z.string()).optional()}).optional(),
+  cover: z.object({tag: z.string(), lines: z.array(z.string()).min(1).max(2), photos: z.array(z.string()).min(1).max(2), labels: z.array(z.string()).optional(), contain: z.boolean().optional()}).optional(),
   // Host acts out the scenes (acts, hops, breathing) instead of standing still; channel banner along the bottom.
   acting: z.boolean().default(false),
   banner: z.boolean().default(false),
@@ -159,6 +159,8 @@ export const clipSchema = z.object({
   // Karaoke speech bubble (owner's reference reel, 19 Dec 2026): the whole phrase group is shown, the phrase being
   // spoken sits in a yellow selection box, upcoming phrases are blurred until the voice reaches them.
   karaoke: z.boolean().default(false),
+  // Product photos shown whole in the polaroid and basket card (fit, never cropped).
+  wholePhotos: z.boolean().default(false),
   // Chapter tabs in place of the plain progress bar ("01 ฮุค · 02 คำนวณ · 03 สรุป"): `scene` = first scene index.
   chapters: z.array(z.object({label: z.string(), scene: z.number()})).optional(),
   scenes: z.array(sceneSchema).min(2),
