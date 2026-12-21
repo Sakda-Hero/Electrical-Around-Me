@@ -1,5 +1,6 @@
 # Render Blueprint for the Clip Studio dashboard (dashboard/).
-# Free plan: the disk is not kept. While the worker runs it keeps a backup and puts it back after a wipe.
+# Free plan: the disk is not kept. The computer that makes the clips sends its data every few minutes
+# (STUDIO_SERVER_URL + STUDIO_WORKER_TOKEN in its .env), so a wiped server fills up again; the hosted copy is read-only.
 # To keep data, switch to a paid plan and add a disk mounted at /var/data (STUDIO_DATA_DIR below).
 services:
   - type: web

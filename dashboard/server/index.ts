@@ -14,6 +14,8 @@ import {PLATFORMS, INCOME_SOURCES, type IncomeEntry, type ViewStat, type Platfor
 import {router as oauthRouter, connectionStatus} from './oauth';
 import {startAutopilot, tick, nextSlots} from './autopilot';
 import {syncStats} from './sync';
+import {metricoolServer, resetMetricoolDetection} from './metricool';
+import {startMirror, mirrorState, pushMirror} from './mirror';
 import {runQa} from './qa';
 import {readCaptions, writeCaptions, postTexts} from './captions';
 import {listProducts, saveProducts, upsertProduct, latestResearch, PRODUCTS_FILE} from './products';
@@ -54,6 +56,13 @@ if (PASSWORD) {
   });
 }
 
+// The hosted copy that the computer keeps filled is for looking only: work is done on the computer.
+app.use((req, res, next) => {
+  if (PIPELINE === 'remote' && getDb().mirror && req.method !== 'GET' && req.path.startsWith('/api/'))
+    return res.status(403).json({error: 'เว็บออนไลน์นี้ดูได้อย่างเดียว สั่งงานได้ที่หน้าเว็บบนคอมพิวเตอร์ (localhost:8787) หรือ Claude Code'});
+  next();
+});
+
 app.use('/oauth', oauthRouter);
 
 const KEYS = [
@@ -92,6 +101,8 @@ app.get('/api/state', (_req, res) => {
     dryRun: process.env.STUDIO_DRY_RUN === '1',
     pipeline: PIPELINE,
     writer: PIPELINE === 'local' ? pickWriter() : db.worker?.writer ?? null,
+    mirror: db.mirror ?? null,
+    mirrorPush: PIPELINE === 'local' ? mirrorState : null,
     worker: db.worker ? {...db.worker, online: Date.now() - Date.parse(db.worker.lastSeen) < 60_000} : null,
     hasSample: db.income.some((i) => i.origin === 'sample') || Object.values(db.clips).some((c) => c.sample),
   });
@@ -329,6 +340,9 @@ app.get('/api/autopilot', (_req, res) => {
     products: listProducts(),
     productsFile: PRODUCTS_FILE,
     active: PIPELINE === 'local' && process.env.STUDIO_AUTOPILOT !== '0',
+    metricool: PIPELINE === 'local' ? {server: metricoolServer(), lastAt: db.autopilotState.lastMetricoolAt ?? null, followers: db.autopilotState.followers ?? null} : {server: db.mirror?.metricool ? 'computer' : null, lastAt: db.autopilotState.lastMetricoolAt ?? null, followers: db.autopilotState.followers ?? null},
+    mirror: db.mirror ?? null,
+    mirrorPush: PIPELINE === 'local' ? mirrorState : null,
   });
 });
 
@@ -348,6 +362,7 @@ app.put('/api/autopilot', (req, res) => {
   if (b.researchEveryDays !== undefined) cfg.researchEveryDays = Math.min(60, Math.max(0, Math.round(Number(b.researchEveryDays) || 0)));
   if (b.platforms) for (const p of PLATFORMS) if (typeof b.platforms[p] === 'boolean') cfg.platforms[p] = b.platforms[p];
   if (b.tiktokMode === 'draft' || b.tiktokMode === 'direct') cfg.tiktokMode = b.tiktokMode;
+  if (b.statsSource === 'auto' || b.statsSource === 'metricool' || b.statsSource === 'direct') cfg.statsSource = b.statsSource;
   if (['public', 'unlisted', 'private'].includes(b.youtubePrivacy as string)) cfg.youtubePrivacy = b.youtubePrivacy!;
   save();
   res.json(cfg);
@@ -421,7 +436,10 @@ app.post('/api/autopilot/run', (_req, res) => {
 });
 
 app.post('/api/autopilot/sync', async (_req, res) => {
-  res.json({result: await syncStats()});
+  resetMetricoolDetection(); // the owner may have just added the connector
+  const result = await syncStats();
+  void pushMirror(true);
+  res.json({result});
 });
 
 app.post('/api/clips/:id/qa', async (req, res) => {
@@ -485,6 +503,7 @@ app.use((err: Error, _req: express.Request, res: express.Response, _next: expres
 recoverJobs();
 syncClipsFromRepo();
 startAutopilot();
+startMirror();
 // First start: fill the dashboard with clearly labelled sample data so every screen has something to show.
 if (process.env.STUDIO_SAMPLE !== '0') {
   const db = getDb();

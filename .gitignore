@@ -8,3 +8,6 @@ public/clips/*/audio/
 .tts-*/
 .secrets/
 dashboard/data/
+
+# owner data written by the stats sync
+insights/

@@ -31,6 +31,7 @@ export interface State {
   dryRun: boolean;
   pipeline: 'local' | 'remote' | 'off';
   writer: 'api' | 'claude-code' | null;
+  mirror: {at: string; host: string} | null;
   worker: {lastSeen: string; host: string; writer: string | null; keys: string[]; online: boolean} | null;
   hasSample: boolean;
 }

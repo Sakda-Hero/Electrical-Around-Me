@@ -83,6 +83,12 @@ export function App() {
             </button>
           </div>
         )}
+        {state?.mirror && (
+          <div className="banner">
+            <b>เว็บออนไลน์ (ดูอย่างเดียว)</b>
+            <span>ข้อมูลจากคอมเครื่อง {state.mirror.host} อัปเดตล่าสุด {new Date(state.mirror.at).toLocaleString('th-TH', {dateStyle: 'short', timeStyle: 'short'})} สั่งทำคลิปหรือแก้ไขได้ที่คอมพิวเตอร์</span>
+          </div>
+        )}
         {error && <div className="banner banner-err">เชื่อมต่อเซิร์ฟเวอร์ไม่ได้: {error}</div>}
         {!state ? (
           <div className="loading">กำลังโหลด…</div>

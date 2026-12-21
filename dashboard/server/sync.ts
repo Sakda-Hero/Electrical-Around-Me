@@ -11,11 +11,16 @@ import {youtubeStats, youtubeRevenueDay, youtubeStatus} from './platforms/youtub
 import {facebookStats, instagramStats, metaStatus, type Counts} from './platforms/meta';
 import {tiktokVideos, tiktokStatus} from './platforms/tiktok';
 import {postTexts} from './captions';
+import {metricoolServer, fetchFromMetricool, importMetricool, readMetricoolFile} from './metricool';
+import {hasClaudeCli} from './pipeline';
+import {PLATFORM_LABEL} from './types';
 import type {Platform, ViewStat} from './types';
 
 export const localDate = (d = new Date()) => d.toLocaleDateString('sv-SE'); // YYYY-MM-DD in the computer's time zone
 
+let skipViews = false; // views already came from Metricool in this sync
 function recordLifetime(platform: Platform, clipId: string, c: Counts) {
+  if (skipViews) return;
   const db = getDb();
   const today = localDate();
   const origin = `api:${platform}` as const;
@@ -52,6 +57,20 @@ export async function syncStats(): Promise<string> {
       errors.push(`${name}: ${(e as Error).message.slice(0, 200)}`);
     }
   };
+
+  // Metricool first: one source for all four platforms, including posts made outside this dashboard.
+  const src = db.autopilot.statsSource ?? 'auto';
+  skipViews = false;
+  if (src !== 'direct' && (src === 'metricool' || (hasClaudeCli() && metricoolServer()))) {
+    await step('Metricool', async () => {
+      await fetchFromMetricool();
+      const r = importMetricool(readMetricoolFile(), {revenue: !youtubeStatus().connected});
+      db.autopilotState.lastMetricoolAt = nowIso();
+      skipViews = true;
+      const per = Object.entries(r.perPlatform).map(([p, n]) => `${PLATFORM_LABEL[p as Platform]} ${n}`).join(', ');
+      return `Metricool ${r.posts} โพสต์ (${per || 'ไม่มี'}) จับคู่กับคลิปในระบบได้ ${r.matched}${r.revenueRows ? `, รายได้ YouTube ${r.revenueRows} แถว` : ''}`;
+    });
+  }
 
   if (youtubeStatus().connected) {
     await step('YouTube', async () => {
@@ -124,6 +143,7 @@ export async function syncStats(): Promise<string> {
     });
   }
 
+  skipViews = false;
   writeInsights();
   const st = db.autopilotState;
   st.lastSyncAt = nowIso();
@@ -137,10 +157,14 @@ export async function syncStats(): Promise<string> {
 function writeInsights() {
   const db = getDb();
   const per = new Map<string, number>();
-  for (const v of db.views) if (v.clipId) per.set(v.clipId, (per.get(v.clipId) ?? 0) + v.views);
+  // posts made before this dashboard existed count too (by their caption), so Claude learns from EP01 onwards
+  for (const v of db.views) {
+    const k = v.clipId ?? (v.clipLabel ? `post:${v.clipLabel}` : null);
+    if (k) per.set(k, (per.get(k) ?? 0) + v.views);
+  }
   if (!per.size) return;
   const rows = [...per]
-    .map(([id, views]) => ({id, title: db.clips[id]?.title ?? id, kind: db.clips[id]?.kind ?? 'edu', views, income: db.income.filter((i) => i.clipId === id).reduce((a, i) => a + i.amount, 0)}))
+    .map(([id, views]) => ({id, title: db.clips[id]?.title ?? id.replace(/^post:/, ''), kind: db.clips[id]?.kind ?? 'edu', views, income: db.income.filter((i) => i.clipId === id).reduce((a, i) => a + i.amount, 0)}))
     .sort((a, b) => b.views - a.views);
   const dir = path.join(REPO_ROOT, 'insights');
   fs.mkdirSync(dir, {recursive: true});

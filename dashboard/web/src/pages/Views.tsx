@@ -40,10 +40,29 @@ export function Views({s}: {s: State}) {
       const eng = t ? sum(vs, (v) => (v.likes ?? 0) + (v.comments ?? 0) + (v.shares ?? 0)) / t : 0;
       const income = sum(s.income.filter((i) => i.clipId === c.id && i.date >= from), (i) => i.amount);
       const pub = c.publications.map((p) => p.publishedAt).sort()[0];
-      return {c, per, total: t, eng, income, pub};
+      return {key: c.id, title: c.title, href: `#/clip/${c.id}` as string | undefined, sample: c.sample, per, total: t, eng, income, pub};
     })
     .filter((r) => r.total > 0);
+  // posts made outside the dashboard (e.g. read from Metricool): one row per caption
   const unmatched = rows.filter((v) => !v.clipId);
+  const byLabel = new Map<string, typeof rows>();
+  for (const v of unmatched) if (v.clipLabel) byLabel.set(v.clipLabel, [...(byLabel.get(v.clipLabel) ?? []), v]);
+  for (const [label, vs] of byLabel) {
+    const t = sum(vs, (v) => v.views);
+    if (!t) continue;
+    clipRows.push({
+      key: `post:${label}`,
+      title: label,
+      href: undefined,
+      sample: false,
+      per: totalsBy(vs, (v) => v.platform, (v) => v.views),
+      total: t,
+      eng: sum(vs, (v) => (v.likes ?? 0) + (v.comments ?? 0) + (v.shares ?? 0)) / t,
+      income: 0,
+      pub: vs.map((v) => v.periodStart ?? v.date).sort()[0],
+    });
+  }
+  const unlabeled = unmatched.filter((v) => !v.clipLabel);
   const sorted = [...clipRows].sort((a, b) =>
     sort === 'total' ? b.total - a.total : sort === 'eng' ? b.eng - a.eng : sort === 'income' ? b.income - a.income : sort === 'date' ? (b.pub ?? '').localeCompare(a.pub ?? '') : (b.per[sort] ?? 0) - (a.per[sort] ?? 0),
   );
@@ -106,10 +125,10 @@ export function Views({s}: {s: State}) {
                 </tr>
               </thead>
               <tbody>
-                {sorted.map(({c, per, total: t, eng, income, pub}) => (
-                  <tr key={c.id}>
+                {sorted.map(({key, title, href, sample, per, total: t, eng, income, pub}) => (
+                  <tr key={key}>
                     <td className="clip-cell">
-                      <a href={`#/clip/${c.id}`}>{c.title}</a> {c.sample && <SampleTag />}
+                      {href ? <a href={href}>{title}</a> : <span title="โพสต์ที่ยังไม่ได้ผูกกับคลิปในระบบ">{title}</span>} {sample && <SampleTag />}
                       <div className="mini-stack">
                         {PLATFORM_ORDER.map((p) => (per[p] ? <i key={p} style={{flex: per[p], background: PLATFORM_COLOR[p]}} /> : null))}
                       </div>
@@ -131,9 +150,10 @@ export function Views({s}: {s: State}) {
         ) : (
           <Empty>ยังไม่มียอดวิวของคลิปในช่วงนี้</Empty>
         )}
-        {unmatched.length > 0 && (
+        {byLabel.size > 0 && <p className="note">ชื่อที่ไม่มีลิงก์ = โพสต์ที่ยังไม่ได้ผูกกับคลิปในระบบ (เช่นคลิปที่โพสต์เองก่อนมีระบบนี้) แสดงตามแคปชัน</p>}
+        {unlabeled.length > 0 && (
           <p className="note">
-            มี {unmatched.length} แถวจากไฟล์นำเข้าที่ยังจับคู่กับคลิปไม่ได้ ({compact(sum(unmatched, (v) => v.views))} วิว) ระบบจับคู่จากลิงก์โพสต์ที่บันทึกในหน้าคลิป หรือจากชื่อคลิป
+            มี {unlabeled.length} แถวจากไฟล์นำเข้าที่ยังจับคู่กับคลิปไม่ได้ ({compact(sum(unlabeled, (v) => v.views))} วิว) ระบบจับคู่จากลิงก์โพสต์ที่บันทึกในหน้าคลิป หรือจากชื่อคลิป
           </p>
         )}
       </Card>

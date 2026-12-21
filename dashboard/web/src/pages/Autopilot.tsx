@@ -27,6 +27,9 @@ interface Autopilot {
   products: Product[];
   productsFile: string;
   active: boolean;
+  metricool: {server: string | null; lastAt: string | null; followers: (Partial<Record<Platform, number>> & {at?: string}) | null};
+  mirror: {at: string; host: string} | null;
+  mirrorPush: {enabled: boolean; lastOkAt: string | null; error: string | null; url: string | null} | null;
 }
 
 const FLOW = ['รีเสิร์ชสินค้า / คุณสั่งหัวข้อเอง', 'คิดไอเดีย (ความรู้ + ขายของ)', 'เลือกหัวข้อของวัน', 'เขียนสคริปต์', 'ภาพ + เสียง + เรนเดอร์', 'แคปชันทุกแพลตฟอร์ม', 'ตรวจคลิปอัตโนมัติ', 'คุณดูและกดอนุมัติ', 'โพสต์ตามเวลา', 'ดึงยอดวิว / รายได้'];
@@ -56,17 +59,17 @@ export function AutopilotPage({s}: {s: State}) {
           <h1>Autopilot</h1>
           <p>ระบบทำงานเองทุกครั้งที่เปิดคอมพิวเตอร์ คุณมีหน้าที่แค่ดูคลิปแล้วกดอนุมัติ</p>
         </div>
-        <div className="head-actions">
+        {!a.mirror && <div className="head-actions">
           <button className="btn" disabled={busy} onClick={() => run(() => api('/api/autopilot/sync', {}).then(load).then(refreshAll), 'ดึงยอดแล้ว')}>
             ดึงยอดตอนนี้
           </button>
           <button className="btn btn-primary" disabled={busy} onClick={() => run(() => api('/api/autopilot/run', {}).then(load), 'สั่งให้ทำงานรอบนี้แล้ว')}>
             ทำงานรอบนี้เลย
           </button>
-        </div>
+        </div>}
       </header>
 
-      {!a.active && <div className="banner banner-err">Autopilot ไม่ได้ทำงานบนเซิร์ฟเวอร์นี้ (ต้องรันบนคอมพิวเตอร์ของคุณ ด้วย start-autopilot.cmd)</div>}
+      {!a.active && !a.mirror && <div className="banner banner-err">Autopilot ไม่ได้ทำงานบนเซิร์ฟเวอร์นี้ (ต้องรันบนคอมพิวเตอร์ของคุณ ด้วย start-autopilot.cmd)</div>}
       {a.dryPublish && <div className="banner">โหมดทดลองโพสต์ (STUDIO_PUBLISH_DRY_RUN=1): ระบบจะทำทุกขั้นแต่ไม่อัปโหลดจริง</div>}
 
       <ol className="stepper stepper-wrap">
@@ -188,6 +191,49 @@ export function AutopilotPage({s}: {s: State}) {
         </div>
 
         <div className="stack">
+          <Card title="ยอดวิวจาก Metricool" sub="ดึงยอดวิว ไลก์ แชร์ ของทุกโพสต์ทั้ง 4 แพลตฟอร์ม (รวมคลิปที่โพสต์เองก่อนมีระบบนี้) ผ่าน Claude Code กับ connector Metricool ไม่ต้องซื้อแพ็กเกจ API">
+            <p className="small">
+              {a.metricool.server ? <span className="tag tag-ok">พบ Metricool ใน Claude Code</span> : <span className="tag tag-warn">ยังไม่พบ Metricool ใน Claude Code บนเครื่องนี้</span>}{' '}
+              <span className="muted">ดึงล่าสุด: {a.metricool.lastAt ? ago(a.metricool.lastAt) : 'ยังไม่เคย'}</span>
+            </p>
+            {a.metricool.followers && (
+              <p className="small">
+                ผู้ติดตาม:{' '}
+                {PLATFORMS.filter((p) => a.metricool.followers?.[p]).map((p) => (
+                  <span key={p} className="tag">
+                    <PlatformDot p={p} /> {a.metricool.followers![p]!.toLocaleString()}
+                  </span>
+                ))}
+              </p>
+            )}
+            <label>
+              แหล่งยอดวิว
+              <select value={c.statsSource ?? 'auto'} disabled={busy} onChange={(e) => save({statsSource: e.target.value as AutopilotConfig['statsSource']})}>
+                <option value="auto">อัตโนมัติ (ใช้ Metricool ถ้ามี ไม่นับซ้ำ)</option>
+                <option value="metricool">Metricool เท่านั้น</option>
+                <option value="direct">API ของแต่ละแพลตฟอร์มโดยตรง</option>
+              </select>
+            </label>
+            {!a.metricool.server && a.active && (
+              <p className="muted small">วิธีเปิด: ที่ claude.ai ไปที่ Settings → Connectors เพิ่ม Metricool แล้วล็อกอิน Claude Code บนเครื่องนี้ด้วยบัญชีเดียวกัน จากนั้นกด “ดึงยอดตอนนี้”</p>
+            )}
+          </Card>
+
+          <Card title="ดูผ่านมือถือ / ออนไลน์" sub="คอมเครื่องนี้ผลิตคลิป แล้วส่งสำเนาข้อมูลไปที่เว็บออนไลน์ทุก 3 นาที เว็บออนไลน์ดูได้อย่างเดียว">
+            {a.mirror ? (
+              <p className="small">
+                <span className="tag tag-ok">นี่คือเว็บออนไลน์</span> ข้อมูลจากเครื่อง {a.mirror.host} อัปเดต {ago(a.mirror.at)}
+              </p>
+            ) : a.mirrorPush?.enabled ? (
+              <p className="small">
+                ส่งไปที่ <a href={a.mirrorPush.url ?? '#'} target="_blank" rel="noreferrer">{a.mirrorPush.url}</a>{' '}
+                {a.mirrorPush.error ? <span className="warn">ส่งไม่สำเร็จ: {a.mirrorPush.error}</span> : <span className="muted">ส่งล่าสุด {a.mirrorPush.lastOkAt ? ago(a.mirrorPush.lastOkAt) : 'กำลังเริ่ม'}</span>}
+              </p>
+            ) : (
+              <p className="muted small">ยังไม่เปิด ใส่ STUDIO_SERVER_URL และ STUDIO_WORKER_TOKEN ในไฟล์ .env แล้วเปิดระบบใหม่ (ดู AUTOPILOT.md หัวข้อ “ดูผ่านมือถือ”)</p>
+            )}
+          </Card>
+
           <Card title="บัญชีที่เชื่อมต่อ" sub="กดเชื่อมต่อแล้วล็อกอินในหน้าต่างที่เปิดขึ้น token เก็บไว้บนเครื่องนี้เท่านั้น">
             <table className="table">
               <tbody>

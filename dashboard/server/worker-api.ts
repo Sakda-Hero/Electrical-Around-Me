@@ -132,3 +132,20 @@ router.post('/restore', express.json({limit: '50mb'}), (req, res) => {
   syncClipsFromRepo();
   res.json({ok: true, rev: db.rev});
 });
+
+// Read-only online copy sent by the computer that makes the clips (see server/mirror.ts).
+router.post('/mirror', express.json({limit: '50mb'}), (req, res) => {
+  const db = getDb();
+  const b = req.body?.db as Partial<Db> | undefined;
+  if (!b || typeof b.rev !== 'number' || typeof b.clips !== 'object') return res.status(400).json({error: 'bad mirror'});
+  for (const k of ['clips', 'income', 'views', 'jobs', 'sampleIdeas', 'settings', 'autopilot', 'autopilotState', 'rev'] as const) if (b[k] !== undefined) (db as any)[k] = b[k];
+  const specs = req.body.specs ?? {};
+  db.remote.clips = Object.fromEntries(
+    Object.entries<any>(specs)
+      .filter(([id]) => /^[a-z0-9][a-z0-9-]*$/i.test(id))
+      .map(([id, c]) => [id, {json: c.json, hash: String(c.hash), video: db.remote.clips[id]?.video}]),
+  );
+  db.mirror = {at: nowIso(), host: String(req.body.host ?? 'computer').slice(0, 60), connections: req.body.connections, metricool: Boolean(req.body.metricool)};
+  save();
+  res.json({ok: true});
+});

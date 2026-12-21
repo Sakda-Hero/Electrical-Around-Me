@@ -44,6 +44,7 @@ export interface ViewStat {
   platform: Platform;
   clipId?: string; // our clip id when matched
   clipLabel?: string; // title/link from the import when not matched to a clip
+  postKey?: string; // Metricool rows: <platform>:<post id>, so each sync adds only the growth
   views: number;
   likes?: number;
   comments?: number;
@@ -120,12 +121,17 @@ export interface AutopilotConfig {
   tiktokMode: 'draft' | 'direct'; // draft = TikTok inbox, owner pins the basket and posts in the app
   youtubePrivacy: 'public' | 'unlisted' | 'private';
   syncEveryHours: number;
+  // where views come from: Metricool (through Claude Code + the Metricool connector) or each platform's own API.
+  // auto = Metricool when it is set up on this computer, so nothing is counted twice.
+  statsSource: 'auto' | 'metricool' | 'direct';
 }
 
 export interface AutopilotState {
   lastTickAt?: string;
   lastSyncAt?: string;
   lastSyncResult?: string;
+  lastMetricoolAt?: string;
+  followers?: Partial<Record<Platform, number>> & {at?: string};
   lastIdeasAt?: string;
   lastResearchAt?: string;
   ytRevenueDay?: string; // last day whose YouTube revenue was fetched
@@ -229,6 +235,8 @@ export interface Db {
   settings: Settings;
   autopilot: AutopilotConfig;
   autopilotState: AutopilotState;
+  // hosted copy fed by the computer (read-only online view)
+  mirror?: {at: string; host: string; connections?: unknown; metricool?: boolean};
 }
 
 export const DEFAULT_AUTOPILOT: AutopilotConfig = {
@@ -245,4 +253,5 @@ export const DEFAULT_AUTOPILOT: AutopilotConfig = {
   tiktokMode: 'draft',
   youtubePrivacy: 'public',
   syncEveryHours: 6,
+  statsSource: 'auto',
 };
