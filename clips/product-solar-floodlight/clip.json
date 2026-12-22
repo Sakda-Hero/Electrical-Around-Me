@@ -1,0 +1,516 @@
+{
+  "style": "เช็กลิสต์ทีละข้อ + สินค้าท้ายคลิป",
+  "series": "ไฟแลบ รีวิว",
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "shop": true,
+  "safetyNote": false,
+  "story": "ความรู้ก่อน (ภาพทั่วไป) → tie-in สินค้าช่วงท้าย → ชวนซื้อ",
+  "voiceEngine": "gemini",
+  "karaoke": true,
+  "wholePhotos": true,
+  "id": "product-solar-floodlight",
+  "title": "ไฟโซลาร์ 80,000W จริงไหม? ดู 3 ข้อก่อนซื้อ (สปอตไลต์โซลาร์ KKSKY)",
+  "cover": {
+    "tag": "ดูก่อนซื้อ",
+    "lines": [
+      "ไฟโซลาร์ 80,000W",
+      "จริงไหม?"
+    ],
+    "photos": [
+      "clips/solar-fake-1000w-light/ph-s6-2602980.jpg"
+    ],
+    "labels": [
+      "ไฟโซลาร์"
+    ]
+  },
+  "caption": "ไฟโซลาร์ 80,000W จริงไหม? ดู 3 ข้อก่อนซื้อ: ขนาดแผง ลูเมนกับแบต และที่ติดตั้ง",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ไฟโซลาร์เซลล์",
+    "#สปอตไลท์โซลาร์เซลล์",
+    "#โซลาร์เซลล์",
+    "#ไฟสนาม"
+  ],
+  "factChecks": [
+    {
+      "claim": "แผงบนหลังคา 1 แผ่น ≈ 600 W; 80,000 ÷ 600 ≈ 133 แผ่น",
+      "source": "แผงบ้านรุ่นปัจจุบันราว 550–650 W ขนาดราว 2.6 ตร.ม. (ค่าเดียวกับคลิป solar-fake-1000w-light)"
+    },
+    {
+      "claim": "แผงขนาด A3 ได้ราว 25 W ตอนแดดจัด",
+      "source": "คำนวณ: 0.297 × 0.420 ม. = 0.125 ตร.ม. × 1,000 W/ตร.ม. × ประสิทธิภาพ 20% ≈ 25 W ไม่ใช่ค่าที่วัดจากสินค้า"
+    },
+    {
+      "claim": "สินค้า: แผงแยกจากโคม มีรีโมต ติดผนัง ไม่ต้องเดินสายไฟบ้าน",
+      "source": "ภาพสินค้า KKSKY จาก TikTok Shop ที่เจ้าของช่องส่งมา (22 ธ.ค. 2569)"
+    },
+    {
+      "claim": "ไม่พูดในคลิป: IP68, ประกัน 30 ปี, 800 ตร.ม., สว่างเพิ่ม 300%, สว่างทั้งคืน",
+      "source": "มีแค่ในภาพโฆษณา ยังไม่มีหลักฐาน และตัวเลขวัตต์ในภาพขัดกันเอง (80000W / 880000W)"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "80,000W จริงไหม?",
+      "sub": "ดู 3 ข้อก่อนซื้อไฟโซลาร์",
+      "narration": "ไฟโซลาร์ 80,000 วัตต์ <short pause> จริงไหมครับ <short pause> ก่อนซื้อ ดู 3 ข้อนี้",
+      "acts": [
+        {
+          "pose": "think"
+        },
+        {
+          "pose": "pointUp",
+          "cue": "ก่อนซื้อ"
+        }
+      ],
+      "bg": {
+        "src": "clips/product-solar-floodlight/bg-night-5102551.jpg",
+        "credit": "纹叶 / Pixabay https://pixabay.com/photos/villa-exterior-3dmax-night-view-5102551/"
+      },
+      "photo": {
+        "src": "clips/solar-fake-1000w-light/ph-s6-2602980.jpg",
+        "credit": "Aleksandr1984 / Pixabay https://pixabay.com/photos/solar-battery-clean-energy-pillar-2602980/"
+      },
+      "photoLabel": "ไฟโซลาร์",
+      "cues": [
+        {
+          "text": "ไฟโซลาร์",
+          "start": 1.02,
+          "end": 1.63
+        },
+        {
+          "text": "80,000 วัตต์",
+          "start": 1.63,
+          "end": 2.41
+        },
+        {
+          "text": "จริงไหมครับ",
+          "start": 2.81,
+          "end": 3.23
+        },
+        {
+          "text": "ก่อนซื้อ ดู",
+          "start": 3.48,
+          "end": 4.66
+        },
+        {
+          "text": "3 ข้อนี้",
+          "start": 4.66,
+          "end": 5.45
+        }
+      ],
+      "audio": "clips/product-solar-floodlight/audio/s1-1797906675359.fix.lead.mp3",
+      "duration": 5.83,
+      "leadIn": 1
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "แผงหลังคา 1 แผ่น ≈ 600 W",
+        "80,000 ÷ 600",
+        "≈ 133 แผ่น!"
+      ],
+      "narration": "แผงบนหลังคาบ้าน แผ่นใหญ่ๆ <short pause> ได้ราว 600 วัตต์ <short pause> ถ้าจะให้ได้ 80,000 วัตต์ <short pause> ต้องใช้ถึง 133 แผ่น",
+      "acts": [
+        {
+          "pose": "chart"
+        },
+        {
+          "pose": "shock",
+          "cue": "ต้องใช้ถึง"
+        }
+      ],
+      "bg": {
+        "src": "clips/solar-battery-types/bg-s5-6816102.jpg",
+        "credit": "superadsmaker / Pixabay https://pixabay.com/photos/panel-solar-panel-energy-power-6816102/"
+      },
+      "cues": [
+        {
+          "text": "แผงบนหลังคาบ้าน",
+          "start": 0,
+          "end": 1.37
+        },
+        {
+          "text": "แผ่นใหญ่ๆ",
+          "start": 1.37,
+          "end": 2.11
+        },
+        {
+          "text": "ได้ราว 600 วัตต์",
+          "start": 2.52,
+          "end": 3.66
+        },
+        {
+          "text": "ถ้าจะให้ได้",
+          "start": 4.06,
+          "end": 4.76
+        },
+        {
+          "text": "80,000 วัตต์",
+          "start": 4.76,
+          "end": 5.54
+        },
+        {
+          "text": "ต้องใช้ถึง",
+          "start": 5.94,
+          "end": 6.77
+        },
+        {
+          "text": "133 แผ่น",
+          "start": 6.77,
+          "end": 8.78
+        }
+      ],
+      "audio": "clips/product-solar-floodlight/audio/s2-1797906675797.fix.mp3",
+      "duration": 8.98
+    },
+    {
+      "type": "calc",
+      "stepTag": "ข้อ 1/3 · ขนาดแผง",
+      "lines": [
+        "แผงเท่ากระดาษ A3",
+        "แดดจัด ได้ราว 25 W"
+      ],
+      "narration": "ข้อแรก ดูขนาดแผง อย่าดูวัตต์บนโคม <short pause> แผงเท่ากระดาษเอสาม <short pause> แดดจัดๆ ได้ราว 25 วัตต์",
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "warn",
+          "cue": "แดดจัด"
+        }
+      ],
+      "bg": {
+        "src": "clips/solar-battery-types/bg-s7-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "cues": [
+        {
+          "text": "ข้อแรก ดูขนาดแผง",
+          "start": 0,
+          "end": 1.69
+        },
+        {
+          "text": "อย่าดูวัตต์บนโคม",
+          "start": 1.82,
+          "end": 2.85
+        },
+        {
+          "text": "แผงเท่ากระดาษเอสาม",
+          "start": 3.25,
+          "end": 5.12
+        },
+        {
+          "text": "แดดจัดๆ ได้ราว",
+          "start": 5.49,
+          "end": 6.56
+        },
+        {
+          "text": "25 วัตต์",
+          "start": 6.56,
+          "end": 7.34
+        }
+      ],
+      "audio": "clips/product-solar-floodlight/audio/s3-1797906676274.fix.mp3",
+      "duration": 7.54
+    },
+    {
+      "type": "hook",
+      "stepTag": "ข้อ 2/3 · ลูเมน + แบต",
+      "big": "ลูเมน + แบตเตอรี่",
+      "sub": "ไม่บอก ให้ถามร้าน",
+      "narration": "ข้อสอง ดูลูเมน กับแบตเตอรี่ <short pause> ลูเมนบอกความสว่าง แบตบอกว่าอยู่ได้นานแค่ไหน <short pause> ร้านไม่เขียนไว้ ให้ถามก่อน",
+      "acts": [
+        {
+          "pose": "holdBulb"
+        },
+        {
+          "pose": "point",
+          "cue": "ร้านไม่เขียน"
+        }
+      ],
+      "bg": {
+        "src": "clips/product-solar-floodlight/bg-lamp-7692385.jpg",
+        "credit": "meandcolors / Pixabay https://pixabay.com/photos/fog-forest-light-wall-morning-7692385/"
+      },
+      "photo": {
+        "src": "clips/product-solar-floodlight/ph-battery-5305728.jpg",
+        "credit": "Finnrich / Pixabay https://pixabay.com/photos/battery-charge-technology-lithium-5305728/"
+      },
+      "photoLabel": "แบตเตอรี่",
+      "cues": [
+        {
+          "text": "ข้อสอง ดูลูเมน",
+          "start": 0.23,
+          "end": 1.41
+        },
+        {
+          "text": "กับแบตเตอรี่",
+          "start": 1.41,
+          "end": 2.48
+        },
+        {
+          "text": "ลูเมนบอกความสว่าง",
+          "start": 2.88,
+          "end": 4.2
+        },
+        {
+          "text": "แบตบอกว่าอยู่ได้นานแค่ไหน",
+          "start": 4.45,
+          "end": 6.07
+        },
+        {
+          "text": "ร้านไม่เขียนไว้",
+          "start": 6.47,
+          "end": 7.51
+        },
+        {
+          "text": "ให้ถามก่อน",
+          "start": 7.51,
+          "end": 8.26
+        }
+      ],
+      "audio": "clips/product-solar-floodlight/audio/s4-1797906676740.fix.mp3",
+      "duration": 8.46
+    },
+    {
+      "type": "hook",
+      "stepTag": "ข้อ 3/3 · ที่ติดแผง",
+      "big": "แผงต้องโดนแดด",
+      "sub": "แบบแผงแยก หันง่ายกว่า",
+      "narration": "ข้อสาม ดูที่ติดแผง <short pause> แผงต้องโดนแดดเต็มๆ <short pause> แบบแผงแยกจากโคม จะหันหาแดดง่ายกว่า",
+      "acts": [
+        {
+          "pose": "pointUp"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "จะหัน"
+        }
+      ],
+      "bg": {
+        "src": "clips/solar-battery-types/bg-s7-5392384.jpg",
+        "credit": "Zsu27 / Pixabay https://pixabay.com/photos/sunshine-blue-sky-sky-blue-houses-5392384/"
+      },
+      "photo": {
+        "src": "clips/solar-fake-1000w-light/ph-s6-2602980.jpg",
+        "credit": "Aleksandr1984 / Pixabay https://pixabay.com/photos/solar-battery-clean-energy-pillar-2602980/"
+      },
+      "photoLabel": "แผงแยกจากโคม",
+      "cues": [
+        {
+          "text": "ข้อสาม ดูที่ติดแผง",
+          "start": 0,
+          "end": 1.72
+        },
+        {
+          "text": "แผงต้องโดนแดดเต็มๆ",
+          "start": 2.12,
+          "end": 3.59
+        },
+        {
+          "text": "แบบแผงแยกจากโคม",
+          "start": 3.99,
+          "end": 5.45
+        },
+        {
+          "text": "จะหันหาแดดง่ายกว่า",
+          "start": 5.45,
+          "end": 6.9
+        }
+      ],
+      "audio": "clips/product-solar-floodlight/audio/s5-1797906677224.fix.mp3",
+      "duration": 7.11
+    },
+    {
+      "type": "media",
+      "need": "ภาพสินค้า KKSKY ติดผนัง",
+      "real": false,
+      "src": "clips/product-solar-floodlight/p5.jpg",
+      "aspect": 1,
+      "zoom": 1,
+      "caption": "แผงแยก + รีโมต",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.69,
+          "y": 0.09,
+          "w": 0.22,
+          "h": 0.26,
+          "at": 5.8,
+          "label": "แผงแยก",
+          "labelSide": "bottom"
+        }
+      ],
+      "narration": "อย่างตัวนี้ เขียนไว้ 80,000 วัตต์ <short pause> เลขนี้ ไม่ใช่กำลังไฟจริงนะครับ <short pause> แต่ได้แผงแยก กับรีโมตมาด้วย",
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "warn",
+          "cue": "เลขนี้"
+        },
+        {
+          "pose": "point",
+          "cue": "แต่ได้"
+        }
+      ],
+      "bg": {
+        "src": "clips/product-solar-floodlight/bg-night-5102551.jpg",
+        "credit": "纹叶 / Pixabay https://pixabay.com/photos/villa-exterior-3dmax-night-view-5102551/"
+      },
+      "cues": [
+        {
+          "text": "อย่างตัวนี้ เขียนไว้",
+          "start": 0,
+          "end": 1.46
+        },
+        {
+          "text": "80,000 วัตต์",
+          "start": 1.46,
+          "end": 2.47
+        },
+        {
+          "text": "เลขนี้",
+          "start": 2.94,
+          "end": 3.37
+        },
+        {
+          "text": "ไม่ใช่กำลังไฟจริงนะครับ",
+          "start": 3.37,
+          "end": 5.31
+        },
+        {
+          "text": "แต่ได้แผงแยก",
+          "start": 5.78,
+          "end": 6.82
+        },
+        {
+          "text": "กับรีโมตมาด้วย",
+          "start": 6.82,
+          "end": 7.97
+        }
+      ],
+      "audio": "clips/product-solar-floodlight/audio/s6-1797906719799.fix.mp3",
+      "duration": 8.17
+    },
+    {
+      "type": "media",
+      "need": "ภาพสินค้า KKSKY วิธีติดตั้ง",
+      "real": false,
+      "src": "clips/product-solar-floodlight/p7.jpg",
+      "aspect": 1,
+      "zoom": 1,
+      "caption": "ไม่ต้องเดินสายไฟบ้าน",
+      "narration": "ติดผนังได้เลย ไม่ต้องเดินสายไฟบ้าน <short pause> เหมาะกับลานบ้าน โรงรถ หรือมุมที่ไฟไปไม่ถึง",
+      "acts": [
+        {
+          "pose": "screwdriver"
+        },
+        {
+          "pose": "happy",
+          "cue": "เหมาะกับ"
+        }
+      ],
+      "bg": {
+        "src": "clips/product-solar-floodlight/bg-night-5102551.jpg",
+        "credit": "纹叶 / Pixabay https://pixabay.com/photos/villa-exterior-3dmax-night-view-5102551/"
+      },
+      "cues": [
+        {
+          "text": "ติดผนังได้เลย",
+          "start": 0,
+          "end": 0.88
+        },
+        {
+          "text": "ไม่ต้องเดินสายไฟบ้าน",
+          "start": 0.88,
+          "end": 2.28
+        },
+        {
+          "text": "เหมาะกับลานบ้าน โรงรถ",
+          "start": 2.72,
+          "end": 4.55
+        },
+        {
+          "text": "หรือมุมที่ไฟไปไม่ถึง",
+          "start": 4.83,
+          "end": 6.5
+        }
+      ],
+      "audio": "clips/product-solar-floodlight/audio/s7-1797906720112.fix.mp3",
+      "duration": 6.7,
+      "photo": {
+        "src": "clips/product-solar-floodlight/p5.jpg",
+        "credit": "KKSKY / TikTok Shop (ภาพสินค้าจากหน้าร้าน)"
+      },
+      "photoLabel": "แผงแยกจากโคม"
+    },
+    {
+      "type": "hook",
+      "big": "บ้านคุณ มุมไหนมืดสุด?",
+      "narration": "สนใจ กดดูในตะกร้าได้เลยครับ <short pause> แล้วบ้านคุณ มุมไหนมืดที่สุด บอกในคอมเมนต์ครับ",
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "wave",
+          "cue": "แล้วบ้านคุณ"
+        }
+      ],
+      "product": {
+        "name": "สปอตไลต์โซลาร์ KKSKY",
+        "note": "แผงแยก · มีรีโมต",
+        "image": "clips/product-solar-floodlight/p5.jpg",
+        "icon": "bulb",
+        "at": 0.6
+      },
+      "bg": {
+        "src": "clips/product-solar-floodlight/bg-lamp-7692385.jpg",
+        "credit": "meandcolors / Pixabay https://pixabay.com/photos/fog-forest-light-wall-morning-7692385/"
+      },
+      "cues": [
+        {
+          "text": "สนใจ",
+          "start": 0.29,
+          "end": 0.65
+        },
+        {
+          "text": "กดดูในตะกร้าได้เลยครับ",
+          "start": 0.65,
+          "end": 2.29
+        },
+        {
+          "text": "แล้วบ้านคุณ",
+          "start": 2.68,
+          "end": 3.47
+        },
+        {
+          "text": "มุมไหนมืดที่สุด",
+          "start": 3.47,
+          "end": 4.46
+        },
+        {
+          "text": "บอกในคอมเมนต์ครับ",
+          "start": 4.7,
+          "end": 5.7
+        }
+      ],
+      "audio": "clips/product-solar-floodlight/audio/s8-1797906678630.fix.mp3",
+      "duration": 5.91,
+      "tail": true,
+      "photo": {
+        "src": "clips/product-solar-floodlight/p5.jpg",
+        "credit": "KKSKY / TikTok Shop (ภาพสินค้าจากหน้าร้าน)"
+      },
+      "photoLabel": "สปอตไลต์โซลาร์"
+    }
+  ]
+}

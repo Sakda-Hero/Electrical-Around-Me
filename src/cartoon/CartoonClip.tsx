@@ -253,8 +253,10 @@ const PhotoPanel: React.FC<{s: Extract<Scene, {type: 'media'}>; w: number; h: nu
   const fy = focus ? focus.y + focus.h / 2 : 0.5;
   // Bring the focus area toward the middle of the panel while zooming, without running far past the photo's edge.
   const clampTo = (v: number, lim: number) => Math.max(-lim, Math.min(lim, v));
-  const dx = clampTo(-(fx - 0.5) * iw * zoom, Math.max(0, (iw * zoom - w) / 2) + 80);
-  const dy = clampTo(-(fy - 0.5) * ih * zoom, Math.max(0, (ih * zoom - h) / 2) + 40);
+  // With no zoom (whole product photos) the photo must not move at all: a pan would push its edge off the board.
+  const pan = (s.zoom ?? 1.35) > 1 ? 1 : 0;
+  const dx = pan * clampTo(-(fx - 0.5) * iw * zoom, Math.max(0, (iw * zoom - w) / 2) + 80);
+  const dy = pan * clampTo(-(fy - 0.5) * ih * zoom, Math.max(0, (ih * zoom - h) / 2) + 40);
   const img = staticFile(s.src!);
   const pct = (m: Mark) => ({left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%`});
   return (
@@ -621,11 +623,11 @@ const KaraokeBubble: React.FC<{cues: {text: string; start: number; end: number}[
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = f / fps;
-  // groups of phrases that fit the bubble together
+  // groups of phrases that fit the bubble together (a fourth phrase would touch the bubble's edges)
   const groups: {text: string; start: number; end: number}[][] = [];
   for (const c of cues) {
     const g = groups[groups.length - 1];
-    if (g && [...g, c].map((x) => x.text).join(' ').length <= 46) g.push(c);
+    if (g && g.length < 3 && [...g, c].map((x) => x.text).join(' ').length <= 46) g.push(c);
     else groups.push([c]);
   }
   let gi = 0;
