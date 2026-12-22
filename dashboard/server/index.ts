@@ -10,6 +10,7 @@ import {router as workerApi} from './worker-api';
 import {syncClipsFromRepo, clipView} from './clips';
 import {ADAPTERS, CONNECTORS, TEMPLATE_CSV, type ImportResult} from './adapters';
 import {loadSample, clearSample} from './sample';
+import {pullStatus, runPull, schedulePulls} from './pull';
 import {PLATFORMS, INCOME_SOURCES, AFFILIATE_PROGRAMS, type IncomeEntry, type ViewStat, type Platform} from './types';
 
 // API keys for the pipeline: from the environment, or the repo's .env (git-ignored).
@@ -85,6 +86,7 @@ app.get('/api/state', (_req, res) => {
     jobs: db.jobs.slice(0, 30).map(({log, ...j}) => ({...j, logTail: log.slice(-400)})),
     settings: db.settings,
     keys: KEYS.map((k) => ({...k, set: PIPELINE === 'remote' ? Boolean(db.worker?.keys.includes(k.key)) : Boolean(process.env[k.key])})),
+    pulls: pullStatus(),
     connectors: CONNECTORS.map(({sync, configured, ...c}) => ({...c, configured: configured()})),
     adapters: ADAPTERS.map(({parse, ...a}) => a),
     dryRun: process.env.STUDIO_DRY_RUN === '1',
@@ -337,6 +339,14 @@ function commitImport(reqBody: any): {error?: string; summary?: Record<string, n
     db.income.push(e);
     added++;
   }
+  // Posts the source lists without numbers (e.g. YouTube in Metricool): keep the link so an API can fill them.
+  for (const l of result.links ?? []) {
+    const meta = db.clips[matchClip(l.label, l.platform, l.url) ?? ''];
+    if (!meta) continue;
+    const pub = meta.publications.find((p) => p.platform === l.platform);
+    if (pub) pub.url ||= l.url;
+    else meta.publications.push({platform: l.platform, url: l.url, publishedAt: l.date, state: 'published'});
+  }
   for (const c of result.clips ?? []) {
     const meta = db.clips[c.id];
     const now = nowIso();
@@ -429,6 +439,11 @@ app.delete('/api/views/:id', (req, res) => {
   res.json({ok: true});
 });
 
+app.post('/api/pull/:id', async (req, res) => {
+  await runPull(req.params.id, () => (rematch(), save()));
+  res.json(pullStatus().find((p) => p.id === req.params.id) ?? null);
+});
+
 app.get('/api/template.csv', (_req, res) => {
   res.type('text/csv').attachment('clip-studio-template.csv').send('﻿' + TEMPLATE_CSV);
 });
@@ -475,5 +490,6 @@ if (process.env.STUDIO_SAMPLE === '0') {
   const db = getDb();
   if (!db.income.length && !db.views.length && !Object.keys(db.clips).length) loadSample();
 }
+schedulePulls(() => (rematch(), save()));
 const port = Number(process.env.PORT ?? 8787);
 app.listen(port, () => console.log(`FAILAB dashboard: http://localhost:${port}  (pipeline: ${REPO_ROOT})`));

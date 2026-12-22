@@ -23,6 +23,7 @@ export interface ImportResult {
   income: ParsedIncome[];
   usage?: ParsedUsage[];
   clips?: ParsedClip[];
+  links?: {platform: Platform; url: string; label?: string; date: string}[]; // posts with no numbers yet
   warnings: string[];
   skipped: number;
 }
@@ -177,6 +178,8 @@ export const ADAPTERS: Adapter[] = [
         const date = toDate(pick(r, ['date', 'วันที่']));
         const views = num(pick(r, ['views', 'plays', 'video views', 'ยอดดู']));
         if (!platform || !date || views === undefined) {
+          const url = pick(r, ['url', 'link', 'permalink']);
+          if (platform && date && url) (res.links ??= []).push({platform, url, date, label: pick(r, ['title', 'text', 'caption', 'ชื่อ'])});
           res.skipped++;
           if (!platform) res.warnings.push(`แถว ${i + 2}: ไม่รู้จักแพลตฟอร์ม`);
           return;

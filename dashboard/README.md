@@ -58,3 +58,14 @@ Ways to bring numbers in:
 - **ต้นทุน & กำไร page:** subscriptions and one-off costs. Give ElevenLabs the service `elevenlabs` and its credit quota, so cost per clip can be worked out from `credits.csv`.
 
 A platform that has no data shows "ยังไม่เชื่อมต่อ" (not connected), never 0.
+
+## Automatic pulls (set keys in Render → Environment, never in the repo or chat)
+
+| Key | What it pulls | Cost |
+| --- | --- | --- |
+| `YOUTUBE_API_KEY` | View, like and comment counts of the YouTube links already known (from Metricool or the clips). Google Cloud Console → enable "YouTube Data API v3" → Credentials → API key. | Free (10,000 units a day; 50 videos cost 1 unit) |
+| `SHOPEE_AFFILIATE_APP_ID`, `SHOPEE_AFFILIATE_SECRET` | Commission per day from Shopee's conversion report, last 90 days, before validation. Apply on the Open API page of affiliate.shopee.co.th. `SHOPEE_AFFILIATE_ENDPOINT` overrides the Thai endpoint. | Free |
+
+The server pulls on boot and every `PULL_EVERY_HOURS` (default 6) while it is awake; Settings has a "ดึงตอนนี้" button.
+
+Metricool numbers for Facebook, Instagram and TikTok come through Claude Code: set `WORKER_METRICOOL_HOURS=6` in the worker's `.env`, and the worker asks Claude Code (signed in with the account that has the Metricool connector) to write a fresh CSV into `data/inbox/`. `WORKER_METRICOOL_MCP` names the connector's tools if they are not `mcp__claude_ai_Metricool`.

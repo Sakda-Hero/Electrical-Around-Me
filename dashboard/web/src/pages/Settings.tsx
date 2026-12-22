@@ -40,7 +40,7 @@ export function SettingsPage({s}: {s: State}) {
               <option value="chirp">Google Chirp 3 HD</option>
             </select>
           </Card>
-          <Card title="ข้อมูลตัวอย่าง" sub="ตัวเลขสมมติไว้ดูหน้าตาแดชบอร์ด ทุกรายการมีป้าย “ตัวอย่าง”">
+          {s.hasSample && <Card title="ข้อมูลตัวอย่าง" sub="ตัวเลขสมมติไว้ดูหน้าตาแดชบอร์ด ทุกรายการมีป้าย “ตัวอย่าง”">
             <div className="row">
               <button className="btn" disabled={busy} onClick={() => run(() => api('/api/sample/load', {}).then(refreshAll), 'โหลดข้อมูลตัวอย่างแล้ว')}>
                 โหลดข้อมูลตัวอย่างใหม่
@@ -49,9 +49,29 @@ export function SettingsPage({s}: {s: State}) {
                 ลบข้อมูลตัวอย่าง
               </button>
             </div>
-          </Card>
+          </Card>}
         </div>
       </div>
+      <Card title="ดึงข้อมูลอัตโนมัติ" sub="เว็บดึงเองทุก 6 ชั่วโมงตอนที่เปิดอยู่ ใส่คีย์ใน Environment ของ Render (ไม่ต้องส่งคีย์ในแชท)">
+        <ul className="keys">
+          {s.pulls.map((p) => (
+            <li key={p.id}>
+              <span className={`dot ${!p.configured ? 'dot-idle' : p.ok === false ? 'dot-failed' : 'dot-done'}`} />
+              <span>
+                {p.label}
+                <small>
+                  {!p.configured ? `ยังไม่เชื่อมต่อ · ต้องมี ${p.needs}` : p.lastRun ? `${p.ok ? '' : 'ดึงไม่สำเร็จ: '}${p.message} · ${ago(p.lastRun)}` : 'มีคีย์แล้ว รอดึงครั้งแรก'}
+                </small>
+              </span>
+              {p.configured && (
+                <button className="btn btn-sm" disabled={busy} onClick={() => run(() => api(`/api/pull/${p.id}`, {}).then(refreshAll), 'ดึงข้อมูลแล้ว')}>
+                  ดึงตอนนี้
+                </button>
+              )}
+            </li>
+          ))}
+        </ul>
+      </Card>
       <Card title="การเชื่อมต่อ API ของแพลตฟอร์ม (ภายหลัง)" sub="ตอนนี้ใช้การนำเข้า CSV / กรอกเอง เมื่อช่องเปิดและได้รับอนุมัติ API แล้ว จะดึงข้อมูลอัตโนมัติผ่าน adapter เดียวกัน">
         <table className="table">
           <thead>

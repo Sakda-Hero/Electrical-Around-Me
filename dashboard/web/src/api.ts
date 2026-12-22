@@ -28,6 +28,7 @@ export interface State {
   jobs: JobSummary[];
   settings: Settings;
   keys: {key: string; label: string; required: boolean; set: boolean}[];
+  pulls: {id: string; label: string; needs: string; configured: boolean; lastRun?: string; ok?: boolean; message?: string}[];
   connectors: {id: string; platform: string; label: string; needs: string; configured: boolean}[];
   adapters: {id: string; label: string; platform?: string; hint: string; columns: string}[];
   dryRun: boolean;
