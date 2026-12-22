@@ -6,6 +6,7 @@ import {baht, compact, monthsBack, dateLabel, today, ym, pct} from '../format';
 import {byMonth, platformSeries, sum, totalsBy} from '../stats';
 import {INCOME_SOURCES, INCOME_SOURCE_LABEL, type IncomeSource, type Platform} from '../../../server/types';
 import {PLATFORM_ORDER} from '../format';
+import {CommissionCard} from '../Commission';
 
 type Range = '3' | '6' | '12';
 
@@ -63,6 +64,8 @@ export function Income({s}: {s: State}) {
         <Legend series={platformSeries(platformsUsed.includes('none'))} />
         <StackedBars buckets={byMonth(rows, months, (i) => i.amount)} series={platformSeries(true)} format={(n) => baht(n)} axisFormat={compact} height={280} highlightLast={ym(today())} />
       </Card>
+
+      <CommissionCard s={s} from={`${months[0]}-01`} />
 
       <Card title="ตารางรายได้: แพลตฟอร์ม × แหล่งรายได้" sub={`รวม ${range} เดือน`}>
         {rows.length ? (

@@ -1,7 +1,7 @@
 import {useState} from 'react';
 import {api, refreshAll, type State} from '../api';
 import {Card, useAction, Segmented, PlatformDot} from '../ui';
-import {INCOME_SOURCES, INCOME_SOURCE_LABEL, PLATFORMS, PLATFORM_LABEL, type Platform} from '../../../server/types';
+import {INCOME_SOURCES, INCOME_SOURCE_LABEL, PLATFORMS, PLATFORM_LABEL, AFFILIATE_PROGRAMS, AFFILIATE_LABEL, type Platform} from '../../../server/types';
 import {today, int, baht, dateLabel} from '../format';
 
 type Tab = 'income' | 'views' | 'csv';
@@ -40,7 +40,7 @@ function ClipSelect({s, value, onChange}: {s: State; value: string; onChange: (v
 }
 
 function IncomeForm({s}: {s: State}) {
-  const [f, setF] = useState({date: today(), platform: 'facebook', source: 'platform', amount: '', clipId: '', note: ''});
+  const [f, setF] = useState({date: today(), platform: 'facebook', source: 'affiliate', program: 'shopee', orders: '', amount: '', clipId: '', note: ''});
   const [busy, run] = useAction();
   const recent = s.income.filter((i) => i.origin === 'manual').slice(-5).reverse();
   return (
@@ -76,6 +76,24 @@ function IncomeForm({s}: {s: State}) {
               ))}
             </select>
           </label>
+          {f.source === 'affiliate' && (
+            <>
+              <label>
+                โปรแกรม Affiliate
+                <select value={f.program} onChange={(e) => setF({...f, program: e.target.value})}>
+                  {AFFILIATE_PROGRAMS.map((p) => (
+                    <option key={p} value={p}>
+                      {AFFILIATE_LABEL[p]}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                จำนวนชิ้นที่ขายได้ (ถ้ามี)
+                <input type="number" min="0" value={f.orders} onChange={(e) => setF({...f, orders: e.target.value})} />
+              </label>
+            </>
+          )}
           <label>
             คลิป (ถ้ามี)
             <ClipSelect s={s} value={f.clipId} onChange={(clipId) => setF({...f, clipId})} />
@@ -161,10 +179,12 @@ interface Preview {
   skipped: number;
   totalViews: number;
   totalIncome: number;
+  totalUsage: number;
+  totalClips: number;
 }
 
 function CsvImport({s}: {s: State}) {
-  const [adapter, setAdapter] = useState('youtube');
+  const [adapter, setAdapter] = useState('metricool');
   const [text, setText] = useState('');
   const [fileName, setFileName] = useState('');
   const [periodStart, setPeriodStart] = useState('');
@@ -224,7 +244,7 @@ function CsvImport({s}: {s: State}) {
               <input type="date" value={periodEnd} onChange={(e) => setPeriodEnd(e.target.value)} />
             </label>
           </div>
-          {adapter !== 'template' && (
+          {['youtube', 'tiktok', 'facebook', 'instagram'].includes(adapter) && (
             <label>
               อัตราแลกเปลี่ยน (บาทต่อ 1 USD) สำหรับรายได้ที่เป็นดอลลาร์
               <input type="number" step="0.01" value={rate} onChange={(e) => setRate(e.target.value)} />
@@ -239,7 +259,7 @@ function CsvImport({s}: {s: State}) {
         </div>
       </Card>
 
-      <Card title="2. ตรวจก่อนนำเข้า" sub={preview ? `ยอดวิว ${preview.totalViews} แถว · รายได้ ${preview.totalIncome} แถว · ข้าม ${preview.skipped} แถว` : 'เลือกไฟล์แล้วกด “ตรวจไฟล์”'}>
+      <Card title="2. ตรวจก่อนนำเข้า" sub={preview ? [preview.totalClips && `คลิป ${preview.totalClips}`, preview.totalViews && `ยอดวิว ${preview.totalViews} แถว`, preview.totalIncome && `รายได้ ${preview.totalIncome} แถว`, preview.totalUsage && `เครดิต ${preview.totalUsage} แถว`, `ข้าม ${preview.skipped} แถว (ไม่มีตัวเลข)`].filter(Boolean).join(' · ') : 'เลือกไฟล์แล้วกด “ตรวจไฟล์”'}>
         {preview && (
           <>
             {preview.warnings.map((w, i) => (
@@ -300,7 +320,7 @@ function CsvImport({s}: {s: State}) {
             <div className="form-actions">
               <button
                 className="btn btn-primary"
-                disabled={busy || (!preview.totalViews && !preview.totalIncome)}
+                disabled={busy || (!preview.totalViews && !preview.totalIncome && !preview.totalUsage && !preview.totalClips)}
                 onClick={() =>
                   run(
                     () =>

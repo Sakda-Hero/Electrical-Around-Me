@@ -1,10 +1,13 @@
 import type {State} from '../api';
 import {Card, Stat, StatusPill, SampleTag, PlatformDot, Empty} from '../ui';
 import {StackedBars, BarList, Legend, Sparkline} from '../charts';
-import {baht, compact, int, monthsBack, monthLong, today, ym, ago} from '../format';
+import {baht, compact, int, monthsBack, monthLong, today, ym, ago, dateLabel} from '../format';
 import {byMonth, platformSeries, sum, inMonth, change, totalsBy, clipViews} from '../stats';
 import {INCOME_SOURCE_LABEL, CLIP_STATUSES, type ClipStatus, type IncomeSource, type Platform} from '../../../server/types';
 import {PLATFORM_COLOR, PLATFORM_ORDER} from '../format';
+import {costInMonth, platformSources} from '../finance';
+import {CommissionCard} from '../Commission';
+import {PLATFORM_LABEL} from '../../../server/types';
 
 export function Overview({s}: {s: State}) {
   const months = monthsBack(6);
@@ -19,7 +22,8 @@ export function Overview({s}: {s: State}) {
   const viewsPrev = sum(s.views.filter(samePart), (v) => v.views);
   const incByMonth = months.map((m) => sum(s.income.filter(inMonth(m)), (i) => i.amount));
   const viewsByMonth = months.map((m) => sum(s.views.filter(inMonth(m)), (v) => v.views));
-  const incTotal = sum(s.income, (i) => i.amount);
+  const costCur = costInMonth(s.expenses, cur);
+  const sources = platformSources(s.views);
   const published = s.clips.filter((c) => c.status === 'published');
   const sample = s.hasSample;
 
@@ -57,10 +61,21 @@ export function Overview({s}: {s: State}) {
       </header>
 
       <div className="stats">
-        <Stat label="รายได้เดือนนี้" value={baht(incCur)} delta={change(incCur, incPrev)} deltaLabel={`เทียบ ${baht(incPrev)} ช่วงเดียวกันเดือนก่อน`}>
+        <Stat
+          label="รายได้เดือนนี้"
+          value={s.income.length ? baht(incCur) : '–'}
+          delta={change(incCur, incPrev)}
+          deltaLabel={s.income.length ? `เทียบ ${baht(incPrev)} ช่วงเดียวกันเดือนก่อน` : 'ยังไม่มีรายได้หรือคอมมิชชันในระบบ'}
+        >
           <Sparkline values={incByMonth} />
         </Stat>
-        <Stat label="รายได้สะสม" value={baht(incTotal)} foot={<span className="muted">ตั้งแต่เริ่มบันทึก</span>} />
+        <Stat
+          label="กำไร/ขาดทุนเดือนนี้"
+          value={
+            !s.income.length && !s.expenses.length ? '–' : <span className={incCur - costCur < 0 ? 'bad' : incCur - costCur > 0 ? 'ok' : ''}>{incCur - costCur < 0 ? '−' : ''}{baht(Math.abs(incCur - costCur))}</span>
+          }
+          foot={s.expenses.length ? <a href="#/pnl">ต้นทุนเดือนนี้ {baht(costCur)} →</a> : <a href="#/pnl">ยังไม่ได้ใส่ค่าใช้จ่าย →</a>}
+        />
         <Stat label="ยอดวิวเดือนนี้" value={compact(viewsCur)} delta={change(viewsCur, viewsPrev)} deltaLabel="เทียบช่วงเดียวกันเดือนก่อน">
           <Sparkline values={viewsByMonth} color="#00a888" />
         </Stat>
@@ -86,6 +101,24 @@ export function Overview({s}: {s: State}) {
         </Card>
       </div>
 
+      <div className="grid grid-2">
+        <CommissionCard s={s} />
+        <Card title="แหล่งข้อมูลยอดวิว" action={<a href="#/insights">วิเคราะห์ช่อง →</a>}>
+          <ul className="keys">
+            {PLATFORM_ORDER.map((p) => (
+              <li key={p}>
+                <span className={`dot ${sources[p].rows ? 'dot-done' : 'dot-idle'}`} />
+                <span>
+                  <PlatformDot p={p} />
+                  <small>{sources[p].rows ? `${sources[p].rows} แถว · จาก ${sources[p].origins.join(', ')}` : 'ยังไม่เชื่อมต่อ / ยังไม่มียอด'}</small>
+                </span>
+                <b className={sources[p].rows ? 'ok' : 'muted'}>{sources[p].last ? `ถึง ${dateLabel(sources[p].last!)}` : '–'}</b>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      </div>
+
       <div className="grid grid-3">
         <Card title="ยอดวิวเดือนนี้ แยกแพลตฟอร์ม" action={<a href="#/views">ยอดวิวรายคลิป →</a>}>
           {viewsCur ? (
@@ -95,6 +128,9 @@ export function Overview({s}: {s: State}) {
             />
           ) : (
             <Empty>ยังไม่มียอดวิวเดือนนี้</Empty>
+          )}
+          {PLATFORM_ORDER.some((p) => !sources[p].rows) && (
+            <p className="note">ยังไม่มีข้อมูล: {PLATFORM_ORDER.filter((p) => !sources[p].rows).map((p) => PLATFORM_LABEL[p]).join(', ')} (ไม่ใช่ 0 วิว)</p>
           )}
         </Card>
         <Card title="สถานะการผลิตคลิป" action={<a href="#/studio">ไปที่บอร์ด →</a>}>

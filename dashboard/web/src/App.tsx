@@ -9,11 +9,15 @@ import {ClipDetail} from './pages/ClipDetail';
 import {Jobs} from './pages/Jobs';
 import {DataImport} from './pages/DataImport';
 import {SettingsPage} from './pages/Settings';
+import {Pnl} from './pages/Pnl';
+import {Insights} from './pages/Insights';
 
 const NAV = [
   ['', 'ภาพรวม', Icon.overview],
   ['income', 'รายได้', Icon.money],
   ['views', 'ยอดวิว', Icon.views],
+  ['pnl', 'ต้นทุน & กำไร', Icon.pnl],
+  ['insights', 'วิเคราะห์ช่อง', Icon.insights],
   ['studio', 'ผลิตคลิป', Icon.studio],
   ['jobs', 'งานที่สั่ง', Icon.jobs],
   ['import', 'นำเข้าข้อมูล', Icon.import],
@@ -50,8 +54,8 @@ export function App() {
             </svg>
           </span>
           <span>
-            <b>Clip Studio</b>
-            <small>ไฟฟ้ารอบตัว</small>
+            <b>FAILAB</b>
+            <small>แดชบอร์ดช่อง</small>
           </span>
         </a>
         <nav>
@@ -86,6 +90,10 @@ export function App() {
           <Income s={state} />
         ) : page === 'views' ? (
           <Views s={state} />
+        ) : page === 'pnl' ? (
+          <Pnl s={state} />
+        ) : page === 'insights' ? (
+          <Insights s={state} />
         ) : page === 'studio' ? (
           <Studio s={state} />
         ) : page === 'clip' && arg ? (

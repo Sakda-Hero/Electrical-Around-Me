@@ -31,6 +31,47 @@ export interface IncomeEntry {
   amount: number; // THB
   clipId?: string;
   note?: string;
+  program?: AffiliateProgram; // for source "affiliate"
+  orders?: number;
+  origin: Origin;
+}
+
+export const AFFILIATE_PROGRAMS = ['shopee', 'lazada', 'tiktok-shop', 'other'] as const;
+export type AffiliateProgram = (typeof AFFILIATE_PROGRAMS)[number];
+export const AFFILIATE_LABEL: Record<AffiliateProgram, string> = {
+  shopee: 'Shopee Affiliate',
+  lazada: 'Lazada Affiliate',
+  'tiktok-shop': 'TikTok Shop (ตะกร้า)',
+  other: 'อื่นๆ',
+};
+
+// Money going out. A subscription counts every month from `start` (yearly ones as 1/12 a month);
+// a one-off counts on `date`. When a subscription sells credits (ElevenLabs), `creditQuota` lets the
+// dashboard turn each clip's credits into baht.
+export interface Expense {
+  id: string;
+  kind: 'subscription' | 'one-off';
+  name: string;
+  service?: string; // e.g. "elevenlabs", matches UsageRecord.service
+  amount: number; // THB per cycle (subscription) or total (one-off)
+  cycle?: 'monthly' | 'yearly';
+  start?: string;
+  end?: string;
+  date?: string;
+  creditQuota?: number; // credits included per cycle
+  clipId?: string;
+  note?: string;
+  origin: Origin;
+}
+
+// Credits (or other units) a clip used on a service.
+export interface UsageRecord {
+  id: string;
+  date: string;
+  service: string;
+  clipId?: string;
+  clipLabel?: string;
+  credits: number;
   origin: Origin;
 }
 
@@ -47,6 +88,11 @@ export interface ViewStat {
   likes?: number;
   comments?: number;
   shares?: number;
+  reach?: number;
+  saves?: number;
+  watchTimeSec?: number;
+  url?: string;
+  postedAt?: string; // YYYY-MM-DDTHH:MM when the source gives the post time
   origin: Origin;
 }
 
@@ -72,7 +118,8 @@ export interface ReviewComment {
 export interface Publication {
   platform: Platform;
   url: string;
-  publishedAt: string;
+  publishedAt: string; // YYYY-MM-DD or YYYY-MM-DDTHH:MM (Bangkok)
+  state?: 'published' | 'scheduled' | 'failed';
 }
 
 // Dashboard-side state of a clip. The script itself stays in <repo>/clips/<id>/clip.json.
@@ -156,6 +203,8 @@ export interface Db {
   clips: Record<string, ClipMeta>;
   income: IncomeEntry[];
   views: ViewStat[];
+  expenses: Expense[];
+  usage: UsageRecord[];
   jobs: Job[];
   sampleIdeas: Idea[];
   settings: Settings;

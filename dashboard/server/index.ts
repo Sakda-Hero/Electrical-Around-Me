@@ -10,7 +10,7 @@ import {router as workerApi} from './worker-api';
 import {syncClipsFromRepo, clipView} from './clips';
 import {ADAPTERS, CONNECTORS, TEMPLATE_CSV, type ImportResult} from './adapters';
 import {loadSample, clearSample} from './sample';
-import {PLATFORMS, INCOME_SOURCES, type IncomeEntry, type ViewStat, type Platform} from './types';
+import {PLATFORMS, INCOME_SOURCES, AFFILIATE_PROGRAMS, type IncomeEntry, type ViewStat, type Platform} from './types';
 
 // API keys for the pipeline: from the environment, or the repo's .env (git-ignored).
 for (const f of [path.join(REPO_ROOT, '.env'), path.join(DASHBOARD_ROOT, '.env')])
@@ -18,6 +18,14 @@ for (const f of [path.join(REPO_ROOT, '.env'), path.join(DASHBOARD_ROOT, '.env')
 
 const app = express();
 app.use('/api/worker', workerApi); // own token auth, before the password check
+// Files the worker found in dashboard/data/inbox/ on the owner's computer (passed the token check above).
+app.post('/api/worker/import', express.json({limit: '20mb'}), (req, res) => {
+  const {error, summary} = commitImport(req.body);
+  if (error) return bad(res, error);
+  getDb().rev++;
+  save();
+  res.json(summary);
+});
 app.use(express.json({limit: '20mb'}));
 
 // Every change a person makes bumps the data revision (the worker uses it to decide when to back up).
@@ -43,7 +51,7 @@ if (PASSWORD) {
     const a = crypto.createHash('sha256').update(pass).digest();
     const b = crypto.createHash('sha256').update(PASSWORD).digest();
     if (crypto.timingSafeEqual(a, b)) return next();
-    res.set('WWW-Authenticate', 'Basic realm="Clip Studio"').status(401).send('ต้องใส่รหัสผ่าน');
+    res.set('WWW-Authenticate', 'Basic realm="FAILAB"').status(401).send('ต้องใส่รหัสผ่าน');
   });
 }
 
@@ -72,6 +80,8 @@ app.get('/api/state', (_req, res) => {
     ideas: listIdeas(),
     income: db.income,
     views: db.views,
+    expenses: db.expenses,
+    usage: db.usage,
     jobs: db.jobs.slice(0, 30).map(({log, ...j}) => ({...j, logTail: log.slice(-400)})),
     settings: db.settings,
     keys: KEYS.map((k) => ({...k, set: PIPELINE === 'remote' ? Boolean(db.worker?.keys.includes(k.key)) : Boolean(process.env[k.key])})),
@@ -196,7 +206,8 @@ app.post('/api/income', (req, res) => {
   if (!(amount > 0)) return bad(res, 'ใส่จำนวนเงินมากกว่า 0');
   if (!INCOME_SOURCES.includes(b.source)) return bad(res, 'เลือกแหล่งรายได้');
   const platform = PLATFORMS.includes(b.platform) ? b.platform : 'none';
-  const e: IncomeEntry = {id: newId(), date: b.date, platform, source: b.source, amount, clipId: b.clipId || undefined, note: b.note || undefined, origin: 'manual'};
+  const program = b.source === 'affiliate' && AFFILIATE_PROGRAMS.includes(b.program) ? b.program : undefined;
+  const e: IncomeEntry = {id: newId(), date: b.date, platform, source: b.source, amount, program, orders: Number(b.orders) > 0 ? Number(b.orders) : undefined, clipId: b.clipId || undefined, note: b.note || undefined, origin: 'manual'};
   getDb().income.push(e);
   save();
   res.json(e);
@@ -223,20 +234,60 @@ app.post('/api/views', (req, res) => {
 
 function upsertViews(rows: ViewStat[]) {
   const db = getDb();
-  const key = (v: ViewStat) => `${v.platform}|${v.clipId ?? v.clipLabel}|${v.date}`;
+  // A post is identified by its link when the source has one (Metricool), else by clip + end date.
+  const key = (v: ViewStat) => `${v.platform}|${v.url || v.clipLabel || v.clipId}|${v.date}`;
   const incoming = new Set(rows.map(key));
   db.views = db.views.filter((v) => !incoming.has(key(v))).concat(rows);
 }
 
 // Match an imported row to one of our clips by its post link, then by title.
-function matchClip(label: string | undefined, platform: Platform | 'none'): string | undefined {
-  if (!label) return undefined;
-  const clips = Object.values(getDb().clips);
-  const norm = (s: string) => s.replace(/[^\p{L}\p{N}]+/gu, '').toLowerCase();
-  const byUrl = clips.find((c) => c.publications.some((p) => (platform === 'none' || p.platform === platform) && label.includes(p.url.replace(/[?#].*$/, ''))));
+// Match an imported row to one of our clips: post link, then episode code ("EP08"), then title, then a
+// shared brand word ("Deli").
+function matchClip(label: string | undefined, platform: Platform | 'none', url?: string): string | undefined {
+  const clips = Object.values(getDb().clips).filter((c) => !c.sample);
+  const bare = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/$/, '');
+  const text = `${url ?? ''} ${label ?? ''}`;
+  const byUrl = clips.find((c) => c.publications.some((p) => p.url && (platform === 'none' || p.platform === platform) && text.includes(bare(p.url))));
   if (byUrl) return byUrl.id;
-  const byTitle = clips.find((c) => norm(label).includes(norm(c.title)) || c.id === label);
-  return byTitle?.id;
+  if (!label) return undefined;
+  const ep = label.match(/\bEP\s?0*(\d+)\b/i);
+  if (ep) {
+    const hit = clips.find((c) => new RegExp(`^EP0*${ep[1]}(-|$)`, 'i').test(c.id));
+    if (hit) return hit.id;
+  }
+  const norm = (s: string) => s.replace(/[^\p{L}\p{N}]+/gu, '').toLowerCase();
+  const byTitle = clips.find((c) => c.id === label || norm(label).includes(norm(c.title)) || (norm(label).length > 8 && norm(c.title).includes(norm(label))));
+  if (byTitle) return byTitle.id;
+  const words = (s: string) => new Set((s.toLowerCase().match(/[a-z]{4,}/g) ?? []).filter((w) => !['https', 'http', 'video', 'reel', 'shorts'].includes(w)));
+  const mine = words(label);
+  const byWord = clips.filter((c) => [...words(c.title)].some((w) => mine.has(w)));
+  return byWord.length === 1 ? byWord[0].id : undefined;
+}
+
+// After any import, try again to match rows that came in before their clip existed.
+function rematch() {
+  const db = getDb();
+  for (const v of db.views) if (!v.clipId) v.clipId = matchClip(v.clipLabel, v.platform, v.url);
+  for (const i of db.income) if (!i.clipId) i.clipId = matchClip(i.note, i.platform);
+  for (const u of db.usage) if (!u.clipId) u.clipId = matchClip(u.clipLabel, 'none');
+  linkPosts(db.views);
+}
+
+// Fill in post links from Metricool rows so later matching is exact, and mark posts with views as live.
+function linkPosts(views: ViewStat[]) {
+  const db = getDb();
+  for (const v of views) {
+    const meta = v.clipId ? db.clips[v.clipId] : undefined;
+    const pub = meta?.publications.find((p) => p.platform === v.platform);
+    if (meta && v.url && pub && !pub.url) pub.url = v.url;
+    if (meta && v.url && !pub) meta.publications.push({platform: v.platform, url: v.url, publishedAt: v.postedAt ?? v.date, state: 'published'});
+    // A post with views is live, whatever the posting log said.
+    if (meta && v.views > 0) {
+      const p = meta.publications.find((x) => x.platform === v.platform);
+      if (p && p.state !== 'published') p.state = 'published';
+      meta.status = 'published';
+    }
+  }
 }
 
 function runImport(body: any): {result: ImportResult; error?: string} {
@@ -249,21 +300,30 @@ function runImport(body: any): {result: ImportResult; error?: string} {
     periodEnd: body.periodEnd || nowIso().slice(0, 10),
     usdToThb: Number(body.usdToThb) || getDb().settings.usdToThb,
   });
-  for (const v of result.views) v.clipId ??= matchClip(v.clipLabel, v.platform);
+  for (const v of result.views) v.clipId ??= matchClip(v.clipLabel, v.platform, v.url);
   for (const i of result.income) i.clipId ??= matchClip(i.note, i.platform);
+  for (const u of result.usage ?? []) u.clipId ??= matchClip(u.clipLabel, 'none');
   return {result};
 }
 
 app.post('/api/import/preview', (req, res) => {
   const {result, error} = runImport(req.body);
   if (error) return bad(res, error);
-  res.json({...result, views: result.views.slice(0, 200), income: result.income.slice(0, 200), totalViews: result.views.length, totalIncome: result.income.length});
+  res.json({
+    ...result,
+    views: result.views.slice(0, 200),
+    income: result.income.slice(0, 200),
+    totalViews: result.views.length,
+    totalIncome: result.income.length,
+    totalUsage: result.usage?.length ?? 0,
+    totalClips: result.clips?.length ?? 0,
+  });
 });
 
-app.post('/api/import/commit', (req, res) => {
-  const {result, error} = runImport(req.body);
-  if (error) return bad(res, error);
-  const origin = `csv:${req.body.adapter}` as const;
+function commitImport(reqBody: any): {error?: string; summary?: Record<string, number>} {
+  const {result, error} = runImport(reqBody);
+  if (error) return {error};
+  const origin = `csv:${reqBody.adapter}` as const;
   upsertViews(result.views.map((v) => ({...v, id: newId(), origin})));
   const db = getDb();
   // Same platform + date + amount + note from the same adapter = the same row imported twice.
@@ -277,9 +337,96 @@ app.post('/api/import/commit', (req, res) => {
     db.income.push(e);
     added++;
   }
-  if (req.body.usdToThb) db.settings.usdToThb = Number(req.body.usdToThb);
+  for (const c of result.clips ?? []) {
+    const meta = db.clips[c.id];
+    const now = nowIso();
+    const anyLive = c.publications.some((p) => p.state === 'published');
+    const status = anyLive ? 'published' : c.publications.length ? 'approved' : 'review';
+    if (!meta) db.clips[c.id] = {id: c.id, title: c.title, status, createdAt: now, updatedAt: now, comments: [], publications: c.publications};
+    else {
+      // Keep links already saved; take the newer state per platform from the log.
+      meta.publications = c.publications.map((p) => ({...p, url: meta.publications.find((x) => x.platform === p.platform)?.url || p.url}));
+      if (meta.status !== 'published' || anyLive) meta.status = status;
+      meta.title ||= c.title;
+      meta.updatedAt = now;
+    }
+  }
+  const useKey = (u: {service: string; clipLabel?: string; clipId?: string; date: string; credits: number}) => `${u.service}|${u.clipLabel ?? u.clipId}|${u.date}|${u.credits}`;
+  const seenUse = new Set(db.usage.map(useKey));
+  for (const u of result.usage ?? []) if (!seenUse.has(useKey(u))) seenUse.add(useKey(u)), db.usage.push({...u, id: newId(), origin});
+  rematch();
+  if (reqBody.usdToThb) db.settings.usdToThb = Number(reqBody.usdToThb);
   save();
-  res.json({views: result.views.length, income: added});
+  return {summary: {views: result.views.length, income: added, clips: result.clips?.length ?? 0, usage: result.usage?.length ?? 0}};
+}
+
+app.post('/api/import/commit', (req, res) => {
+  const {error, summary} = commitImport(req.body);
+  if (error) return bad(res, error);
+  res.json(summary);
+});
+
+// ---- costs -------------------------------------------------------------------------------------------
+app.post('/api/expenses', (req, res) => {
+  const b = req.body;
+  const amount = Number(b.amount);
+  if (!String(b.name ?? '').trim()) return bad(res, 'ใส่ชื่อรายการ');
+  if (!(amount > 0)) return bad(res, 'ใส่จำนวนเงินมากกว่า 0');
+  const kind = b.kind === 'one-off' ? 'one-off' : 'subscription';
+  const date = (s: unknown) => (typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) ? s : undefined);
+  if (kind === 'subscription' && !date(b.start)) return bad(res, 'ใส่วันที่เริ่มสมัคร');
+  if (kind === 'one-off' && !date(b.date)) return bad(res, 'ใส่วันที่จ่าย');
+  const e = {
+    id: b.id && getDb().expenses.some((x) => x.id === b.id) ? b.id : newId(),
+    kind,
+    name: String(b.name).trim().slice(0, 80),
+    service: String(b.service ?? '').trim().toLowerCase() || undefined,
+    amount,
+    cycle: kind === 'subscription' ? (b.cycle === 'yearly' ? 'yearly' : 'monthly') : undefined,
+    start: kind === 'subscription' ? date(b.start) : undefined,
+    end: kind === 'subscription' ? date(b.end) : undefined,
+    date: kind === 'one-off' ? date(b.date) : undefined,
+    creditQuota: Number(b.creditQuota) > 0 ? Number(b.creditQuota) : undefined,
+    clipId: b.clipId || undefined,
+    note: b.note || undefined,
+    origin: 'manual',
+  } as const;
+  const db = getDb();
+  db.expenses = db.expenses.filter((x) => x.id !== e.id).concat(e);
+  save();
+  res.json(e);
+});
+
+app.delete('/api/expenses/:id', (req, res) => {
+  const db = getDb();
+  db.expenses = db.expenses.filter((e) => e.id !== req.params.id);
+  save();
+  res.json({ok: true});
+});
+
+app.post('/api/usage', (req, res) => {
+  const b = req.body;
+  const credits = Number(b.credits);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(b.date ?? '')) return bad(res, 'ใส่วันที่');
+  if (!(credits > 0)) return bad(res, 'ใส่จำนวนเครดิต');
+  const u = {id: newId(), date: b.date, service: String(b.service || 'elevenlabs').toLowerCase(), clipId: b.clipId || undefined, credits, origin: 'manual' as const};
+  getDb().usage.push(u);
+  save();
+  res.json(u);
+});
+
+app.delete('/api/usage/:id', (req, res) => {
+  const db = getDb();
+  db.usage = db.usage.filter((u) => u.id !== req.params.id);
+  save();
+  res.json({ok: true});
+});
+
+app.delete('/api/views/:id', (req, res) => {
+  const db = getDb();
+  db.views = db.views.filter((v) => v.id !== req.params.id);
+  save();
+  res.json({ok: true});
 });
 
 app.get('/api/template.csv', (_req, res) => {
@@ -320,10 +467,13 @@ app.use((err: Error, _req: express.Request, res: express.Response, _next: expres
 
 recoverJobs();
 syncClipsFromRepo();
-// First start: fill the dashboard with clearly labelled sample data so every screen has something to show.
-if (process.env.STUDIO_SAMPLE !== '0') {
+// STUDIO_SAMPLE=0: real data only; also clears sample data a previous start loaded.
+if (process.env.STUDIO_SAMPLE === '0') {
+  if (getDb().income.some((i) => i.origin === 'sample') || Object.values(getDb().clips).some((c) => c.sample)) clearSample();
+} else {
+  // First start: fill the dashboard with clearly labelled sample data so every screen has something to show.
   const db = getDb();
   if (!db.income.length && !db.views.length && !Object.keys(db.clips).length) loadSample();
 }
 const port = Number(process.env.PORT ?? 8787);
-app.listen(port, () => console.log(`Clip Studio dashboard: http://localhost:${port}  (pipeline: ${REPO_ROOT})`));
+app.listen(port, () => console.log(`FAILAB dashboard: http://localhost:${port}  (pipeline: ${REPO_ROOT})`));

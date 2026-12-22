@@ -51,6 +51,7 @@ export function StackedBars({
   axisFormat = format,
   height = 240,
   highlightLast,
+  grouped,
 }: {
   buckets: Bucket[];
   series: Series[];
@@ -58,11 +59,12 @@ export function StackedBars({
   axisFormat?: (n: number) => string;
   height?: number;
   highlightLast?: string;
+  grouped?: boolean; // series side by side instead of stacked
 }) {
   const [ref, width] = useWidth();
   const [hover, setHover] = useState<number | null>(null);
   const totals = buckets.map((b) => series.reduce((a, s) => a + (b.values[s.key] ?? 0), 0));
-  const max = niceMax(Math.max(...totals, 0));
+  const max = niceMax(grouped ? Math.max(0, ...buckets.flatMap((b) => series.map((s) => b.values[s.key] ?? 0))) : Math.max(...totals, 0));
   const padL = 52, padR = 8, padT = 12, padB = 26;
   const plotW = Math.max(10, width - padL - padR);
   const plotH = height - padT - padB;
@@ -72,6 +74,12 @@ export function StackedBars({
   const ticks = [0, 0.25, 0.5, 0.75, 1].map((t) => t * max);
   const labelEvery = Math.ceil(buckets.length / Math.max(1, Math.floor(plotW / 54)));
 
+  if (!totals.some((t) => t > 0))
+    return (
+      <div ref={ref} className="chart chart-empty" style={{height}}>
+        ยังไม่มีข้อมูลในช่วงนี้
+      </div>
+    );
   return (
     <div ref={ref} className="chart" onMouseLeave={() => setHover(null)}>
       <svg width={width} height={height} role="img">
@@ -89,9 +97,21 @@ export function StackedBars({
           const segs = series
             .map((s) => ({s, v: b.values[s.key] ?? 0}))
             .filter((x) => x.v > 0);
+          const sub = barW / series.length;
+          const roundTop = (x0: number, w: number, yy: number, h: number) => {
+            const r = Math.min(4, h, w / 2);
+            return `M${x0},${yy + h} V${yy + r} Q${x0},${yy} ${x0 + r},${yy} H${x0 + w - r} Q${x0 + w},${yy} ${x0 + w},${yy + r} V${yy + h} Z`;
+          };
           return (
             <g key={b.key} opacity={hover === null || hover === i ? 1 : 0.45}>
-              {segs.map(({s, v}, k) => {
+              {grouped &&
+                series.map((s, k) => {
+                  const v = b.values[s.key] ?? 0;
+                  if (v <= 0) return null;
+                  const h = Math.max(1, y(0) - y(v));
+                  return <path key={s.key} fill={s.color} d={roundTop(cx - barW / 2 + k * sub + 1, sub - 2, y(v), h)} />;
+                })}
+              {!grouped && segs.map(({s, v}, k) => {
                 const y0 = y(acc);
                 acc += v;
                 const y1 = y(acc);
@@ -129,10 +149,12 @@ export function StackedBars({
                 <b>{format(buckets[hover].values[s.key] ?? 0)}</b>
               </div>
             ))}
-          <div className="tt-row tt-total">
-            <span>รวม</span>
-            <b>{format(totals[hover])}</b>
-          </div>
+          {!grouped && (
+            <div className="tt-row tt-total">
+              <span>รวม</span>
+              <b>{format(totals[hover])}</b>
+            </div>
+          )}
         </Tooltip>
       )}
     </div>
@@ -153,10 +175,12 @@ export function BarList({
   rows,
   format,
   color = '#2370cd',
+  share = true,
 }: {
   rows: {key: string; label: ReactNode; value: number; color?: string; sub?: ReactNode}[];
   format: (n: number) => string;
   color?: string;
+  share?: boolean; // show each row's % of the total (off when values are averages or rates)
 }) {
   const max = Math.max(...rows.map((r) => r.value), 1);
   const total = rows.reduce((a, r) => a + r.value, 0) || 1;
@@ -170,7 +194,7 @@ export function BarList({
           </div>
           <div className="barlist-value">
             <b>{format(r.value)}</b>
-            <span>{((r.value / total) * 100).toFixed(0)}%</span>
+            {share && <span>{((r.value / total) * 100).toFixed(0)}%</span>}
           </div>
           <div className="barlist-track">
             <div style={{width: `${(r.value / max) * 100}%`, background: r.color ?? color}} />

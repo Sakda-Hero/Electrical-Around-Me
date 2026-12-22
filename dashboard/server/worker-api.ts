@@ -10,6 +10,7 @@ import {getDb, save, nowIso, INSTANCE_ID, PIPELINE} from './store';
 import {VIDEO_DIR} from './repo';
 import {appendLog, finishJob} from './jobs';
 import {syncClipsFromRepo} from './clips';
+import {clearSample} from './sample';
 import type {Db} from './types';
 
 const TOKEN = process.env.STUDIO_WORKER_TOKEN;
@@ -32,7 +33,7 @@ router.use((req, res, next) => {
 });
 
 const realData = (db: Db) =>
-  db.rev > 0 || db.income.some((i) => i.origin !== 'sample') || db.views.some((v) => v.origin !== 'sample');
+  db.rev > 0 || db.income.some((i) => i.origin !== 'sample') || db.views.some((v) => v.origin !== 'sample') || db.expenses.length > 0;
 
 router.get('/status', (_req, res) => {
   const db = getDb();
@@ -126,8 +127,9 @@ router.post('/restore', express.json({limit: '50mb'}), (req, res) => {
   if (realData(db)) return res.status(409).json({error: 'server already has data'});
   const b = req.body.db as Partial<Db>;
   if (!b || typeof b.rev !== 'number') return res.status(400).json({error: 'bad backup'});
-  for (const k of ['clips', 'income', 'views', 'jobs', 'sampleIdeas', 'settings', 'rev'] as const) if (b[k] !== undefined) (db as any)[k] = b[k];
+  for (const k of ['clips', 'income', 'views', 'expenses', 'usage', 'jobs', 'sampleIdeas', 'settings', 'rev'] as const) if (b[k] !== undefined) (db as any)[k] = b[k];
   for (const j of db.jobs) if (j.status === 'running') j.status = 'queued'; // the worker will pick it up again
+  if (process.env.STUDIO_SAMPLE === '0') clearSample(false);
   save(true);
   syncClipsFromRepo();
   res.json({ok: true, rev: db.rev});

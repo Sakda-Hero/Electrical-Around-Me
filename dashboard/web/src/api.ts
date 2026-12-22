@@ -1,5 +1,5 @@
 import {useEffect, useState, useCallback} from 'react';
-import type {ClipMeta, ClipStatus, Idea, IncomeEntry, Job, Settings, ViewStat} from '../../server/types';
+import type {ClipMeta, ClipStatus, Expense, Idea, IncomeEntry, Job, Settings, UsageRecord, ViewStat} from '../../server/types';
 
 export type ClipView = Omit<ClipMeta, 'status'> & {
   status: ClipStatus;
@@ -23,6 +23,8 @@ export interface State {
   ideas: Idea[];
   income: IncomeEntry[];
   views: ViewStat[];
+  expenses: Expense[];
+  usage: UsageRecord[];
   jobs: JobSummary[];
   settings: Settings;
   keys: {key: string; label: string; required: boolean; set: boolean}[];

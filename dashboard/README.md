@@ -1,4 +1,4 @@
-# Clip Studio dashboard
+# FAILAB dashboard
 
 เว็บแดชบอร์ดของช่อง: รายได้แยกแพลตฟอร์ม/แหล่งรายได้, ยอดวิวรายแพลตฟอร์ม/รายคลิป,
 บอร์ดการผลิตคลิป (ไอเดีย → สคริปต์ → ผลิต → ตรวจ → อนุมัติ → โพสต์) และสั่ง pipeline ในโฟลเดอร์แม่ผ่านเว็บ
@@ -47,3 +47,14 @@ npm start            # http://localhost:8787
 Build `cd dashboard && npm install && npm run build`, start `cd dashboard && npm start`, ตั้ง `DASHBOARD_PASSWORD`
 และ persistent disk ให้ `STUDIO_DATA_DIR` (ดิสก์ของ Render แบบฟรีหายทุกครั้งที่ deploy)
 การเรนเดอร์วิดีโอต้องใช้ Chrome และ CPU มาก แนะนำให้รันแดชบอร์ดบนเครื่องตัวเองเมื่อจะสั่งผลิตคลิป
+
+## Real data (no sample numbers)
+
+On Render, `STUDIO_SAMPLE=0` keeps sample data out. Money figures live only in the dashboard's database, never in this repo (it is public).
+
+Ways to bring numbers in:
+- **นำเข้าข้อมูล page:** CSV adapters `metricool`, `posted-log`, `credits`, `commission`, plus the per-platform ones.
+- **Worker inbox:** drop a CSV into `dashboard/data/inbox/` on the computer that runs `npm run worker`. The file name must start with the adapter name (`metricool-2026-12.csv`, `commission-shopee.csv`, …). The worker imports it into the site and moves it to `inbox/done/`.
+- **ต้นทุน & กำไร page:** subscriptions and one-off costs. Give ElevenLabs the service `elevenlabs` and its credit quota, so cost per clip can be worked out from `credits.csv`.
+
+A platform that has no data shows "ยังไม่เชื่อมต่อ" (not connected), never 0.

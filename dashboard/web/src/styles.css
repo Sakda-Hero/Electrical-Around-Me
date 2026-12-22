@@ -316,3 +316,9 @@ a.kcard { text-decoration: none; }
 .callout-ok { background: var(--ok-soft); color: #0c4f27; }
 .steps-howto { margin: 0; padding-left: 20px; display: grid; gap: 10px; font-size: 14px; }
 .steps-howto .log { margin: 8px 0 0; max-height: none; }
+.form-title { font-size: 14px; margin: 18px 0 10px; color: var(--text-2); font-weight: 600; }
+.insights { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.insights li { padding: 10px 14px; border-radius: 10px; font-size: 14.5px; border-left: 4px solid var(--accent); background: var(--accent-soft); }
+.insights .ins-good { border-color: #12a150; background: var(--ok-soft); }
+.insights .ins-warn { border-color: #f2a600; background: var(--warn-soft); }
+.chart-empty { display: grid; place-items: center; color: var(--text-3); background: var(--surface-2); border: 1px dashed var(--line); border-radius: 10px; font-size: 14px; }

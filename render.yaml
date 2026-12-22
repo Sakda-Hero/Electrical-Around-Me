@@ -3,7 +3,7 @@
 # To keep data, switch to a paid plan and add a disk mounted at /var/data (STUDIO_DATA_DIR below).
 services:
   - type: web
-    name: clip-studio-dashboard
+    name: clip-studio-dashboard  # shown as FAILAB; the service name stays so the URL does not change
     runtime: node
     plan: free
     rootDir: dashboard
@@ -20,3 +20,6 @@ services:
         value: remote
       - key: STUDIO_WORKER_TOKEN
         generateValue: true
+      # Real data only (no sample numbers).
+      - key: STUDIO_SAMPLE
+        value: "0"

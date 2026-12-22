@@ -22,6 +22,8 @@ const empty = (): Db => ({
   clips: {},
   income: [],
   views: [],
+  expenses: [],
+  usage: [],
   jobs: [],
   sampleIdeas: [],
   settings: {ttsEngine: '', usdToThb: 35},

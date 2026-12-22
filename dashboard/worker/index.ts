@@ -121,6 +121,28 @@ async function sync() {
   }
 }
 
+// ---- inbox: CSV files dropped in dashboard/data/inbox/ are imported, then moved to inbox/done/ -------------
+// The file name says what it is: metricool*.csv, posted-log*.csv, credits*.csv, commission*.csv
+// (or youtube / tiktok / facebook / instagram / template). Lets Claude Code or a script on this computer
+// feed numbers in without opening the website.
+const INBOX = path.join(DASH, 'data', 'inbox');
+const ADAPTER_BY_NAME = ['metricool', 'posted-log', 'credits', 'commission', 'youtube', 'tiktok', 'facebook', 'instagram', 'template'];
+async function importInbox() {
+  if (!fs.existsSync(INBOX)) return;
+  for (const f of fs.readdirSync(INBOX).filter((f) => /\.(csv|tsv|txt)$/i.test(f))) {
+    const adapter = ADAPTER_BY_NAME.find((a) => f.toLowerCase().replace(/_/g, '-').startsWith(a));
+    if (!adapter) {
+      log(`ข้ามไฟล์ ${f}: ตั้งชื่อให้ขึ้นต้นด้วย ${ADAPTER_BY_NAME.join(' / ')}`);
+      continue;
+    }
+    const file = path.join(INBOX, f);
+    const r = await call('POST', '/import', {adapter, text: fs.readFileSync(file, 'utf8'), periodEnd: new Date().toISOString().slice(0, 10)});
+    fs.mkdirSync(path.join(INBOX, 'done'), {recursive: true});
+    fs.renameSync(file, path.join(INBOX, 'done', `${Date.now()}-${f}`));
+    log(`นำเข้า ${f} (${adapter}): ${JSON.stringify(r)}`);
+  }
+}
+
 // ---- jobs ---------------------------------------------------------------------------------------------
 let child: ChildProcess | null = null;
 
@@ -188,6 +210,7 @@ let lastSync = 0;
 async function tick() {
   if (Date.now() - lastSync > 30_000) {
     await sync();
+    await importInbox();
     lastSync = Date.now();
   }
   const r = await call('POST', '/claim');

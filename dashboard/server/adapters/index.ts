@@ -2,7 +2,7 @@
 // Column names below are the ones the platforms' export screens use as far as we know, plus Thai variants.
 // Exports change wording over time, so every field takes several aliases and the generic template always works.
 import {parseCsv, pick, num, toDate} from './csv';
-import type {IncomeEntry, IncomeSource, Platform, ViewStat} from '../types';
+import type {IncomeEntry, IncomeSource, Platform, ViewStat, UsageRecord, Publication, AffiliateProgram} from '../types';
 import {PLATFORMS, INCOME_SOURCES} from '../types';
 
 export interface ImportOptions {
@@ -12,12 +12,37 @@ export interface ImportOptions {
 }
 export type ParsedView = Omit<ViewStat, 'id' | 'origin'>;
 export type ParsedIncome = Omit<IncomeEntry, 'id' | 'origin'>;
+export type ParsedUsage = Omit<UsageRecord, 'id' | 'origin'>;
+export interface ParsedClip {
+  id: string;
+  title: string;
+  publications: Publication[];
+}
 export interface ImportResult {
   views: ParsedView[];
   income: ParsedIncome[];
+  usage?: ParsedUsage[];
+  clips?: ParsedClip[];
   warnings: string[];
   skipped: number;
 }
+
+const PLATFORM_ALIASES: Record<string, Platform> = {
+  facebook: 'facebook', fb: 'facebook', 'facebook reels': 'facebook',
+  instagram: 'instagram', ig: 'instagram', 'instagram reels': 'instagram',
+  youtube: 'youtube', yt: 'youtube', 'youtube shorts': 'youtube',
+  tiktok: 'tiktok', tt: 'tiktok',
+};
+export const toPlatform = (s?: string) => PLATFORM_ALIASES[(s ?? '').trim().toLowerCase()];
+
+function toProgram(s?: string): AffiliateProgram {
+  const v = (s ?? '').toLowerCase();
+  if (v.includes('shopee')) return 'shopee';
+  if (v.includes('lazada')) return 'lazada';
+  if (v.includes('tiktok')) return 'tiktok-shop';
+  return 'other';
+}
+const empty = (): ImportResult => ({views: [], income: [], warnings: [], skipped: 0});
 
 export interface Adapter {
   id: string;
@@ -136,6 +161,120 @@ export const ADAPTERS: Adapter[] = [
         }
         if (views === undefined && !amount) res.skipped++;
       });
+      return res;
+    },
+  },
+  {
+    id: 'metricool',
+    label: 'Metricool (ยอดต่อโพสต์ ทุกแพลตฟอร์ม)',
+    hint: 'ไฟล์ยอดต่อโพสต์จาก Metricool (date, time, platform, title, url, views, likes, comments, shares, reach, saves) ยอดเป็นยอดสะสมของโพสต์ นำเข้าซ้ำได้ ระบบจะแทนค่าเดิมของโพสต์นั้น',
+    columns: 'date, time, platform, title, url, views, likes, comments, shares, reach, saves, watch_time_sec',
+    parse(text) {
+      const {rows} = parseCsv(text);
+      const res = empty();
+      rows.forEach((r, i) => {
+        const platform = toPlatform(pick(r, ['platform', 'network', 'แพลตฟอร์ม']));
+        const date = toDate(pick(r, ['date', 'วันที่']));
+        const views = num(pick(r, ['views', 'plays', 'video views', 'ยอดดู']));
+        if (!platform || !date || views === undefined) {
+          res.skipped++;
+          if (!platform) res.warnings.push(`แถว ${i + 2}: ไม่รู้จักแพลตฟอร์ม`);
+          return;
+        }
+        const time = (pick(r, ['time', 'เวลา']) ?? '').match(/^(\d{1,2}):(\d{2})/);
+        res.views.push({
+          date,
+          periodStart: date,
+          platform,
+          clipLabel: pick(r, ['title', 'text', 'caption', 'ชื่อ']) ?? pick(r, ['url']),
+          url: pick(r, ['url', 'link', 'permalink']),
+          postedAt: time ? `${date}T${time[1].padStart(2, '0')}:${time[2]}` : undefined,
+          views,
+          likes: num(pick(r, ['likes', 'reactions'])),
+          comments: num(pick(r, ['comments'])),
+          shares: num(pick(r, ['shares'])),
+          reach: num(pick(r, ['reach'])),
+          saves: num(pick(r, ['saves', 'saved'])),
+          watchTimeSec: num(pick(r, ['watch_time_sec', 'watch time'])),
+        });
+      });
+      return res;
+    },
+  },
+  {
+    id: 'posted-log',
+    label: 'บันทึกการโพสต์ (POSTED-LOG.csv)',
+    hint: 'ไฟล์ POSTED-LOG.csv ของ Clip Studio: สร้าง/อัปเดตคลิปและสถานะการโพสต์ของแต่ละแพลตฟอร์ม (yes = โพสต์แล้ว, scheduled = ตั้งเวลา, failed = ไม่สำเร็จ)',
+    columns: 'date, clip_id, title, facebook, instagram, youtube, tiktok, note',
+    parse(text) {
+      const {rows} = parseCsv(text);
+      const res = {...empty(), clips: [] as ParsedClip[]};
+      for (const r of rows) {
+        const id = (pick(r, ['clip_id']) ?? '').trim();
+        if (!/^[a-z0-9][a-z0-9-]*$/i.test(id)) {
+          res.skipped++;
+          continue;
+        }
+        const raw = pick(r, ['date']) ?? '';
+        const m = raw.match(/^(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}))?/);
+        const publishedAt = m ? (m[2] ? `${m[1]}T${m[2]}` : m[1]) : ''; // "before-2026-12-20": date unknown
+        const publications: Publication[] = [];
+        for (const p of PLATFORMS) {
+          const v = (r[p] ?? '').trim().toLowerCase();
+          const state = v === 'yes' ? 'published' : v === 'scheduled' ? 'scheduled' : v === 'failed' ? 'failed' : null;
+          if (state) publications.push({platform: p, url: '', publishedAt, state});
+        }
+        res.clips.push({id, title: pick(r, ['title']) ?? id, publications});
+      }
+      return res;
+    },
+  },
+  {
+    id: 'credits',
+    label: 'เครดิต ElevenLabs ต่อคลิป (credits.csv)',
+    hint: 'ไฟล์ daily/credits.csv: เครดิตที่แต่ละคลิปใช้ ระบบแปลงเป็นบาทจากราคาแพ็กเกจในหน้าต้นทุน (ใส่ราคาและโควตาเครดิตของแพ็กเกจก่อน)',
+    columns: 'date, clip, credits_used, estimated_left',
+    parse(text) {
+      const {rows} = parseCsv(text);
+      const res = {...empty(), usage: [] as ParsedUsage[]};
+      for (const r of rows) {
+        const credits = num(pick(r, ['credits_used', 'credits']));
+        const date = toDate(pick(r, ['date']));
+        if (!credits || !date) {
+          res.skipped++;
+          continue;
+        }
+        res.usage.push({date, service: (pick(r, ['service']) ?? 'elevenlabs').toLowerCase(), clipLabel: pick(r, ['clip', 'clip_id']), credits});
+      }
+      return res;
+    },
+  },
+  {
+    id: 'commission',
+    label: 'ค่าคอมมิชชัน (Shopee / Lazada / TikTok Shop)',
+    hint: 'แม่แบบ: date, program (shopee/lazada/tiktok-shop), platform, clip_id, orders, commission_thb, note หรือไฟล์ "03 ตารางติดตามยอดขาย" ของ FAILAB (นำเข้าเฉพาะแถวที่กรอกคอมมิชชันแล้ว)',
+    columns: 'date, program, platform, clip_id, orders, commission_thb, note',
+    parse(text, opt) {
+      const {rows} = parseCsv(text);
+      const res = empty();
+      for (const r of rows) {
+        const amount = num(pick(r, ['commission_thb', 'commission', 'คอมมิชชัน(บาท)', 'คอมมิชชัน']));
+        if (!amount) {
+          res.skipped++;
+          continue;
+        }
+        const platform = toPlatform(pick(r, ['platform', 'แพลตฟอร์ม'])) ?? 'none';
+        res.income.push({
+          date: toDate(pick(r, ['date', 'วันที่โพสต์', 'วันที่'])) ?? opt.periodEnd,
+          platform,
+          source: 'affiliate',
+          program: toProgram(pick(r, ['program', 'ร้าน(TikTok Shop/Shopee/Lazada)', 'ร้าน'])),
+          orders: num(pick(r, ['orders', 'ยอดขาย(ชิ้น)'])),
+          amount,
+          clipId: pick(r, ['clip_id']),
+          note: [pick(r, ['รหัส']), pick(r, ['สินค้า', 'product']), pick(r, ['note', 'หมายเหตุ/ตัดสินใจ'])].filter(Boolean).join(' · ') || undefined,
+        });
+      }
       return res;
     },
   },
