@@ -54,7 +54,7 @@ const Sfx: React.FC<{name: 'whoosh' | 'pop' | 'tick' | 'ding'; at?: number; volu
     <Audio src={staticFile(`sfx/${name}.mp3`)} volume={volume} />
   </Sequence>
 );
-const ClipCtx = React.createContext<{teaser?: string; next?: string}>({});
+const ClipCtx = React.createContext<{teaser?: string; next?: string; karaoke?: boolean}>({});
 
 const pop = (f: number, fps: number, delay = 0, damping = 12) => spring({frame: f - delay, fps, config: {damping, mass: 0.6}});
 
@@ -555,6 +555,8 @@ const fitSize = (text: string) => {
 const Bubble: React.FC<{text: string; dur: number; cues?: {text: string; start: number; end: number}[]}> = ({text, dur, cues}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
+  const {karaoke} = React.useContext(ClipCtx);
+  if (karaoke && cues?.length) return <KaraokeBubble cues={cues} />;
   let chunks: string[];
   let idx = 0;
   let start = 0;
@@ -597,6 +599,84 @@ const Bubble: React.FC<{text: string; dur: number; cues?: {text: string; start: 
             </React.Fragment>
           ))}
         </span>
+      </div>
+    </div>
+  );
+};
+
+// Karaoke bubble: phrases of the current group appear as the voice reaches them; the phrase being spoken is boxed in
+// yellow with selection handles, spoken ones stay solid, coming ones wait blurred (owner's reference, 19 Dec 2026).
+const BubbleFrame: React.FC = () => (
+  <svg width={BUBBLE.w + 40} height={BUBBLE.h + 140} style={{position: 'absolute', left: -20, top: -10}}>
+    <path
+      d={`M40,10 H${BUBBLE.w} Q${BUBBLE.w + 20},10 ${BUBBLE.w + 20},40 V${BUBBLE.h - 10} Q${BUBBLE.w + 20},${BUBBLE.h + 20} ${BUBBLE.w},${BUBBLE.h + 20} H130 L40,${BUBBLE.h + 120} L80,${BUBBLE.h + 20} H40 Q10,${BUBBLE.h + 20} 10,${BUBBLE.h - 10} V40 Q10,10 40,10 Z`}
+      fill="#fff"
+      stroke={C.ink}
+      strokeWidth={8}
+      strokeLinejoin="round"
+    />
+  </svg>
+);
+const KaraokeBubble: React.FC<{cues: {text: string; start: number; end: number}[]}> = ({cues}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = f / fps;
+  // groups of phrases that fit the bubble together
+  const groups: {text: string; start: number; end: number}[][] = [];
+  for (const c of cues) {
+    const g = groups[groups.length - 1];
+    if (g && [...g, c].map((x) => x.text).join(' ').length <= 46) g.push(c);
+    else groups.push([c]);
+  }
+  let gi = 0;
+  groups.forEach((g, i) => {
+    if (t >= g[0].start) gi = i;
+  });
+  const g = groups[gi];
+  const size = Math.min(50, Math.max(38, fitSize(g.map((x) => x.text).join(' '))));
+  let cur = -1;
+  g.forEach((c, i) => {
+    if (t >= c.start) cur = i;
+  });
+  return (
+    <div style={{position: 'absolute', left: BUBBLE.x, top: BUBBLE.y, width: BUBBLE.w, height: BUBBLE.h}}>
+      <BubbleFrame />
+      <div style={{position: 'absolute', inset: '30px 30px 20px 34px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', alignContent: 'center', justifyContent: 'center', gap: '6px 14px', textAlign: 'center'}}>
+        {g.map((c, i) => {
+          const state = i < cur ? 'done' : i === cur ? 'now' : 'next';
+          const p = state === 'now' ? spring({frame: f - Math.round(c.start * fps), fps, config: {damping: 13, mass: 0.5}}) : 1;
+          return (
+            <span
+              key={i}
+              style={{
+                position: 'relative',
+                fontSize: size,
+                fontWeight: 700,
+                lineHeight: 1.3,
+                color: state === 'next' ? '#9AA6B8' : C.ink,
+                filter: state === 'next' ? 'blur(5px)' : 'none',
+                opacity: state === 'next' ? 0.55 : 1,
+                background: state === 'now' ? C.yellow : 'transparent',
+                border: state === 'now' ? `4px solid ${C.ink}` : '4px solid transparent',
+                borderRadius: 10,
+                padding: '0 10px',
+                transform: `scale(${state === 'now' ? 0.9 + 0.1 * p : 1})`,
+                whiteSpace: baseLen(c.text) > 13 ? 'normal' : 'nowrap',
+              }}
+            >
+              {c.text}
+              {state === 'now' &&
+                [
+                  [-9, -9],
+                  [-9, 'r'],
+                  ['b', -9],
+                  ['b', 'r'],
+                ].map(([y, x], k) => (
+                  <span key={k} style={{position: 'absolute', width: 12, height: 12, background: '#fff', border: `3px solid ${C.ink}`, ...(y === 'b' ? {bottom: -9} : {top: y as number}), ...(x === 'r' ? {right: -9} : {left: x as number})}} />
+                ))}
+            </span>
+          );
+        })}
       </div>
     </div>
   );
@@ -726,6 +806,9 @@ const HostAt: React.FC<{s: Scene; prev?: Scene; mouth: number; walk: Walk}> = ({
 // Channel rule (owner, 13 Dec 2026): no selling while the channel grows to 1,000 followers. Product cards stay
 // in clip.json for later but are not drawn; set to true when the owner says to start the basket.
 const SHOP = false;
+const ShopCtx = React.createContext(false);
+// Product photos shown whole (owner, 20 Dec 2026: no cut-off product pictures): polaroid and basket card fit, not crop.
+const WholeCtx = React.createContext(false);
 
 // Shoppable product card (affiliate item): slides up over the board's lower right with a pulsing basket button.
 const ProductIcon: React.FC<{icon: 'fan' | 'plug' | 'bulb' | 'meter'}> = ({icon}) => (
@@ -764,6 +847,7 @@ const ProductIcon: React.FC<{icon: 'fan' | 'plug' | 'bulb' | 'meter'}> = ({icon}
 );
 
 const ProductCard: React.FC<{p: NonNullable<Scene['product']>}> = ({p: prod}) => {
+  const whole = React.useContext(WholeCtx);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const at = prod.at * fps;
@@ -771,11 +855,11 @@ const ProductCard: React.FC<{p: NonNullable<Scene['product']>}> = ({p: prod}) =>
   const p = pop(f, fps, at, 12);
   const pulse = 1 + 0.06 * Math.max(0, Math.sin((f - at) / 5));
   return (
-    <div style={{position: 'absolute', right: 30, top: BOARD.y + BOARD.h - 165, width: 600, transform: `translateY(${(1 - p) * 300}px) rotate(${(1 - p) * 6 - 1.5}deg)`, opacity: Math.min(1, p * 1.5)}}>
+    <div style={{position: 'absolute', right: 30, top: (prod as {pos?: string}).pos === 'top' ? BOARD.y - 190 : BOARD.y + BOARD.h - 165, zIndex: 5, width: 600, transform: `translateY(${(1 - p) * 300}px) rotate(${(1 - p) * 6 - 1.5}deg)`, opacity: Math.min(1, p * 1.5)}}>
       <Sfx name="pop" at={at} volume={0.4} />
       <div style={{display: 'flex', gap: 16, alignItems: 'center', background: '#fff', border: `7px solid ${C.ink}`, borderRadius: 26, padding: 10, boxShadow: `8px 8px 0 ${C.ink}`}}>
         {prod.image ? (
-          <Img src={staticFile(prod.image)} style={{width: 104, height: 104, objectFit: 'cover', borderRadius: 18, border: `5px solid ${C.ink}`}} />
+          <Img src={staticFile(prod.image)} style={{width: 104, height: 104, objectFit: whole ? 'contain' : 'cover', background: '#fff', borderRadius: 18, border: `5px solid ${C.ink}`}} />
         ) : (
           <div style={{width: 104, height: 104}}>
             <div style={{transform: 'scale(0.693)', transformOrigin: 'left top'}}>
@@ -802,6 +886,11 @@ const ProductCard: React.FC<{p: NonNullable<Scene['product']>}> = ({p: prod}) =>
   );
 };
 
+const ShopCard: React.FC<{s: Scene}> = ({s}) => {
+  const shop = React.useContext(ShopCtx);
+  return (SHOP || shop) && s.product ? <ProductCard p={s.product} /> : null;
+};
+
 // Real photo behind the scene, matching its situation. Darkened and softly blurred so the board, host and
 // bubble stay the focus; fades in over the whip transition and drifts slowly so it never feels static.
 const SceneBg: React.FC<{src: string; dur: number; first: boolean}> = ({src, dur, first}) => {
@@ -819,6 +908,7 @@ const SceneBg: React.FC<{src: string; dur: number; first: boolean}> = ({src, dur
 
 // Real photo of the example or demonstration in the narration, as a polaroid where the lab bench was.
 const PhotoCard: React.FC<{src: string; label?: string; still?: boolean}> = ({src, label, still}) => {
+  const whole = React.useContext(WholeCtx);
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   // still: the previous scene showed the same photo, so it stays put instead of popping in again
@@ -826,7 +916,7 @@ const PhotoCard: React.FC<{src: string; label?: string; still?: boolean}> = ({sr
   return (
     <div style={{position: 'absolute', right: 34, top: 1300, width: 500, transform: `scale(${0.6 + 0.4 * p}) rotate(${3 - (1 - p) * 8}deg)`, opacity: Math.min(1, p * 1.4), background: '#fff', padding: '18px 18px 14px', borderRadius: 10, border: `6px solid ${C.ink}`, boxShadow: `10px 12px 0 rgba(10,18,36,0.55)`}}>
       {!still && <Sfx name="pop" at={10} volume={0.3} />}
-      <Img src={staticFile(src)} style={{width: '100%', height: 320, objectFit: 'cover', borderRadius: 4, display: 'block'}} />
+      <Img src={staticFile(src)} style={{width: '100%', height: whole ? 400 : 320, objectFit: whole ? 'contain' : 'cover', background: '#fff', borderRadius: 4, display: 'block'}} />
       <div style={{fontSize: 34, fontWeight: 700, color: C.ink, textAlign: 'center', marginTop: 8, whiteSpace: 'nowrap', overflow: 'hidden'}}>{label ?? 'ภาพตัวอย่าง'}</div>
     </div>
   );
@@ -883,11 +973,16 @@ const SceneView: React.FC<{s: Scene; prev?: Scene; dur: number; first: boolean; 
         <Logo size={64} />
         <span style={{fontSize: 40, fontWeight: 700, color: C.yellow}}>ไฟแลบ</span>
       </div>
+      {(s as {stepTag?: string}).stepTag && (
+        <div style={{position: 'absolute', right: 1080 - BOARD.x - BOARD.w - 20, top: BOARD.y - 34, transform: `rotate(3deg) scale(${Math.min(1, enter * 1.2)})`, transformOrigin: 'right center', background: C.yellow, border: `5px solid ${C.ink}`, borderRadius: 50, padding: '4px 26px', fontSize: 40, fontWeight: 700, color: C.ink, boxShadow: `5px 5px 0 ${C.ink}`, whiteSpace: 'nowrap'}}>
+          {(s as {stepTag?: string}).stepTag}
+        </div>
+      )}
       {s.photo && <PhotoCard src={s.photo.src} label={s.photoLabel} still={prev?.photo?.src === s.photo.src} />}
       {(s as {dark?: number | string}).dark !== undefined && <Dark at={darkAt(s)} />}
       <Host s={s} prev={prev} walk={{dur, first, last}} />
       <Bubble text={s.narration.replace(/<[^>]+>/g, ' ')} dur={dur} cues={s.cues} />
-      {SHOP && s.product && <ProductCard p={s.product} />}
+      <ShopCard s={s} />
       </Safe>
     </AbsoluteFill>
   );
@@ -903,6 +998,34 @@ const Progress: React.FC<{starts: number[]; total: number}> = ({starts, total}) 
       {starts.slice(1).map((s) => (
         <div key={s} style={{position: 'absolute', left: (w * s) / total - 2, top: 0, width: 4, height: 16, background: C.wall}} />
       ))}
+    </div>
+  );
+};
+
+// Chapter tabs (owner's reference reel, 19 Dec 2026): numbered tabs along the top instead of the plain bar, the
+// current one filled yellow and filling up as its part plays, so the viewer sees where the clip is going.
+const ChapterTabs: React.FC<{chapters: {label: string; scene: number}[]; starts: number[]; total: number}> = ({chapters, starts, total}) => {
+  const f = useCurrentFrame();
+  const w = 940;
+  const gap = 10;
+  const tw = (w - gap * (chapters.length - 1)) / chapters.length;
+  return (
+    <div style={{position: 'absolute', left: 70, top: 128, width: w, display: 'flex', gap}}>
+      {chapters.map((c, i) => {
+        const from = starts[c.scene] ?? 0;
+        const to = i + 1 < chapters.length ? starts[chapters[i + 1].scene] ?? total : total;
+        const p = Math.max(0, Math.min(1, (f - from) / Math.max(1, to - from)));
+        const now = f >= from && f < to;
+        const done = f >= to;
+        return (
+          <div key={i} style={{position: 'relative', width: tw, height: 52, borderRadius: 26, overflow: 'hidden', border: `4px solid ${now || done ? C.yellow : 'rgba(255,255,255,0.35)'}`, background: now ? C.yellow : 'rgba(14,24,44,0.75)'}}>
+            <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: `${p * 100}%`, background: now ? 'rgba(255,255,255,0.5)' : 'rgba(255,198,41,0.35)'}} />
+            <div style={{position: 'relative', textAlign: 'center', lineHeight: '44px', fontSize: 30, fontWeight: 700, color: now ? C.ink : done ? '#fff' : 'rgba(255,255,255,0.6)', whiteSpace: 'nowrap'}}>
+              {String(i + 1).padStart(2, '0')} {c.label}
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 };
@@ -935,9 +1058,11 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
   // with demo boards (their title sits where the sticker is) the sticker shows over the hook only
   const teaserDur = clip.scenes.length > 2 ? starts[clip.scenes[1].type === 'demo' ? 1 : 2] : total;
   return (
-    <ClipCtx.Provider value={{teaser: clip.teaser, next: clip.next}}>
+    <ClipCtx.Provider value={{teaser: clip.teaser, next: clip.next, karaoke: !!(clip as {karaoke?: boolean}).karaoke}}>
     <HostLook.Provider value={clip.host}>
     <Acting.Provider value={!!(clip as {acting?: boolean}).acting}>
+    <ShopCtx.Provider value={!!(clip as {shop?: boolean}).shop}>
+    <WholeCtx.Provider value={!!(clip as {wholePhotos?: boolean}).wholePhotos}>
     <AbsoluteFill style={{fontFamily: font, background: C.wall}}>
       <Lab />
       {clip.scenes.map((s, i) => {
@@ -952,7 +1077,11 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         return seq;
       })}
       <Safe>
-      <Progress starts={starts} total={total} />
+      {(clip as {chapters?: {label: string; scene: number}[]}).chapters?.length ? (
+        <ChapterTabs chapters={(clip as {chapters: {label: string; scene: number}[]}).chapters} starts={starts} total={total} />
+      ) : (
+        <Progress starts={starts} total={total} />
+      )}
       {clip.teaser && (
         <Sequence from={0} durationInFrames={teaserDur}>
           <Teaser text={clip.teaser} dur={teaserDur} />
@@ -972,6 +1101,8 @@ export const CartoonClip: React.FC<ClipSpec & {sceneFrames: (s: Scene) => number
         </Sequence>
       )}
     </AbsoluteFill>
+    </WholeCtx.Provider>
+    </ShopCtx.Provider>
     </Acting.Provider>
     </HostLook.Provider>
     </ClipCtx.Provider>

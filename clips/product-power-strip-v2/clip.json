@@ -1,0 +1,331 @@
+{
+  "id": "product-power-strip-v2",
+  "title": "รีวิวปลั๊กพ่วง มอก. แบบพูดแนะนำสั้น (สไตล์คลิปขายของ)",
+  "style": "รีวิวสินค้า แนะนำสั้น",
+  "series": "ไฟแลบ รีวิว",
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "shop": true,
+  "safetyNote": false,
+  "story": "เจอแล้ว-จุดเด่นต่อเนื่อง-แนะนำ-ตะกร้า",
+  "voiceEngine": "gemini",
+  "caption": "เจอแล้ว ปลั๊กพ่วง มอก. แท้ 🔌 รับไฟสูงสุด 2300W ปลั๊ก 3 ขามีสายดิน USB 3 ช่อง + Type-C ชาร์จมือถือได้เลย สายยาว 2 เมตร 🛒 พิกัดอยู่ในตะกร้า",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ปลั๊กพ่วง",
+    "#มอก",
+    "#ความรู้ไฟฟ้า",
+    "#รีวิว",
+    "#ของใช้ในบ้าน"
+  ],
+  "cover": {
+    "tag": "รีวิวปลั๊กพ่วง",
+    "lines": [
+      "เจอแล้ว!",
+      "ปลั๊กพ่วง มอก. แท้"
+    ],
+    "photos": [
+      "clips/product-power-strip/strip.jpg"
+    ],
+    "labels": [
+      "2300W + USB-C"
+    ]
+  },
+  "voiceStyle": "An upbeat product recommendation, like telling a friend about a great find: bright and excited at the opening \"เจอแล้วครับ\", warm and convincing through the features, inviting at the close. Keep the same voice, energy and pace the whole way through; excited does not mean fast.",
+  "factChecks": [
+    {
+      "claim": "รับกำลังไฟสูงสุด 2300W, มอก. 2432-2555, ปลั๊ก 3 ขา, USB-A 3 ช่อง + Type-C 1 ช่อง, สายยาว 2 เมตร, รุ่น NO:N97",
+      "source": "ภาพหน้าร้านที่เจ้าของช่องส่งมา (18 ธ.ค. 2569); เช็กกับหน้าร้านจริงก่อนโพสต์"
+    },
+    {
+      "claim": "จำนวนช่องเสียบ: คลิปไม่พูดตัวเลข เพราะหน้าร้านเขียน 6 ช่อง แต่ภาพสินค้ามีเต้ารับ 7 ช่อง",
+      "source": "ภาพหน้าร้าน"
+    },
+    {
+      "claim": "สแกน QR มอก. เพื่อตรวจใบอนุญาต",
+      "source": "สมอ. (TISI) ให้ตรวจผ่าน QR บนเครื่องหมาย; สแกนของจริงก่อนโพสต์ว่าขึ้นชื่อผู้ผลิตตรงกับหน้าร้าน"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "เจอแล้ว! ปลั๊กพ่วง มอก. แท้",
+      "narration": "เจอแล้วครับ <short pause> ปลั๊กพ่วงที่มี มอก. แท้ <short pause> สแกนคิวอาร์ เช็กได้เลย",
+      "acts": [
+        {
+          "pose": "surprised"
+        },
+        {
+          "pose": "present",
+          "cue": "ปลั๊กพ่วง"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "สแกน"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s2-fp19589880.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-closeup_19589880.htm"
+      },
+      "photo": {
+        "src": "clips/product-power-strip/strip.jpg",
+        "credit": "ภาพสินค้าจากหน้าร้าน"
+      },
+      "photoLabel": "ปลั๊กพ่วงตัวนี้",
+      "cues": [
+        {
+          "text": "เจอแล้วครับ",
+          "start": 1,
+          "end": 2.23
+        },
+        {
+          "text": "ปลั๊กพ่วงที่มี มอก.",
+          "start": 2.23,
+          "end": 3.3
+        },
+        {
+          "text": "แท้",
+          "start": 3.3,
+          "end": 4.2
+        },
+        {
+          "text": "สแกนคิวอาร์ เช็กได้เลย",
+          "start": 4.2,
+          "end": 6.26
+        }
+      ],
+      "audio": "clips/product-power-strip-v2/audio/s1-1797668153886.fix.lead.mp3",
+      "duration": 6.46,
+      "leadIn": 1
+    },
+    {
+      "type": "media",
+      "need": "ภาพหน้าร้าน วง 2300W และปลั๊ก 3 ขา",
+      "real": false,
+      "src": "clips/product-power-strip/listing.jpg",
+      "aspect": 1.113,
+      "zoom": 1,
+      "caption": "รับไฟได้เยอะ ปลอดภัย",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.03,
+          "y": 0.225,
+          "w": 0.4,
+          "h": 0.07,
+          "at": 0.6,
+          "label": "2300W",
+          "labelSide": "bottom"
+        }
+      ],
+      "narration": "รับไฟได้สูงสุด 2300 วัตต์ <short pause> ปลั๊กสามขา มีสายดิน ใช้ได้ทุกบ้าน",
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "proud",
+          "cue": "ปลั๊กสามขา"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s2-fp19589880.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-closeup_19589880.htm"
+      },
+      "cues": [
+        {
+          "text": "รับไฟได้สูงสุด",
+          "start": 0,
+          "end": 1.02
+        },
+        {
+          "text": "2300 วัตต์",
+          "start": 1.02,
+          "end": 2.86
+        },
+        {
+          "text": "ปลั๊กสามขา มีสายดิน",
+          "start": 2.86,
+          "end": 4.47
+        },
+        {
+          "text": "ใช้ได้ทุกบ้าน",
+          "start": 4.47,
+          "end": 5.59
+        }
+      ],
+      "audio": "clips/product-power-strip-v2/audio/s2-1797668154213.fix.mp3",
+      "duration": 5.79
+    },
+    {
+      "type": "media",
+      "need": "ตัวปลั๊กพ่วง วงช่อง USB กับ Type-C",
+      "real": false,
+      "src": "clips/product-power-strip/strip.jpg",
+      "aspect": 0.75,
+      "zoom": 1.5,
+      "caption": "ชาร์จมือถือได้เลย",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.37,
+          "y": 0.34,
+          "w": 0.18,
+          "h": 0.3,
+          "at": 0.6,
+          "label": "USB 3 + Type-C",
+          "labelSide": "bottom"
+        }
+      ],
+      "narration": "มียูเอสบี สามช่อง กับไทป์ซี <short pause> ชาร์จมือถือได้เลย ไม่ต้องหาหัวชาร์จ",
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "happy",
+          "cue": "ชาร์จมือถือ"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s11-fp20249878.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-close-up-concept-technology-everyday-life_20249878.htm"
+      },
+      "cues": [
+        {
+          "text": "มียูเอสบี สามช่อง",
+          "start": 0,
+          "end": 1.84
+        },
+        {
+          "text": "กับไทป์ซี",
+          "start": 1.84,
+          "end": 2.69
+        },
+        {
+          "text": "ชาร์จมือถือได้เลย",
+          "start": 2.69,
+          "end": 3.95
+        },
+        {
+          "text": "ไม่ต้องหาหัวชาร์จ",
+          "start": 3.95,
+          "end": 5.28
+        }
+      ],
+      "audio": "clips/product-power-strip-v2/audio/s3-1797668154558.fix.mp3",
+      "duration": 5.48
+    },
+    {
+      "type": "media",
+      "need": "สายปลั๊กพ่วงยาว",
+      "real": false,
+      "src": "clips/product-power-strip/strip-cable.jpg",
+      "aspect": 0.956,
+      "zoom": 1,
+      "caption": "สายยาว 2 เมตร",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.66,
+          "y": 0.08,
+          "w": 0.33,
+          "h": 0.86,
+          "at": 0.5,
+          "label": "2 เมตร",
+          "labelSide": "top"
+        }
+      ],
+      "narration": "สายยาว สองเมตร <short pause> ลากไปถึงโต๊ะทำงาน สบายๆ",
+      "acts": [
+        {
+          "pose": "cables"
+        },
+        {
+          "pose": "happy",
+          "cue": "โต๊ะทำงาน"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s11-fp20249878.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-close-up-concept-technology-everyday-life_20249878.htm"
+      },
+      "cues": [
+        {
+          "text": "สายยาว สองเมตร",
+          "start": 0,
+          "end": 1.43
+        },
+        {
+          "text": "ลากไปถึงโต๊ะทำงาน",
+          "start": 1.43,
+          "end": 3.56
+        },
+        {
+          "text": "สบายๆ",
+          "start": 3.56,
+          "end": 3.72
+        }
+      ],
+      "audio": "clips/product-power-strip-v2/audio/s4-1797668154898.fix.mp3",
+      "duration": 3.92
+    },
+    {
+      "type": "hook",
+      "big": "ผมแนะนำตัวนี้เลย",
+      "narration": "ใครกำลังหาปลั๊กพ่วงดีๆ ไว้ใช้ที่บ้าน <short pause> ผมแนะนำตัวนี้เลยครับ <short pause> กดดูในตะกร้าได้เลย",
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "ผมแนะนำ"
+        },
+        {
+          "pose": "wave",
+          "cue": "กดดูในตะกร้า"
+        }
+      ],
+      "product": {
+        "name": "ปลั๊กพ่วง มอก.",
+        "note": "2300W · USB-C",
+        "image": "clips/product-power-strip/strip.jpg",
+        "icon": "plug",
+        "at": 0.6
+      },
+      "bg": {
+        "src": "clips/extension-cord/bg-s12-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
+      },
+      "cues": [
+        {
+          "text": "ใครกำลังหาปลั๊กพ่วงดีๆ",
+          "start": 0,
+          "end": 1.23
+        },
+        {
+          "text": "ไว้ใช้ที่บ้าน",
+          "start": 1.23,
+          "end": 3
+        },
+        {
+          "text": "ผมแนะนำตัวนี้เลยครับ",
+          "start": 3,
+          "end": 4.66
+        },
+        {
+          "text": "กดดูในตะกร้าได้เลย",
+          "start": 4.66,
+          "end": 6.29
+        }
+      ],
+      "audio": "clips/product-power-strip-v2/audio/s5-1797668155233.fix.mp3",
+      "duration": 6.49,
+      "tail": true
+    }
+  ]
+}

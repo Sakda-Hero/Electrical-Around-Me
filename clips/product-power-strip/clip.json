@@ -1,0 +1,490 @@
+{
+  "id": "product-power-strip",
+  "title": "ปลั๊กพ่วงหลายช่อง เสียบครบทุกช่องได้จริงไหม (รีวิวปลั๊กพ่วง มอก.)",
+  "style": "รีวิวสินค้า ความเชื่อ vs ความจริง",
+  "series": "ไฟแลบ รีวิว",
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "shop": true,
+  "safetyNote": false,
+  "story": "ฮุค-ความจริง-จุดเด่น-ทริค-ปิดการขาย",
+  "voiceEngine": "gemini",
+  "caption": "ปลั๊กพ่วงหลายช่อง ไม่ได้แปลว่าเสียบได้ทุกช่องพร้อมกัน ⚡ ดูวัตต์รวมก่อนทุกครั้ง ตัวนี้รับได้ 2300W มี มอก. 2432-2555 ปลั๊ก 3 ขามีสายดิน USB 3 ช่อง + Type-C สายยาว 2 เมตร 🛒 กดดูในตะกร้าได้เลย",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ปลั๊กพ่วง",
+    "#มอก",
+    "#ความรู้ไฟฟ้า",
+    "#รีวิว",
+    "#ของใช้ในบ้าน"
+  ],
+  "cover": {
+    "tag": "รีวิวปลั๊กพ่วง มอก.",
+    "lines": [
+      "เสียบครบทุกช่อง",
+      "ได้จริงไหม?"
+    ],
+    "photos": [
+      "clips/product-power-strip/strip.jpg"
+    ],
+    "labels": [
+      "รับได้ 2300W"
+    ]
+  },
+  "factChecks": [
+    {
+      "claim": "รับกำลังไฟสูงสุด 2300W, มอก. 2432-2555, ปลั๊ก 3 ขา, USB-A 3 ช่อง + Type-C 1 ช่อง, สายยาว 2 เมตร, รุ่น NO:N97",
+      "source": "ภาพหน้าร้านที่เจ้าของช่องส่งมา (18 ธ.ค. 2569); เช็กกับหน้าร้านจริงก่อนโพสต์"
+    },
+    {
+      "claim": "จำนวนช่องเสียบ: คลิปไม่พูดตัวเลข เพราะหน้าร้านเขียน 6 ช่อง แต่ภาพสินค้ามีเต้ารับ 7 ช่อง",
+      "source": "ภาพหน้าร้าน"
+    },
+    {
+      "claim": "หม้อหุงข้าว ราว 700W, กาต้มน้ำ ราว 1500W (ค่าทั่วไป แต่ละรุ่นต่างกัน)",
+      "source": "ป้ายสเปกเครื่องใช้ไฟฟ้าทั่วไปในตลาดไทย"
+    },
+    {
+      "claim": "แอร์และเครื่องทำน้ำอุ่น ควรต่อวงจรแยกของมันเอง ไม่เสียบผ่านปลั๊กพ่วง",
+      "source": "คำแนะนำความปลอดภัยของ กฟน./กฟภ. และคู่มือติดตั้งของผู้ผลิต"
+    },
+    {
+      "claim": "สแกน QR มอก. เพื่อตรวจใบอนุญาต",
+      "source": "สมอ. (TISI) ให้ตรวจผ่าน QR บนเครื่องหมาย; สแกนของจริงก่อนโพสต์ว่าขึ้นชื่อผู้ผลิตตรงกับหน้าร้าน"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "เสียบครบทุกช่อง ได้จริงไหม?",
+      "narration": "ปลั๊กพ่วงมีหลายช่อง <short pause> แปลว่าเสียบอะไรก็ได้ ครบทุกช่อง <short pause> จริงไหมครับ",
+      "acts": [
+        {
+          "pose": "think"
+        },
+        {
+          "pose": "confused",
+          "cue": "จริงไหมครับ"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s2-fp19589880.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-closeup_19589880.htm"
+      },
+      "photo": {
+        "src": "clips/product-power-strip/strip.jpg",
+        "credit": "ภาพสินค้าจากหน้าร้าน"
+      },
+      "photoLabel": "ปลั๊กพ่วงตัวนี้",
+      "cues": [
+        {
+          "text": "ปลั๊กพ่วงมีหลายช่อง",
+          "start": 1,
+          "end": 2.9
+        },
+        {
+          "text": "แปลว่าเสียบอะไรก็ได้",
+          "start": 2.9,
+          "end": 4.76
+        },
+        {
+          "text": "ครบทุกช่อง",
+          "start": 4.76,
+          "end": 5.74
+        },
+        {
+          "text": "จริงไหมครับ",
+          "start": 5.74,
+          "end": 6.81
+        }
+      ],
+      "audio": "clips/product-power-strip/audio/s1-1797590499200.fix.lead.mp3",
+      "duration": 7.01,
+      "leadIn": 1
+    },
+    {
+      "type": "media",
+      "need": "ภาพหน้าร้าน วงตัวเลข 2300W",
+      "real": false,
+      "src": "clips/product-power-strip/listing.jpg",
+      "aspect": 1.113,
+      "zoom": 1.6,
+      "caption": "ดูวัตต์รวมก่อน",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.03,
+          "y": 0.225,
+          "w": 0.4,
+          "h": 0.07,
+          "at": 2.2,
+          "label": "2300W",
+          "labelSide": "bottom"
+        }
+      ],
+      "narration": "ไม่ใช่ครับ <short pause> ต้องดูที่วัตต์รวม <short pause> ตัวนี้รับได้สูงสุด 2300 วัตต์",
+      "acts": [
+        {
+          "pose": "warn"
+        },
+        {
+          "pose": "point",
+          "cue": "ตัวนี้"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s2-fp19589880.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-closeup_19589880.htm"
+      },
+      "cues": [
+        {
+          "text": "ไม่ใช่ครับ",
+          "start": 0,
+          "end": 0.72
+        },
+        {
+          "text": "ต้องดูที่วัตต์รวม",
+          "start": 0.72,
+          "end": 2.28
+        },
+        {
+          "text": "ตัวนี้รับได้สูงสุด",
+          "start": 2.28,
+          "end": 3.53
+        },
+        {
+          "text": "2300 วัตต์",
+          "start": 3.53,
+          "end": 5.42
+        }
+      ],
+      "audio": "clips/product-power-strip/audio/s2-1797590499577.fix.mp3",
+      "duration": 5.62
+    },
+    {
+      "type": "calc",
+      "lines": [
+        "หม้อหุงข้าว ≈ 700 W",
+        "กาต้มน้ำ ≈ 1,500 W",
+        "รวม 2,200 W จาก 2,300 W",
+        "เกือบเต็มแล้ว!"
+      ],
+      "narration": "หม้อหุงข้าว ราว 700 วัตต์ <short pause> กาต้มน้ำอีก 1500 วัตต์ <short pause> รวมกัน ก็เกือบเต็มแล้ว <short pause> ของที่ให้ความร้อน อย่าเสียบพร้อมกันหลายตัวนะครับ",
+      "acts": [
+        {
+          "pose": "chart"
+        },
+        {
+          "pose": "shock",
+          "cue": "เกือบเต็ม"
+        },
+        {
+          "pose": "warn",
+          "cue": "ของที่ให้ความร้อน"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s1-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "cues": [
+        {
+          "text": "หม้อหุงข้าว ราว",
+          "start": 0,
+          "end": 1.3
+        },
+        {
+          "text": "700 วัตต์",
+          "start": 1.3,
+          "end": 2.28
+        },
+        {
+          "text": "กาต้มน้ำอีก",
+          "start": 2.28,
+          "end": 2.68
+        },
+        {
+          "text": "1500 วัตต์",
+          "start": 2.68,
+          "end": 4.89
+        },
+        {
+          "text": "รวมกัน ก็เกือบเต็มแล้ว",
+          "start": 4.89,
+          "end": 6.84
+        },
+        {
+          "text": "ของที่ให้ความร้อน",
+          "start": 6.84,
+          "end": 8.38
+        },
+        {
+          "text": "อย่าเสียบพร้อมกันหลายตัวนะครับ",
+          "start": 8.38,
+          "end": 10.34
+        }
+      ],
+      "audio": "clips/product-power-strip/audio/s3-1797590500004.fix.mp3",
+      "duration": 10.54
+    },
+    {
+      "type": "media",
+      "need": "ภาพหน้าร้าน วงเครื่องหมาย มอก. กับ QR และหัวปลั๊ก 3 ขา",
+      "real": false,
+      "src": "clips/product-power-strip/listing.jpg",
+      "aspect": 1.113,
+      "zoom": 1.0,
+      "caption": "ทำไมผมเลือกตัวนี้",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.825,
+          "y": 0.005,
+          "w": 0.17,
+          "h": 0.105,
+          "at": 1.4,
+          "label": "มอก. + QR",
+          "labelSide": "bottom"
+        },
+        {
+          "type": "box",
+          "x": 0.03,
+          "y": 0.285,
+          "w": 0.33,
+          "h": 0.085,
+          "at": 4.9,
+          "label": "3 ขา มีสายดิน",
+          "labelSide": "bottom"
+        }
+      ],
+      "narration": "ที่ผมเลือกตัวนี้ เพราะมี มอก. <short pause> สแกนคิวอาร์ เช็กได้ <short pause> เป็นปลั๊กสามขา มีสายดิน",
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "point",
+          "cue": "สแกนคิวอาร์"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "สามขา"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s2-fp19589880.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-closeup_19589880.htm"
+      },
+      "cues": [
+        {
+          "text": "ที่ผมเลือกตัวนี้",
+          "start": 0,
+          "end": 1.16
+        },
+        {
+          "text": "เพราะมี มอก.",
+          "start": 1.16,
+          "end": 3.02
+        },
+        {
+          "text": "สแกนคิวอาร์ เช็กได้",
+          "start": 3.02,
+          "end": 4.76
+        },
+        {
+          "text": "เป็นปลั๊กสามขา",
+          "start": 4.76,
+          "end": 6.77
+        },
+        {
+          "text": "มีสายดิน",
+          "start": 6.77,
+          "end": 7.18
+        }
+      ],
+      "audio": "clips/product-power-strip/audio/s4-1797590500454.fix.mp3",
+      "duration": 7.38
+    },
+    {
+      "type": "media",
+      "need": "ตัวปลั๊กพ่วง วงช่อง USB กับ Type-C",
+      "real": false,
+      "src": "clips/product-power-strip/strip.jpg",
+      "aspect": 0.75,
+      "zoom": 1.5,
+      "caption": "ชาร์จมือถือได้เลย",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.37,
+          "y": 0.34,
+          "w": 0.18,
+          "h": 0.3,
+          "at": 0.8,
+          "label": "USB 3 + Type-C",
+          "labelSide": "bottom"
+        }
+      ],
+      "narration": "มียูเอสบี สามช่อง กับไทป์ซี <short pause> ชาร์จมือถือได้เลย ไม่ต้องใช้หัวชาร์จ <short pause> สายยาว สองเมตร",
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "happy",
+          "cue": "ชาร์จมือถือ"
+        },
+        {
+          "pose": "cables",
+          "cue": "สายยาว"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s11-fp20249878.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-close-up-concept-technology-everyday-life_20249878.htm"
+      },
+      "cues": [
+        {
+          "text": "มียูเอสบี สามช่อง",
+          "start": 0,
+          "end": 1.51
+        },
+        {
+          "text": "กับไทป์ซี",
+          "start": 1.51,
+          "end": 2.58
+        },
+        {
+          "text": "ชาร์จมือถือได้เลย",
+          "start": 2.58,
+          "end": 3.86
+        },
+        {
+          "text": "ไม่ต้องใช้หัวชาร์จ",
+          "start": 3.86,
+          "end": 5.24
+        },
+        {
+          "text": "สายยาว สองเมตร",
+          "start": 5.24,
+          "end": 6.94
+        }
+      ],
+      "audio": "clips/product-power-strip/audio/s5-1797590500904.fix.mp3",
+      "duration": 7.14
+    },
+    {
+      "type": "list",
+      "title": "ห้ามเสียบปลั๊กพ่วง",
+      "items": [
+        "แอร์",
+        "เครื่องทำน้ำอุ่น",
+        "ต่อวงจรแยกของมันเอง"
+      ],
+      "narration": "แต่จำไว้นะครับ <short pause> แอร์ กับเครื่องทำน้ำอุ่น ห้ามเสียบปลั๊กพ่วง <short pause> ต้องต่อวงจรแยก ของมันเองเท่านั้น",
+      "acts": [
+        {
+          "pose": "warn"
+        },
+        {
+          "pose": "pointUp",
+          "cue": "ห้ามเสียบ"
+        },
+        {
+          "pose": "panel",
+          "cue": "ต้องต่อวงจรแยก"
+        }
+      ],
+      "bg": {
+        "src": "clips/water-heater-cost/bg-s1-6900977.jpg",
+        "credit": "23555986 / Pixabay https://pixabay.com/photos/real-estate-interior-bath-room-6900977/"
+      },
+      "cues": [
+        {
+          "text": "แต่จำไว้นะครับ",
+          "start": 0,
+          "end": 1.41
+        },
+        {
+          "text": "แอร์",
+          "start": 1.41,
+          "end": 2.22
+        },
+        {
+          "text": "กับเครื่องทำน้ำอุ่น",
+          "start": 2.22,
+          "end": 3.84
+        },
+        {
+          "text": "ห้ามเสียบปลั๊กพ่วง",
+          "start": 3.84,
+          "end": 5.78
+        },
+        {
+          "text": "ต้องต่อวงจรแยก",
+          "start": 5.78,
+          "end": 8.4
+        },
+        {
+          "text": "ของมันเองเท่านั้น",
+          "start": 8.4,
+          "end": 8.86
+        }
+      ],
+      "audio": "clips/product-power-strip/audio/s6-1797590501336.fix.mp3",
+      "duration": 9.06
+    },
+    {
+      "type": "hook",
+      "big": "ไม่มี มอก.? เปลี่ยนเถอะ",
+      "narration": "ปลั๊กพ่วงเก่าที่บ้าน ไม่มี มอก. <short pause> เปลี่ยนเถอะครับ <short pause> กดดูในตะกร้าได้เลยครับ",
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "wave",
+          "cue": "กดดูในตะกร้า"
+        }
+      ],
+      "product": {
+        "name": "ปลั๊กพ่วง มอก.",
+        "note": "2300W · USB-C",
+        "image": "clips/product-power-strip/strip.jpg",
+        "icon": "plug",
+        "at": 0.6
+      },
+      "bg": {
+        "src": "clips/extension-cord/bg-s12-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
+      },
+      "cues": [
+        {
+          "text": "ปลั๊กพ่วงเก่าที่บ้าน",
+          "start": 0,
+          "end": 1.95
+        },
+        {
+          "text": "ไม่มี มอก.",
+          "start": 1.95,
+          "end": 2.52
+        },
+        {
+          "text": "เปลี่ยนเถอะครับ",
+          "start": 2.52,
+          "end": 3.43
+        },
+        {
+          "text": "กดดูในตะกร้าได้เลยครับ",
+          "start": 3.43,
+          "end": 5.38
+        }
+      ],
+      "audio": "clips/product-power-strip/audio/s7-1797590501736.fix.mp3",
+      "duration": 5.58,
+      "tail": true
+    }
+  ]
+}

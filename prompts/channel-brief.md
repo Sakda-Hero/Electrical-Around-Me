@@ -85,3 +85,14 @@ clip.json is not drawn), no "อยู่ในตะกร้า" / link lines 
 include them. These clips still say a basket line in their narration and must have it rewritten and re-voiced before
 posting: surge-protector, standby-charger, festive-lights, rice-cooker-warm, water-heater-cost, solar-garden-light,
 outlet-kids, led-vs-fluorescent, extension-cord. ac-cost-ep1-fan is an archived basket version; post ac-cost-ep1.
+
+## Product review clips (owner's rule, 20 Dec 2026, default for every review clip)
+This applies only to clips the owner asks for as a product review; the "no selling" rule above still covers all other clips.
+- Teach first, sell late. The first half is general knowledge using pictures from other sources (stock photos, real
+  hazard photos, cartoon art), not the product. Tie in the product only in the middle or in the summary, then invite
+  people to buy. Product scenes are at most about a third of the clip. Sample: clips/product-deli-safe-strip.
+- Show product images whole (`"wholePhotos": true`, media zoom 1.0). Never use a cropped or cut-off image; use a box
+  mark to point at the detail instead.
+- No chapter tab bar (`chapters` left out).
+- Caption as a list: ✅ points, then "🛒 สั่งซื้อได้ที่", then "Shopee 👇" and the link on its own line, "Lazada 👇" and the
+  link on its own line, with a blank line between, so each link is easy to tap.

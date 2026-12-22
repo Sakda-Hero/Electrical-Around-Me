@@ -1,0 +1,545 @@
+{
+  "style": "เช็กลิสต์ทีละข้อ + สินค้าเป็นคำตอบ",
+  "series": "ไฟแลบ รีวิว",
+  "template": "cartoon",
+  "host": "changfai",
+  "acting": true,
+  "banner": true,
+  "shop": true,
+  "safetyNote": false,
+  "story": "ความรู้ก่อน (ภาพทั่วไป) → tie-in สินค้าช่วงท้าย → ชวนซื้อ",
+  "voiceEngine": "gemini",
+  "karaoke": true,
+  "id": "product-deli-safe-strip",
+  "title": "เลือกปลั๊กพ่วงให้ได้มาตรฐานและปลอดภัย เช็ก 4 ข้อก่อนซื้อ (รีวิว Deli)",
+  "cover": {
+    "tag": "เช็กก่อนซื้อ",
+    "lines": [
+      "ปลั๊กพ่วงปลอดภัย",
+      "ดู 4 ข้อนี้!"
+    ],
+    "photos": [
+      "clips/extension-cord/ph-s4-359970.jpg"
+    ],
+    "labels": [
+      "ปลั๊กพ่วงไหม้"
+    ]
+  },
+  "caption": "ปลั๊กพ่วงที่บ้านปลอดภัยจริงไหม? เช็ก 4 ข้อก่อนซื้อ ⚡ 1) มี มอก. 2432-2555 2) ดูวัตต์สูงสุด อย่าเสียบของร้อนเกิน 3) มีสวิตช์ตัดไฟเกินอัตโนมัติ 4) หน้าสัมผัสทองแดง วัสดุทนไฟ ตัวในคลิปคือ Deli ผ่านครบ 4 ข้อ รับ 2300W มี USB + Type-C 🛒 อยู่ในตะกร้า ปลั๊กพ่วงบ้านคุณผ่านกี่ข้อ? คอมเมนต์บอกหน่อย",
+  "hashtags": [
+    "#ไฟแลบ",
+    "#ปลั๊กพ่วง",
+    "#มอก",
+    "#ความปลอดภัยไฟฟ้า",
+    "#รีวิว",
+    "#Deli"
+  ],
+  "factChecks": [
+    {
+      "claim": "Deli: มอก. 2432-2555, MAX 2300W, สวิตช์ตัดไฟเกินอัตโนมัติ, หน้าสัมผัสทองแดง, วัสดุทนไฟ 750 องศา, USB-A + Type-C, สวิตช์แยกทุกช่อง",
+      "source": "ภาพสินค้า Deli จาก Shopee ที่เจ้าของช่องส่งมา (20 ธ.ค. 2569); เช็กว่ารุ่นที่ปักตะกร้ามี USB และสวิตช์แยก"
+    },
+    {
+      "claim": "มอก. 2432-2555 คือมาตรฐานบังคับของชุดสายพ่วง (ปลั๊กพ่วง)",
+      "source": "สมอ. (TISI)"
+    },
+    {
+      "claim": "หม้อหุงข้าว ≈ 700W + กาต้มน้ำ ≈ 1500W = 2200W",
+      "source": "ค่าทั่วไป แต่ละรุ่นต่างกัน"
+    },
+    {
+      "claim": "ไม่พูดความยาวสายและจำนวนช่อง เพราะมีหลายรุ่น",
+      "source": "ภาพรวมรุ่น Deli"
+    },
+    {
+      "claim": "ภาพต้นคลิปเป็นภาพทั่วไป (Pixabay/Freepik) ไม่ใช่ภาพของสินค้า",
+      "source": "เครดิตในแต่ละฉาก"
+    }
+  ],
+  "wholePhotos": true,
+  "scenes": [
+    {
+      "type": "hook",
+      "big": "ปลั๊กพ่วงบ้านคุณ ปลอดภัยไหม?",
+      "sub": "เช็ก 4 ข้อก่อนซื้อ",
+      "narration": "ปลั๊กพ่วงที่บ้าน ปลอดภัยจริงไหม <short pause> ก่อนซื้อ เช็ก 4 ข้อนี้ครับ",
+      "acts": [
+        {
+          "pose": "think"
+        },
+        {
+          "pose": "pointUp",
+          "cue": "เช็ก"
+        }
+      ],
+      "bg": {
+        "src": "clips/burning-outlet/bg-s1-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s4-359970.jpg",
+        "credit": "Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/"
+      },
+      "photoLabel": "ปลั๊กพ่วงไหม้",
+      "cues": [
+        {
+          "text": "ปลั๊กพ่วงที่บ้าน",
+          "start": 1,
+          "end": 1.29
+        },
+        {
+          "text": "ปลอดภัยจริงไหม",
+          "start": 1.29,
+          "end": 3.69
+        },
+        {
+          "text": "ก่อนซื้อ เช็ก",
+          "start": 3.69,
+          "end": 3.97
+        },
+        {
+          "text": "4 ข้อนี้ครับ",
+          "start": 3.97,
+          "end": 5.22
+        }
+      ],
+      "audio": "clips/product-deli-safe-strip/audio/s1-1797777708357.fix.lead.mp3",
+      "duration": 5.42,
+      "leadIn": 1
+    },
+    {
+      "type": "media",
+      "stepTag": "ข้อ 1/4 · มี มอก.",
+      "need": "ภาพวาดปลั๊กพ่วง",
+      "real": false,
+      "art": "power-strip",
+      "artText": "มอก.",
+      "caption": "ต้องมี มอก. 2432-2555",
+      "narration": "ข้อแรก ต้องมี มอก. 2432-2555 <short pause> เป็นมาตรฐานบังคับของปลั๊กพ่วง <short pause> ดูได้บนตัวปลั๊ก หรือกล่อง",
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "present",
+          "cue": "ดูได้"
+        }
+      ],
+      "bg": {
+        "src": "clips/burning-outlet/bg-s1-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s2-fp2971586.jpg",
+        "credit": "Image by rawpixel.com on Freepik https://www.freepik.com/free-photo/electricity-power-supply-plug-outlet_2971586.htm"
+      },
+      "photoLabel": "ดูบนตัวปลั๊ก",
+      "cues": [
+        {
+          "text": "ข้อแรก ต้องมี มอก.",
+          "start": 0,
+          "end": 2.11
+        },
+        {
+          "text": "2432-2555",
+          "start": 2.11,
+          "end": 6.14
+        },
+        {
+          "text": "เป็นมาตรฐานบังคับของปลั๊กพ่วง",
+          "start": 7.07,
+          "end": 10.71
+        },
+        {
+          "text": "ดูได้บนตัวปลั๊ก",
+          "start": 10.71,
+          "end": 12.06
+        },
+        {
+          "text": "หรือกล่อง",
+          "start": 12.06,
+          "end": 13.05
+        }
+      ],
+      "audio": "clips/product-deli-safe-strip/audio/s2-gap.mp3",
+      "duration": 13.25
+    },
+    {
+      "type": "calc",
+      "stepTag": "ข้อ 2/4 · วัตต์สูงสุด",
+      "lines": [
+        "หม้อหุงข้าว ≈ 700 W",
+        "กาต้มน้ำ ≈ 1,500 W",
+        "รวม 2,200 W เกือบเต็ม!"
+      ],
+      "narration": "ข้อสอง ดูวัตต์สูงสุดบนปลั๊ก ส่วนใหญ่ 2300 วัตต์ <short pause> หม้อหุงข้าวกับกาต้มน้ำ รวมกันก็เกือบเต็มแล้ว <short pause> ของร้อน อย่าเสียบพร้อมกัน",
+      "acts": [
+        {
+          "pose": "chart"
+        },
+        {
+          "pose": "shock",
+          "cue": "เกือบเต็ม"
+        },
+        {
+          "pose": "warn",
+          "cue": "ของร้อน"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s1-7697238.jpg",
+        "credit": "MiSebastian / Pixabay https://pixabay.com/photos/kitchen-stove-basket-table-teapot-7697238/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s1-6966011.jpg",
+        "credit": "Engin_Akyurt / Pixabay https://pixabay.com/photos/electric-kettle-tea-boiling-water-6966011/"
+      },
+      "photoLabel": "กาต้มน้ำ",
+      "cues": [
+        {
+          "text": "ข้อสอง",
+          "start": 0,
+          "end": 0.8
+        },
+        {
+          "text": "ดูวัตต์สูงสุดบนปลั๊ก",
+          "start": 0.8,
+          "end": 2.02
+        },
+        {
+          "text": "ส่วนใหญ่",
+          "start": 2.02,
+          "end": 2.36
+        },
+        {
+          "text": "2300 วัตต์",
+          "start": 2.36,
+          "end": 4.81
+        },
+        {
+          "text": "หม้อหุงข้าวกับกาต้มน้ำ",
+          "start": 4.81,
+          "end": 6.1
+        },
+        {
+          "text": "รวมกันก็เกือบเต็มแล้ว",
+          "start": 6.1,
+          "end": 7.94
+        },
+        {
+          "text": "ของร้อน",
+          "start": 7.94,
+          "end": 9.31
+        },
+        {
+          "text": "อย่าเสียบพร้อมกัน",
+          "start": 9.31,
+          "end": 10.13
+        }
+      ],
+      "audio": "clips/product-deli-safe-strip/audio/s3-1797777709257.fix.mp3",
+      "duration": 10.33
+    },
+    {
+      "type": "hook",
+      "stepTag": "ข้อ 3/4 · ตัดไฟเกิน",
+      "big": "มีสวิตช์ตัดไฟเกิน",
+      "sub": "เสียบเกิน ตัดไฟเอง",
+      "narration": "ข้อสาม ควรมีสวิตช์ตัดไฟเกิน <short pause> ถ้าเสียบเกินกำลัง มันตัดไฟให้เอง <short pause> สายไม่ร้อน จนไหม้",
+      "acts": [
+        {
+          "pose": "warn"
+        },
+        {
+          "pose": "thumbs",
+          "cue": "ตัดไฟให้เอง"
+        }
+      ],
+      "bg": {
+        "src": "clips/burning-outlet/bg-s7-102270.jpg",
+        "credit": "holdosi / Pixabay https://pixabay.com/photos/rust-wardrobe-current-iron-old-102270/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s4-359970.jpg",
+        "credit": "Christoph / Pixabay https://pixabay.com/photos/match-flame-smoke-matchstick-359970/"
+      },
+      "photoLabel": "สายร้อนจนไหม้",
+      "cues": [
+        {
+          "text": "ข้อสาม",
+          "start": 0,
+          "end": 0.89
+        },
+        {
+          "text": "ควรมีสวิตช์ตัดไฟเกิน",
+          "start": 0.89,
+          "end": 2.33
+        },
+        {
+          "text": "ถ้าเสียบเกินกำลัง",
+          "start": 2.33,
+          "end": 4.17
+        },
+        {
+          "text": "มันตัดไฟให้เอง",
+          "start": 4.17,
+          "end": 5.41
+        },
+        {
+          "text": "สายไม่ร้อน จนไหม้",
+          "start": 5.41,
+          "end": 7.37
+        }
+      ],
+      "audio": "clips/product-deli-safe-strip/audio/s4-1797777709829.fix.mp3",
+      "duration": 7.57
+    },
+    {
+      "type": "hook",
+      "stepTag": "ข้อ 4/4 · วัสดุ",
+      "big": "ทองแดง + วัสดุทนไฟ",
+      "sub": "เสียบแน่น ไม่หลวม",
+      "narration": "ข้อสี่ ดูวัสดุ <short pause> หน้าสัมผัสเป็นทองแดง เสียบแน่น ไม่หลวม <short pause> ตัวบอดี้ ต้องทนไฟ",
+      "acts": [
+        {
+          "pose": "screwdriver"
+        },
+        {
+          "pose": "proud",
+          "cue": "ทนไฟ"
+        }
+      ],
+      "bg": {
+        "src": "clips/burning-outlet/bg-s1-4715347.jpg",
+        "credit": "hit03662 / Pixabay https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/"
+      },
+      "photo": {
+        "src": "clips/extension-cord/ph-s6-2147450.jpg",
+        "credit": "Bru-nO / Pixabay https://pixabay.com/photos/cables-cable-cable-drum-electricity-2147450/"
+      },
+      "photoLabel": "สายไฟทองแดง",
+      "cues": [
+        {
+          "text": "ข้อสี่ ดูวัสดุ",
+          "start": 0,
+          "end": 0.7
+        },
+        {
+          "text": "หน้าสัมผัสเป็นทองแดง",
+          "start": 0.7,
+          "end": 3.32
+        },
+        {
+          "text": "เสียบแน่น ไม่หลวม",
+          "start": 3.32,
+          "end": 4.92
+        },
+        {
+          "text": "ตัวบอดี้ ต้องทนไฟ",
+          "start": 4.92,
+          "end": 6.67
+        }
+      ],
+      "audio": "clips/product-deli-safe-strip/audio/s5-1797777710311.fix.mp3",
+      "duration": 6.87
+    },
+    {
+      "type": "media",
+      "need": "ภาพสินค้า Deli วงสวิตช์ตัดไฟเกิน",
+      "real": false,
+      "src": "clips/product-deli/cutoff.jpg",
+      "aspect": 1,
+      "zoom": 1,
+      "caption": "ตัวนี้ผ่านครบ 4 ข้อ",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.56,
+          "y": 0.23,
+          "w": 0.17,
+          "h": 0.17,
+          "at": 4,
+          "label": "ตัดไฟเกิน",
+          "labelSide": "bottom"
+        }
+      ],
+      "narration": "ผมไปหามา ตัวนี้ของเดลี่ ผ่านครบทั้ง 4 ข้อ <short pause> มี มอก. รับ 2300 วัตต์ <short pause> มีสวิตช์ตัดไฟเกิน ตรงนี้",
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "point",
+          "cue": "สวิตช์"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s11-fp20249878.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-close-up-concept-technology-everyday-life_20249878.htm"
+      },
+      "cues": [
+        {
+          "text": "ผมไปหามา",
+          "start": 0,
+          "end": 0.9
+        },
+        {
+          "text": "ตัวนี้ของเดลี่",
+          "start": 0.9,
+          "end": 1.94
+        },
+        {
+          "text": "ผ่านครบทั้ง",
+          "start": 1.94,
+          "end": 2.54
+        },
+        {
+          "text": "4 ข้อ",
+          "start": 2.54,
+          "end": 3.4
+        },
+        {
+          "text": "มี มอก. รับ",
+          "start": 3.4,
+          "end": 4.58
+        },
+        {
+          "text": "2300 วัตต์",
+          "start": 4.58,
+          "end": 6.05
+        },
+        {
+          "text": "มีสวิตช์ตัดไฟเกิน",
+          "start": 6.05,
+          "end": 7.31
+        },
+        {
+          "text": "ตรงนี้",
+          "start": 7.31,
+          "end": 7.99
+        }
+      ],
+      "audio": "clips/product-deli-safe-strip/audio/s6-1797777710766.fix.mp3",
+      "duration": 8.19
+    },
+    {
+      "type": "media",
+      "need": "ภาพสินค้า Deli ด้านใน",
+      "real": false,
+      "src": "clips/product-deli/copper.jpg",
+      "aspect": 1,
+      "zoom": 1,
+      "caption": "ทองแดง + ทนไฟ 750 องศา",
+      "marks": [
+        {
+          "type": "box",
+          "x": 0.32,
+          "y": 0.39,
+          "w": 0.53,
+          "h": 0.14,
+          "at": 0.8,
+          "label": "ทองแดง",
+          "labelSide": "top"
+        }
+      ],
+      "narration": "ข้างในเป็นทองแดง บอดี้ทนไฟ 750 องศา <short pause> แถมมียูเอสบีกับไทป์ซี ชาร์จมือถือได้เลย",
+      "acts": [
+        {
+          "pose": "point"
+        },
+        {
+          "pose": "happy",
+          "cue": "แถม"
+        }
+      ],
+      "bg": {
+        "src": "clips/extension-cord/bg-s11-fp20249878.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/usb-charging-gadgets-blurred-background-room-close-up-concept-technology-everyday-life_20249878.htm"
+      },
+      "cues": [
+        {
+          "text": "ข้างในเป็นทองแดง",
+          "start": 0,
+          "end": 1.13
+        },
+        {
+          "text": "บอดี้ทนไฟ",
+          "start": 1.13,
+          "end": 2.07
+        },
+        {
+          "text": "750 องศา",
+          "start": 2.07,
+          "end": 4.05
+        },
+        {
+          "text": "แถมมียูเอสบีกับไทป์ซี",
+          "start": 4.05,
+          "end": 5.99
+        },
+        {
+          "text": "ชาร์จมือถือได้เลย",
+          "start": 5.99,
+          "end": 7.37
+        }
+      ],
+      "audio": "clips/product-deli-safe-strip/audio/s7-1797777711271.fix.mp3",
+      "duration": 7.57
+    },
+    {
+      "type": "hook",
+      "big": "ปลั๊กพ่วงบ้านคุณ ผ่านกี่ข้อ?",
+      "narration": "สนใจ กดดูในตะกร้าได้เลยครับ <short pause> แล้วปลั๊กพ่วงบ้านคุณ ผ่านกี่ข้อ บอกในคอมเมนต์ครับ",
+      "acts": [
+        {
+          "pose": "present"
+        },
+        {
+          "pose": "wave",
+          "cue": "ปลั๊กพ่วงบ้านคุณ"
+        }
+      ],
+      "product": {
+        "name": "ปลั๊กพ่วง Deli มอก.",
+        "note": "2300W · USB-C",
+        "image": "clips/product-deli/lifestyle.jpg",
+        "icon": "plug",
+        "at": 0.6
+      },
+      "bg": {
+        "src": "clips/extension-cord/bg-s12-fp10896270.jpg",
+        "credit": "Image by pvproductions on Freepik https://www.freepik.com/free-photo/home-sofa-with-objects-cozy-decor-living-room_10896270.htm"
+      },
+      "cues": [
+        {
+          "text": "สนใจ",
+          "start": 0,
+          "end": 0.85
+        },
+        {
+          "text": "กดดูในตะกร้าได้เลยครับ",
+          "start": 0.85,
+          "end": 2.42
+        },
+        {
+          "text": "แล้วปลั๊กพ่วงบ้านคุณ",
+          "start": 2.42,
+          "end": 4.22
+        },
+        {
+          "text": "ผ่านกี่ข้อ",
+          "start": 4.22,
+          "end": 5.33
+        },
+        {
+          "text": "บอกในคอมเมนต์ครับ",
+          "start": 5.33,
+          "end": 6.46
+        }
+      ],
+      "audio": "clips/product-deli-safe-strip/audio/s8-1797777711727.fix.mp3",
+      "duration": 6.66,
+      "tail": true
+    }
+  ]
+}

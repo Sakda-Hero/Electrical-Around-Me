@@ -241,6 +241,8 @@ async function chirp(text: string, role: 'narrator' | 'asker', out: string) {
 
 const file = path.join(root, 'clips', id, 'clip.json');
 const clip = JSON.parse(fs.readFileSync(file, 'utf8'));
+// Per-clip delivery on top of the channel voice (e.g. an upbeat product review), same voice and model throughout.
+if (clip.voiceStyle) STYLE.narrator = `${DIRECTION}\n\nThis clip: ${clip.voiceStyle}`;
 fs.mkdirSync(path.join(root, 'public', 'clips', id, 'audio'), {recursive: true});
 opt.engine ??= process.env.GEMINI_API_KEY ? 'gemini' : (process.env.AZURE_SPEECH_KEY || process.env.AZURE_SPEECH_REGION) ? 'azure' : 'edge';
 const engine = {gemini, botnoi, edge, azure, chirp}[opt.engine as 'gemini' | 'botnoi' | 'edge' | 'azure' | 'chirp'];
