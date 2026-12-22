@@ -424,26 +424,26 @@
         {
           "text": "ตอนหน้า เรื่อง",
           "start": 0,
-          "end": 0.94
+          "end": 1.1
         },
         {
           "text": "แบตเตอรี่โซลาร์",
-          "start": 0.94,
-          "end": 2.47
+          "start": 1.1,
+          "end": 2.4
         },
         {
           "text": "ควรติดไหม",
-          "start": 2.47,
-          "end": 3.91
+          "start": 2.4,
+          "end": 3.3
         },
         {
           "text": "ฝากติดตามด้วยนะครับ",
-          "start": 3.91,
-          "end": 5.81
+          "start": 3.3,
+          "end": 4.82
         }
       ],
-      "audio": "clips/solar-ep20-payback/audio/s7-1797759558024.fix.mp3",
-      "duration": 6.01,
+      "audio": "clips/solar-ep20-payback/audio/s7-1797759558024.fix.trim.mp3",
+      "duration": 5.06,
       "tail": true
     }
   ]
