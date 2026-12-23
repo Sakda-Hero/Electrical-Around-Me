@@ -68,4 +68,4 @@ A platform that has no data shows "ยังไม่เชื่อมต่อ
 
 The server pulls on boot and every `PULL_EVERY_HOURS` (default 6) while it is awake; Settings has a "ดึงตอนนี้" button.
 
-Metricool numbers for Facebook, Instagram and TikTok come through Claude Code: set `WORKER_METRICOOL_HOURS=6` in the worker's `.env`, and the worker asks Claude Code (signed in with the account that has the Metricool connector) to write a fresh CSV into `data/inbox/`. `WORKER_METRICOOL_MCP` names the connector's tools if they are not `mcp__claude_ai_Metricool`.
+Metricool posts, queue and numbers come through Claude Code on the worker's computer: set `WORKER_METRICOOL_MINUTES=30` in the worker's `.env`. Every 30 minutes the worker asks Claude Code (signed in with the account that has the Metricool connector, check with `claude mcp list`) to write a posting-log file and a metrics file into `data/inbox/`, which it then imports. Clip jobs keep running meanwhile. `WORKER_METRICOOL_MCP` overrides the connector's tool prefix if it is not found automatically. Product names and links are not in Metricool: import `clip-status.csv` once, or enter links on the สถานะคลิป page.

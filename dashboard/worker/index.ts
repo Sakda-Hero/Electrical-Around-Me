@@ -16,7 +16,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import {spawn, type ChildProcess} from 'node:child_process';
+import {spawn, spawnSync, type ChildProcess} from 'node:child_process';
 import {stepCommand, pickWriter, lastError, type Step} from '../server/pipeline';
 
 const DASH = path.resolve(import.meta.dirname, '..');
@@ -130,7 +130,7 @@ const ADAPTER_BY_NAME = ['metricool', 'posted-log', 'credits', 'commission', 'yo
 async function importInbox() {
   if (!fs.existsSync(INBOX)) return;
   // The posting log first, so the other files find their clips.
-  const files = fs.readdirSync(INBOX).filter((f) => /\.(csv|tsv|txt)$/i.test(f));
+  const files = fs.readdirSync(INBOX).filter((f) => !f.startsWith('.') && /\.(csv|tsv|txt)$/i.test(f));
   files.sort((a, b) => Number(!/^posted/i.test(a)) - Number(!/^posted/i.test(b)) || a.localeCompare(b));
   for (const f of files) {
     const adapter = ADAPTER_BY_NAME.find((a) => f.toLowerCase().replace(/_/g, '-').startsWith(a));
@@ -146,40 +146,67 @@ async function importInbox() {
   }
 }
 
-// ---- optional: refresh Metricool numbers with Claude Code on this computer --------------------------
-// Set WORKER_METRICOOL_HOURS=6 in .env. Claude Code must be signed in with the claude.ai account that has
-// the Metricool connector. It writes a CSV into the inbox, which importInbox() sends to the site.
-const METRICOOL_HOURS = Number(process.env.WORKER_METRICOOL_HOURS ?? 0);
+// ---- optional: refresh Metricool posts, queue and numbers with Claude Code on this computer -----------
+// Set WORKER_METRICOOL_MINUTES=30 in .env (WORKER_METRICOOL_HOURS still works). Claude Code must be signed in
+// with the claude.ai account that has the Metricool connector. Claude writes CSVs into the inbox, which
+// importInbox() sends to the site. Runs in the background, so clip jobs are not held up.
+const METRICOOL_MIN = Number(process.env.WORKER_METRICOOL_MINUTES ?? 0) || Number(process.env.WORKER_METRICOOL_HOURS ?? 0) * 60;
 const METRICOOL_STAMP = path.join(DASH, 'data', 'metricool-last-run');
-async function metricoolRefresh() {
-  if (!METRICOOL_HOURS || writer !== 'claude-code') return;
+let metricoolBusy = false;
+
+// The connector's tool prefix as Claude Code names it, e.g. "claude.ai Metricool" -> mcp__claude_ai_Metricool.
+function metricoolTools(): string | null {
+  if (process.env.WORKER_METRICOOL_MCP) return process.env.WORKER_METRICOOL_MCP;
+  const r = spawnSync(process.env.CLAUDE_BIN ?? 'claude', ['mcp', 'list'], {encoding: 'utf8', timeout: 60_000, shell: process.platform === 'win32'});
+  const line = `${r.stdout ?? ''}`.split('\n').find((l) => /metricool/i.test(l));
+  const name = line?.split(':')[0]?.trim();
+  return name ? `mcp__${name.replace(/[^A-Za-z0-9_-]/g, '_')}` : null;
+}
+
+function metricoolRefresh() {
+  if (!METRICOOL_MIN || writer !== 'claude-code' || metricoolBusy) return;
   const last = fs.existsSync(METRICOOL_STAMP) ? fs.statSync(METRICOOL_STAMP).mtimeMs : 0;
-  if (Date.now() - last < METRICOOL_HOURS * 3600_000) return;
+  if (Date.now() - last < METRICOOL_MIN * 60_000) return;
   fs.mkdirSync(INBOX, {recursive: true});
   fs.writeFileSync(METRICOOL_STAMP, new Date().toISOString());
-  const day = new Date().toISOString().slice(0, 10);
-  const out = path.join(INBOX, `metricool-${day}.csv`);
+  const tools = metricoolTools();
+  if (!tools) {
+    log('ไม่พบ Metricool ใน Claude Code (ดูด้วยคำสั่ง claude mcp list) ข้ามรอบนี้');
+    return;
+  }
+  const stamp = new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-');
+  const views = path.join(INBOX, `.tmp-metricool-${stamp}.csv`);
+  const status = path.join(INBOX, `.tmp-posted-log-${stamp}.csv`);
   const brand = process.env.METRICOOL_BRAND_ID ?? '9092233';
   const prompt =
-    `Use the Metricool connector (brand id ${brand}, timezone Asia/Bangkok) to list every post of the last 60 days on ` +
-    `Facebook, Instagram, TikTok and YouTube with its latest metrics. Write them to ${out} as UTF-8 CSV with exactly this header: ` +
-    `date,time,platform,title,url,views,likes,comments,shares,reach,saves,watch_time_sec,metricool_id ` +
-    `(date YYYY-MM-DD, platform lower-case, leave a cell empty when Metricool has no number; never write 0 for a missing number). ` +
-    `Then write ${path.join(INBOX, `posted-log-${day}.csv`)} with header date,clip_id,title,facebook,instagram,youtube,tiktok,note: ` +
-    `one row per clip (clip_id like EP12, from the post title), each platform cell "yes" when posted, the scheduled time ` +
-    `as YYYY-MM-DDTHH:MM when it is queued in Metricool, else empty. Write nothing else.`;
-  const mcp = process.env.WORKER_METRICOOL_MCP ?? 'mcp__claude_ai_Metricool';
-  log('ดึงยอดวิวจาก Metricool ด้วย Claude Code…');
-  const code = await new Promise<number | null>((resolve) => {
-    const c = spawn(process.env.CLAUDE_BIN ?? 'claude', ['-p', prompt, '--allowedTools', `${mcp} Write`], {
-      stdio: ['ignore', 'pipe', 'pipe'],
-      cwd: REPO,
-      shell: process.platform === 'win32',
-    });
-    c.on('error', () => resolve(1));
-    c.on('close', resolve);
+    `Use the Metricool connector (brand id ${brand}, timezone Asia/Bangkok). ` +
+    `1) List every published post of the last 60 days on Facebook, Instagram, TikTok and YouTube with its latest metrics, and write ${views} ` +
+    `as UTF-8 CSV with exactly this header: date,time,platform,title,url,views,likes,comments,shares,reach,saves,watch_time_sec,metricool_id ` +
+    `(date YYYY-MM-DD, platform lower-case, an empty cell when Metricool has no number; never write 0 for a missing number). ` +
+    `2) Write ${status} with header date,clip_id,title,facebook,instagram,youtube,tiktok,note: one row per clip (clip_id like EP12, or the ` +
+    `review id, read from the post title or caption), each platform cell "yes" when posted, "failed" when Metricool reports a failed post, ` +
+    `the scheduled time as YYYY-MM-DDTHH:MM when it is queued, else empty. Cover both published and scheduled posts. Write nothing else.`;
+  metricoolBusy = true;
+  log('ดึงสถานะและยอดวิวจาก Metricool ด้วย Claude Code…');
+  const c = spawn(process.env.CLAUDE_BIN ?? 'claude', ['-p', prompt, '--allowedTools', `${tools} Write`], {
+    stdio: ['ignore', 'pipe', 'pipe'],
+    cwd: REPO,
+    shell: process.platform === 'win32',
   });
-  log(code === 0 && fs.existsSync(out) ? 'ได้ไฟล์ Metricool แล้ว' : 'ดึง Metricool ไม่สำเร็จ (ตรวจว่า Claude Code มี Metricool connector)');
+  const timer = setTimeout(() => c.kill('SIGTERM'), 15 * 60_000);
+  c.on('error', () => {});
+  c.on('close', (code) => {
+    clearTimeout(timer);
+    metricoolBusy = false;
+    // Hand the files to the inbox only once both are complete (the inbox skips dot-files).
+    let n = 0;
+    for (const [tmp, final] of [
+      [views, `metricool-${stamp}.csv`],
+      [status, `posted-log-${stamp}.csv`],
+    ])
+      if (fs.existsSync(tmp)) fs.renameSync(tmp, path.join(INBOX, final)), n++;
+    log(code === 0 && n ? `ได้ไฟล์จาก Metricool ${n} ไฟล์` : 'ดึง Metricool ไม่สำเร็จรอบนี้ จะลองใหม่รอบถัดไป');
+  });
 }
 
 // ---- jobs ---------------------------------------------------------------------------------------------
@@ -249,7 +276,7 @@ let lastSync = 0;
 async function tick() {
   if (Date.now() - lastSync > 30_000) {
     await sync();
-    await metricoolRefresh().catch((e) => log(`Metricool: ${e.message}`));
+    metricoolRefresh();
     await importInbox();
     lastSync = Date.now();
   }
