@@ -351,3 +351,9 @@ a.kcard { text-decoration: none; }
 .link-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
 .link-form label { display: grid; gap: 4px; font-size: 13px; color: var(--text-2); }
 .link-form input:not([type]) { min-width: 260px; }
+
+.ok-box { display: block; }
+.status-table.grouped td { vertical-align: middle; }
+.group-line { display: flex; gap: 8px; align-items: center; margin: 0; flex-wrap: wrap; }
+.gdot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--st); margin-right: 8px; vertical-align: 1px; }
+.day-list { margin: 0; padding-left: 18px; display: grid; gap: 6px; }

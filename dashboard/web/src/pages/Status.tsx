@@ -1,6 +1,6 @@
 import {useState} from 'react';
 import {api, refreshAll, type State, type ClipView} from '../api';
-import {Card, useAction} from '../ui';
+import {Card, Segmented, useAction} from '../ui';
 import {ago} from '../format';
 import type {Platform, Publication} from '../../../server/types';
 
@@ -38,9 +38,20 @@ function overall(c: ClipView): Overall {
 
 const when = (at: string) => {
   const [d, t] = at.split('T');
-  const label = new Date(d + 'T00:00:00').toLocaleDateString('th-TH', {day: 'numeric', month: 'short'});
+  const today = bangkokNow().slice(0, 10);
+  const tomorrow = new Date(Date.parse(today + 'T00:00:00Z') + 86400_000).toISOString().slice(0, 10);
+  const label = d === today ? 'วันนี้' : d === tomorrow ? 'พรุ่งนี้' : new Date(d + 'T00:00:00').toLocaleDateString('th-TH', {day: 'numeric', month: 'short'});
   return t ? `${label} ${t}` : label;
 };
+const dayOf = (at: string) => when(at.slice(0, 10));
+
+const Check = () => (
+  <svg className="ok-box" viewBox="0 0 16 16" width="18" height="18" aria-label="ลงแล้ว">
+    <rect width="16" height="16" rx="3.5" fill="#3cb371" />
+    <path d="m4 8.3 2.6 2.6L12 5.5" fill="none" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+const shortTitle = (c: ClipView) => `${c.id.match(/^EP\d+/i)?.[0] ?? ''} ${c.title}`.trim();
 
 function Cell({p, c, platform}: {p?: Publication; c: ClipView; platform: Platform}) {
   if (!p) {
@@ -49,11 +60,13 @@ function Cell({p, c, platform}: {p?: Publication; c: ClipView; platform: Platfor
   }
   if (p.state === 'published')
     return p.url ? (
-      <a className="cell-live" href={p.url} target="_blank" rel="noreferrer">
-        ✓ ลงแล้ว
+      <a className="cell-live" href={p.url} target="_blank" rel="noreferrer" title="เปิดโพสต์">
+        <Check />
       </a>
     ) : (
-      <span className="cell-live">✓ ลงแล้ว</span>
+      <span className="cell-live">
+        <Check />
+      </span>
     );
   if (p.state === 'failed') return <span className="cell-failed">✕ ไม่สำเร็จ</span>;
   if (p.publishedAt && p.publishedAt < bangkokNow()) return <span className="cell-late" title="เลยเวลาที่ตั้งไว้ รอข้อมูลยืนยันว่าลงแล้ว">เลยเวลา · {when(p.publishedAt)}</span>;
@@ -133,6 +146,7 @@ export function Status({s}: {s: State}) {
   const clips = s.clips.filter((c) => !c.sample && (c.publications.length || c.product || c.note || /^(EP\d|review)/i.test(c.id))).sort((a, b) => epNum(a) - epNum(b) || a.id.localeCompare(b.id));
   const [filter, setFilter] = useState<Overall | 'all'>('all');
   const [editing, setEditing] = useState<string | null>(null);
+  const [view, setView] = useState<'groups' | 'table'>('groups');
   const by = (o: Overall) => clips.filter((c) => overall(c) === o);
   const missing = new Set(by('needs-link').map((c) => c.product?.name).filter(Boolean));
   const shown = filter === 'all' ? clips : by(filter);
@@ -174,6 +188,12 @@ export function Status({s}: {s: State}) {
               {late} คลิปมีโพสต์ที่เลยเวลาตั้งไว้แล้วแต่ยังไม่มีข้อมูลยืนยันว่าลงแล้ว จะเปลี่ยนเป็น “ลงแล้ว” เองเมื่อนำเข้ายอดวิวจาก Metricool หรือบันทึกการโพสต์ล่าสุด
             </p>
           )}
+          <div className="row" style={{marginBottom: 12}}>
+            <Segmented value={view} onChange={setView} options={[['groups', 'แยกตามสถานะ'], ['table', 'ตารางทุกคลิป']]} />
+          </div>
+          {view === 'groups' && filter === 'all' ? (
+            <Groups clips={clips} by={by} editing={editing} setEditing={setEditing} />
+          ) : (
           <Card title={filter === 'all' ? 'ทุกคลิป' : OVERALL[filter].label} sub={filter === 'all' ? undefined : <button className="linkish" onClick={() => setFilter('all')}>ดูทุกคลิป</button>}>
             <div className="table-wrap">
               <table className="table status-table">
@@ -224,7 +244,96 @@ export function Status({s}: {s: State}) {
               </table>
             </div>
           </Card>
+          )}
         </>
+      )}
+    </div>
+  );
+}
+
+// The grouped view: done clips as one line, partly posted and missing-link clips as tables,
+// scheduled-only clips by day.
+function Groups({clips, by, editing, setEditing}: {clips: ClipView[]; by: (o: Overall) => ClipView[]; editing: string | null; setEditing: (id: string | null) => void}) {
+  const done = by('done');
+  const scheduled = by('scheduled');
+  const days = new Map<string, ClipView[]>();
+  for (const c of scheduled) {
+    const first = c.publications.filter((p) => p.state === 'scheduled' && p.publishedAt).map((p) => p.publishedAt).sort()[0] ?? '';
+    const k = first.slice(0, 10);
+    days.set(k, [...(days.get(k) ?? []), c]);
+  }
+  const notYt = (c: ClipView) => !pub(c, 'youtube');
+  const table = (rows: ClipView[], product = false) => (
+    <div className="table-wrap">
+      <table className="table status-table grouped">
+        <thead>
+          <tr>
+            <th>คลิป</th>
+            {COLS.map(([p, l]) => (
+              <th key={p}>{p === 'instagram' ? 'IG' : l}</th>
+            ))}
+            {product && <th>สินค้า / ลิงก์</th>}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((c) => [
+            <tr key={c.id}>
+              <td>
+                <a href={`#/clip/${c.id}`}>{shortTitle(c)}</a>
+                {c.note && <small className="sub muted">{c.note}</small>}
+              </td>
+              {COLS.map(([p]) => (
+                <td key={p} className="nowrap">
+                  <Cell p={pub(c, p)} c={c} platform={p} />
+                </td>
+              ))}
+              {product && (
+                <td>
+                  <ProductCell c={c} onEdit={() => setEditing(editing === c.id ? null : c.id)} />
+                </td>
+              )}
+            </tr>,
+            editing === c.id && (
+              <tr key={c.id + '-edit'} className="edit-row">
+                <td colSpan={COLS.length + 2}>
+                  <LinkForm c={c} onDone={() => setEditing(null)} />
+                </td>
+              </tr>
+            ),
+          ])}
+        </tbody>
+      </table>
+    </div>
+  );
+  return (
+    <div className="stack">
+      <Card>
+        <p className="group-line">
+          <Check /> <b>สำเร็จ 100%:</b> {done.length ? done.map((c) => c.id.match(/^EP\d+/i)?.[0] ?? c.title).join(', ') : 'ยังไม่มี'}
+        </p>
+      </Card>
+      {by('partial').length > 0 && (
+        <Card title={<span><span className="gdot st-partial" />ลงแล้วบางช่อง ที่เหลือตั้งเวลาไว้</span>}>{table(by('partial'))}</Card>
+      )}
+      {scheduled.length > 0 && (
+        <Card title={<span><span className="gdot st-scheduled" />ยังไม่ลงช่องไหน แต่ตั้งเวลาแล้ว</span>}>
+          <ul className="day-list">
+            {[...days].sort(([a], [b]) => a.localeCompare(b)).map(([d, cs]) => (
+              <li key={d}>
+                <b>{d ? dayOf(d) : 'ไม่ระบุวัน'}:</b> {cs.map((c) => c.id.match(/^EP\d+/i)?.[0] ?? c.title).join(', ')}
+                {cs.some(notYt) && <span className="muted"> ({cs.filter(notYt).map((c) => c.id.match(/^EP\d+/i)?.[0]).join(', ')} ยังไม่ได้ตั้ง YouTube)</span>}
+              </li>
+            ))}
+          </ul>
+        </Card>
+      )}
+      {by('queued').length > 0 && (
+        <Card title={<span><span className="gdot st-queued" />รอจัดคิว</span>}>{table(by('queued'))}</Card>
+      )}
+      {by('needs-link').length > 0 && (
+        <Card title={<span><span className="gdot st-link" />ยังไม่ลง เพราะขาดลิงก์สินค้า</span>} sub="ได้ลิงก์แล้วกด “ใส่ลิงก์” ที่คลิปนั้น">
+          {table(by('needs-link'), true)}
+        </Card>
       )}
     </div>
   );
