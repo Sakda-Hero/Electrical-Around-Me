@@ -16,8 +16,9 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import {spawn, spawnSync, type ChildProcess} from 'node:child_process';
+import {spawnSync, type ChildProcess} from 'node:child_process';
 import {stepCommand, pickWriter, lastError, type Step} from '../server/pipeline';
+import {runCmd, withStdin, type Cmd} from '../server/spawn';
 
 const DASH = path.resolve(import.meta.dirname, '..');
 const REPO = path.resolve(process.env.STUDIO_REPO ?? path.join(DASH, '..'));
@@ -188,11 +189,7 @@ function metricoolRefresh() {
     `the scheduled time as YYYY-MM-DDTHH:MM when it is queued, else empty. Cover both published and scheduled posts. Write nothing else.`;
   metricoolBusy = true;
   log('ดึงสถานะและยอดวิวจาก Metricool ด้วย Claude Code…');
-  const c = spawn(process.env.CLAUDE_BIN ?? 'claude', ['-p', prompt, '--allowedTools', `${tools} Write`], {
-    stdio: ['ignore', 'pipe', 'pipe'],
-    cwd: REPO,
-    shell: process.platform === 'win32',
-  });
+  const c = runCmd(withStdin([process.env.CLAUDE_BIN ?? 'claude', '-p', '--allowedTools', `${tools} Write`], prompt), {cwd: REPO});
   const timer = setTimeout(() => c.kill('SIGTERM'), 15 * 60_000);
   c.on('error', () => {});
   c.on('close', (code) => {
@@ -230,7 +227,7 @@ async function runJob(job: {id: string; kind: string; steps: Step[]}, ttsEngine:
   };
   for (let i = 0; i < job.steps.length && !cancelled; i++) {
     const step = job.steps[i];
-    let cmd: string[];
+    let cmd: Cmd;
     try {
       cmd = stepCommand(step, {ttsEngine, writer});
     } catch (e) {
@@ -239,8 +236,7 @@ async function runJob(job: {id: string; kind: string; steps: Step[]}, ttsEngine:
     buf += `\n▶ ${step.label}  [${os.hostname()}]\n$ ${cmd.map((a) => (/\s/.test(a) ? JSON.stringify(a.length > 80 ? a.slice(0, 77) + '…' : a) : a)).join(' ')}\n`;
     await flush(i);
     const code = await new Promise<number | null>((resolve) => {
-      const [bin, ...args] = cmd;
-      child = spawn(bin, args, {stdio: ['ignore', 'pipe', 'pipe'], cwd: REPO, env: {...process.env, FORCE_COLOR: '0'}, shell: process.platform === 'win32'});
+      child = runCmd(cmd, {cwd: REPO, env: {...process.env, FORCE_COLOR: '0'}});
       const on = (d: Buffer) => {
         const s = d.toString();
         buf += s;

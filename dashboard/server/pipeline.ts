@@ -4,6 +4,7 @@
 // The writing steps (ideas / script / revise) run either through the repo's API script (ANTHROPIC_API_KEY)
 // or through Claude Code on the machine (`claude -p`, uses the person's Claude login).
 import {spawnSync} from 'node:child_process';
+import {withStdin, type Cmd} from './spawn';
 
 export type Op = 'ideas' | 'script' | 'stock' | 'tts' | 'render' | 'revise';
 export interface Step {
@@ -29,15 +30,16 @@ export function hasClaudeCli() {
 const npm = (script: string, ...args: string[]) => ['npm', 'run', '--silent', script, '--', ...args];
 
 // Claude Code may only read and write files, and run the schema check. No network, no other commands.
-const claude = (prompt: string) => [
+// The prompt goes over stdin (see spawn.ts).
+const claude = (prompt: string) =>
+  withStdin([
   process.env.CLAUDE_BIN ?? 'claude',
   '-p',
-  prompt,
   '--permission-mode',
   'acceptEdits',
   '--allowedTools',
   'Read,Write,Edit,Glob,Grep,Bash(npx tsx scripts/check-clip.ts:*)',
-];
+  ], prompt);
 
 const BRIEF = 'Follow prompts/channel-brief.md exactly (it is the channel rulebook).';
 
@@ -73,7 +75,7 @@ and fix the file until it prints OK. Finish by printing the line: saved clips/${
   }
 }
 
-export function stepCommand(step: Step, opt: {ttsEngine: string; writer: Writer | null}): string[] {
+export function stepCommand(step: Step, opt: {ttsEngine: string; writer: Writer | null}): Cmd {
   const a = step.args;
   const id = String(a.clipId ?? '');
   if (step.op === 'stock') return npm('stock', id);

@@ -1,6 +1,7 @@
 // Job queue for the clip pipeline. Jobs run one at a time, either here (STUDIO_PIPELINE=local, the default)
 // or on the owner's computer through the worker (STUDIO_PIPELINE=remote, used on the hosted dashboard).
-import {spawn, type ChildProcess} from 'node:child_process';
+import type {ChildProcess} from 'node:child_process';
+import {runCmd, type Cmd} from './spawn';
 import {getDb, save, newId, nowIso, REPO_ROOT} from './store';
 import {readClipFile, listClipIds} from './repo';
 import {planSteps, stepCommand, pickWriter, lastError} from './pipeline';
@@ -69,7 +70,7 @@ function runStep(job: Job, i: number, before: Set<string>) {
   if (i >= job.steps.length) return done(true);
   job.currentStep = i;
   const step = job.steps[i];
-  let cmd: string[];
+  let cmd: Cmd;
   try {
     cmd = stepCommand(step, {ttsEngine: getDb().settings.ttsEngine, writer: pickWriter()});
   } catch (e) {
@@ -80,11 +81,10 @@ function runStep(job: Job, i: number, before: Set<string>) {
     setTimeout(() => (appendLog(job, '(ทดลอง: STUDIO_DRY_RUN=1 ไม่ได้รันจริง)\n'), runStep(job, i + 1, before)), 1500);
     return;
   }
-  const [bin, ...args] = cmd;
-  const child = spawn(bin, args, {stdio: ['ignore', 'pipe', 'pipe'], cwd: REPO_ROOT, env: {...process.env, FORCE_COLOR: '0'}, shell: process.platform === 'win32'});
+  const child = runCmd(cmd, {cwd: REPO_ROOT, env: {...process.env, FORCE_COLOR: '0'}});
   running!.child = child;
-  child.stdout.on('data', (d) => appendLog(job, d.toString()));
-  child.stderr.on('data', (d) => appendLog(job, d.toString()));
+  child.stdout?.on('data', (d) => appendLog(job, d.toString()));
+  child.stderr?.on('data', (d) => appendLog(job, d.toString()));
   child.on('error', (e) => done(false, e.message));
   child.on('close', (code) => {
     if (code === 0) runStep(job, i + 1, before);
