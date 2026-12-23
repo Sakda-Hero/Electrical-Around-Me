@@ -35,6 +35,15 @@ router.use((req, res, next) => {
 const realData = (db: Db) =>
   db.rev > 0 || db.income.some((i) => i.origin !== 'sample') || db.views.some((v) => v.origin !== 'sample') || db.expenses.length > 0;
 
+// Product links per clip, for whoever writes the captions (needs the worker token).
+router.get('/products', (_req, res) => {
+  res.json(
+    Object.values(getDb().clips)
+      .filter((c) => c.product)
+      .map((c) => ({clipId: c.id, title: c.title, ...c.product})),
+  );
+});
+
 router.get('/status', (_req, res) => {
   const db = getDb();
   const videos: Record<string, number> = {};

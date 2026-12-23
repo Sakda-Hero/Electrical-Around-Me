@@ -140,6 +140,7 @@ export interface ClipMeta {
 
 export interface ProductInfo {
   name: string;
+  spec?: string; // what to look for when picking the item
   needed: boolean; // a selling clip that can't go out without a link
   shopee?: string; // a URL, or text such as "มีแล้ว"
   lazada?: string;

@@ -12,10 +12,12 @@ import {SettingsPage} from './pages/Settings';
 import {Pnl} from './pages/Pnl';
 import {Insights} from './pages/Insights';
 import {Status} from './pages/Status';
+import {Products} from './pages/Products';
 
 const NAV = [
   ['', 'ภาพรวม', Icon.overview],
   ['status', 'สถานะคลิป', Icon.status],
+  ['products', 'ลิงก์สินค้า', Icon.products],
   ['income', 'รายได้', Icon.money],
   ['views', 'ยอดวิว', Icon.views],
   ['pnl', 'ต้นทุน & กำไร', Icon.pnl],
@@ -88,6 +90,8 @@ export function App() {
         {error && <div className="banner banner-err">เชื่อมต่อเซิร์ฟเวอร์ไม่ได้: {error}</div>}
         {!state ? (
           <div className="loading">กำลังโหลด…</div>
+        ) : page === 'products' ? (
+          <Products s={state} />
         ) : page === 'status' ? (
           <Status s={state} />
         ) : page === 'income' ? (

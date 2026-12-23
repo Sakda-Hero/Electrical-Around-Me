@@ -170,6 +170,21 @@ app.post('/api/clips/:id/status', (req, res) => {
   res.json(clipView(c, true));
 });
 
+// One product can serve several clips: save its links on every clip that uses it.
+app.post('/api/products', (req, res) => {
+  const name = String(req.body.name ?? '').trim();
+  if (!name) return bad(res, 'ไม่มีชื่อสินค้า');
+  const clean = (v: unknown) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, 500) : undefined);
+  const clips = Object.values(getDb().clips).filter((c) => c.product?.name === name);
+  if (!clips.length) return bad(res, 'ไม่พบคลิปที่ใช้สินค้านี้', 404);
+  for (const c of clips) {
+    c.product = {...c.product!, shopee: clean(req.body.shopee), lazada: clean(req.body.lazada), tiktokBasket: Boolean(req.body.tiktokBasket)};
+    c.updatedAt = nowIso();
+  }
+  save();
+  res.json({clips: clips.map((c) => c.id)});
+});
+
 app.post('/api/clips/:id/product', (req, res) => {
   const meta = getDb().clips[req.params.id];
   if (!meta) return bad(res, 'ไม่พบคลิป', 404);
@@ -379,7 +394,15 @@ function commitImport(reqBody: any): {error?: string; summary?: Record<string, n
       for (const old of meta.publications) if (old.state === 'published' && !merged.some((m) => m.platform === old.platform)) merged.push(old);
       meta.publications = merged;
       if (meta.status !== 'published' || anyLive) meta.status = merged.some((p) => p.state === 'published') ? 'published' : status;
-      if (c.product) meta.product = c.product;
+      // Keep links entered on the site when the file has none.
+      if (c.product)
+        meta.product = {
+          ...c.product,
+          spec: c.product.spec ?? meta.product?.spec,
+          shopee: c.product.shopee ?? meta.product?.shopee,
+          lazada: c.product.lazada ?? meta.product?.lazada,
+          tiktokBasket: c.product.tiktokBasket || meta.product?.tiktokBasket,
+        };
       meta.note = c.note;
       meta.title ||= c.title;
       meta.updatedAt = now;

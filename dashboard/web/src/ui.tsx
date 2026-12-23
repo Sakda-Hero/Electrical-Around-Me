@@ -126,6 +126,7 @@ export const Icon = {
   views: <path d="M12 5C7 5 2.7 8.1 1 12.5 2.7 16.9 7 20 12 20s9.3-3.1 11-7.5C21.3 8.1 17 5 12 5m0 12.5a5 5 0 1 1 0-10 5 5 0 0 1 0 10m0-8a3 3 0 1 0 0 6 3 3 0 0 0 0-6" />,
   studio: <path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V4zm-8 12V10l5 3z" />,
   status: <path d="M3 5h4v4H3zm6 1h12v2H9zM3 11h4v4H3zm6 1h12v2H9zM3 17h4v4H3zm6 1h12v2H9z" />,
+  products: <path d="M7 4V3h10v1h4v4l-2 1v11H5V9L3 8V4zm2 0h6V5H9zM5 6v1l2 1v10h10V8l2-1V6z" />,
   pnl: <path d="M3 3h2v16h16v2H3zm4 10h3v4H7zm5-6h3v10h-3zm5 3h3v7h-3z" />,
   insights: <path d="M9 21h6v-1H9zm3-19a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2m2.9 11.1-.9.6V15h-4v-1.3l-.9-.6a5 5 0 1 1 5.8 0" />,
   jobs: <path d="M4 5h16v2H4zm0 6h10v2H4zm0 6h16v2H4zm14-7 4 2-4 2z" />,

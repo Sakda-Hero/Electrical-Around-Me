@@ -331,7 +331,7 @@ function Groups({clips, by, editing, setEditing}: {clips: ClipView[]; by: (o: Ov
         <Card title={<span><span className="gdot st-queued" />รอจัดคิว</span>}>{table(by('queued'))}</Card>
       )}
       {by('needs-link').length > 0 && (
-        <Card title={<span><span className="gdot st-link" />ยังไม่ลง เพราะขาดลิงก์สินค้า</span>} sub="ได้ลิงก์แล้วกด “ใส่ลิงก์” ที่คลิปนั้น">
+        <Card title={<span><span className="gdot st-link" />ยังไม่ลง เพราะขาดลิงก์สินค้า</span>} sub={<span>ใส่ลิงก์ทีละสินค้าได้ที่หน้า <a href="#/products">ลิงก์สินค้า</a></span>}>
           {table(by('needs-link'), true)}
         </Card>
       )}

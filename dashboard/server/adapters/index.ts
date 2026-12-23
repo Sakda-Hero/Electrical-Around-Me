@@ -256,6 +256,7 @@ export const ADAPTERS: Adapter[] = [
           name || needed
             ? {
                 name: name ?? '',
+                spec: pick(r, ['spec', 'สเปก']) || undefined,
                 needed,
                 shopee: pick(r, ['shopee']) || undefined,
                 lazada: pick(r, ['lazada']) || undefined,

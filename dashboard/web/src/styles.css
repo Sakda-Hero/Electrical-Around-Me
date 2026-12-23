@@ -357,3 +357,16 @@ a.kcard { text-decoration: none; }
 .group-line { display: flex; gap: 8px; align-items: center; margin: 0; flex-wrap: wrap; }
 .gdot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--st); margin-right: 8px; vertical-align: 1px; }
 .day-list { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+
+/* product links page */
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+.product-card { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #d64545; border-radius: 12px; padding: 14px 16px; display: grid; gap: 8px; }
+.product-card.has { border-left-color: #1a9e55; }
+.product-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.product-head b { font-size: 16px; }
+.product-clips, .product-spec { margin: 0; font-size: 13.5px; color: var(--text-2); }
+.product-clips a { margin-right: 6px; font-weight: 600; }
+.product-card form { display: grid; gap: 8px; }
+.product-card label:not(.check) { display: grid; gap: 3px; font-size: 12.5px; color: var(--text-2); }
+.product-card input.invalid { border-color: var(--err); }
+.product-card .btn { justify-self: start; }
