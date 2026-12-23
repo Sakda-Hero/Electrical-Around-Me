@@ -2,7 +2,7 @@
 // Column names below are the ones the platforms' export screens use as far as we know, plus Thai variants.
 // Exports change wording over time, so every field takes several aliases and the generic template always works.
 import {parseCsv, pick, num, toDate} from './csv';
-import type {IncomeEntry, IncomeSource, Platform, ViewStat, UsageRecord, Publication, AffiliateProgram} from '../types';
+import type {IncomeEntry, IncomeSource, Platform, ViewStat, UsageRecord, Publication, AffiliateProgram, ProductInfo} from '../types';
 import {PLATFORMS, INCOME_SOURCES} from '../types';
 
 export interface ImportOptions {
@@ -17,6 +17,8 @@ export interface ParsedClip {
   id: string;
   title: string;
   publications: Publication[];
+  product?: ProductInfo;
+  note?: string;
 }
 export interface ImportResult {
   views: ParsedView[];
@@ -120,6 +122,20 @@ function platformAdapter(
   };
 }
 
+// A scheduled-time cell: "2026-12-28T17:30", "2026-12-28 17:30" or "23 Dec 18:30" (year from the row, else this year).
+const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+function cellTime(cell: string, rowDate: string): string | undefined {
+  const iso = cell.match(/^(\d{4}-\d{2}-\d{2})(?:[T ](\d{1,2}):(\d{2}))?/);
+  if (iso) return iso[2] ? `${iso[1]}T${iso[2].padStart(2, '0')}:${iso[3]}` : iso[1];
+  const dm = cell.match(/^(\d{1,2})\s+([a-z]{3})[a-z]*\.?\s*(?:(\d{1,2}):(\d{2}))?/i);
+  if (!dm) return undefined;
+  const mon = MONTHS.indexOf(dm[2].toLowerCase());
+  if (mon < 0) return undefined;
+  const year = rowDate.slice(0, 4) || String(new Date().getFullYear());
+  const d = `${year}-${String(mon + 1).padStart(2, '0')}-${dm[1].padStart(2, '0')}`;
+  return dm[3] ? `${d}T${dm[3].padStart(2, '0')}:${dm[4]}` : d;
+}
+
 export const ADAPTERS: Adapter[] = [
   {
     id: 'template',
@@ -207,8 +223,8 @@ export const ADAPTERS: Adapter[] = [
   {
     id: 'posted-log',
     label: 'บันทึกการโพสต์ (POSTED-LOG.csv)',
-    hint: 'ไฟล์ POSTED-LOG.csv ของ Clip Studio: สร้าง/อัปเดตคลิปและสถานะการโพสต์ของแต่ละแพลตฟอร์ม (yes = โพสต์แล้ว, scheduled = ตั้งเวลา, failed = ไม่สำเร็จ)',
-    columns: 'date, clip_id, title, facebook, instagram, youtube, tiktok, note',
+    hint: 'ไฟล์ POSTED-LOG.csv หรือ clip-status.csv: สถานะการโพสต์ของแต่ละคลิป (yes = ลงแล้ว, scheduled หรือวันเวลา เช่น 2026-12-28T17:30 = ตั้งเวลา, failed = ไม่สำเร็จ) และสินค้า/ลิงก์ของคลิปขาย นำเข้าซ้ำได้ โพสต์ที่รู้ว่าลงแล้วจะไม่ถูกเปลี่ยนกลับ',
+    columns: 'date, clip_id, title, facebook, instagram, youtube, tiktok, note (+ product, needs_product, shopee, lazada, tiktok_basket)',
     parse(text) {
       const {rows} = parseCsv(text);
       const res = {...empty(), clips: [] as ParsedClip[]};
@@ -223,11 +239,30 @@ export const ADAPTERS: Adapter[] = [
         const publishedAt = m ? (m[2] ? `${m[1]}T${m[2]}` : m[1]) : ''; // "before-2026-12-20": date unknown
         const publications: Publication[] = [];
         for (const p of PLATFORMS) {
-          const v = (r[p] ?? '').trim().toLowerCase();
-          const state = v === 'yes' ? 'published' : v === 'scheduled' ? 'scheduled' : v === 'failed' ? 'failed' : null;
-          if (state) publications.push({platform: p, url: '', publishedAt, state});
+          const cell = (r[p] ?? '').trim();
+          const v = cell.toLowerCase();
+          if (['yes', 'posted', 'done', '✅', 'ลงแล้ว'].includes(v)) publications.push({platform: p, url: /^https?:/.test(cell) ? cell : '', publishedAt, state: 'published'});
+          else if (/^https?:\/\//.test(cell)) publications.push({platform: p, url: cell, publishedAt, state: 'published'});
+          else if (v === 'scheduled') publications.push({platform: p, url: '', publishedAt, state: 'scheduled'});
+          else if (v === 'failed') publications.push({platform: p, url: '', publishedAt, state: 'failed'});
+          else if (cell) {
+            const at = cellTime(cell, publishedAt);
+            if (at) publications.push({platform: p, url: '', publishedAt: at, state: 'scheduled'});
+          }
         }
-        res.clips.push({id, title: pick(r, ['title']) ?? id, publications});
+        const name = pick(r, ['product', 'สินค้า']);
+        const needed = /^(yes|y|1|true|ใช่)$/i.test(pick(r, ['needs_product']) ?? '');
+        const product: ProductInfo | undefined =
+          name || needed
+            ? {
+                name: name ?? '',
+                needed,
+                shopee: pick(r, ['shopee']) || undefined,
+                lazada: pick(r, ['lazada']) || undefined,
+                tiktokBasket: /^(yes|y|1|true|ใช่|มีแล้ว)$/i.test(pick(r, ['tiktok_basket']) ?? ''),
+              }
+            : undefined;
+        res.clips.push({id, title: pick(r, ['title']) ?? id, publications, product, note: pick(r, ['note']) || undefined});
       }
       return res;
     },

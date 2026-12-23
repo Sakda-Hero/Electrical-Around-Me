@@ -134,6 +134,16 @@ export interface ClipMeta {
   comments: ReviewComment[];
   publications: Publication[];
   ideaKey?: string;
+  product?: ProductInfo; // for selling clips: the item and its affiliate links
+  note?: string; // free text from the posting log, e.g. "waiting for the file"
+}
+
+export interface ProductInfo {
+  name: string;
+  needed: boolean; // a selling clip that can't go out without a link
+  shopee?: string; // a URL, or text such as "มีแล้ว"
+  lazada?: string;
+  tiktokBasket?: boolean; // product picked in TikTok for the basket pin
 }
 
 export interface Idea {

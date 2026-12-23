@@ -165,7 +165,9 @@ async function metricoolRefresh() {
     `Facebook, Instagram, TikTok and YouTube with its latest metrics. Write them to ${out} as UTF-8 CSV with exactly this header: ` +
     `date,time,platform,title,url,views,likes,comments,shares,reach,saves,watch_time_sec,metricool_id ` +
     `(date YYYY-MM-DD, platform lower-case, leave a cell empty when Metricool has no number; never write 0 for a missing number). ` +
-    `Write nothing else.`;
+    `Then write ${path.join(INBOX, `posted-log-${day}.csv`)} with header date,clip_id,title,facebook,instagram,youtube,tiktok,note: ` +
+    `one row per clip (clip_id like EP12, from the post title), each platform cell "yes" when posted, the scheduled time ` +
+    `as YYYY-MM-DDTHH:MM when it is queued in Metricool, else empty. Write nothing else.`;
   const mcp = process.env.WORKER_METRICOOL_MCP ?? 'mcp__claude_ai_Metricool';
   log('ดึงยอดวิวจาก Metricool ด้วย Claude Code…');
   const code = await new Promise<number | null>((resolve) => {

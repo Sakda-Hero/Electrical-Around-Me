@@ -322,3 +322,32 @@ a.kcard { text-decoration: none; }
 .insights .ins-good { border-color: #12a150; background: var(--ok-soft); }
 .insights .ins-warn { border-color: #f2a600; background: var(--warn-soft); }
 .chart-empty { display: grid; place-items: center; color: var(--text-3); background: var(--surface-2); border: 1px dashed var(--line); border-radius: 10px; font-size: 14px; }
+
+/* clip status page */
+.status-tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+@media (max-width: 900px) { .status-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.status-tile { text-align: left; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--st, var(--line)); border-radius: 12px; padding: 12px 14px; cursor: pointer; font: inherit; display: grid; gap: 2px; color: var(--text); }
+.status-tile span { font-size: 13.5px; color: var(--text-2); }
+.status-tile b { font-size: 26px; font-weight: 600; }
+.status-tile small { font-size: 12.5px; color: var(--text-3); }
+.status-tile.on { outline: 2px solid var(--st); outline-offset: -1px; }
+.st-done { --st: #1a9e55; } .st-partial { --st: #257de0; } .st-scheduled { --st: #6b7bd6; } .st-link { --st: #d64545; } .st-queued { --st: #a3a3a3; }
+.tag.st-done { background: var(--ok-soft); color: #0c4f27; }
+.tag.st-partial { background: var(--accent-soft); color: #123d73; }
+.tag.st-scheduled { background: #eceffd; color: #2f3a8f; }
+.tag.st-link { background: var(--err-soft); color: var(--err); }
+.tag.st-queued { background: var(--surface-2); color: var(--text-2); }
+.status-table td { vertical-align: top; }
+.status-table .sub { display: block; font-size: 12.5px; color: var(--text-2); max-width: 240px; }
+.cell-live { color: #12803f; font-weight: 600; font-size: 13.5px; text-decoration: none; }
+.cell-sched { color: #2f3a8f; font-size: 13.5px; }
+.cell-late { color: #8a5a00; font-size: 13.5px; }
+.cell-failed { color: var(--err); font-size: 13.5px; font-weight: 600; }
+.cell-none { color: var(--text-3); font-size: 13.5px; }
+.prod { display: grid; gap: 2px; font-size: 13.5px; }
+.prod-links { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12.5px; }
+.linkish { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font: inherit; font-size: 12.5px; text-align: left; }
+.edit-row td { background: var(--surface-2); }
+.link-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.link-form label { display: grid; gap: 4px; font-size: 13px; color: var(--text-2); }
+.link-form input:not([type]) { min-width: 260px; }

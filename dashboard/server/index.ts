@@ -170,6 +170,16 @@ app.post('/api/clips/:id/status', (req, res) => {
   res.json(clipView(c, true));
 });
 
+app.post('/api/clips/:id/product', (req, res) => {
+  const meta = getDb().clips[req.params.id];
+  if (!meta) return bad(res, 'ไม่พบคลิป', 404);
+  const clean = (v: unknown) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, 500) : undefined);
+  meta.product = {name: meta.product?.name ?? '', needed: meta.product?.needed ?? true, ...meta.product, shopee: clean(req.body.shopee), lazada: clean(req.body.lazada), tiktokBasket: Boolean(req.body.tiktokBasket)};
+  meta.updatedAt = nowIso();
+  save();
+  res.json(meta.product);
+});
+
 app.post('/api/clips/:id/publications', (req, res) => {
   const c = clipOr404(req, res);
   if (!c) return;
@@ -347,16 +357,30 @@ function commitImport(reqBody: any): {error?: string; summary?: Record<string, n
     if (pub) pub.url ||= l.url;
     else meta.publications.push({platform: l.platform, url: l.url, publishedAt: l.date, state: 'published'});
   }
+  const epOf = (id: string) => id.match(/^EP0*(\d+)(?:-|$)/i)?.[1];
   for (const c of result.clips ?? []) {
-    const meta = db.clips[c.id];
+    // "EP23" and "EP23-voltage-drop" are the same clip.
+    const ep = epOf(c.id);
+    const id = db.clips[c.id] ? c.id : (ep && Object.keys(db.clips).find((k) => epOf(k) === ep)) || c.id;
+    const meta = db.clips[id];
     const now = nowIso();
     const anyLive = c.publications.some((p) => p.state === 'published');
-    const status = anyLive ? 'published' : c.publications.length ? 'approved' : 'review';
-    if (!meta) db.clips[c.id] = {id: c.id, title: c.title, status, createdAt: now, updatedAt: now, comments: [], publications: c.publications};
+    const status = anyLive ? 'published' : 'approved'; // a clip in the posting log is finished
+    if (!meta) db.clips[id] = {id, title: c.title, status, createdAt: now, updatedAt: now, comments: [], publications: c.publications, product: c.product, note: c.note};
     else {
-      // Keep links already saved; take the newer state per platform from the log.
-      meta.publications = c.publications.map((p) => ({...p, url: meta.publications.find((x) => x.platform === p.platform)?.url || p.url}));
-      if (meta.status !== 'published' || anyLive) meta.status = status;
+      // Per platform: the log's state wins, except that a post already known to be live stays live
+      // (the log can lag behind), and links and post times already saved are kept.
+      const merged = c.publications.map((p) => {
+        const old = meta.publications.find((x) => x.platform === p.platform);
+        if (!old) return p;
+        const keepLive = old.state === 'published' && p.state !== 'published';
+        return {...p, state: keepLive ? old.state : p.state, url: old.url || p.url, publishedAt: keepLive ? old.publishedAt : p.publishedAt || old.publishedAt};
+      });
+      for (const old of meta.publications) if (old.state === 'published' && !merged.some((m) => m.platform === old.platform)) merged.push(old);
+      meta.publications = merged;
+      if (meta.status !== 'published' || anyLive) meta.status = merged.some((p) => p.state === 'published') ? 'published' : status;
+      if (c.product) meta.product = c.product;
+      meta.note = c.note;
       meta.title ||= c.title;
       meta.updatedAt = now;
     }
