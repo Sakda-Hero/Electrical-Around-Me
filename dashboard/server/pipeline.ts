@@ -85,7 +85,7 @@ export function stepCommand(step: Step, opt: {ttsEngine: string; writer: Writer 
   if (opt.writer === 'claude-code') return claude(claudePrompt(step));
   if (step.op === 'ideas') return npm('ideas', String(a.count));
   if (step.op === 'script') return npm('script', String(a.file), String(a.n));
-  return npm('revise', id, String(a.comments));
+  return withStdin(npm('revise', id, '-'), String(a.comments));
 }
 
 export function planSteps(kind: string, p: Record<string, any>): Step[] {

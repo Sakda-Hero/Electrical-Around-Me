@@ -105,5 +105,14 @@ function save(clip: z.infer<typeof clipSchema>) {
 const [cmd, a, b] = process.argv.slice(2);
 if (cmd === 'ideas') await ideas(Number(a ?? 10));
 else if (cmd === 'script') await script(a, Number(b));
-else if (cmd === 'revise') await revise(a, b);
+else if (cmd === 'revise') {
+  // "-" reads the comments from stdin (multi-line text is not safe as a Windows command-line argument).
+  let comments = b;
+  if (b === '-') {
+    const chunks: Buffer[] = [];
+    for await (const c of process.stdin) chunks.push(c as Buffer);
+    comments = Buffer.concat(chunks).toString('utf8');
+  }
+  await revise(a, comments);
+}
 else console.log('usage: ideas [count] | script <ideas.json> <n> | revise <clipId> "<comments>"');
