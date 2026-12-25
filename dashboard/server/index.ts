@@ -11,6 +11,7 @@ import {syncClipsFromRepo, clipView} from './clips';
 import {ADAPTERS, CONNECTORS, TEMPLATE_CSV, type ImportResult} from './adapters';
 import {loadSample, clearSample} from './sample';
 import {pullStatus, runPull, schedulePulls} from './pull';
+import {getFeed, setFeed, pullFeed, scheduleFeed} from './feed';
 import {PLATFORMS, INCOME_SOURCES, AFFILIATE_PROGRAMS, type IncomeEntry, type ViewStat, type Platform} from './types';
 
 // API keys for the pipeline: from the environment, or the repo's .env (git-ignored).
@@ -26,6 +27,12 @@ app.post('/api/worker/import', express.json({limit: '20mb'}), (req, res) => {
   getDb().rev++;
   save();
   res.json(summary);
+});
+// Posting feed (clip status, calendar, owner's to-do) pushed by the worker; no money figures.
+app.post('/api/worker/feed', express.json({limit: '20mb'}), (req, res) => {
+  const err = setFeed(req.body ?? {}, 'worker');
+  if (err) return bad(res, err);
+  res.json({ok: true});
 });
 app.use(express.json({limit: '20mb'}));
 
@@ -72,6 +79,12 @@ const clipOr404 = (req: express.Request, res: express.Response) => {
   if (!c) bad(res, 'ไม่พบคลิป', 404);
   return c;
 };
+
+app.get('/api/feed', (_req, res) => res.json(getFeed()));
+app.post('/api/feed/pull', async (_req, res) => {
+  await pullFeed();
+  res.json(getFeed());
+});
 
 app.get('/api/state', (_req, res) => {
   syncClipsFromRepo();
@@ -538,5 +551,6 @@ if (process.env.STUDIO_SAMPLE === '0') {
   if (!db.income.length && !db.views.length && !Object.keys(db.clips).length) loadSample();
 }
 schedulePulls(() => (rematch(), save()));
+scheduleFeed();
 const port = Number(process.env.PORT ?? 8787);
 app.listen(port, () => console.log(`FAILAB dashboard: http://localhost:${port}  (pipeline: ${REPO_ROOT})`));

@@ -8,6 +8,29 @@ import {PLATFORM_COLOR, PLATFORM_ORDER} from '../format';
 import {costInMonth, platformSources} from '../finance';
 import {CommissionCard} from '../Commission';
 import {PLATFORM_LABEL} from '../../../server/types';
+import {useFeed, todoState, bkkToday, TodoItem, FeedSource} from './Plan';
+
+// Today's own tasks for the owner, from the posting feed.
+function TodayCard() {
+  const {feed} = useFeed();
+  if (!feed) return null;
+  const today = bkkToday();
+  const items = todoState(feed).filter((t) => !t.done && t.day === today);
+  const next = todoState(feed).filter((t) => !t.done && t.day > today).slice(0, 1)[0];
+  const full = feed.status.filter((c) => ['facebook', 'instagram', 'youtube', 'tiktok'].every((p) => c[p + '_state'] === 'live')).length;
+  return (
+    <Card title="งานของคุณวันนี้" sub={<FeedSource feed={feed} />} action={<a href="#/plan">ดูแผนทั้งหมด →</a>}>
+      {!feed.todo.length ? (
+        <Empty>ยังไม่ได้รับรายการงาน</Empty>
+      ) : items.length ? (
+        items.map((t, i) => <TodoItem key={i} t={t} />)
+      ) : (
+        <Empty>วันนี้ไม่มีงานค้าง{next ? ` · งานถัดไป ${next.clip ?? ''} ${next.item}` : ''}</Empty>
+      )}
+      {feed.status.length > 0 && <p className="muted small">ลงครบ 4 ช่องแล้ว {full} จาก {feed.status.length} คลิป</p>}
+    </Card>
+  );
+}
 
 export function Overview({s}: {s: State}) {
   const months = monthsBack(6);
@@ -59,6 +82,8 @@ export function Overview({s}: {s: State}) {
           </a>
         </div>
       </header>
+
+      <TodayCard />
 
       <div className="stats">
         <Stat

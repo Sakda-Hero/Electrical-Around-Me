@@ -13,9 +13,11 @@ import {Pnl} from './pages/Pnl';
 import {Insights} from './pages/Insights';
 import {Status} from './pages/Status';
 import {Products} from './pages/Products';
+import {Plan} from './pages/Plan';
 
 const NAV = [
   ['', 'ภาพรวม', Icon.overview],
+  ['plan', 'แผนรายวัน', Icon.plan],
   ['status', 'สถานะคลิป', Icon.status],
   ['products', 'ลิงก์สินค้า', Icon.products],
   ['income', 'รายได้', Icon.money],
@@ -90,6 +92,8 @@ export function App() {
         {error && <div className="banner banner-err">เชื่อมต่อเซิร์ฟเวอร์ไม่ได้: {error}</div>}
         {!state ? (
           <div className="loading">กำลังโหลด…</div>
+        ) : page === 'plan' ? (
+          <Plan />
         ) : page === 'products' ? (
           <Products s={state} />
         ) : page === 'status' ? (
