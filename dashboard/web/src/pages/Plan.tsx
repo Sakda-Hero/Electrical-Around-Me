@@ -90,6 +90,9 @@ function Todo({feed}: {feed: Feed}) {
   const days: Record<string, typeof items> = {};
   for (const t of items) (days[t.day] ||= []).push(t);
   const keys = Object.keys(days).sort();
+  // On a phone the days show one at a time: a strip of day chips picks which (today first).
+  const [pick, setPick] = useState('');
+  const sel = keys.includes(pick) ? pick : keys.includes(today) ? today : keys[0];
   return (
     <Card
       title="งานที่คุณต้องทำเองในแต่ละวัน"
@@ -103,11 +106,23 @@ function Todo({feed}: {feed: Feed}) {
       {!keys.length ? (
         <div className="empty">{feed.todo.length ? 'ไม่มีงานค้าง' : 'ยังไม่ได้รับรายการงาน'}</div>
       ) : (
+        <>
+        <div className="todo-strip" role="tablist" aria-label="เลือกวัน">
+          {keys.map((k) => {
+            const open = days[k].filter((t) => !t.done).length;
+            return (
+              <button key={k} role="tab" aria-selected={k === sel} className={`todo-chip${k === sel ? ' on' : ''}${k === today ? ' today' : ''}`} onClick={() => setPick(k)}>
+                <b>{k === today ? 'วันนี้' : thDay(k)}</b>
+                <small>{open ? `${open} งาน` : 'เสร็จ'}</small>
+              </button>
+            );
+          })}
+        </div>
         <div className="todo-days">
           {keys.map((k) => {
             const open = days[k].filter((t) => !t.done).length;
             return (
-              <div key={k} className={`todo-day${k === today ? ' today' : ''}`}>
+              <div key={k} className={`todo-day${k === today ? ' today' : ''}${k === sel ? ' sel' : ''}`}>
                 <h3>
                   <b>{(k === today ? 'วันนี้ · ' : '') + thDay(k)}</b>
                   <span>{open ? `${open} งาน` : 'เสร็จหมดแล้ว'}</span>
@@ -119,6 +134,7 @@ function Todo({feed}: {feed: Feed}) {
             );
           })}
         </div>
+        </>
       )}
     </Card>
   );
@@ -252,7 +268,7 @@ function Coverage({feed}: {feed: Feed}) {
 export function FeedSource({feed}: {feed: Feed}) {
   return (
     <span className="muted small">
-      ข้อมูลจากรอบอัปเดตเมื่อ {asOfText(feed.asOf.status ?? feed.asOf.calendar)}
+      ข้อมูลจากรอบอัปเดตเมื่อ {asOfText(feed.asOf.status ?? feed.asOf.calendar ?? feed.asOf.todo)}
       {feed.lastTry && !feed.lastTry.ok && ` · ดึงรอบล่าสุดไม่สำเร็จ: ${feed.lastTry.message}`}
     </span>
   );

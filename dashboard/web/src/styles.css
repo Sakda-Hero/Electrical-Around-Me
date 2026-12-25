@@ -409,3 +409,27 @@ a.kcard { text-decoration: none; }
   .cal-wdn { display: inline; }
   .cal-ev { white-space: normal; font-size: 12.5px; }
 }
+
+/* Daily plan on a phone: one day at a time, picked from a strip of day chips */
+.todo-strip { display: none; }
+@media (max-width: 760px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  .page, .grid { grid-template-columns: minmax(0, 1fr); }
+  .page > *, .grid > *, .card { min-width: 0; }
+  .side nav a { white-space: nowrap; padding: 8px 10px; gap: 7px; }
+  .todo-strip { display: flex; gap: 8px; overflow-x: auto; margin: 0 -2px 10px; padding: 2px 2px 6px; scroll-snap-type: x proximity; }
+  .todo-chip { flex: none; scroll-snap-align: start; display: grid; gap: 1px; text-align: center; min-width: 76px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); font: inherit; color: var(--text); cursor: pointer; }
+  .todo-chip b { font-size: 14px; white-space: nowrap; }
+  .todo-chip small { font-size: 12px; color: var(--text-3); }
+  .todo-chip.today { border-color: #1757ac; }
+  .todo-chip.on { background: #1757ac; border-color: #1757ac; color: #fff; }
+  .todo-chip.on small { color: #d6e4f7; }
+  .todo-days { display: block; }
+  .todo-day { display: none; border: 0; padding: 0; }
+  .todo-day.sel { display: block; }
+  .todo-day.today { border: 0; }
+  .todo-day h3 { font-size: 16px; }
+  .todo-item { font-size: 15.5px; padding: 11px 0; grid-template-columns: 26px 1fr; }
+  .todo-nt { font-size: 13.5px; }
+  .page-head { flex-wrap: wrap; gap: 8px; }
+}
